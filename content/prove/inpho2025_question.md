@@ -43,6 +43,7 @@ Calculate the value of $I$ for $n = 16$, and $h = 139\ \text{cm}$.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Wheel (object)|Wheel]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
+**Risposta:** **a) I = 2mgh/(ω²·(1 + n/N)) − m·d²/(4·(1 + n/N)), con ω = 4πN/T (la forma con W è accettata) · b) I₁ = 3.99×10⁵ g·cm², I₂ = 4.06×10⁵ g·cm², I₃ = 3.94×10⁵ g·cm²; valore medio I = 4.00×10⁵ g·cm²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
 
 
@@ -112,6 +113,7 @@ Calculate this maximum value of $\eta$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gear (object)|Gear]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
+**Risposta:** **a) ω_G = (4V_M/(πNBA))·1/(r/(XR) + X); ω_G è massima per X = √(r/R) · b) ⟨P_G⟩ = 8V_M²/(π²R·(r/(XR) + X)²); massima per X = √(r/R) · c) l'efficienza η = ⟨P_G⟩/⟨P_M⟩ è massima per X_max ≈ 1.52·√(r/R), con η_max ≈ 0.4**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
 
 
@@ -175,6 +177,7 @@ $$X \equiv (24\,\text{L}, 224\,\text{K})$$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
+**Risposta:** **a) nei punti di pressione estrema vale T = (dT/dV)·V, quindi la tangente alla curva passa per l'origine degli assi; in X: OX = √(6² + 2.8²) ≈ 6.6 cm, e l'asse V forma con la tangente un angolo θ = arctan(2.8/6) ≈ 25°; l'asse T è perpendicolare all'asse V; sono accettabili due scelte dell'origine (O₁ e O₂, una per lato di X lungo la tangente), con il disegno delle soluzioni ufficiali · b) per O₁: P_max a V = 19.2 L, T = 640.0 K, p ≈ 2.7 atm (accettabile 2.4–2.8); per O₂: P_max a V = 5.2 L, T = 432.0 K, p ≈ 6.8 atm (accettabile 6.3–7.5)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
 
 
@@ -281,6 +284,7 @@ Plot a suitable linear graph to analyze the data, and from the graph, identify w
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Magnet (object)|Magnet]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
+**Risposta:** **a) orizzontale: A = orientazione II, B = orientazione III; verticale: C = orientazione I, D = orientazione IV; coordinate del magnetometro (x₀, y₀) = (−2 cm, −1 cm) · b) i. M1: B = 4·μ₀P′/(4πR³); M2: B = −6·μ₀P′w/(4πR⁴) · b) ii. grafico di ln|B| in funzione di ln R; il valore misurato di pendenza ha modulo 4.08, quindi B ∝ R⁻⁴ e l'insieme di dati appartiene a M2; intercetta ln(6P′wμ₀/(4π)) = −18.74 (la soluzione ufficiale scrive nel testo pendenza e intercetta senza segno, 4.08 e 18.74, per refuso: il suo grafico riporta −4.08 e −18.737); P′ = 1.21 A·m² (intervallo accettabile 1.00–2.00 A·m²)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
 
 
@@ -399,6 +403,7 @@ Similarly, the rays falling at $Q'$, at a distance $r'$, will be refracted by an
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Qh7RFpF8h0BxAz3RAZaPMV9uPn04Kylt/view)
+**Risposta:** **a) f(r) = (1/k₀)·dφ/dr = n₂ sin θ₂ − n₁ sin θ₁ · b) φ(r) = ±k₂·(√(r² + f²) − f), con k₂ = k₀n₂ · c) n₁/u + n₂/v = n₂/f; per n₁ = n₂ si ottiene 1/u + 1/v = 1/f**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1b6wJ5WZiZBtvm_87H5VWJAi8uKKwo42U/view)
 
 

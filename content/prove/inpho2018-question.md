@@ -26,6 +26,7 @@ Here $\lambda = 1.431$ fm (fm $= 10^{-15}$ m), $r$ is the distance between nucle
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **A = α/(ħc) = 0.44 · B = e²/(4πε₀ħc) = 7.31×10⁻³ (oppure q_p·q_n/(4πε₀ħc) = 0) · C = Gm_p²/(ħc) (oppure Gm_n·m_p/(ħc)) = da 5.60×10⁻³⁹ a 6.00×10⁻³⁹**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 
@@ -63,6 +64,7 @@ An opaque sphere of radius $R$ lies on a horizontal plane. On the perpendicular 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **a) area = 3πR² · b) area = 2πR²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 
@@ -109,6 +111,7 @@ Consider an infinite ladder of resistors. The input current $I_0$ is indicated i
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **a) R_eq = (r + √(r² + 4rR))/2 · b) I_(n+1) − (2 + r/R)·I_n + I_(n−1) = 0 · c) I_n = I₀·((3 − √5)/2)^n = I₀·((√5 − 1)/2)^(2n); I'_n = I₀·((√5 − 1)/2)·((3 − √5)/2)^(n−1) = I₀·((√5 − 1)/2)^(2n−1) · d) per R = r: I_n/I_N = F_(2(N−n)+2) (numeri di Fibonacci), cioè I_n/I_N = (1/√5)·[((3 + √5)/2)^(N+1−n) − ((3 − √5)/2)^(N+1−n)]; in generale I_n/I_N = (ρ₂^(N+1−n) − ρ₁^(N+1−n))/(ρ₂ − ρ₁), con ρ₂,₁ = (b ± √(b² − 4))/2 e b = 2 + r/R**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 
@@ -156,6 +159,7 @@ An hour glass is placed on a weighing scale. Initially all the sand of mass $m_0
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **con t₁ = √(2h/g), t₂ = m₀/λ, t₃ = m₀/λ + √(2h/g), lettura della bilancia in kg: per 0 < t < t₁, (M + m₀) − λt (la soluzione ufficiale scrive t₁ per t nell'espressione di W₁, per refuso); per t₁ < t < t₂, M + m₀; per t₂ < t < t₃, (M + m₀) + λ(t − t₂); per t > t₃, M + m₀ (la soluzione ufficiale indica con m la massa totale m₀)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 
@@ -204,6 +208,7 @@ iv. In an experiment $\mu_B$ is aligned along a magnetic field of $1$ T. It is f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnet (object)|Magnet]], [[Magnetic Dipole (object)|Magnetic Dipole]], [[Electron (object)|Electron]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **a) μ = √(4π·Mg/(6μ₀))·z² · b) i) μ_r = (q/(2M_r))·S_r · ii) μ_B = eħ/(2m_e) = da 9.20×10⁻²⁴ a 9.30×10⁻²⁴ A·m² · iii) z = da 6.60 a 6.80 cm · iv) λ = hc/(2μ_B·B) = da 1.00 a 1.10 cm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 
@@ -294,6 +299,7 @@ iii. The heat of vaporization is the energy required to overcome the attractive 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **a) i) β = (V − b)/(VT) · ii) κ = (V − b)²/(VRT) · b) i) V_c = 3b, T_c = 8a/(27Rb), P_c = a/(27b²) · ii) a = 0.37 m⁶·Pa/mol², b = 4.33×10⁻⁵ m³/mol · iii) b = N_A·d³ (oppure N_A·4πr³/3), d = da 1.0×10⁻¹⁰ a 6.0×10⁻¹⁰ m · c) i) V_G = (RT/(2P₀))·(1 + √(1 − 4aP₀/(R²T²))) ≈ RT/P₀ − a/(RT) · ii) V_I = RT/P₀ · iii) (V_G − V_I)/V_I = −aP₀/(RT)² ≈ da −5.50×10⁻³ a −7.00×10⁻³ (negativo: forze intermolecolari attrattive) · d) i) V_L = (a/(2RT))·(1 − √(1 − 4bRT/a)) ≈ b·(1 + bRT/a) · ii) ρ_w ≈ 1.80×10⁻²/b = da 3.60×10² a 6.00×10² kg/m³ · iii) L·(massa molare) = ∫ a/V² dV ≈ a/V_L, da cui L ≈ da 6.0×10⁵ a 1.1×10⁶ J/kg**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 
@@ -400,6 +406,7 @@ iii. The initial speed ($v_w$) of the water level.
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Zr2YfghdlKiKPVEo__merE5ZtQnsJ_VE/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) v_w = (d²/D²)·√(2ρ_w·g·h/ρ_a) · b) √h = √h₀ − (d²/D²)·√(ρ_w·g/(2ρ_a))·t · d) i) h₀ da 22.0 a 24.0 cm · ii) pendenza della retta √h in funzione di t da −0.27 a −0.25 √cm/s, d da 0.13 a 0.14 cm · iii) v_w(t = 0) da 2.35 a 2.65 cm/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MY2iIkavBB9I_dgaNAGzqWtO0cDbm_6o/view)
 
 

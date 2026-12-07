@@ -87,6 +87,7 @@ Consider a $100$ W small isotropic source of blue light of wavelength $4500\ \te
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
+**Risposta:** **a) τ_e = 0.64 s (con 4r² al posto di πr² il risultato è accettato) · b) nessun elettrone: il lavoro di estrazione è 2.20 eV e all'elettrone servono ancora 1.41 s · c) N_e = 1.8×10¹³ s⁻¹ · d) J_max = 2.88×10⁻² A/m²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
 
 
@@ -140,6 +141,7 @@ One mole of an ideal monoatomic gas goes through a linear process from A to B as
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
+**Risposta:** **W_max = (7/128)·b²/a ≈ 909 J (con P = −aV + b, tra V_A = b/(2a) e V_B = 5b/(8a))**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
 
 
@@ -227,6 +229,7 @@ $$D = \frac{d}{d\theta}\left[\tan^{-1}(q\tan\theta)\right] = \frac{1}{1 + (q\tan
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
+**Risposta:** **a) E₀ = λ(cos θ x̂ + sin θ ŷ)/(2πε₀a) · b) E = (λ/(2πε₀a))·√(1 + sin²θ tan²α)·(cos θ x̂ + sin θ ŷ) · c) F = 0 · d) τ = −(λQ/(2πε₀))·tan(α/2) lungo x̂ (τ_y = τ_z = 0) · e) T = 2πa·√(2πε₀M/(Qλ)) = 1.17 s · f) U(α) = −(λQ/(πε₀))·ln(cos(α/2)) · g) α_max = 2·arccos[exp(−ω₀²T²/(32π²))] = 10.66°**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
 
 
@@ -345,6 +348,7 @@ Using the profile plots, write the radius of the water drop ($R$ in mm) and the 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Lens (object)|Lens]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) 440 pixel per centimetro (intervallo accettato 432-448) · b) gocce 1-5: R = 0.155, 0.182, 0.283, 0.328, 0.131 cm (la tabella di calcolo ufficiale riporta 0.323 cm per la goccia 4); M = D/d = 3.25, 2.40, 1.72, 1.58, 4.44; d = 1/110 cm · c) 1/M = 3/4 − (1/(3R))·(h + 2t/3); dal grafico di 1/M in funzione di 1/(3R), pendenza 2.67 mm, h = 2.34 mm (intervallo accettato 2.34 mm ± 5%)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
 
 

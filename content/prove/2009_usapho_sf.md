@@ -36,6 +36,7 @@ d. The current at $t = 0$ is $I_0$. What is the current $I(t)$ for $t > 0$?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Solenoid (object)|Solenoid]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+**Risposta:** **a) B = µ₀I/l · b) E = −(πµ₀r²/l)·dI/dt · c) E = Iρ·2πr/(l·d) · d) I(t) = I₀e^(−αt), con α = 2ρ/(µ₀rd)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -138,6 +139,7 @@ This problem was adapted from a problem by French in Newtonian Mechanics.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+**Risposta:** **T_p/T_s = 1/(2√2)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -183,6 +185,7 @@ b. What is the length $L$ in this case? Express your answer in terms of $P_0$, $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+**Risposta:** **a) E_max = (5P₀/2 + P_atm − (7/2)·P_atm^(2/7)·P₀^(5/7))·V₀ · b) L = (V₀/A)·(P₀/P_atm)^(5/7)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -228,6 +231,7 @@ You may present your results as decimals, but remember that you are not allowed 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+**Risposta:** **l_max = 14.08·h, raggiunto per cos 2α = (√33 − 1)/8 = 0.593, cioè α = 0.468 rad = 26.8°**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -277,6 +281,7 @@ d. What is the electric field near dipole B produced by dipole A? Continue to ma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
+**Risposta:** **a) U = (q²/(4πε₀))·(−2/r + 2/√(r² + d²)) · b) U ≈ −p²/(4πε₀r³) · c) F = −3p²/(4πε₀r⁴) in modulo: forza attrattiva, diretta lungo la retta che congiunge i dipoli · d) E ≈ p/(4πε₀r³), diretto approssimativamente verso il basso**
 
 
 <div class="qlang-split" data-lang="it"></div>

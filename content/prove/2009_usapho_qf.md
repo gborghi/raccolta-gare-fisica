@@ -35,6 +35,7 @@ The scale of the larger diagram is shown on the lower left; the $13''$ refers to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Estimation & Approximation (competenza)|Estimation & Approximation]] [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Planet (object)|Planet]] [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
+**Risposta:** **a) M = 4π²R³/(GT²) · b) M ≈ 1.4 masse solari (R_b/R_e ≈ 110, T_b ≈ 980 anni)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -79,6 +80,7 @@ Determine the following:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]] [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]] [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
+**Risposta:** **a) v(t) = (mg/k + v₀)e^(−kt/m) − mg/k, con verso positivo verso l'alto · c) t_r = (m/k)·ln(1 + kv₀/(mg))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -112,6 +114,7 @@ A parallel plate capacitor is made of two square parallel plates of area $A$, an
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
+**Risposta:** **W = −ε₀AV₀²/(4d) (la lastra viene risucchiata nel condensatore)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -148,6 +151,7 @@ The battery is connected to $N$ identical lightbulbs in parallel. The bulbs each
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]] [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1u140cdxAyuZtUQVeYYXwB3JFTsfB6zm6/view)
+**Risposta:** **a) P = N·R·V₀²/(N·r + R)² · b) R/√30 ≤ r ≤ R/√20**
 
 
 <div class="qlang-split" data-lang="it"></div>

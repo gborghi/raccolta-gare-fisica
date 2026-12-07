@@ -44,6 +44,7 @@ An electric motor connected to a battery lifts a load of mass $m$ at a constant 
 **Topic:** [[Rotational Dynamics]], [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
+**Risposta:** **1.1) v(x) = √(2gR·(x/h)·tan γ / (1 + 0.3/(1 − (x/h)·tan γ)²)), v₀ = v(x₀) = 42.2 cm/s, ω_max = √(20g/(3R)) = 40.4 rad/s (raggiunta per r = 0, dove la velocità di traslazione si annulla) · 1.2) 1) T₀ = 2T₁T₂/(T₁ + T₂), Q = (7/2)·P₀V₀·(T₂ − T₁)/(T₂ + T₁) = 70.0 J; 2) temperatura finale T_f = 290 K, A′ = ΔU = 5P₀V₀·(T_f − T₀)/T₀ = 4.04 J · 1.3) n_max = [(t₁ + 2Δt)/Δt] = 10, t_max = t₁(t₁ + Δt)/(t₁ + Δt − (n_max − 1)Δt) = 1.01·10³ s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -134,6 +135,7 @@ Small planets, called asteroids, are distributed extremely unevenly in the Solar
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Risposta:** **2.1) R₁ = m₂R₀/(m₁ + m₂), R₂ = m₁R₀/(m₁ + m₂) · 2.2) ω₀ = √(G(m₁ + m₂)/R₀³) · 2.3) f_x = −(1 − μ)(x + μ)/|x + μ|³ − μ(x − 1 + μ)/|x − 1 + μ|³, e l'equazione del moto è −x = f_x · 2.4) grafico a tre rami con asintoti verticali in x = −0.2 e x = 0.8 (non riportato) · 2.5) la retta f = −x interseca il grafico in 3 punti: i 3 punti di Lagrange sull'asse X · 2.6) con μ = 0.20: x₁ ≈ 0.45 (L₁, tra m₁ e m₂), x₂ ≈ 1.25 (L₂, dietro m₂), x₃ ≈ 1.05 (L₃, dietro m₁, misurato con l'asse invertito) · 2.7) dimostrazione: in forma vettoriale F = G(m₀m₁/R₀³)·r₁ + G(m₀m₂/R₀³)·r₂ = G(m₀/R₀³)(m₁ + m₂)·r_C, quindi ω = √(G(m₁ + m₂)/R₀³) = ω₀ e il vertice del triangolo equilatero è un punto di Lagrange · 2.8) μ = M₂/(M₁ + M₂) = 3.00·10⁻⁶, l_S = R₀·(M₂/(3M₁))^(1/3) = 1.50·10⁶ km · 2.9) l_W = R₀·(M₂/(3M₁))^(1/3) = 1.50·10⁶ km (lo stesso, dall'altra parte della Terra) · 2.10) l_J = R₀·(T_J/T₀)^(2/3) = 7.82·10⁸ km**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -259,6 +261,7 @@ Let us leave the observation scheme the same, but replace the thin plate with a 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **3.1) α = β · 3.2) sin α = n sin β · 3.3) per angoli piccoli α = nβ · 3.4) W_α = W·α/(2π) · 3.5) ΔI(x) = I₀·((α − θ(x) + τ(α + θ(x)))/(2α) − 1) per −a/2 < x < a/2, con α = a/(2L) e θ(x) = x/L; ΔI = 0 per x < −a/2 e ΔI = I₀(τ − 1) per x > a/2; punti caratteristici ΔI = 0.00 mA a x = −2.50 cm e ΔI = −5.00 mA a x = 2.50 cm · 3.6) x₁ = −(a/2)·(L − d)/(L − 2d) · 3.7) x₂ = −a/2 · 3.8) ΔI_max = I₀d/(2(L − d)) · 3.9) x₃ dalla legge di Snell con θ = −x₃/(L − d), γ = (a/2 + x₃)/d, θ = nγ · 3.10) pendenza dΔI/dx = −I₀(1 − τ)L/(a(L − d)) · 3.11) a = 4.0 cm, n = 1.4, τ = 0.96, I₀ = 100 mA, L/d = 6.0 · 3.12) x₄ = (a/2)(L − d)/L = 1.7 cm con ΔI₄ = −1.9 mA; x₅ = a/2 = 2.0 cm con ΔI₅ = 7.7 mA; x₆ = 2.4 cm (da δ = x₆/(L − d), φ = (x₆ − a/2)/d, δ = nφ) con ΔI₆ = 0.24 mA (il grafico completo non è riportato)**
 
 
 <div class="qlang-split" data-lang="it"></div>

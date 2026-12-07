@@ -48,6 +48,7 @@ The Nobel Prize in Physics for 2019 was awarded to the Swiss astronomers M. Majo
 **Topic:** [[Thermodynamics]], [[Circuits]], [[Gravitation]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
+**Risposta:** **1.1) il volume ha un massimo locale a T = 350 K e un minimo locale a T = 500 K; il lavoro compiuto sul gas tra i due stati è A = (1/4)·R·|T_max − T_min| = 312 J · 1.2) C = L/(R₁R₂) = 0.5 μF, r_C = R₁R₂/r_L = 2 MΩ · 1.3) R_min = (M_S/M_J)·(T_J/T_E)^(1/3)·c/(2v_E) = 1.20·10⁷**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -149,6 +150,7 @@ Let us approximate the harmonic law of the plate motion by a piecewise linear fu
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **2.1) N₁ = nΔv·t = 0.83, τ₁ = 1/(nΔv) = 0.02 h = 72 s · 2.2) N₂ = nΔv·t = 0.83, τ₂ = 72 s · 2.3) N₃,₄ = n(2v ∓ Δv)·t, τ₃,₄ = 1/(n(2v ∓ Δv)): N₃ = 14.2, τ₃ = 4.2 s; N₄ = 15.8, τ₄ = 3.8 s · 2.4) u₁ = ((m₁ − m₂)v₁ + 2m₂v₂)/(m₁ + m₂), u₂ = (2m₁v₁ + (m₂ − m₁)v₂)/(m₁ + m₂) · 2.5) η₁ = (1 − μ)/(1 + μ) + (2μ/(1 + μ))·η₂: rette che passano tutte per il punto η₂ = 1, η₁ = 1, comprese tra la retta orizzontale η₁ = 1 (per μ → 0) e la retta η₁ = −1 + 2η₂ (per μ → ∞) (grafico non riportato) · 2.6) l'energia della prima palla aumenta se η₂ > 1 (la seconda raggiunge la prima) oppure se η₂ < −1/μ (la seconda viene incontro alla prima con velocità in modulo maggiore di v₁/μ) · 2.7) ũ₁ = −v₁ + 2v₂ (la palla leggera si inverte e il modulo diventa il doppio della velocità della palla pesante); l'energia della palla leggera aumenta se a) la palla pesante la raggiunge (v₂ > v₁) oppure b) la palla pesante le va incontro (v₂ < 0) · 2.8) V₀ = Aω = 2πA/T · 2.9) φ = 1/2 + V₀/(πu) per u > V₀: a) u = 1.5V₀ → φ ≈ 0.71; b) u = 0.50V₀ → φ ≈ 0.96 · 2.10) V = 4A/T · 2.11) per u > V: φ = 1/2 + V/(2u), u₊ = u + 2V, u₋ = u − 2V e ε = 1 + 8(V/u)²: a) u = 1.5V → ε ≈ 4.6; per u < V tutte le palle aumentano energia: ε = (1 + 2V/u)²: b) u = 0.50V → ε = 25.0**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -289,6 +291,7 @@ Magnetron is an electronic electrovacuum device, in which the amount of flowing 
 **Topic:** [[Magnetism]], [[Electrostatics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **3.1) x_max = mu₀²/(2eE) · 3.2) x_max = R = mu₀/(eB) · 3.3) T = 2π/ω = 2πm/(eB), con ω = u₀/R = eB/m · 3.4) x_max = 2mE/(eB²) · 3.5) r_max = √(3mu₀/(eα)) · 3.6) B₁/B₂ = 1 + r²/r₁² con r₁ < r ≤ r₂, cioè 2 < B₁/B₂ ≤ 1 + r₂²/r₁² · 3.7) V = V₀·ln(r/a)/ln(b/a) = 57.6 V · 3.8) B = √(8mV₀/(eb²)) e I_min = (L/(μ₀N))·√(8mV₀/(eb²))·√(1 + D²/L²) = 0.701 A · 3.9) k_BT ≪ eV₀, cioè T ≪ eV₀/k_B = 8.70·10⁵ K**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -48,6 +48,7 @@ An observer (the eye) is located at a distance $L = 55$ cm from a convex–conca
 **Topic:** [[Rotational Dynamics]], [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Differential Equations (metodo)|Differential Equations]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **1.1) x₀ = ((3 − √3)/3)·L = 4.23 m, v(x₀) = √(gL)/3^(1/4) = 7.52 m/s, a(x₀) = g = 9.80 m/s², con v²(x) = g·[x + x²/(2(L − x))] e a(x) = (g/4)·[1 + L²/(L − x)²] · 1.2) r = 100 kΩ, R = 150 kΩ, C = τ₀/(R + r) = 400 μF, Q = I₀²r²Rτ₀/(2(R + r)²) = 12 mJ · 1.3) D = (γ + 1)/(2L) − 1/R − γ/r = −4 dpt**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -191,6 +192,7 @@ The length of a side of the frame is $l = 20$ cm.
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **2.1) η = (P_A/P₀)^(1/γ) = 0.177 · 2.2) T₀ = T_S/η^(γ − 1) = 390 °C · 2.3) m₀ = M·P₀ηV₀/(RT₀) = 2.30 g · 2.4) A₀ = P₀V₀·(η + (η − η^γ)/(γ − 1)) − P_A V₀ = 1.25·10³ J · 2.5) velocità media di variazione del volume v = V₀ω/π · 2.6) P = P₀·(RT₀m/(M P₀ v t))^γ, quindi dm/dt = K(P₀ − P) = K P₀·(1 − (RT₀m/(M P₀ v t))^γ) · 2.7) m ∝ t, e la pressione nel cilindro resta costante · 2.8) m = K(P₀ − P)t e P = P₀·(RT₀πK(P₀ − P)/(M P₀V₀ω))^γ · 2.9) per γ ≈ 1: P = P₀/(1 + MV₀ω/(πKRT₀)) · 2.10) P = 9.10·10⁵ Pa · 2.11) A = P₀V₀·(η + (η − η^γ)/(γ − 1))/(1 + MV₀ω/(πKRT₀)), cioè A = A₀/(1 + βω/K) con β = MV₀/(πRT₀) = 4.16·10⁻⁹ m·s² · 2.12) ω = (K/β)·(A₀/(2πM₀) − 1) · 2.13) M₀max = A₀/(2π) · 2.14) grafico non riportato · 2.15) cos θ = 1 per ω < √(g/l); cos θ = g/(ω²l) per ω ≥ √(g/l) · 2.16) grafico non riportato · 2.17) ω = ∛((K₀g/(βl))·(A₀/(2πM₀) − 1)) · 2.18) grafico non riportato**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -399,6 +401,7 @@ and, consequently, a similar relation can be put down for level 2.
 **Topic:** [[Magnetism]], [[Modern-Quantum Physics]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **3.1) B₀ = μ₀m/(2πR³) (in forma vettoriale) · 3.2) M = mB sin φ · 3.3) A = 2mB · 3.4) g_L = 1 · 3.5) ω = eB₀/m_e = 6.15·10¹⁰ s⁻¹ (con g_s = 2g_L = 2, frequenza di Larmor) · 3.6) I = I₀/μ = 1.2 A · 3.7) n₀ = ħω·N/(2k_BT) = 4.68·10¹⁷ · 3.8) B₁₂ = B₂₁ · 3.9) n(t) = n₀·exp(−2kt) · 3.10) k = ln 2/(2τ), P = n₀ħω·ln 2/(2τ) · 3.11) n = n₀/(1 + 2k/(α₁ + α₂)), P = (1/2)·n₀ħω(α₁ + α₂)**
 
 
 <div class="qlang-split" data-lang="it"></div>

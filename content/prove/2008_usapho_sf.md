@@ -126,6 +126,7 @@ Assume, in each case, that a positive potential difference means that the top pl
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/18xUzDWHxoO-JZgm5lYjPOk6vL9-NbjhG/view)
+**Risposta:** **ΔV₁₂ = V₀/6, ΔV₂₃ = −V₀/3, ΔV₃₄ = V₀/6**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -269,6 +270,7 @@ d. What is the efficiency of this cycle?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/18xUzDWHxoO-JZgm5lYjPOk6vL9-NbjhG/view)
+**Risposta:** **a) V_max = 8V₀ · b) Q_in = (93/2)·P₀V₀ · c) Q_out = (35/2)·P₀V₀ · d) η = 58/93**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -324,6 +326,7 @@ b. Find an expression for the temperature difference between the surface of the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/18xUzDWHxoO-JZgm5lYjPOk6vL9-NbjhG/view)
+**Risposta:** **a) T_s = (P/(4πσR²))^(1/4) · b) ΔT = P/(8πkR)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -389,6 +392,7 @@ d. From what height $h$ was the tape recorder dropped?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/18xUzDWHxoO-JZgm5lYjPOk6vL9-NbjhG/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) f = f₀·v_snd/√(v_snd² + 2gh − 2g·v_snd·t) · b) 1/f² in funzione di t è una retta · c) f₀ = 574 Hz · d) h = 533 m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -454,6 +458,7 @@ d. The above experiment is only possible if the mass ratio $r$ is less than some
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) - p.8](https://drive.google.com/file/d/18xUzDWHxoO-JZgm5lYjPOk6vL9-NbjhG/view)
+**Risposta:** **a) h/D = 2π² · b) A_f/A_i = 2π·√(m_p/(m_p + m_c)) = 2π/√(1 + r)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -519,6 +524,7 @@ iii. If the plates are instead connected to an AC potential source so that the p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Pendulum (object)|Pendulum]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.9](https://drive.google.com/file/d/18xUzDWHxoO-JZgm5lYjPOk6vL9-NbjhG/view)
+**Risposta:** **a) i) tan θ₀ = qV₀/(Mgd) · ii) T = 2π·√(L/√(g² + (qV₀/(Md))²)) = 2π·√(L cos θ₀/g) · iii) V₀ = Mgd²/((2L + h)·q) · b) ω_min = (3Md²/(qV₀))·√(g³/h³), ω_max = (2qV₀/(Md²))·√(h/g) · c) i) R = ρd/h² · ii) τ = RC = ρε₀ · iii) I₀ = V₀·√(1/R² + ω²C²) con R = ρd/h² e C = ε₀h²/d (la soluzione ufficiale scrive poi √(1 + ω²ρε₀) per refuso)**
 
 
 <div class="qlang-split" data-lang="it"></div>

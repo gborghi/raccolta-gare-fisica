@@ -32,6 +32,7 @@ A charged particle with charge $q$ and mass $m$ is given an initial kinetic ener
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]] [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) - p.1](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
+**Risposta:** **a) K₀ = −qQ/(8πε₀R) · b) t = (π/2)·√(4πε₀mR³/(−qQ))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -75,6 +76,7 @@ A uniform pool ball of radius $r$ and mass $m$ begins at rest on a pool table. T
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.1](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
+**Risposta:** **a) v_f = 5J(1 + β)/(7m) · b) β = 2/5**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -118,6 +120,7 @@ A block of mass $m$ slides on a circular track of radius $r$ whose wall and floo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.2](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
+**Risposta:** **a) dE/dθ = −µ(2E + mgr) · b) v₀ = √(gr(e^(4πµ) − 1))**
 
 
 <div class="qlang-split" data-lang="it"></div>

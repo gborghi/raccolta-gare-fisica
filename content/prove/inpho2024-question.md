@@ -38,6 +38,7 @@ Figure out which measurement (A, B, C, D) belongs to which experiment (1, 2, 3, 
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
+**Risposta:** **esperimento 1: D · esperimento 2: A · esperimento 3: C · esperimento 4: B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
 
 
@@ -140,6 +141,7 @@ Find the angle ($\beta$) between the bases of the two prisms if each prism is in
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
+**Risposta:** **a) risposta descrittiva e grafica (procedura con quattro spilli, in cui l'angolo δ è la deviazione minima quando il raggio rifratto è parallelo alla base BC) · b) immagine virtuale dietro la faccia ACDF, identica all'oggetto ma spostata lateralmente (due riflessioni totali interne) · c) immagine virtuale dietro la faccia BCFE, con riflessione totale interna · d) il secondo prisma ha la faccia C'F'E'B' nel piano YZ, a contatto con la faccia CADF del primo, con C' = (0, 1, 0), F' = (0, 0, 0), E' = (0, 0, √2), B' = (0, 1, √2); l'osservatore sta nel piano YZ e guarda la faccia C'F'E'B' del secondo prisma · e) α = sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) = 105°44′, β = 240° − [sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2))] = 134°16′, deviazione totale δ = 2·[sin⁻¹(μ₁ sin(A/2)) + sin⁻¹(μ₂ sin(A/2)) − A] = 91°28′**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
 
 
@@ -262,6 +264,7 @@ where $v_r = \dot{r}$ is the "radial" speed and $v_t = r\dot{\theta}$ is the "ta
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
+**Risposta:** **a) v_r = −(e·l/(m·r₀))·sin θ = −e·√(GM/(a(1 − e²)))·sin θ; v_t = l/(m·r) = √(GM/(a(1 − e²)))·(1 − e cos θ), con l = m·r₀·√(GM/(a(1 − e²))); v_p = √(GM(1 + e)/(a(1 − e))), v_a = √(GM(1 − e)/(a(1 + e))) · b) E = −GMm/(2a) · c) KE = GMm(1 + e² − 2e cos θ)/(2a(1 − e²)), con minimo GMm(1 − e)/(2a(1 + e)) per θ = 0 e massimo GMm(1 + e)/(2a(1 − e)) per θ = π · d) T = 10.75 h · e) Δv = v_p' − v_p = 10.327 − 10.251 = 0.076 km/s · f) Δv' = v_m − v_mp = 1.633 − 1.838 = −0.205 km/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
 
 
@@ -340,6 +343,7 @@ $$\vec{B} = \begin{cases} B\hat{z} & \text{for } x \le 0 \\ 0 & \text{for } x \g
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
+**Risposta:** **a) x(t) = (g/ω₀²)·(1 − cos ω₀t), con ω₀² = B²w²/(mL) · b) il telaio oscilla (con ampiezza x_m = 2g/ω₀² = 2gmL/(B²w²)) se m < m₀ = hB²w²/(2gL); per m > m₀ esce dal campo magnetico**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
 
 
@@ -403,6 +407,7 @@ You may leave the answer in terms of a suitable integral involving $L_0, M$ and 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
+**Risposta:** **a) v_p = √((C_v/M)·(T₀ − T)); il processo smette di essere quasistatico per T < T_c = C_v·T₀·m/(3RM + m·C_v) ≈ 3 K (m = massa molare del gas; con la velocità media 3.5 K, con la più probabile 4.4 K) · b) t = −(1/(B₁T₀²))·∫ du/(u^(5/2)·(1 − u)^(1/2)) con u da u₀ = 1 a u = T/T₀ e B₁ = 2√(2/3)·√(N_A·k/M)/(L₀·T₀^(3/2)) · c) dT/dt è sempre negativo, nullo per T = 300 K, con un minimo per T = 250 K · d) T = 20 K dopo t = 0.232 s, con v_p = 132.1 m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
 
 
@@ -480,6 +485,7 @@ Help her to analyse the experiment.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/19BIdVESzJ5kLWXkRKmx9J2Qy0gVAsBZQ/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) c_s = 4f·(L − (Q/A)·t + 0.3d)/n, con A = πd²/4 e n intero dispari · b) 1/f = −4(Q/A)·t/(n·c_s) + 4(L + 0.3d)/(n·c_s), grafico di 1/f in funzione di t: fondamentale (n = 1) pendenza −2.84×10⁻⁵, intercetta 3.42×10⁻³, c_s = 359 m/s, Q = 1.20 mL/s; terza armonica (n = 3) pendenza −1.12×10⁻⁵, intercetta 1.12×10⁻³, c_s = 366 m/s, Q = 1.24 mL/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kCHJ-5CleGcc2ZIYdhj9grOn3tt8UOzp/view)
 
 

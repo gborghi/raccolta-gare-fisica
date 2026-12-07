@@ -1600,14 +1600,14 @@ Il numero di lanci di razzi è aumentato notevolmente negli ultimi anni.
 Nel 2021 ci sono stati più di 140 lanci che hanno lo scopo di raggiungere l'orbita terrestre.
 Durante la fase di lancio, i razzi e i loro carichi sono esposti a enormi
 - Loads. Il carico aerodinamico dovuto a
-La friczione nell'atmosfera gioca un ruolo essenziale.
+L'attrito nell'atmosfera gioca un ruolo essenziale.
 Come modello semplice, considerate un razzo con una punta conica che ha un diametro $d$ e un angolo di apertura di $\alpha$ alla punta del cono. Il razzo vola a velocità $v$ attraverso il
 atmosfera, che all'altitudine corrente ha una densità di $\rho_\text{atm}$. Tu
 può supporre che il movimento delle molecole d'aria nell'atmosfera
 è negligible rispetto alla velocità del razzo. Attraverso
 collisioni del filo di razzo con le molecole d'aria, trattate come elastic per semplicità,
 Il razzo sperimenta una forza di attrito.
-9.a) Derivo di un'espressione per la forza di frizione che agisce sul razzo
+9.a) Derivo di un'espressione per la forza di attrito che agisce sul razzo
 come a function of the parameters $d$, $\alpha$, $v$ and $\rho_\text{atm}$. Determinazione
 la magnitudine della forza di attrito per i valori $d = 3{,}7$ m, $\alpha = 90^\circ$,
 $v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$. (4,0 p.)
@@ -1749,7 +1749,7 @@ L'altezza di scala $h_\text{scale}$ di 8,4 km è determinabile dal grafico della
 per essere due volte più alto della scala, cioè circa 16 chilometri.
 9.c)
 Calcoli e spiegazioni
-Per orbitare la Terra a velocità $v$ al di fuori dell'atmosfera e quindi quasi senza frizione, la forza centripetal che agisce sul razzo deve essere fornita dalla forza gravitazionale. Se $m$ indica la massa del razzo e $R$ il raggio del
+Per orbitare la Terra a velocità $v$ al di fuori dell'atmosfera e quindi quasi senza attrito, la forza centripetal che agisce sul razzo deve essere fornita dalla forza gravitazionale. Se $m$ indica la massa del razzo e $R$ il raggio del
 orbit circolare, deve pertanto contenere:
 $$F_\text{Zentripetal} = \frac{m v^2}{R} = \frac{G m m_E}{R^2} = F_\text{Gravitation} .$$
 (9.6)

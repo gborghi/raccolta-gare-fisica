@@ -331,21 +331,21 @@ Isolati con un raggio di $r_1$ e la superficie esterna rivestita uniformemente d
 e resistività $\rho$. Le fibre di ferro (in particolare le fibre di ferro) sono utilizzate per la produzione di un'unità di ferro di ferro di tipo "metalli di ferro" (cfr.
 il trasduttore.
 Prima di allungare il trasduttore, la corda ferita può essere considerata come anelli ovali N impilati accanto a uno
-- Un altro. L'angolo tra la superficie dell'anello ellittico e la sezione cross della canna di plastica cilindrica è
+- Un altro. L'angolo tra la superficie dell'anello ellittico e la sezione trasversale dell'asta cilindrica di plastica è
 $\theta$ (vedi figura a), e la resistenza al contatto tra due cicli di corda adiacenti è $R_c$.
-Ora estendere l'intero trasduttore lungo l'asse della canna di plastica verso entrambe le estremità. C' è proprio una .
+Ora estendere l'intero trasduttore lungo l'asse dell'asta di plastica verso entrambe le estremità. C' è proprio una .
 circolo completo di stringhe nei n spazi spazi tra gli anelli ellittici. Questo cerchio di stringhe è regolato per essere costituito da un
-Anello aperto e due sezioni corte e rette (parallelamente all'asse della canna) collegate in serie (vedi figura
+Anello aperto e due sezioni corte e rette (parallelamente all'asse dell'asta) collegate in serie (vedi figura
 b). Supponiamo che $\theta$, $r_1$, $r_2$, $\rho$, t rimangano invariati prima e dopo lo stretching.
 (1) Trovare la variazione $\varepsilon$ nella distanza tra gli elettrodi anelli prima e dopo lo stretching, e
 variazione della resistività degli elettrodi;
 (2) Tra i due elettrodi anelli del sensore viene trasmessa una corrente di magnitudo I. Dopo che il sensore è
-allungato e non allungato, la distanza dal punto medio O della canna in plastica sull'asse della canna in plastica è
+allungato e non allungato, la distanza dal punto medio O dell'asta di plastica sull'asse dell'asta di plastica è
 D (D è molto maggiore della lunghezza del sensore) L'intensità di induzione magnetica lungo la direzione asiale
 al punto P (non mostrato nella figura).
 Quando una corrente di dimensioni di I viene trasmessa tra entrambi gli elettrodi, viene prodotto un campo magnetico al di fuori della
-- Una canna di plastica. Trova la magnitudine dell'intensità di induzione magnetica in un punto D da O che si trova sul
-L'asse di una canna (D è molto più grande della lunghezza della canna, quindi D è un punto al di fuori della canna), prima e dopo la
+- Un'asta di plastica. Trova la magnitudine dell'intensità di induzione magnetica in un punto D da O che si trova sul
+L'asse di un'asta (D è molto più grande della lunghezza dell'asta, quindi D è un punto al di fuori dell'asta), prima e dopo la
 la barra di plastica è allungata.
 Si presume che il perimetro di un'ellisse con un asse più lungo a e un asse più breve b è $\pi\left(3\dfrac{a+b}{2} - \sqrt{ab}\right)$, e
 che $b \neq 0$.

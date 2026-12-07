@@ -1138,7 +1138,7 @@ Calculate the full period of her jumps and plot with appropriately marked scales
 
 <div class="qlang-split" data-lang="it"></div>
 
-Le due foto mostrano una donna che salta su un bastone Pogo. Nella fotografia a sinistra è in aria al punto più alto, mentre nella fotografia a destra è al punto più basso (nota che in questo momento la sorgente è compressa). L'immagine all'estrema destra mostra come è costruito il palo di pogo. La donna è alta 168 cm e pesa 60 kg.
+Le due foto mostrano una donna che salta su un bastone Pogo. Nella fotografia a sinistra è in aria al punto più alto, mentre nella fotografia a destra è al punto più basso (nota che in questo momento la molla è compressa). L'immagine all'estrema destra mostra come è costruito il palo di pogo. La donna è alta 168 cm e pesa 60 kg.
 
 Calcolare il periodo completo dei suoi salti e del piano con scale adeguatamente segnate l'altezza del suo centro di gravità come funzione del tempo. Supponiamo che la donna tenga il corpo fisso rispetto al palo di pogo.
 

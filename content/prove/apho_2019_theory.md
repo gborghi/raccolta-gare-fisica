@@ -563,7 +563,7 @@ Quando l'elettrone viene accelerato a causa del campo magnetico emette radiazion
 *Figura 3: Il diagramma a sinistra mostra la distribuzione della potenza nella radiazione emessa da un elettrone che accelera verso l'alto nel foglio, nel sistema di riferimento in cui l'elettrone è momentaneamente a riposo. Il diagramma a destra mostra la distribuzione della potenza di radiazione per lo stesso elettrone nel sistema di riferimento dell'osservatore, dove la maggior parte della radiazione viene emessa nel cono anteriore. Nel sistema di riferimento degli osservatori, la direzione dell'accelerazione dell'elettrone è indicata da un vettore etichettato a, e la direzione della sua velocità è indicata da un vettore etichettato v.*
 <!--fig:end-->
 
-**C.2** Trova la durata di una quantità di moto, $\Delta t$, di radiazione sincrotronico osservato da un elettrone con fattore lorentz $\gamma$, viaggiando ad un angolo $\phi$ verso il campo magnetico. *(0.5pt)*
+**C.2** Trova la durata di un impulso, $\Delta t$, di radiazione sincrotronico osservato da un elettrone con fattore lorentz $\gamma$, viaggiando ad un angolo $\phi$ verso il campo magnetico. *(0.5pt)*
 
 **C.3** Quindi, stima la frequenza caratteristica, $\nu_{\text{chr}}$, della radiazione sincrotronico. *(0.3pt)*
 

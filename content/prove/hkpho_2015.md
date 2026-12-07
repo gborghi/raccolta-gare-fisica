@@ -823,7 +823,7 @@ Un piccolo blocco (massa $0.2\ \text{kg}$) è attaccato a una molla senza massa 
 
 $$x(t) = A\cos\omega t,$$
 
-Se l'energia potenziale della sorgente in posizione di equilibrio è zero, qual è l'energia totale del sistema?
+Se l'energia potenziale della molla in posizione di equilibrio è zero, qual è l'energia totale del sistema?
 
 ![[HKPhO_2015_p19_f1.png]]
 

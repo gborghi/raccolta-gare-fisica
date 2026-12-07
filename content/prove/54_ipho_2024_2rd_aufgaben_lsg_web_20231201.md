@@ -1202,7 +1202,7 @@ Risposta corretta: B
 Osservazione: l'opzione di risposta A si ottiene quando il salto di temperatura viene determinato come circa 5,5 K senza estrapolazione della
 dati. Risposta opzione C è il risultato senza accounting for the
 calore latente, e l'opzione di risposta D segue dalla temperatura di $88\ ^\circ\text{C}$ dopo 250 s di riscaldamento, assumendo
-che l'intero potere di riscaldamento va in riscaldamento dell'acqua e fusione
+che l'intera potenza di riscaldamento va nel riscaldamento dell'acqua e fusione
 il ghiaccio, cioè il calore rilasciato all'ambiente non è preso in considerazione.
 54° IPhO 2024 - 2° Round Exam - Soluzione - 01.12.2023
 11 / 27

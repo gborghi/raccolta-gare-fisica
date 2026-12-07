@@ -380,26 +380,13 @@ line of best fit to the data that also passes through the origin.
 <div class="qlang-split" data-lang="it"></div>
 
 Domanda 6
-Ali e Beatrice stanno facendo un esperimento per misurare la costante elastica, k, di una molla. La molla
-costante è una misura di quanto rigido o allungato sia una sorgente. Ali sta per usare un metodo statico, usando il
-equazione k = applicata
-s
-= mg
-S , dove m è la massa di un peso attaccato alla sorgente appesa, e s è la massa di un peso attaccato alla sorgente appesa.
-la distanza che la sorgente si estende.
-Quale metodo darà a Ali il risultato più preciso e preciso per k?
-a. Appendici un peso sulla sorgente e misura quanto la sorgente si estende. Metti questo paio di valori
-- nella equazione.
-b. Appendiciate due pesi diversi sulla molla (uno alla volta) e misurate la distanza di ciascun peso
-allunga la primavera. Metti queste due coppie di valori nell'equazione e media i risultati.
-c. Appendiciate almeno tre pesi diversi sulla molla (una alla volta) e misurate la distanza di ciascuna
-Il peso allunga la primavera. Metti queste coppie di valori nell'equazione e media i risultati.
-d. Appendiciate almeno tre pesi diversi sulla molla (una alla volta) e misurate la distanza di ciascuna
-Il peso allunga la primavera. Tracciare un grafico di m vs s e trovare il valore di k dal gradiente di a
-linea che si adatta meglio ai dati.
-e. Appendiciate almeno tre pesi diversi sulla molla (una alla volta) e misurate la distanza di ciascuna
-Il peso allunga la primavera. Tracciare un grafico di m vs s e trovare il valore di k dal gradiente di a
-la linea che si adatta meglio ai dati che passa anche attraverso l'origine.
+Ali e Beatrice fanno un esperimento per misurare la costante elastica $k$ di una molla. La costante elastica dice quanto una molla è rigida, cioè quanto si allunga. Ali userà un metodo statico, con l'equazione $k = F_{\mathrm{applied}}/s = mg/s$, dove $m$ è la massa di un peso appeso alla molla e $s$ è di quanto la molla si allunga.
+Quale metodo darà ad Ali il valore di $k$ più accurato e più preciso?
+a. Si appende un solo peso alla molla e si misura di quanto si allunga. Si inserisce questa coppia di valori nell'equazione.
+b. Si appendono due pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si inseriscono le due coppie di valori nell'equazione e si fa la media dei risultati.
+c. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si inseriscono queste coppie di valori nell'equazione e si fa la media dei risultati.
+d. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si traccia un grafico di $m$ in funzione di $s$ e si ricava $k$ dalla pendenza della retta che meglio si adatta ai dati.
+e. Si appendono almeno tre pesi diversi alla molla (uno alla volta) e si misura di quanto ciascuno la allunga. Si traccia un grafico di $m$ in funzione di $s$ e si ricava $k$ dalla pendenza della retta che meglio si adatta ai dati e passa anche per l'origine.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -497,7 +484,7 @@ m
 <div class="qlang-split" data-lang="it"></div>
 
 Domanda 8
-Beatrice ha deciso di usare un metodo dinamico per trovare K per la sua primavera. Essa misura il periodo, T, di
+Beatrice ha deciso di usare un metodo dinamico per trovare $k$ della sua molla. Essa misura il periodo, T, di
 oscillazione per una massa, m, su una molla per una serie di masse diverse. L'equazione che riguarda il periodo
 massa è: T = $2\pi$! m
 k . Se Beatrice traccia un grafico di T vs m, quale dei seguenti grafici traccia il suo grafico

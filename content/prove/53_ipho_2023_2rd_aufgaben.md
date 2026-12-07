@@ -282,7 +282,7 @@ $m$
 $D_2$
 $f_2 = 1{,}6\ \text{Hz}$
 Qual è la frequenza di oscillazione (natural frequency) del sistema mostrato qui sotto, in cui il sistema oscillazione è
-le sorgenti sono accoppiate?
+le molle sono accoppiate?
 $m$
 $D_1$
 $D_2$
@@ -365,7 +365,7 @@ Le forze di marea che lo riscaldano quando vengono convertite in lavoro fratturo
 Consider a celestial body of radius $r$ orbiting a planet of mass $M_P$ on an orbit
 con semi-major axis $a$ e eccentricità $e$. Per le orbite chiuse, l'eccentricità
 è un valore con $0 \leq e < 1$, indicando quanto l'orbita deviasse da un'orbita circolare.
-La potenza di riscaldamento sperimentato dal corpo può essere espresso come
+La potenza termica ricevuta dal corpo si può esprimere come
 $$P \approx \frac{21}{100}\, r^5\, e^2\, \frac{G^\alpha M_P^\beta}{a^\gamma}.$$
 Quali sono i valori degli esponenti $\alpha$, $\beta$ e $\gamma$?
 A
@@ -821,7 +821,7 @@ che ha un diametro di $d$ e un angolo di apertura di $\alpha$ alla punta del con
 atmosfera, che all'altitudine corrente ha una densità di $\rho_\text{atm}$. Tu
 può supporre che il movimento delle molecole d'aria nell'atmosfera sia insignificante rispetto alla velocità del razzo. Attraverso
 Le collisioni della punta del razzo con le molecole d'aria, trattate per semplicità come elastica, il razzo sperimenta una forza di attrito.
-9.a) Derivo di un'espressione per la forza di frizione che agisce sul razzo
+9.a) Ricava un'espressione per la forza di attrito che agisce sul razzo
 come a function of the parameters $d$, $\alpha$, $v$, and $\rho_\text{atm}$. Determinazione
 la magnitudo della forza di attrito per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$,
 $v = 2{,}0\ \text{km/s}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg/m}^3$. (4,0 p.)
@@ -897,13 +897,13 @@ Answer section
 9.a)
 Calcoli e spiegazioni
 Calcoli e spiegazioni (continuato)
-Espressione per la forza di frizione:
-Valore della forza di frizione:
+Espressione per la forza di attrito:
+Valore della forza di attrito:
 9.b)
 Calcoli e spiegazioni
 Grafico
 Calcoli e spiegazioni (continuato)
-Risultato per altitudine a massima frizione:
+Risultato per altitudine a massimo attrito:
 9.c)
 Calcoli e spiegazioni
 Result for velocity and orbital period:

@@ -6807,16 +6807,16 @@ OAF 2013 - 55
 Il sistema di sistema di pentole e parti di sospensione
 (risorsi) si stacca dal resto del carrozzino motore. Il Consiglio dovrà considerare che il
 Cassis, più motore con accessori, più pilota e navigatore totali
-800 kg  che è la variabile che le sorgenti comprimeranno quando colpiscono il
+800 kg  che è la variabile che le molle comprimeranno quando colpiscono il
 - il terreno; che le ruote, la sospensione e i sistemi adiacenti possedono 100 kg;
 che la sospensione è costituita da quattro (4) stelle di costante 
 k= 105 N/m e ognuno porta un quarto del peso. In quelle .
 Condizioni interessanti: 
 e1) Quanto si comprime ogni molla quando l'auto è in
 - Il riposo? 
-e2) Quanto si comprima la sorgente al momento di toccare la terra, 
+e2) Quanto si comprima la molla al momento di toccare la terra, 
 Dopo aver volato sul primo ponte? 
-In realtà il sistema di ammortizzazione dato dalle sorgenti può solo
+In realtà il sistema di ammortizzazione dato dalle molle può solo
 comprimere la metà del valore ottenuto in e2, prima di fare tope; il resto è 
 Assorbita dalle ruote che lasciano le loro impronte sulla strada: 
  In questa situazione la forza sulle gomme è molto grande, se 
@@ -13353,7 +13353,7 @@ PT61. Colegio Paolo l'apostolo
  
 L'oggetto della figura ha 3 kg di massa e parte del riposo da un'altezza di 
 8 metri, descrivendo prima una rotta circolare AB senza attrito
-(radio = 6 m). Qui di seguito descrive un percorso orizzontale BC con frizione 
+(radio = 6 m). Qui di seguito descrive un percorso orizzontale BC con attrito 
 fino a fermarsi compresso un'uscita di 
 4000
 K
@@ -13362,13 +13362,13 @@ N m
 . Calcola: 
 a) La velocità del corpo quando passa attraverso il punto B. 
 b) Il valore della reazione N al punto B. 
-c) Il lavoro svolto dalle forze di frizione. 
-d) La distanza x che comprime la sorgente. 
-Dopo l'arresto, il corpo viene spinto indietro dalla primavera. Calcola: 
-e) La forza che la primavera esercita sul corpo. 
+c) Il lavoro svolto dalle forze di attrito. 
+d) La distanza x che comprime la molla. 
+Dopo l'arresto, il corpo viene spinto indietro dalla molla. Calcola: 
+e) La forza che la molla esercita sul corpo. 
 f) La velocità al punto B. 
 g) L'altezza raggiunta dal corpo in direzione di A. 
-h) Quante volte si sbatterà contro la sorgente fino a fermarsi. Dimostra
+h) Quante volte si sbatterà contro la molla fino a fermarsi. Dimostra
 
 
 <!--fig:start-->
@@ -16797,7 +16797,7 @@ lato e densità , che galleggia sulla superficie
 del liquido. In queste condizioni il sistema
 La temperatura del sistema di calcolo è in equilibrio (vedi Figura 2). 
 a) Quando si inseriscono gli oggetti all'interno del recipiente, il livello del liquido 
-aumenta. Considerando disprezzabile il volume delle sorgenti, se 
+aumenta. Considerando disprezzabile il volume delle molle, se 
 La lunghezza della prima e quella della seconda è denominata
 vale la somma? 
 
@@ -16809,9 +16809,9 @@ su entrambi i cubi. - Sviluppare le
 condizioni di equilibrio. 
 (c) Determinare le lunghezze dei
 - E ' un po ' più grande . 
-Le sorgenti sono collegate in serie a una
+Le molle sono collegate in serie a una
 la batteria di tensione come mostrato nella figura 3. 
-Ogni primavera ha una resistenza e sono stati
+Ogni molla ha una resistenza e sono stati
 collegati alla batteria durante un intervallo di 
 tempo Δ . Tutto il calore disperso nelle
 Le resistenze sono assorbe dal liquido del 
@@ -16819,7 +16819,7 @@ contenitore il cui specifico calore è e il cui coefficiente di dilatazione
 - E ' volumetrica . 
 d) Determinare l'aumento della temperatura Δ del liquido. 
 e) Qual è la nuova densità del liquido? 
-f) Quali sono i nuovi valori delle lunghezze delle sorgenti?
+f) Quali sono i nuovi valori delle lunghezze delle molle?
 
 
 <!--fig:start-->
@@ -17879,7 +17879,7 @@ La scuola media, insegna ai suoi alunni i
 I principi delle oscillazioni meccaniche. 
 Per questo, ha un dispositivo come 
 il che si osserva nella figura 1. Consiste in 
-una sorgente di massa , costante e elastica
+una molla di massa , costante e elastica
 lunghezza naturale , sospesa verticalmente 
 e alla sua estremità libera si tiene una nave.
 di un giocattolo che ha forma sferica e massa.
@@ -17888,10 +17888,10 @@ fusoliera sferica.
 In un primo esperimento, tu e i tuoi studenti siete fuori dal domo.
 con i suoi costumi di astronauta messi e circondati dal vuoto che si trovava
 si trova sul suolo lunare. La nave ha le ali salvate e quando si
-Sotto la presa della sorgente, questa si sposta verso il basso una distanza tale che il sistema 
-la primavera-nave si bilancia quando la lunghezza totale della primavera è . 
+Sotto la presa della molla, questa si sposta verso il basso una distanza tale che il sistema 
+il sistema molla-nave si equilibra quando la lunghezza totale della molla è . 
 Se con lo stesso sistema si svolgesse l'esperimento sulla Terra, spiega.
-Tu, la primavera si estenderebbe fino a raggiungere una lunghezza. Se le 
+la molla si estenderebbe fino a raggiungere una lunghezza. Se le 
 Le accelerazioni gravitazionali della Terra e della Luna si espresso dalla
 forma ,
 a) Provare che 
@@ -17910,14 +17910,14 @@ l'esperimento. Se la massa della nave lo è .
 c) Determina il valore della costante elastica 
 Se in questo secondo esperimento non entrano in gioco fenomeni dissipatori
 - la capacità di riprodurre i prodotti di cui all'articolo 1, paragrafo 1, della direttiva,
-(d) Determina il massimo allungamento della primavera rispetto al suo
+(d) Determina il massimo allungamento della molla rispetto al suo
 posizione di equilibrio 
  
 Lei commenta ai suoi studenti che, raggiunto un certo critico lunghezza, il
 La prima volta che il moltiplicatore di moltiplicazione di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicatore di moltiplicare.
 Rimane allungato senza riprendere la sua lunghezza naturale. Se il sistema fosse stato messo in funzione
 La velocità angolare massima raggiungibile prima che il 
-Primavera passerebbe alla fase plastica. 
+La molla passerebbe alla fase plastica. 
 e) Provare che 
 Ω    
       
@@ -18938,7 +18938,7 @@ Il tipo di ascensore è pneumatico a vuoto, è formato dalla combinazione di
 un tubo verticale e cilindrico, di superficie interna liscia e una cabina in esso 
 un condotto che si muove all'interno. 
 La cabina ha un tetto che forma un pistone circondato da un sigillo.
-gli spostamenti con minima frizione,
+gli spostamenti con minimo attrito,
 che si eleva generando in lancio su di un tubo di depressione.
 - No, non è così. Questo fa sì che la pressione atmosferica sia superiore a quella esistente 
 in condotto e che agisce sotto il pistone, fornisce la forza di ascensione. 
@@ -18972,7 +18972,7 @@ destabilizzando lo stesso e comincia a cadere. Automaticamente, nello stesso
 
  
 OAF 2013 - 112
-In istante inizia a funzionare un freno di frizione contro le guide laterali del
+In istante inizia a funzionare un freno ad attrito contro le guide laterali del
 la stessa che le applica una forza modulare costante di 1600 N. 
 e) Indicare la tipologia di energia e il valore prima di cadere. 
 f) Calcolare il lavoro della forza di rottura durante il caduta. Ce la farà .
@@ -23142,12 +23142,12 @@ PE12. Scuola tecnica Ort Nro. 2
  
 Città di Buenos Aires. 
  
-Determinazione della costante elastica di una primavera e legge di Hooke. 
+Determinazione della costante elastica di una molla e legge di Hooke. 
 Obiettivi 
-- Calcolare sperimentalmente la costante elastica K di una sorgente per il
+- Calcolare sperimentalmente la costante elastica K di una molla per il
 Metodo statico 
 - Descrivere gli errori di misurazione e spiegare le loro cause. 
--Scoprire la costante elastica con il metodo dinamico di due sorgenti
+-Scoprire la costante elastica con il metodo dinamico di due molle
 uguali in serie e in parallelo. 
  
 Materiali 
@@ -23157,7 +23157,7 @@ metallo, cronometro, bilancia.
  
 OAF 2013 - 133
 Introduzione 
-L'estensione di una primavera è determinata dalla legge di Hooke, che 
+L'estensione di una molla è determinata dalla legge di Hooke, che 
 stabilisce che il spostamento che ogni materiale elastico prova è 
 proporzionale alla forza applicata. 
  
@@ -23168,14 +23168,14 @@ proporzionale alla forza applicata.
                                      
 (1) 
 Dove F è la forza applicata, è la costante elastica ed è il 
-allungamento della primavera. La costante k dipende dal materiale della sorgente, dal suo 
-forma geometrica e la sua costruzione. Se la forza che si applica sulla primavera 
+allungamento della molla. La costante k dipende dal materiale della molla, dal suo 
+forma geometrica e la sua costruzione. Se la forza che si applica sulla molla 
 Se il limite è superato, la legge si distorsi per sempre.
-Hooke non si sarebbe più riunito. Quando un pesce viene appeso alla primavera, si
+Hooke non si sarebbe più riunito. Quando si appende un peso alla molla, si
 Si estende; se poi si rilascia, lo stesso fa un movimento oscillatorio che può
 essere caratterizzato come movimento armonico semplice (MAS). 
 Considerando che è un movimento armonico, si può correlare il
-periodo di oscillazione (il tempo necessario per effettuare un oscillazione durante la primavera 
+periodo di oscillazione (il tempo che la molla impiega a compiere un'oscillazione 
 La velocità angolare, la costante elastica e lo stretching
 le seguenti relazioni 
  
@@ -23193,7 +23193,7 @@ le seguenti relazioni
 Procedura 
 Metodo statico 
 1. Posizionare la molla in posizione verticale sospesa dal supporto. 
-Considerare la lunghezza iniziale della primavera. 
+Considerare la lunghezza iniziale della molla. 
 2. Appendere di esso un peso di massa nota. 
 3. Misurare l'allungamento che si verifica quando si colloca la massa. 
 4. Ripetere i passaggi precedenti con diverse masse 
@@ -23219,21 +23219,21 @@ il suo errore, considerando che la pendenza della retta trovata
  
  
 Metodo dinamico 
-Per le sorgenti in serie, eseguire la seguente procedura:
+Per le molle in serie, eseguire la seguente procedura:
 parallelo 
-1. Posizionare le sorgenti in posizione verticale sospese dal supporto. 
-Considerare la lunghezza iniziale della primavera. 
+1. Posizionare le molle in posizione verticale sospese dal supporto. 
+Considerare la lunghezza iniziale della molla. 
 2. Appendere di esso un peso di massa conosciuta e allungare la molla. 
 
  
 OAF 2013 - 134
-3. Lasciare le sorgenti nella loro posizione di allungamento e prendere il tempo che 
+3. Lasciare le molle nella loro posizione di allungamento e prendere il tempo che 
 Ci vuole 20 oscillazioni. Trovare il periodo di una oscillazione. 
 4. Ripetere i passaggi precedenti con diverse masse note. 
 5. Realizzare una tabella che include la massa (m), la forza che produce 
 la massa (F), il periodo (T), il periodo a quadrato (T2). 
 6. Grafica T2 vs. m. Dal rapporto periodo-massa, trovare la
-Costante elastica delle sorgenti a partire dalla formula seguente data 
+Costante elastica delle molle a partire dalla formula seguente data 
 en (2)
 
 
@@ -27555,7 +27555,7 @@ oscillare il sistema.
  
 Consigne 
 Trovare la posizione di equilibrio di un sistema formato da un oggetto che si appende 
-di una sorgente, per vari pesi dell'oggetto sospeso. A partire dal
+di una molla, per vari pesi dell'oggetto sospeso. A partire dal
 
  
 OAF 2013 - 151

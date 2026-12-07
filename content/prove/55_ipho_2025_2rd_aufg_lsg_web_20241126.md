@@ -1843,7 +1843,7 @@ Per questo, considerate una cella, assumita per la semplicità di essere a forma
 10\ \mu\text{m}$ and a refractive index of $n_2 = 1{,}45$. La cellula è in acqua, che ha un
 Indice di refrazione di $n_1 = 1{,}33$.
 Un fascio laser con una potenza $P = 500$ mW colpisce la cellula perpendicolare, come schizzolato accanto. All'interfaccia,
-Un trasferimento di impulso avviene attraverso la riflessione. La frazione $R$ di
+Un trasferimento di quantità di moto avviene attraverso la riflessione. La frazione $R$ di
 gli incident fotoni riflessi all'interfaccia tra due
 media with refractive indices $n$ and $n'$ is
 $$R = \left( \frac{n - n'}{n + n'} \right)^2 .$$
@@ -1854,15 +1854,15 @@ $n_2$
 $n_1$
 Fig. 8. Un laser beam colpisce
 - La cella.
-Let $E$ denota l'energia di un fotone nel fascio laser e $p$ la sua velocità. Con
+Let $E$ denota l'energia di un fotone nel fascio laser e $p$ la sua quantità di moto. Con
 Costante di Planck $h$: valgono le seguenti affermazioni indipendentemente dal mezzo in cui si trova il fotone.
 $$E = h f \quad \text{and} \quad p = \frac{h}{\lambda} .$$
 Qui $f$ e $\lambda$ indicano la frequenza e la lunghezza d'onda del fotone, rispettivamente.
-9. (a) Sosteni, utilizzando le relazioni sopra, che il momento del fotone in un mezzo
+9. (a) Sosteni, utilizzando le relazioni sopra, che la quantità di moto del fotone in un mezzo
 con index refractive $n$ può essere scritto come
 $$p = \frac{n E}{c} ,$$
 dove $c$ indica la velocità di vuoto della luce. (punto 2.0)
-9.b) Considerare i fotoni del fascio laser che colpisce la parete della cella frontale e determinare un'espressione per il trasferimento di momento $\Delta p_1$ alla parete della cella. (4,0 p.)
+9.b) Considerare i fotoni del fascio laser che colpisce la parete della cella frontale e determinare un'espressione per il trasferimento di quantità di moto $\Delta p_1$ alla parete della cella. (4,0 p.)
 9.c) Derivo di un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono sul fronte e sul retro
 cell wall, rispettivamente. (4,0 p.)
 Le due forze conducono entrambi ad un'accelerazione della cellula come un tutto e a un
@@ -1880,7 +1880,7 @@ $$\lambda f = \frac{c}{n} \quad \text{i.e.} \quad \lambda = \frac{c}{n f} .$$
 (9.1)
 La frequenza dell'onda è indipendente dall'indice di refraczione del mezzo. Pertanto, il
 la lunghezza d'onda in mezzo è inferiore alla lunghezza d'onda in vuoto di un fattore $\frac{1}{n}$.
-Usando le relazioni indicate nel problema, si ottiene il momento di
+Usando le relazioni indicate nel problema, si ottiene la quantità di moto del
 fotone
 $$p = \frac{h}{\lambda} = \frac{h n f}{c} = \frac{n E}{c} .$$
 (9.2)
@@ -1889,23 +1889,22 @@ Calcoli e spiegazioni
 Sulla parete frontale della cella, una frazione $R$ dei fotoni viene riflessa, dove
 $$R = \left( \frac{n_1 - n_2}{n_1 + n_2} \right)^2 \approx 1{,}86 \cdot 10^{-3} .$$
 (9.3)
-Sia ora $E$ l'energia di tutti i fotoni che colpiscono la parete della cella, e $p$ i loro
-- E' un'ottima forza. Poi, con (9.2), in analogia alla considerazione di fotoni individuali, si afferma che
+Sia ora $E$ l'energia di tutti i fotoni che colpiscono la parete della cella, e $p$ la loro
+quantità di moto totale. Poi, con (9.2), in analogia alla considerazione di fotoni individuali, si afferma che
 $$p = \frac{n_1 E}{c} .$$
 (9.4)
-Il momento $p_r$ e $p_t$ dei fotoni riflessi e trasmessi al muro cellulare, rispettivamente,
+Le quantità di moto $p_r$ e $p_t$ dei fotoni riflessi e trasmessi al muro cellulare, rispettivamente,
 sono, d'altra parte,
 $$p_r = -R \frac{n_1 E}{c} \quad \text{and} \quad p_t = (1 - R) \frac{n_2 E}{c} .$$
 (9.5)
-Dal momento che la dinamica totale prima e dopo l'interazione con il muro cellulare deve essere il
-- la velocità
+Dal momento che la quantità di moto totale prima e dopo l'interazione con il muro cellulare deve essere la stessa.
 $$\Delta p_1 = p - p_r - p_t = \frac{E}{c} \left\{ (1 + R) n_1 - (1 - R) n_2 \right\} .$$
 (9.6)
 è stato trasferito al muro della cellula anteriore. L'espressione può essere riscritta con l'espressione per $R$
 to
 $$\Delta p_1 = \frac{E}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
 (9.7)
-Il trasferimento di impulso è negativo e quindi orientato verso sinistra nella figura.
+Il trasferimento di quantità di moto è negativo e quindi orientato verso sinistra nella figura.
 9.c)
 Calcoli e spiegazioni
 Solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella. Dal momento che la transizione avviene ora
@@ -1952,11 +1951,11 @@ Usando $\lambda f = c/n$ (9.1)
 Deriving the result (9.4)
 1.0
 9.b)
-Determinare tà dia quantità di moto dei fotoni riflessi in (9.5)
+Determinare la quantità di moto dei fotoni riflessi in (9.5)
 1.0
-Determinare il momento dei fotoni trasmessi in (9.5)
+Determinare la quantità di moto dei fotoni trasmessi in (9.5)
 1.0
-Usando la conservazione del momento
+Usando la conservazione della quantità di moto
 1.0
 Determinando il trasferimento di quantità di moto al muro della cella anteriore (9.6) o (9.7)
 1.0
@@ -1968,7 +1967,7 @@ Recognizing that $R$ does not change
 0.5
 Determinare il trasferimento di quantità di moto alla parete posteriore della cella (9.8)
 1.0
-L'idea che le forze corrispondono al tempo di cambiamento dei momenti
+L'idea che le forze corrispondono alla variazione nel tempo delle quantità di moto
 1.0
 Espressioni di determinazione per $F_1$ (9.9) e $F_2$ (9.10)
 1.0

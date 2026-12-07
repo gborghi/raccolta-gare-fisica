@@ -2328,7 +2328,7 @@ A reel rests on a friction less surface. Two forces each of magnitude F are appl
 
 Un rulli si basa su una superficie meno attritiva. Due forze di magnitudo F sono applicate in direzione opposta sui bordi dell'asta come mostrato nella figura seguente. Quali delle seguenti quantità sono non zero e costanti:
 
-(i) impulso angolare (ii) accelerazione angolare (iii) forza totale (iv) coppia totale (v) impulso lineare totale (vi) energia cinetica totale (vii) momento di inerzia (viii) energia cinetica di traslazione [1]
+(i) momento angolare (ii) accelerazione angolare (iii) forza totale (iv) coppia totale (v) quantità di moto lineare totale (vi) energia cinetica totale (vii) momento di inerzia (viii) energia cinetica di traslazione [1]
 
 <!--fig:start-->
 **Quesito 57**

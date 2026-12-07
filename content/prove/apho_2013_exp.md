@@ -514,7 +514,7 @@ se $C_D$ è il coefficiente di resistenza dell'oggetto, $\rho_A$ è la densità 
 
 **Instruzioni e avvertimenti:**
 
-- **A.** Inserire il filo del pendolo nella fessura con il righello stampata come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il regolare stampato aiuta a calcolare l'angolo di deviazione $\theta$.
+- **A.** Inserire il filo del pendolo nella fessura con il righello stampato come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il righello stampato aiuta a calcolare l'angolo di deviazione $\theta$.
 - **B.** **AVVERTORE:** La giunta tra il filo e la palla di ping pong è fragile. Per favore, sii gentile.
 - **C.** **AVVERTORE:** Assicuratevi che il pendolo del ping pong si muova liberamente.
 - **D.** **AVVERTORE:** Se non è necessario leggere la frequenza del motore, si prega di disconnettere la batteria da 9 V per evitare di esaurire la sua potenza.

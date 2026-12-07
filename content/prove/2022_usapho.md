@@ -325,7 +325,7 @@ where $V$ and $b$ are constants that depend on the metal, and $\hbar$ is the red
 
 ## Problema B3  Cristallo del Tempo
 
-Per una particella libera, la quantità di moto $p$ e l'energia $E$ sono correlati da $E = p^2/(2m)$. Tuttavia, quando un elettrone si muove all'interno di un metallo, le sue interazioni con la rete cristallina portano a una relazione di dispersione diversa. In un modello unidimensionato semplificato, la relazione energiamomento diventa:
+Per una particella libera, la quantità di moto $p$ e l'energia $E$ sono correlati da $E = p^2/(2m)$. Tuttavia, quando un elettrone si muove all'interno di un metallo, le sue interazioni con la rete cristallina portano a una relazione di dispersione diversa. In un modello unidimensionato semplificato, la relazione energia-quantità di moto diventa:
 
 $$E(p) = V\left(1 - \cos\!\left(\frac{pb}{\hbar}\right)\right)$$
 

@@ -51,6 +51,7 @@ Un piccolo autovettore da giocattoli scende su tre rampe con la stessa altezza e
 **Resistor Puzzle.** What is the smallest number of $1\,\Omega$ resistors needed such that when arranged in a certain arrangement involving only series and parallel connections, the equivalent resistance is $\tfrac{7}{6}\,\Omega$?
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **5**
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -62,6 +63,7 @@ Un piccolo autovettore da giocattoli scende su tre rampe con la stessa altezza e
 **Resistor Puzzle.** Qual è il numero più piccolo di resistori $1\,\Omega$ necessari in modo che, quando disposti in una determinata disposizione che coinvolge solo serie e connessioni parallele, la resistenza equivalente sia $\tfrac{7}{6}\,\Omega$?
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **5**
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -84,6 +86,7 @@ A common technique is to change the location of the center of mass of the car to
 Assume that the wheels are small and light compared to the car body, neglect air resistance, and the height of the cars are small compared to the height of the ramp. In addition, neglect all energy losses during the race and the time it takes to turn onto the horizontal surface from the ramp. Express your answer as a decimal greater than 1.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.03**
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -101,6 +104,7 @@ Una tecnica comune è quella di cambiare la posizione del centro di massa dell'a
 Supponiamo che le ruote siano piccole e leggere rispetto al corpo della macchina, trascurate la resistenza all'aria e che l'altezza delle auto sia piccola rispetto all'altezza della rampa. Inoltre, trascurare tutte le perdite di energia durante la gara e il tempo necessario per girare sulla superficie orizzontale dalla rampa. Esprimete la vostra risposta come decimale superiore a 1.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.03**
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -121,6 +125,7 @@ Supponiamo che le ruote siano piccole e leggere rispetto al corpo della macchina
 In kN, what is the force experienced by the rod $CD$? Express a positive number if the member is in tension and a negative number if it is in compression.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **10 kN**
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -136,6 +141,7 @@ In kN, what is the force experienced by the rod $CD$? Express a positive number 
 In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positivo se il membro è in tensione e un numero negativo se è in compressione.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **10 kN**
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -152,6 +158,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 **Coaxial Cable.** A coaxial cable is cylindrically symmetric and consists of a solid inner cylinder of radius $a = 2\,\text{cm}$ and an outer cylindrical shell of inner radius $b = 5\,\text{cm}$ and outer radius $c = 7\,\text{cm}$. A uniformly distributed current of total magnitude $I = 5\,\text{A}$ is flowing in the inner cylinder and a uniformly distributed current of the same magnitude but opposite direction flows in the outer shell. Find the magnitude $B(r)$ of the magnetic field $\mathbf{B}$ as a function of distance $r$ from the axis of the cable. As the final result, submit $\int_0^\infty B(r)\,dr$. In case this is infinite, submit $42$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.6×10^{-8}**
 **Topic:** [[Magnetism]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -163,6 +170,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 **Cabello coaxiale.** Un cavo coaxiale è cilindricamente simmetrico e consiste in un cilindro interno solido di raggio $a = 2\,\text{cm}$ e in una conchiglia cilindrica esterna di raggio interno $b = 5\,\text{cm}$ e raggio esterno $c = 7\,\text{cm}$. Nel cilindro interno scorre una corrente uniformemente distribuita di magnitudo totale $I = 5\,\text{A}$ e nella conchiglia esterna scorre una corrente uniformemente distribuita di stessa magnitudo ma in direzione opposta. Trova la magnitudine $B(r)$ del campo magnetico $\mathbf{B}$ in funzione della distanza $r$ dall'asse del cavo. Come risultato finale, presentare $\int_0^\infty B(r)\,dr$. Nel caso in cui questo numero sia infinito, inviare $42$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.6×10^{-8}**
 **Topic:** [[Magnetism]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -181,6 +189,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p6_f6.png]]
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **0.6**
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -194,6 +203,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p6_f6.png]]
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **0.6**
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -214,6 +224,7 @@ If the tracks start at an ambient temperature of $20\,^\circ\text{C}$, there is 
 Compute $T(20) + T(500) + T(2021)$ in degrees Celsius.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **63.98 °C**
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -229,6 +240,7 @@ Se le binarie partono a una temperatura ambientale di $20\,^\circ\text{C}$, esis
 Calcolare $T(20) + T(500) + T(2021)$ in gradi Celsius.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **63.98 °C**
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -284,6 +296,7 @@ $$\alpha\, v^\beta A^\gamma \rho^\delta$$
 where $\alpha$, $\beta$, $\gamma$, and $\delta$ are all dimensionless constants. Calculate $\alpha + \beta + \gamma + \delta$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **3.25**
 **Topic:** [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -299,6 +312,7 @@ $$\alpha\, v^\beta A^\gamma \rho^\delta$$
 dove $\alpha$, $\beta$, $\gamma$ e $\delta$ sono tutte costanti senza dimensioni. Calcolare $\alpha + \beta + \gamma + \delta$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **3.25**
 **Topic:** [[Kinetic Theory]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -317,6 +331,7 @@ dove $\alpha$, $\beta$, $\gamma$ e $\delta$ sono tutte costanti senza dimensioni
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p10_f10.png]]
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **0.1231 m/s**
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -330,6 +345,7 @@ Pico-Pico 1. Poncho è un giocatore molto bravo del leggendario gioco di carneva
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p10_f10.png]]
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **0.1231 m/s**
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -660,6 +676,7 @@ Una scala retta $AB$ di massa $m = 1\,\text{kg}$ è posizionata quasi verticalme
 **Two Ladders.** Two straight ladders $AB$ and $CD$, each with length $1\,\text{m}$, are symmetrically placed on smooth ground, leaning on each other, such that they are touching with their ends $B$ and $C$, ends $A$ and $D$ are touching the floor. The friction at any two surfaces is negligible. Initially both ladders are almost parallel and vertical. Find the distance $AD$ when the points $B$ and $C$ lose contact.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.491 m**
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -671,6 +688,7 @@ Una scala retta $AB$ di massa $m = 1\,\text{kg}$ è posizionata quasi verticalme
 Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizionate simmetricamente su un terreno liscio, appoggiate l'una sull'altra, in modo che si toccino con le loro estremità $B$ e $C$, le estremità $A$ e $D$ toccano il pavimento. L'attrito su due superfici è trascurabile. Inizialmente entrambe le scale sono quasi parallele e verticali. Trova la distanza $AD$ quando i punti $B$ e $C$ perdono contatto.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.491 m**
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -689,6 +707,7 @@ Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizion
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p22_f22.png]]
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **25273**
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -702,6 +721,7 @@ Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizion
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p22_f22.png]]
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **25273**
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -718,6 +738,7 @@ Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizion
 **Evil Gamma Photon.** An evil gamma photon of energy $E_{\gamma 1} = 200\,\text{keV}$ is heading towards a spaceship. The commander's only choice is shooting another photon in the direction of the gamma photon such that they 'collide' head on and produce an electron-positron pair (both have mass $m_e$). Find the lower bound on the energy $E_{\gamma 2}$ of the photon as imposed by the principles of special relativity such that this occurs. Answer in keV.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1306 keV**
 **Topic:** [[Nuclear & Particle Physics]], [[Special Relativity]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -729,6 +750,7 @@ Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizion
 **Evil Gamma Photon.** An evil gamma photon of energy $E_{\gamma 1} = 200\,\text{keV}$ is heading towards a spaceship. L'unica scelta del comandante è quella di sparare un altro fotone nella direzione del fotone gamma in modo tale che 'coliscano' di testa e producano una coppia di elettroni-positroni (entrambi hanno massa $m_e$). Trova il limite inferiore dell'energia $E_{\gamma 2}$ del fotone come imposto dai principi della relatività speciale in modo tale che questo accada. Rispondi in keV.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1306 keV**
 **Topic:** [[Nuclear & Particle Physics]], [[Special Relativity]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -760,6 +782,7 @@ where $(r, \theta)$ is the polar coordinate system with origin at the center of 
 $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{r}\frac{\partial\Phi}{\partial\theta}\,\hat{\theta}.$$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.25 s^{-1}**
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -786,6 +809,7 @@ dove $(r, \theta)$ è il sistema di coordinate polari con origine al centro del 
 $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{r}\frac{\partial\Phi}{\partial\theta}\,\hat{\theta}.$$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.25 s^{-1}**
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -802,6 +826,7 @@ $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{
 **Optimal Launch.** Adithya is launching a package from New York City ($40^\circ 43'\,\text{N}$ and $73^\circ 56'\,\text{W}$) to Guam ($13^\circ 27'\,\text{N}$ and $144^\circ 48'\,\text{E}$). Find the minimal launch velocity $v_0$ from New York City to Guam. Ignore the rotation of the Earth, effects due to the atmosphere, and the gravitational force from the Sun. Additionally, assume the Earth is a perfect sphere with radius $R_\oplus = 6.37\times10^{6}\,\text{m}$ and mass $M_\oplus = 5.97\times10^{24}\,\text{kg}$.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **7564 m/s**
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -813,6 +838,7 @@ $$\mathbf{v} = \nabla\Phi = \frac{\partial\Phi}{\partial r}\,\hat{r} + \frac{1}{
 **Lancio ottimale.** Adithya sta lanciando un pacchetto da New York City ($40^\circ 43'\,\text{N}$ e $73^\circ 56'\,\text{W}$) a Guam ($13^\circ 27'\,\text{N}$ e $144^\circ 48'\,\text{E}$). Trova la velocità minima di lancio $v_0$ da New York City a Guam. Ignorare la rotazione della Terra, gli effetti dovuti all'atmosfera e la forza gravitazionale del Sole. Inoltre, supponiamo che la Terra sia una sfera perfetta con raggio $R_\oplus = 6.37\times10^{6}\,\text{m}$ e massa $M_\oplus = 5.97\times10^{24}\,\text{kg}$.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **7564 m/s**
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -860,6 +886,7 @@ Hint: You may neglect the magnetic field produced by the vertical segments in th
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p27_f27.png]]
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.12×10^{-3} N**
 **Topic:** [[Electromagnetism]], [[Magnetism]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -875,6 +902,7 @@ Suggerimento: Potresti trascurare il campo magnetico prodotto dai segmenti verti
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p27_f27.png]]
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.12×10^{-3} N**
 **Topic:** [[Electromagnetism]], [[Magnetism]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -893,6 +921,7 @@ Suggerimento: Potresti trascurare il campo magnetico prodotto dai segmenti verti
 Then, we shine a monochromatic, coherent light source of wavelength $500\,\text{nm}$ on our slits, which creates an interference pattern on a wall $10$ meters away. On the wall, what is the distance between the central maximum and the first side maximum? Assume the distance to the wall is much greater than the width of the slit. Answer in millimeters.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **0.647 mm**
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -906,6 +935,7 @@ Then, we shine a monochromatic, coherent light source of wavelength $500\,\text{
 Quindi, illuminiamo una fonte di luce monocromatica e coerente di lunghezza d'onda $500\,\text{nm}$ sulle nostre fessure, che crea un modello di interferenza su un muro $10$ a metri di distanza. Sul muro, qual è la distanza tra il massimo centrale e il massimo laterale? Supponiamo che la distanza verso il muro sia molto maggiore della larghezza della fessura. Rispondi in millimetri.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **0.647 mm**
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -924,6 +954,7 @@ Quindi, illuminiamo una fonte di luce monocromatica e coerente di lunghezza d'on
 **Solid Core - 1.** Calculate the magnitude of the force due to gravity that now acts on the core. Work under the assumption that $R \gg r$.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.0058×10^{13} N**
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -937,6 +968,7 @@ Quindi, illuminiamo una fonte di luce monocromatica e coerente di lunghezza d'on
 **Core solido - 1.** Calcolare la grandezza della forza dovuta alla gravità che agisce ora sul nucleo. Lavorare con l'ipotesi che $R \gg r$.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
+**Risposta:** **1.0058×10^{13} N**
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Superposition Principle (metodo)|Superposition Principle]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

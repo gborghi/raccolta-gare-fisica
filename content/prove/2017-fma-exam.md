@@ -159,7 +159,7 @@ A ball of radius $R$ and mass $m$ is magically put inside a thin shell of the sa
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una palla di raggio $R$ e massa $m$ viene magicamente inserita all'interno di una scia fina della stessa massa e raggio $2R$. Il sistema è a riposo su una superficie orizzontale senza attrito inizialmente. Quando la palla viene, di nuovo magicamente, rilasciata all'interno della conchiglia, si sposta intorno alla conchiglia e alla fine si ferma in fondo alla conchiglia. Quanto si muove la conchiglia dal suo punto di contatto iniziale con la superficie?
+Una palla di raggio $R$ e massa $m$ viene magicamente inserita all'interno di un guscio sottile della stessa massa e raggio $2R$. Il sistema è a riposo su una superficie orizzontale senza attrito inizialmente. Quando la palla viene, di nuovo magicamente, rilasciata all'interno del guscio, si muove dentro il guscio e alla fine si ferma in fondo al guscio. Di quanto si sposta il guscio dal suo punto di contatto iniziale con la superficie?
 
 - **A.** $R$.
 - **B.** $R/2$.

@@ -1306,13 +1306,13 @@ Un protone (massa $m_p = 938\ \mathrm{MeV}/c^2$) può essere trasformato in una 
 
 $$p^+ + \gamma \rightarrow \Delta^+$$
 
-In un tale processo relativistico, l'energia e l'impulso sono necessariamente conservati. L'energia relativistica totale di una particella dipende dal suo impulso $p$ e dalla massa $m$
+In un tale processo relativistico, l'energia e la quantità di moto sono necessariamente conservate. L'energia relativistica totale di una particella dipende dalla sua quantità di moto $p$ e dalla massa $m$
 
 $$E^2 = (pc)^2 + (mc^2)^2$$
 
 dove $c$ è la velocità della luce. Per una particella senza massa, questo si semplifica a $E = |p|c$.
 
-Considera un protone ultra-relativistico, la cui velocità è vicina alla velocità della luce e il cui quantità di moto è molto più grande di $m_p c$, assorbendo un fotone di energia molto bassa (lunghe lunghezza d'onda) in una collisione frontale.
+Considera un protone ultra-relativistico, la cui velocità è vicina alla velocità della luce e la cui quantità di moto è molto più grande di $m_p c$, assorbendo un fotone di energia molto bassa (lunghe lunghezza d'onda) in una collisione frontale.
 
 (a) Determinare l'energia relativistica totale del protone $E_p$ in termini di energia (piccola) del fotone $E_\gamma$. Esprimere chiaramente e giustificare tutte le approssimative effettuate.
 

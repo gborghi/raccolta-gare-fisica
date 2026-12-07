@@ -1564,7 +1564,7 @@ c2) Qual è la potenza del motore, espressa in HP?
  
 Quando il carro esce dal montecarga punto A in figura- (massa = 200kg), inizialmente a riposo, 
 percorre un tratto orizzontale in un tempo di 10 secondi, arrivando alla fine dello stesso punto B- con un
-velocità di 6 m/s; se il coefficiente di attrito cinetica tra ruote e rulli è di 0,15, è richiesto 
+velocità di 6 m/s; se il coefficiente di attrito cinetico tra ruote e rulli è di 0,15, è richiesto 
 che risponde: 
  
 d) Qual è il valore della forza media che spinge il carro? 
@@ -2203,7 +2203,7 @@ Gli elementi che conservava nel suo laboratorio di casa, gli viene in mente il s
 L'idea è semplice, il bacino A si riempie di acqua fino a che a un certo punto il blocco C
 Comincia a spingere il blocco D. A un certo punto, il blocco G si allontana un po'
 verso la destra e cade scivolando sulla rampa GI per poi percorrere il percorso IJ e iniziare a
-Spingere la primavera J. La scarica verrà compressa fino a quando il pulsatore J non accenderà il interruttore K (una ).
+Spingere la molla J. La molla si comprimerà fino a quando il pulsatore J non accenderà il interruttore K (una ).
 una volta avviato non si può premere di nuovo per spegnere il interruttore) accendendo la lampada 
 elettrica della sua stanza. Quando la lampada elettrica si accende, Klueky inizia a cacare. 
  
@@ -3447,8 +3447,8 @@ d) Arrivare a B, il motore si decompone e la corda si taglia, lasciando cadere l
 - Libero. A metà del vuoto si apre un'apertura sul muro del pozzo dell'ascensore di 2
 alto di un metro. Calcolare il tempo per il quale il lavoratore può chiedere aiuto passando per il
 apertura. 
-e) Al termine del pozzo ci sono quattro sorgenti con una costante di elasticità K = 25 kN/m ciascuna, 
-che ammortizzano il caduta. Calcolare quanti metri si comprimono le sorgenti fino a fermare il
+e) Al termine del pozzo ci sono quattro molle con una costante di elasticità K = 25 kN/m ciascuna, 
+che ammortizzano il caduta. Calcolare quanti metri si comprimono le molle fino a fermare il
 - Ascensione.
 
 
@@ -4001,7 +4001,7 @@ b) hacer un gráfico e, v y a contra t.
 PT35. - È bellissimo. Blu. 
  
 Una macchina parte dal riposo e si muove ad un'accelerazione di 1m/s2 per 1 secondo. Poi si è
-spegne il motore e la macchina rallenta a causa della frizione, per 10 secondi a una media di 5m/s2. 
+spegne il motore e la macchina rallenta a causa dell'attrito, per 10 secondi a una media di 5m/s2. 
 Poi si appongono i freni e la macchina si ferma in altri 5 secondi. 
 a) Calcolare la distanza totale percorsa dalla macchina. 
 b) fare un grafico e, v e a contro t.
@@ -4501,7 +4501,7 @@ velocidad tiene al llegar al suelo?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT42 Nino in scivolo a frizione**
+**PT42 Nino in scivolo con attrito**
 
 PT42. La Plata, Buenos Aires. Blu. 
  
@@ -4690,7 +4690,7 @@ lunghezza.
  
  
  
-Calcola la costante elastica della primavera così che possa arrivare al punto C e poter girare. 
+Calcola la costante elastica della molla così che possa arrivare al punto C e poter girare. 
  
 d) Se in J fosse inserita un'altra molla con una costante elastica uguale a quella precedente, calcola la
 compressione massima della nuova stagione.
@@ -6643,7 +6643,7 @@ Apparecchio solo per le Olimpiadi
  
 Un contenitore di palline metalliche è disposto come indicato nella figura, una pallina di 10,02 
 cm. e di 0,1 kg viene abbassato da un tubo lungo 10 m, nella parte inferiore del tubo si trova un 
-Primavera, pronta a lanciare la palla a destra, due secondi dopo che è caduta. 
+Molla, pronta a lanciare la palla a destra, due secondi dopo che è caduta. 
 La molla gli permetterà di raggiungere il centro di una piastra quadrata di rame, grazie a una compressione di 5
 cm, la targa ha 50 cm di lato, proprio al centro c'è un piccolo spazio quadrato di 10 cm di
 L'estensione della targa è di 5 mm. 
@@ -11266,11 +11266,11 @@ respuesta, despreciás la acción de las fuerzas de rozamiento.
 
 PT93. San Luis. Blu. 
  
-Alla stazione ferroviaria, si nota una grande sorgente orizzontale alla fine del binario per il treno. Questo .
+Alla stazione ferroviaria, si nota una grande molla orizzontale alla fine del binario per il treno. Questo .
 è un dispositivo di sicurezza per fermare il treno in modo che non attraversasse la stazione se il treno
 il macchinista calcola male la distanza di frenata. Mentre aspetti, ti chiedi quale sarà il treno più prossimo.
 rapido quanto la molla può fermare quando è completamente compressa, 90 cm? Per mantenere i
-Se il treno si ferma in primavera, supponi che la massima velocità sia
+Quando la molla ferma il treno, supponi che l'accelerazione massima sia
 di frenatura del treno è g/2. Supponi che il treno abbia una massa di 500.000 kg. Per ottenere il tuo 
 Risposta, disprezzi l'azione delle forze di ruggine.
 
@@ -17155,7 +17155,7 @@ y compárelos con los que encontró en el punto anterior.
 
 PE16. Città di Buenos Aires. Verde. 
  
-Obiettivo: Determinare la costante elastica di una sorgente (K). 
+Obiettivo: Determinare la costante elastica di una molla (K). 
  
 Elementi: 
  
@@ -17171,7 +17171,7 @@ Cronometro
 Procedura: 
  
 1. Metodo statico: appendiamo la resorte del supporto e misuriamo la sua lunghezza a riposo. 
-Registriamo il valore della massa M e la lunghezza della primavera. Cambiamo la massa M 
+Registriamo il valore della massa M e la lunghezza della molla. Cambiamo la massa M 
 e poi ci mettiamo a prendere nota delle masse e delle lunghezze. Determina il valore di K mediante 
 il regolamento di una retta con almeno cinque punti. 
  
@@ -17179,7 +17179,7 @@ il regolamento di una retta con almeno cinque punti.
 Elastico, poi lo rilasciamo e otteniamo così un semplice movimento armonico. 
 Misurato il tempo che il sistema impiega per effettuare 10 oscillazioni. Cambiamo la massa M 
 E' stato ripetuto. L'espressione che relaziona il periodo di oscillazioni 
-con la costante elastica della primavera è: 
+con la costante elastica della molla è: 
  
 T2 = 4π2 · M / K 
  
@@ -19746,15 +19746,15 @@ sugerida por la teoría
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE28 Oscillazioni torsionali della barra in primavera**
+**PE28 Oscillazioni torsionali della barra sulla molla**
 
 PE28. Olivos, Buenos Aires. Blu. 
  
 L'esperimento si basa sull'indagine sulle oscillazioni torsionali di una barra carica.
-sospesa da una primavera. 
+sospesa da una molla. 
 La molla è stata collocata nel cork in modo tale da rimanere collocata al centro della barra. 
 Prendi i due pacchetti di plastilina e moldali in forma di sfera. Metti le due sfere in entrambi i punti.
-i lati della barra in modo tale che i loro centri siano a uguale distanza d dalla sorgente. Il valore
+i lati della barra in modo tale che i loro centri siano a uguale distanza d dalla molla. Il valore
 l'inizio di d dovrebbe essere di circa 10 cm. 
 Aggiusta la parte superiore della molla usando i blocchi forniti cercando di far sì che la barra e le
 le sfere sono sospese orizzontalmente come mostrato in figura 1.1 

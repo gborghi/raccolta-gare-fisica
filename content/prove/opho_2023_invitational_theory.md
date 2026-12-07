@@ -227,7 +227,7 @@ g) A partire dal potenziale elettrostatico di e, trovare il potenziale elettrost
 
 h) Indicare che la funzione $f(z) = \frac{i(1 - z)}{(1 + z)}$ mappa il cerchio unitario $\mathcal{C}$, centrato all'origine, alla linea reale e all'interno del cerchio a $\mathcal{H}$. Determina l'inverso $g$ della funzione $f$ e spiega perché esiste una corrispondenza uno a uno tra i punti delimitati da $\mathcal{C}$ e $\mathcal{H}$.
 
-(i) Trovare il potenziale elettrostatico nella regione tra una barra infinita di densità di carica $\lambda$ e una conchiglia cilindrica conduttrice concentrica di raggio $R$.
+(i) Trovare il potenziale elettrostatico nella regione tra una barra infinita di densità di carica $\lambda$ e un guscio cilindrico conduttore concentrico, collegato a terra, di raggio $R$.
 
 (j) Ora consideriamo la stessa asta infinita sospesa sopra una piastra conduttrice a terra ad un'altezza $h$. Utilizzare i risultati per le domande h) e i) per derivare il potenziale elettrostatico $\phi$ nella regione sopra la targa.
 

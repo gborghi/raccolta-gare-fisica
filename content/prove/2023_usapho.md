@@ -589,7 +589,7 @@ c. Un'altra spiegazione è che i neutrini non viaggiavano in linee rette, ma era
 dal campo magnetico intergalattico. Supponiamo che questo campo sia uniforme, $B = 10^{-13}\ \text{T}$, e diretto
 perpendicolare alla linea che unisce la Terra e la supernova, e che i neutrini hanno carica $q = \epsilon e$.
 
-  i. Se un neutrino ha un impulso $p$, allora in presenza del campo magnetico, viaggia in un
+  i. Se un neutrino ha una quantità di moto $p$, allora in presenza del campo magnetico, viaggia in un
 circolo di raggio $r = p/(qB) \gg d$ e il suo percorso verso la Terra ha una lunghezza totale $\ell$. Trova un
 espressione approssimativa per $\ell - d$, all'ordine non triviale di riferimento in $d/r$.
 

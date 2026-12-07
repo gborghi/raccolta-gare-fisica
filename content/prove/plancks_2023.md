@@ -406,7 +406,7 @@ vii) (4 points) what is the minimum value $v_0^{\min}$ of the initial speed $v_0
 
 **Meccanica classica.**
 
-Una sfera, con simmetria sferica, con raggio esterno $r$, massa $m$, ha un momento di inerzia rispetto al suo centro di massa (CM) pari a $I_* = \beta\, m r^2$. La palla ruota senza scivolare ("rollando pura") all'interno di una cavità sferica di raggio $R$. Tutto è incorporato nel campo gravitazionale $g$ sulla superficie terrestre. Le frizioni a rotoli sono trascurabili. Il punto di contatto della palla sulla superficie sferica è spostato rispetto al punto più basso con un angolo $\theta$, misurato dal centro della cavità sferica.
+Una sfera, con simmetria sferica, con raggio esterno $r$, massa $m$, ha un momento di inerzia rispetto al suo centro di massa (CM) pari a $I_* = \beta\, m r^2$. La palla ruota senza scivolare ("rollando pura") all'interno di una cavità sferica di raggio $R$. Tutto è incorporato nel campo gravitazionale $g$ sulla superficie terrestre. Gli attriti volventi sono trascurabili. Il punto di contatto della palla sulla superficie sferica è spostato rispetto al punto più basso con un angolo $\theta$, misurato dal centro della cavità sferica.
 
 Inizialmente, la palla si trova nel punto più basso della cavità e si muove con una velocità CM $v_0$. In generale, un puro movimento di rotolamento su una superficie sferica ha 2 gradi di libertà (DoF), che potrebbero essere parameterizati da un angolo polare $\theta$ e un angolo azimutare $\phi$.
 
@@ -420,7 +420,7 @@ iii) (0,5 punti) l'accelerazione tangente del CM: $a_t(\theta) = \dots$
 
 iv) (0,5 punti) la reazione della restrizione, prodotta dalla superficie: $F_{\text{constr}}(\theta) = \dots$
 
-v) (0,5 punti) l'attrito statica, prodotta dalla superficie: $F_{\text{frict}}(\theta) = \dots$
+v) (0,5 punti) l'attrito statico, prodotto dalla superficie: $F_{\text{frict}}(\theta) = \dots$
 
 Tenendo presente la simmetria sferica dell'oggetto rotolare:
 

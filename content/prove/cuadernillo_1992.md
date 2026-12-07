@@ -1404,11 +1404,11 @@ Una esfera de 5 N. cuelga de una cuerda de 0.80 m. de largo, formando un angulo 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**17. Rio Segundo, Cordoba - Sfera, colpo e primavera**
+**17. Rio Segundo, Cordoba - Sfera, urto e molla**
 
 17. Rio Segundo, Cordoba.
 
-Una sfera di 5 N. appeso da una corda di 0,80 m. di lunghezza, formando un angolo di $45^\circ$ rispetto alla verticale. Al momento di cadere e raggiungere il punto più basso della sua traiettoria colpisce elasticamente con un blocco (considerare velocità della sfera zero dopo lo scontro) che si sposta su un piano orizzontale una distanza di 2 m. colpisce con una sorgente di costante $k = 40$ N/m. e comprimendolo a 0,20 m. Calcolare il lavoro e la forza di attrito generata tra il blocco e la superficie del piano orizzontale. (Figura)
+Una sfera di 5 N. appeso da una corda di 0,80 m. di lunghezza, formando un angolo di $45^\circ$ rispetto alla verticale. Al momento di cadere e raggiungere il punto più basso della sua traiettoria colpisce elasticamente con un blocco (considerare velocità della sfera zero dopo lo scontro) che si sposta su un piano orizzontale una distanza di 2 m. colpisce con una molla di costante $k = 40$ N/m. e comprimendolo a 0,20 m. Calcolare il lavoro e la forza di attrito generata tra il blocco e la superficie del piano orizzontale. (Figura)
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -3583,7 +3583,7 @@ e. Periodo del movimiento
 54. Capitale federale.
 
 Un corpo di 0,5 kg soggetto a una resorte descrive un semplice movimento armonico su un piano orizzontale. Se l'ampiezza è di 0,1 m e l'energia meccanica totale del sistema è conservata ed è di 0,25J, determinare:
-a. Costante elastica della primavera
+a. Costante elastica della molla
 b. Velocità massima
 c. L'allungamento nel momento in cui l'energia cinetica è la metà dell'energia potenziale elastica
 d. Modulo di velocità quando l'allungamento è di 0,05 m
@@ -4594,7 +4594,7 @@ La energia cinetica mecanica del sistema electrico es: $E = \frac{1}{2}MI^2 - \f
 
 Osservando la figura, una sfera di massa M sospesa in un liquido viscoso, attraverso una molla espiral, la lunghezza della molla quando M è a riposo è L0, l'allungamento della molla quando M è a riposo è Y0, e il spostamento rispetto alla posizione di equilibrio è Y'. Supponiamo che l'effetto causato dal liquido sia un'aumento della resistenza viscosa $F = -a.V_Y$, a) il coefficiente di rottura. dimostrare che il sistema meccanico è equivalente al sistema elettrico della figura data. (Figura)
 Nota: l'energia cinetica del sistema meccanico è: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$
-Vy la velocità all'asse e K: costante della primavera.
+Vy la velocità all'asse e K: costante della molla.
 L'energia cinetica meccanica del sistema elettrico è: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
 
 

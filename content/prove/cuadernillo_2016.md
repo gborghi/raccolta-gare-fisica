@@ -4319,8 +4319,8 @@ Due corpi di massa m1=40Kg m2=20Kg sono uniti da una corda, il corpo 1
 Si appoggia su una superficie senza attrito e poi arriva ad un'altra con un coefficiente.
 μ=0.25 il corpo 2 è appeso alla corda. Calcolare: 
 - Il peso di ogni corpo.
-- Il valore della forza Fr di frizione nella parte rugosa
-- Le diverse accelerazioni in ogni tratto con e senza frizione
+- Il valore della forza Fr di attrito nella parte rugosa
+- Le diverse accelerazioni in ogni tratto con e senza attrito
 - La tensione della corda è la stessa? Se non lo è, quanto vale in ogni caso?
 
 **Topic:** [[Newtonian Mechanics]]
@@ -5307,7 +5307,7 @@ Se il sistema di frenata fallisce,
 c) Quanto tempo trascorrerà il percorso totale? 
 d) A che velocità? 
 e) Con quale energia cinetica arriva? 
-Come sistema secondario per fermarlo, ha 4 sorgenti uguali nella parte
+Come sistema secondario per fermarlo, ha 4 molle uguali nella parte
 superiore, la cui costante è di 10.000 N/m. 
 f) Quanto si comprimeranno? 
 Se durante il movimento di ascensione si spalanca una placca dal cielo rosso del
@@ -5672,7 +5672,7 @@ San Carlo di Bariloche, Rio Negro.
 Un oggetto di 5 kg di massa parte dal riposo dal punto A e si scivola da un 
 Altizza h per una rampa senza attrito. Poi passa attraverso una superficie (tra B e C) di 0,30 
 lunghezza di un cm il cui coefficiente di rottura è di 0,4 e si ferma alla fine
-comprimere una sorgente. Infine, la primavera, quando si decomprime, spinge il corpo in
+comprimere una molla. Infine, la molla, quando si decomprime, spinge il corpo in
 direzione contraria. 
 a) Realizza il diagramma di corpo libero per i punti A e D, determinando i
 le forze che agiscono in ogni caso. 
@@ -5964,7 +5964,7 @@ L'aria è di 80% azoto e 20% ossigeno. Supponendo che l'aria si comporti come un
 gas ideale e ha un peso molecolare medio di 29 g/mol. Determinare: 
 a) La densità dell'aria contenuta nel pneumatico. 
 b) La pressione che si ottiene quando si mette in moto e le ruote aumentano 
-10 oC la sua temperatura a causa della frizione. 
+10 oC la sua temperatura a causa dell'attrito. 
 
 c) Se la macchina si dirige dalla Città di Corrientes verso il centro della Resistenza, 
 La pressione delle gomme cambierà una volta che si è parcheggiata e
@@ -6583,7 +6583,7 @@ Che ora farà il cronometro?
 In secondo luogo, si analizza il funzionamento del robot in un piano inclinato
 2). I progettisti sanno perfettamente che per ottenere una velocità costante in
 piano inclinato (la rampa viene incorporata nel set, insieme al robot) il robot deve 
-essere in grado di modificare la rigidità della base per aumentare o ridurre la frizione 
+essere in grado di modificare la rigidità della base per aumentare o ridurre l'attrito 
 con la superficie del piano a seconda dell'aumento o della diminuzione dell'angolo di inclinazione . 
 Per questo viene incorporato un sistema di controllo automatico in modo che quando il robot
 rileva un cambiamento nell'inclinazione del piano si espone o si nasconde piccoli moduli di 
@@ -7974,7 +7974,7 @@ P0 = 1 atm. La pressione esterna è costante e pari a P0 .
 Con una resistenza R= 10 Ω , una quantità di calore Q viene trasferita 
 lentamente al gas. Il gas si riscalda, e di conseguenza a una certa pressione che chiameremo
 "Critico", Pcrit il pistone si muove. La forza di attrito F tra il pistone e le pareti del 
-Il cilindro è costante; metà del calore generato dalla frizione viene trasmesso al gas. 
+Il cilindro è costante; metà del calore generato dall'attrito viene trasmesso al gas. 
 Si ritiene che sia le pareti del cilindro che il pistone siano isolate.
 La capacità calorica di entrambi è sconsiderata. 
  
@@ -7987,7 +7987,7 @@ Calcolare la quantità di calore trasferita (Qcrit) per far sì che il pistone s
 - Muovetevi. 
 d) Graficare qualitativamente come dipende T in funzione di Q prima che il 
 Piston si muove. (Ricorda che C è costante). 
-e) Calcolare la quantità di calore Qfr che viene trasmessa al gas per frizione. 
+e) Calcolare la quantità di calore Qfr che viene trasmessa al gas per attrito. 
 f) Calcolare la quantità totale di calore trasferita in entrambi i processi. 
 g) Fare un grafico qualitativo della temperatura T in funzione di Q per tutto il 
 processo, cioè prima e dopo che il pistone si muove. 
@@ -11942,8 +11942,8 @@ La scuola) viene a mente il dispositivo seguente:
  
 Le placche che ha trovato sul pannello sono rettangolari di area A, la loro massa.
 Si può disprezzare e si sono separati a distanza d, nel vuoto. L'idea di Juan 
-Martin è unire la piastra superiore al soffitto della stanza con una sorgente costante 
-l'elastico k e la lunghezza naturale x0, collegare la piastra inferiore a terra e il legame tra la sorgente 
+Martin è unire la piastra superiore al soffitto della stanza con una molla costante 
+l'elastico k e la lunghezza naturale x0, collegare la piastra inferiore a terra e il legame tra la molla 
 e la scheda superiore la connette ad una tensione V . Con questa idea, gli insegnanti intrigati 
 Per l'invenzione , hanno chiesto a Juan Martin di calcolare:
 a) Capacità del capacitore (C). 
@@ -11966,7 +11966,7 @@ L'elettroestetica tra le stesse è sconsiderata rispetto al peso.
 La spirale più vicina al tetto John pone una tensione Vi= 2Vcos(500t
 1
 𝑠), y 
-ritiene che le spire della primavera non si toccino tra loro: 
+ritiene che le spire della molla non si toccino tra loro: 
 g) Calcolare il corrente che circola con modulo e fase.
 
 
@@ -13447,7 +13447,7 @@ San Michele di Tucumán.
  
 Bocce di equilibrio e un orologio relativista. 
 Due globuli identici hanno una massa m e una carica q. Quando si mettono in un vaso
-sferica a radio R con pareti non conduttrici e senza frizione, le palline si muovono
+sferica a radio R con pareti non conduttrici e senza attrito, le palline si muovono
 finché non sono separati da una distanza R come si
 mostra nella figura. 
  
@@ -13942,7 +13942,7 @@ k
 . 
 5) Quale sarà la massima compressione della molla? 
  
-Supponiamo che la primavera non si torcia e obbedisca alla legge di Hook. Supponiamo inoltre che
+Supponiamo che la molla non si torcia e obbedisca alla legge di Hook. Supponiamo inoltre che
 non vi è movimento relativo tra massa m e autito. 
  
  
@@ -16471,12 +16471,12 @@ senza rottura, che termina in un loop di 2 metri di radio.
 
 a) Sviluppa il diagramma delle forze che agiscono in C. 
 b) Calcolare la velocità con cui il carrello raggiunge il punto più alto del loop. 
-(c) Nel caso in cui il carrello fosse spinto da una sorgente di lunghezza naturale 
+(c) Nel caso in cui il carrello fosse spinto da una molla di lunghezza naturale 
 0,4 m e un'estensione massima di 0,5 m (vedi figura); il tratto IJ ha un ruggine μC = 
 0,3 e 4 m di lunghezza. 
  
  
-Calcola la costante elastica della primavera per raggiungere il punto C e
+Calcola la costante elastica della molla per raggiungere il punto C e
 Potrei girare. 
  
 d) Se in J fosse inserito un altro resorso con una costante elastica uguale a quella precedente, 
@@ -23701,16 +23701,16 @@ Scuola Mariano Ferreyra Progetto speciale BLA.
  
 Città dei Corrienti. 
  
-Legge di Hooke. Determinazione della costante di restituzione di una primavera. 
+Legge di Hooke. Determinazione della costante di restituzione di una molla. 
 Introduzione 
-Una primavera ha la caratteristica di essere elastica, cioè di variare la sua lunghezza (aumenta 
+Una molla ha la caratteristica di essere elastica, cioè di variare la sua lunghezza (aumenta 
 se è esteso e diminuisce se compresso) e poi riprendersi la sua lunghezza iniziale. - All'interno .
 In alcuni margini, queste variazioni di lunghezza sono proporzionali alle forze.
 applicate. Questa affermazione costituisce la legge di Hooke che si esprime matematicamente.
 come Fr=k. X, essendo Fr la forza che deve essere applicata per produrre una
-variazione della sua lunghezza data da x e k, una costante che indica la rigidità della sorgente. 
+variazione della sua lunghezza data da x e k, una costante che indica la rigidità della molla. 
  
-Supponiamo un esperimento in cui sospendiamo una massa m in una sorgente di
+Supponiamo un esperimento in cui sospendiamo una massa m in una molla di
 Questa è la costante k, e questo è il motivo per cui questa prova un allungamento x. L'espressione di 
 l'equilibrio delle forze elastica della molla e della forza gravitazionale del peso sospeso sarà 
 𝑚. 𝑔= 𝑘. 𝑥 
@@ -23721,7 +23721,7 @@ m
 OAF 2016 - 115 
 dove g è l'accelerazione della gravità nel luogo in cui è installato. 
  
-Obiettivo: Determinare la costante restituzione di una primavera. 
+Obiettivo: Determinare la costante restituzione di una molla. 
  
 Materiali 
 - Resortimento. 
@@ -25603,7 +25603,7 @@ Procedimiento
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Perodo di oscillazione e massa di una sorgente**
+**Perodo di oscillazione e massa di una molla**
 
 PE15. Scuola Normale Juan Pascual Pringles. 
  
@@ -25611,10 +25611,10 @@ Città di San Luis.
  
 Obiettivo 
 Analisi della dipendenza tra periodo di oscillazione e massa, nell'oscillazione di un 
-Primavera. 
+Molla. 
 Materiali 
 - Un supporto .
-- Diverse sorgenti .
+- Diverse molle .
 - Un cronometro .
 - Setti di pesi
 - Sbalzo .
@@ -25948,7 +25948,7 @@ PE17. Scuola di Agricoltura.
  
 Generale Alvear, Mendoza. 
  
-"La primavera". 
+"La molla". 
 Obiettivi 
 Determinare la costante elastica di un molo. 
 Materiali 
@@ -30150,14 +30150,14 @@ Quilmes, Buenos Aires.
  
 L'obiettivo di questa pratica è determinare la costante elastica di un'acqua o di un'acqua.
 il molo elicoide mediante la procedura dinamica, cioè a partire dalla misura del 
-periodo di oscillazioni che esegue una massa appesa di tale resorsione. 
+periodo di oscillazioni che esegue una massa appesa a tale molla. 
  
 Per questo abbiamo una risorsa metallica a elicoide, un insieme di masse in forma di
 di disco, ognuna di 10 g, e un supporto, anche di 10 g, in cui si mettono
 le masse. Il molo è posto in posizione verticale e fissato dalla sua parte superiore 
 appendendo una massa alla sua estremità inferiore. Per azione del peso della massa la molla si è
 Si estende fino a raggiungere la posizione di equilibrio in cui il peso e la forza si eguagliano 
-- Raccoveratore a retta. Qualora non si superino i limiti di elasticità della primavera
+- Raccoveratore a retta. Qualora non si superino i limiti di elasticità della molla
 Le estensioni prodotte nel resortimento sono proporzionali alle forze applicate (legge di
 Hooke). 
  
@@ -30177,7 +30177,7 @@ periodo T per ogni massa viene calcolato a partire da questo tempo t mediante il
 n e si rappresenta graficamente il quadrato dei periodi come funzione delle masse 
 Le parti di un'aumento di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità di velocità
 e si ottiene l'inclinazione di esso. Dal pendente si calcola il valore di 
-costante elastica della primavera con il suo errore assoluto.
+costante elastica della molla con il suo errore assoluto.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

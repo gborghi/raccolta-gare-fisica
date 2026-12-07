@@ -760,7 +760,7 @@ direzione. 2 punti)
 Impulso, $I$, è il cambiamento di quantità di moto, $\Delta p$, di un oggetto causato da una forza, $F$, ed è uguale alla
 forza media moltiplicata per il tempo, $\Delta t$, su cui agisce. Di conseguenza $I = \Delta p = F\cdot\Delta t$.
 
-c. Scrivi un'espressione per il cambiamento di impulso di Molly nell'orizzontale e
+c. Scrivi un'espressione per il cambiamento di quantità di moto di Molly nell'orizzontale e
 direzioni verticali in termini di forze sul diagramma e di tempo necessario per la collisione, $\Delta t$.
 2 punti)
 

@@ -158,7 +158,7 @@ Assume the turtle moves only in the horizontal direction, and that its shell can
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q04_f1.png]]
 
-Supponiamo che la tartaruga si muova solo in direzione orizzontale e che la sua conchiglia possa essere considerata come una superficie piatta orizzontale.
+Supponiamo che la tartaruga si muova solo in direzione orizzontale e che il suo guscio possa essere considerato come una superficie piatta orizzontale.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q04_f2.png]]
 

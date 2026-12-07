@@ -452,7 +452,7 @@ con aria e determinare quindi il coefficiente di espansione del volume termico d
 - Presione dell'aria.
 Gli esperimenti sono destinati a essere fatti a casa. Non dovresti quindi ricorrere alla completa attrezzatura della collezione della scuola, ma ideare una configurazione sperimentale appropriata da solo.
 Oltre all'aria, puoi usare i seguenti materiali per gli esperimenti: termometri,
-vari vascelli, tubi, materiale di plug per la sigillazione dei tubi, ruoli, metro pieghevole
+vari vascelli, tubi, materiale di plug per la sigillazione dei tubi, righello, metro pieghevole
 o jointed measuring stick, adesive tape, warm and cold water, nonché altri tipici oggetti domestici. Per favore, utilizzate solo i materiali specificati. In caso contrario, una deduzione di punti può essere
 - il risultato.
 Nota generale sul problema sperimentale

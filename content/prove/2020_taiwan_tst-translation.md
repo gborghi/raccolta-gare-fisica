@@ -1352,9 +1352,9 @@ Mock APhO test - Time: 5 hours 150 marks total
 
 5. Effetto della massa su una molla (punto: 20%)
 
-Come mostra la figura, la primavera è considerata come
+Come mostra la figura, la molla è considerata come
 massa puntaria di massa
-, collegato da sorgenti di
+, collegato da molle di
 
   N
 
@@ -1373,7 +1373,7 @@ costante elastica
 u1 2 .
  n
 ignorare qualsiasi movimento laterale.
-(A) La primavera sopra
+(A) La molla sopra
 è appeso al soffitto, e la superficie del soffitto sia
 ,
 
@@ -1397,7 +1397,7 @@ N + 1
 
 (B) Quando
 il
-primavera
+molla
 raggiunge
 equilibrio
 sotto
@@ -1426,9 +1426,9 @@ l0 $\to0$
 $\to0 \to\infty$
 $\to\infty$
 
-la circostanza, la lunghezza naturale della primavera,
+la circostanza, la lunghezza naturale della molla,
 , massa
-, e la primavera
+, e la molla
 
 l
 L0 = N 0
@@ -1457,7 +1457,7 @@ $\eta j \to\eta$
 , b .
 b1 2
 
-(D) Da (C) trovi la variazione della lunghezza della primavera
+(D) Da (C) trovi la variazione della lunghezza della molla
 , e la posizione del centro di
 
 L
@@ -4507,7 +4507,7 @@ su una piattaforma liscia e quadrata di lunghezza laterale
 a
 2
 
-la massa è limitata da quattro sorgenti di costante elastica
+la massa è limitata da quattro molle di costante elastica
 a punti
 , il
 $\omega$
@@ -4524,7 +4524,7 @@ a
 
 La vibrazione della massa puntalistica può essere utilizzata per rilevare la rotazione della piattaforma, che può
 Per conoscere l'orientamento (si richiede 3 giroscopi per conoscere pienamente il
-(cfr. punto 1.6.1) Supponiamo che le sorgenti abbiano una lunghezza iniziale trascurabile, si prega di rispondere alla domanda
+(cfr. punto 1.6.1) Supponiamo che le molle abbiano una lunghezza iniziale trascurabile, si prega di rispondere alla domanda
 di seguito:
 (A) Quando la piattaforma non ruota, e
 sistema di coordinate mostrato in
@@ -4621,7 +4621,7 @@ r,
 (
 $\phi$
 
-Le sorgenti non sono mostrate per
+Le molle non sono mostrate per
 - la semplicità). Il momento angolare non è conservato
 a causa del campo magnetico equivalente. Possiamo
 generalizare l'andamento angolare è un certo modo di

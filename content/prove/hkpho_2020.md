@@ -746,7 +746,7 @@ Consider two concentric uniform thin shells. The inner shell has radius $R_1$ an
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerate due conchiglie sottili, concentrici e uniformi. Il rivestimento interno ha un raggio $R_1$ e una massa $M_1$. Il rivestimento esterno ha raggio $R_2$ e massa $M_2$. Una particella puntosa con massa $m$ è inizialmente infinita e si sposta a una distanza finale di $r$ dal centro, dove $R_1 < r < R_2$ (presumendo che la particella possa penetrare un guscio). Qual è il lavoro svolto dalla forza gravitazionale dei gusci nel movimento sopra indicato?
+Considerate due gusci sottili, concentrici e uniformi. Il guscio interno ha raggio $R_1$ e massa $M_1$. Il guscio esterno ha raggio $R_2$ e massa $M_2$. Una particella puntosa con massa $m$ è inizialmente infinita e si sposta a una distanza finale di $r$ dal centro, dove $R_1 < r < R_2$ (presumendo che la particella possa penetrare un guscio). Qual è il lavoro svolto dalla forza gravitazionale dei gusci nel movimento sopra indicato?
 
 - **(A)** $\dfrac{GM_1 m}{r}$
 - **(B)** $-\dfrac{GM_1 m}{r}$
@@ -1096,7 +1096,7 @@ A block of mass $m$ is hung from the system of massless springs with force const
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco di massa $m$ è appeso al sistema di sorgenti senza massa con costanti di forza mostrate nella figura. L'estensione verso il basso del sistema di molla causata dal blocco è
+Un blocco di massa $m$ è appeso al sistema di molle senza massa con costanti di forza mostrate nella figura. L'estensione verso il basso del sistema di molla causata dal blocco è
 
 ![[HKPhO_2020_p13_f23.png]]
 
@@ -1248,7 +1248,7 @@ Un lastro rettangolare uniforme di larghezza $5~\text{cm}$, altezza $10~\text{cm
 >
 > Le informazioni riportate di seguito possono essere utili per risolvere i problemi.
 >
-> **A. Attrito cinetica.** Un corpo in movimento su una superficie sperimenta una forza di attrito nella direzione opposta al suo movimento. La grandezza della forza di attrito è $f = \mu N$, dove $\mu$ è chiamato coefficiente di attrito cinetico e $N$ è la forza normale che agisce sul corpo.
+> **A. Attrito cinetico.** Un corpo in movimento su una superficie sperimenta una forza di attrito nella direzione opposta al suo movimento. La grandezza della forza di attrito è $f = \mu N$, dove $\mu$ è chiamato coefficiente di attrito cinetico e $N$ è la forza normale che agisce sul corpo.
 >
 > **B. L'energia potenziale elastica.** L'energia potenziale immagazzinata in una molla compressa è data da $E = \tfrac{1}{2}k(\Delta x)^2$, dove $k$ è la costante della molla e $\Delta x$ è la lunghezza compressa della molla.
 
@@ -1299,7 +1299,7 @@ Un lastro rettangolare uniforme di larghezza $5~\text{cm}$, altezza $10~\text{cm
 
 ![[HKPhO_2020_p20_f27.png]]
 
-**(a)** (7 punti) Supponiamo che ogni molla sia compressa da una quantità di $\Delta x$ di lunghezza con costante molla $k$. Trova la velocità $v$ per il carrello immediatamente dopo il lancio di un marmo. Qual è la distanza che il carrello può percorrere prima di fermarsi se la velocità iniziale del carrello è $u = 0~\text{m s}^{-1}$?
+**(a)** (7 punti) Supponiamo che ogni molla sia compressa da una quantità di $\Delta x$ di lunghezza con costante elastica $k$. Trova la velocità $v$ per il carrello immediatamente dopo il lancio di un marmo. Qual è la distanza che il carrello può percorrere prima di fermarsi se la velocità iniziale del carrello è $u = 0~\text{m s}^{-1}$?
 
 **(b)** (8 punti) Puoi sparare un secondo marmo in qualsiasi momento che desideri, qual sarà la distanza massima e minima che il carrello può percorrere nel sparare due marmi? La velocità iniziale del carrello è ancora zero prima di sparare le due marmi. Per semplificazione, si prega di prendere il limite $m \ll M$.
 

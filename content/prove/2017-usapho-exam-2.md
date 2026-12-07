@@ -333,9 +333,9 @@ Le particelle relativistiche obbediscono alla relazione di massa energetica
 
 $$E^2 = (pc)^2 + (mc^2)^2$$
 
-dove $E$ è l'energia relativistica della particella, $p$ è il momento relativistico, $m$ è la massa e $c$ è la velocità della luce.
+dove $E$ è l'energia relativistica della particella, $p$ è la quantità di moto relativistica, $m$ è la massa e $c$ è la velocità della luce.
 
-Un protone con massa $m_p$ ed energia $E_p$ collide di testa con un fotone che non ha massa e ha energia $E_b$. Le due si combinano e formano una nuova particella con massa $m_\Delta$ chiamata $\Delta$, o "delta". Si tratta di una collisione unidimensional che conserva sia l'energia relativistica che l'impulso relativistico.
+Un protone con massa $m_p$ ed energia $E_p$ collide di testa con un fotone che non ha massa e ha energia $E_b$. Le due si combinano e formano una nuova particella con massa $m_\Delta$ chiamata $\Delta$, o "delta". Si tratta di una collisione unidimensional che conserva sia l'energia relativistica che la quantità di moto relativistica.
 
 a. Determinare $E_p$ in termini di $m_p$, $m_\Delta$ e $E_b$. Si può presumere che $E_b$ sia piccolo.
 
@@ -347,7 +347,7 @@ Le seguenti relazioni possono essere utili per risolvere questo problema:
 
 - parametro di velocità $\beta = v/c$
 - fattore di Lorentz $\gamma = 1/\sqrt{1-\beta^2}$
-- quantità di moto relativistico $p = \gamma\beta mc$
+- quantità di moto relativistica $p = \gamma\beta mc$
 - energia relativistica $E = \gamma mc^2$
 - spostamento Doppler relativistico $f/f_0 = \sqrt{(1-\beta)/(1+\beta)}$
 
@@ -404,7 +404,7 @@ d. A row of toppling dominoes can be considered to have a propagation speed of t
 
 Supponiamo che un domino si trovi eretto su un tavolo. Ha altezza $h$, spessore $t$, larghezza $w$ (come mostrato di seguito) e massa $m$. Il domino può girare liberamente intorno ai bordi, ma non scivola attraverso il tavolo.
 
-a. Supponiamo di dare al domino una spinta impulsiva orizzontale e netta con impulso totale $p$.
+a. Supponiamo di dare al domino una spinta impulsiva orizzontale e netta con quantità di moto totale $p$.
 
    i. A quale altezza $H$ sopra il tavolo è necessario l'impulso $p$ per abbattere il più piccolo domino?
 

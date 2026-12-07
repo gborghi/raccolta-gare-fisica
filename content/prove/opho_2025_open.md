@@ -883,6 +883,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 **Hang in there!** Consider a very long cylindrical neodymium magnet with radius $R = 0.450\ \mathrm{m}$, uniform longitudinal magnetisation $M = 5.00 \times 10^5\ \mathrm{A/m}$, and density $\rho = 7500\ \mathrm{kg/m^3}$. The magnet is held vertically by its top end. To within $1\%$ relative accuracy, find the distance $L$ from the bottom of the magnet where there is no tensile stress in the material (averaged over the cross-section).
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **2.09078 m**
 **Topic:** [[Magnetism]], [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -894,6 +895,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 **Spendetevi!** Considera un magnete di neodimio cilindrico molto lungo con raggio $R = 0.450\ \mathrm{m}$, magnetizzazione longitudinale uniforme $M = 5.00 \times 10^5\ \mathrm{A/m}$ e densità $\rho = 7500\ \mathrm{kg/m^3}$. Il magnete è tenuto verticalmente dalla sua estremità superiore. Per ottenere una precisione relativa $1\%$, si deve trovare la distanza $L$ dal fondo del magnete, dove non vi è tensione di trazione nel materiale (mediata sul taglio trasversale).
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **2.09078 m**
 **Topic:** [[Magnetism]], [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -910,6 +912,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 **Fly Away.** In the lab frame, two birds fly counterclockwise with speed $u$ around a circle with radius $R$, starting an angle $\pi/2$ apart. An observer moves at speed $v$ relative to the lab frame. In the observer's frame, the maximum distance between the birds is $s$. Over all values $u, v < c$, find the maximum of $s/R$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **1.674**
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -921,6 +924,7 @@ Inserisci il valore positivo in secondi per il margine di vittoria se la tartaru
 **Fly Away.** Nel quadro di laboratorio, due uccelli volano in senso contrario all'orologio con velocità $u$ intorno a un cerchio con raggio $R$, partendo da un angolo $\pi/2$. Un osservatore si muove a velocità $v$ rispetto al telaio di laboratorio. Nel quadro dell'osservatore, la distanza massima tra gli uccelli è $s$. Su tutti i valori $u, v < c$, trovare il massimo di $s/R$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **1.674**
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -968,6 +972,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 **Star Power.** Fusion takes place when two protons are less than $1.5\ \mathrm{fm}$ apart. One gram of hydrogen gas at room temperature and pressure is adiabatically compressed by lasers in a fusion reactor into a volume of $10^{-10}\ \mathrm{m^3}$. Find the initial output power of the fusion reactor. You may assume that other than the proton-deuteron fusion reaction, $\mathrm{H} + \mathrm{H} \to \mathrm{D} + \nu$, no further fusion reactions take place. The accuracy of this problem should be within $5\%$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **2.82×10^{18} W**
 **Topic:** [[Nuclear & Particle Physics]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -979,6 +984,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 **Potenza stellare.** La fusione avviene quando due protoni sono meno di $1.5\ \mathrm{fm}$ separati. Un grammo di gas idrogeno a temperatura ambiente e pressione viene compresso adiabaticamente con laser in un reattore di fusione in un volume di $10^{-10}\ \mathrm{m^3}$. Trova la potenza iniziale del reattore a fusione. Si può presumere che, a parte la reazione di fusione protone-deuteron, $\mathrm{H} + \mathrm{H} \to \mathrm{D} + \nu$, non si verifichino ulteriori reazioni di fusione. L'accuratezza di questo problema deve essere entro $5\%$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **2.82×10^{18} W**
 **Topic:** [[Nuclear & Particle Physics]], [[Thermodynamics]]
 **Metodi:** [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -995,6 +1001,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 **Party Pooper.** A balloon with initial radius $r_0 = 5.00\ \mathrm{cm}$ is made of a rubber film with constant surface tension $\sigma = 10.0\ \mathrm{N/m}$. Houlai inflates the balloon with a very small hand pump; the pump injects air into the balloon once it reaches the balloon's pressure. If the balloon's final radius is $r_1 = 20.0\ \mathrm{cm}$, find the difference between the volume of air used by the pump and the volume change of the balloon. Assume that air is a diatomic ideal gas with pressure $p_0 = 1.00 \cdot 10^5\ \mathrm{Pa}$ and that there is no heat transfer across the balloon or pump surfaces.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **2.24×10^{-5} m^3**
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1006,6 +1013,7 @@ La magnitudine del campo elettrico è $E = 1000\ \mathrm{V/m}$. Supponiamo che l
 **Party Pooper.** Un palloncino con raggio iniziale $r_0 = 5.00\ \mathrm{cm}$ è realizzato in un film di gomma con tensione superficiale costante $\sigma = 10.0\ \mathrm{N/m}$. Houlai gonfia il palloncino con una pompa manuale molto piccola; la pompa inietta aria nel palloncino una volta raggiunto la pressione del palloncino. Se il raggio finale del palloncino è $r_1 = 20.0\ \mathrm{cm}$, si trova la differenza tra il volume di aria utilizzato dalla pompa e il cambiamento del volume del palloncino. Supponiamo che l'aria sia un gas ideale diatomico a pressione $p_0 = 1.00 \cdot 10^5\ \mathrm{Pa}$ e che non vi sia alcun trasferimento di calore attraverso le superfici del palloncino o della pompa.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **2.24×10^{-5} m^3**
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

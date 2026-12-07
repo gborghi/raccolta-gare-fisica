@@ -250,7 +250,7 @@ Si consideri un bicchiere cilindrico (radio $R_0 \gg a$) di elio superfluido e u
 
 I vortici liberi si muovono nello spazio con il flusso [^2]. In altre parole, ogni elemento del filamento si muove con la velocità $\vec{v}$ del fluido nella posizione di tale elemento.
 
-[^2]: Questa è una conseguenza della conservazione del momento, vedi sezione seguente.
+[^2]: Questa è una conseguenza della conservazione della quantità di moto, vedi sezione seguente.
 
 Ad esempio, si consideri un paio di vortici retti che ruotano contro di loro e sono posizionati inizialmente a distanza $r_0$ l'uno dall'altro, vedere figura. 3. Ogni vortice produce velocità $v_0 = \kappa/r_0$ all'asse di un altro. Di conseguenza, la coppia di vortici si muove rettolineare con velocità costante $v_0 = \kappa/r_0$ in modo che la distanza tra di loro rimanga invariata.
 
@@ -283,7 +283,7 @@ $$
 U \approx 2R\rho\pi^2\kappa^2 \log(R/a) \tag{3}
 $$
 
-Il momento totale del fluido è determinato anche dalla distribuzione della velocità a lungo raggio. Si ottiene integrando la densità di quantità di moto $\rho\vec{v}$. Ancora una volta, consideriamo un flusso generato da un ciclo di vortice circolare posizionato in piano $xy$. Dalle considerazioni di simmetria è evidente che la dinamica totale ha solo $z$:
+La quantità di moto totale del fluido è determinata anche dalla distribuzione della velocità a lungo raggio. Si ottiene integrando la densità di quantità di moto $\rho\vec{v}$. Ancora una volta, consideriamo un flusso generato da un ciclo di vortice circolare posizionato in piano $xy$. Dalle considerazioni di simmetria è evidente che la quantità di moto totale ha solo la componente $z$:
 
 $$
 P = \int \rho v_z \, dV = \rho \int\!\!\int \underbrace{\left( \int v_z \, dz \right)}_{q(x,y)} dx\, dy \tag{4}
@@ -309,14 +309,14 @@ $$
 ![[APhO_2017_theory_Q1_p5_f7.png]]
 *Fig. 7: Un ciclo di vortice quasi rettangolare, $b \ll d$.*
 
-**C.1** *(0.3pt) * Considera un ciclo di vortice quasi rettangolare $b \times d$, $b \ll d$, Figura. 7. Indicare la direzione della sua dinamica $\vec{P}$. Scopri la grandezza della quantità di moto.
+**C.1** *(0.3pt) * Considera un ciclo di vortice quasi rettangolare $b \times d$, $b \ll d$, Figura. 7. Indicare la direzione della sua quantità di moto $\vec{P}$. Scopri la grandezza della quantità di moto.
 
 **C.2** *(0,7pt) * Calcolare la sua energia $U$.
 
-**C.3** *(0.75pt) * Supponiamo di spostare un lungo filamento di vortice retto di una distanza $b$ nella direzione $x$, vedi Figura. 8. Quanto cambia il momento del fluido? Indicare la direzione di cambiamento di impulso. La lunghezza del filamento (constretta dalle pareti del recipiente) è $d$.
+**C.3** *(0.75pt) * Supponiamo di spostare un lungo filamento di vortice retto di una distanza $b$ nella direzione $x$, vedi Figura. 8. Quanto cambia la quantità di moto del fluido? Indicare la direzione del cambiamento della quantità di moto. La lunghezza del filamento (constretta dalle pareti del recipiente) è $d$.
 
 ![[APhO_2017_theory_Q1_p6_f8.png]]
-*Fig. 8: Il momento cambia ogni volta che il vortice si sposta rispetto al fluido.*
+*Fig. 8: La quantità di moto cambia ogni volta che il vortice si sposta rispetto al fluido.*
 
 Parte D. Cargos intrappolati (2,85 punti)
 
@@ -327,7 +327,7 @@ Gli elettroni, se iniettati in elio, rimangono intrappolati nei filamenti del vo
 
 **D.1** *(0,5pt) * Considera un vortice retto caricato con densità lineare uniforme $\lambda < 0$ in un campo elettrico uniforme $\vec{E}$. Disegna la traiettoria del vortice. Trova la sua velocità come funzione del tempo.
 
-Un ciclo di vortice circolare di raggio $R_0$ inizialmente carico di densità lineare uniforme $\lambda < 0$ è collocato in un campo elettrico uniforme $\vec{E}$ perpendicolare al suo piano, opposto al suo impulso $\vec{P}_0$.
+Un ciclo di vortice circolare di raggio $R_0$ inizialmente carico di densità lineare uniforme $\lambda < 0$ è collocato in un campo elettrico uniforme $\vec{E}$ perpendicolare al suo piano, opposto alla sua quantità di moto $\vec{P}_0$.
 
 ![[APhO_2017_theory_Q1_p6_f10.png]]
 Figura 10: (a sinistra) Anello di vortice in un campo elettrico uniforme. (a destra) Sezione incrociata dell'anello.*
@@ -815,7 +815,7 @@ Introduciamo un quadro di riferimento fisso a corpo $Cxy$ con l'origine nel cent
 
 #### Parte A. Rotation (3,8 punti)
 
-Considerare una rotazione iniziale arbitraria della fase con impulso angolare $L$ (Fig. 2), dove $\theta$ è l'angolo tra l'asse di simmetria e la direzione del momento angolare. Si presume che il serbatoio di carburante sia vuoto. Nessuna forza o coppia agiscono sul palco.
+Considerare una rotazione iniziale arbitraria della fase con momento angolare $L$ (Fig. 2), dove $\theta$ è l'angolo tra l'asse di simmetria e la direzione del momento angolare. Si presume che il serbatoio di carburante sia vuoto. Nessuna forza o coppia agiscono sul palco.
 
 ![[APhO_2017_theory_Q3_p2_f2.png]]
 *Fig. 2: rotazione di fase del razzo*

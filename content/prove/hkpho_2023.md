@@ -237,7 +237,7 @@ A mass is suspended from the ceiling of a box by an ideal spring. The mass is gi
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una massa è sospesa dal soffitto di una scatola da una sorgente ideale. La massa riceve una velocità iniziale e oscilla verticalmente mentre la scatola è tenuta fissa. Quando la massa raggiunge il punto più basso del suo movimento, la scatola viene rilasciata e cade. Per un osservatore all'interno della scatola, quale delle seguenti quantità non cambia quando la scatola viene rilasciata? Ignora la resistenza dell'aria.
+Una massa è sospesa dal soffitto di una scatola da una molla ideale. La massa riceve una velocità iniziale e oscilla verticalmente mentre la scatola è tenuta fissa. Quando la massa raggiunge il punto più basso del suo movimento, la scatola viene rilasciata e cade. Per un osservatore all'interno della scatola, quale delle seguenti quantità non cambia quando la scatola viene rilasciata? Ignora la resistenza dell'aria.
 
 <!--fig:start-->
 
@@ -694,7 +694,7 @@ Consider a mass $m$ which is hanging vertically by a spring with spring constant
 
 <div class="qlang-split" data-lang="it"></div>
 
-Si consideri una massa $m$ che è appesa verticalmente da una molla con costante molla $k$ sotto gravità costante. Il sistema di massa di molla subisce una semplice oscillazione armonica con ampiezza $A$. La maggiore grandezza della forza netta che agisce sulla massa durante l'oscillazione è
+Si consideri una massa $m$ che è appesa verticalmente da una molla con costante elastica $k$ sotto gravità costante. Il sistema di massa di molla subisce una semplice oscillazione armonica con ampiezza $A$. La maggiore grandezza della forza netta che agisce sulla massa durante l'oscillazione è
 
 - **(A)** $kA - mg$
 - **(B)** $kA$

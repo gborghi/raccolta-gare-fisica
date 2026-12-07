@@ -24,6 +24,7 @@ However, coin flips are not entirely random. They appear random to us because we
 Now, consider a scenario where a coin with uniform density and negligible width is tossed directly upward from a height of $h = 0.75$ m above the ground. The coin starts with its heads facing upward and is given an initial vertical velocity of $v_y = 49$ m/s and a positive angular velocity of $\omega = \pi$ rad/s. What face does the coin display upon hitting the ground? **Submit 0 for heads and 1 for tails.** You only have one attempt for this problem. Assume the floor is padded and it absorbs all of the coin's energy upon contact. The radius of the coin is negligible.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **0**
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -40,6 +41,7 @@ Tuttavia, le lanciate di moneta non sono del tutto casuali. A noi sembrano casua
 Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezza trascurabile viene gettata direttamente verso l'alto da un'altezza di $h = 0.75$ m sopra il terreno. La moneta inizia con la testa rivolta verso l'alto e riceve una velocità verticale iniziale di $v_y = 49$ m/s e una velocità angolare positiva di $\omega = \pi$ rad/s. Che faccia mostra la moneta quando colpisce il terreno? **Inviare 0 per le teste e 1 per le code.** Per questo problema si deve fare solo un tentativo. Supponiamo che il pavimento sia imbottito e assorba tutta l'energia della moneta al contatto. Il raggio della moneta è trascurabile.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **0**
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -92,6 +94,7 @@ Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezz
 **Highway.** Suppose all cars on a (single-lane) highway are identical. Their length is $l = 4$m, their wheels have coefficients of friction $\mu = 0.7$, and they all travel at speed $v_0$. Find the $v_0$ which maximizes the flow rate of cars (i.e. how many cars travel across an imaginary line per minute). Assume that they need to be able to stop in time if the car in front instantaneously stops. Disregard reaction time.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **7.41 m/s**
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -104,6 +107,7 @@ Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezz
 **Autostrada.** Supponiamo che tutte le auto su una autostrada (a singola corsia) siano identiche. La loro lunghezza è $l = 4$m, le loro ruote hanno coefficienti di attrito $\mu = 0.7$ e tutte viaggiano a velocità $v_0$. Trova il $v_0$ che massimizza il flusso di auto (cioè quante auto attraversano una linea immaginaria al minuto). Supponiamo che abbiano bisogno di poter fermarsi in tempo se l'auto davanti si ferma istantaneamente. Ignora il tempo di reazione.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **7.41 m/s**
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -121,6 +125,7 @@ Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezz
 **Spinning Around.** Here is a Physoly round button badge, in which the logo is printed on the flat and rigid surface of this badge. Toss it in the air and track the motions of three points (indicated by cyan circles in the figure) separated a straight-line distance of $L = 5$ mm apart. At a particular moment, we find that these all have the same speed $V = 4$ cm/s but are heading to different directions which form an angle of $\theta = 30°$ between each pair. Determine the then angular velocity of the badge (in rad/s).
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **4.1411 rad/s**
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -133,6 +138,7 @@ Ora, considerate uno scenario in cui una moneta con densità uniforme e larghezz
 **Rotare intorno.** Ecco un distintivo a pulsante rotondo Physoly, nel quale il logo è stampato sulla superficie piatta e rigida di questo distintivo. Lanciare in aria e seguire i movimenti di tre punti (indicati da cerchi di cianuro nella figura) separati in linea retta di $L = 5$ mm. In un momento particolare, troviamo che tutti questi hanno la stessa velocità $V = 4$ cm/s ma si dirigono in direzioni diverse che formano un angolo di $\theta = 30°$ tra ogni coppia. Determinare la velocità angolare del distintivo (in rad/s).
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **4.1411 rad/s**
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -158,6 +164,7 @@ $$\frac{\mathrm{d}}{\mathrm{d}t}R = -\beta N \;.$$
 Initially, the total amount of resources is $R_0$ and the population size is $N_0$. Given that $\alpha = 10^{-9}$ resource-unit$^{-1}$s$^{-1}$, $\beta = 1$ resource-unit/s, $R_0 = 10^6$ resource-units and $N_0 = 1$ cell, find the total time it takes from the beginning to when all resources are depleted (in hours).
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **2.1095 h**
 
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -178,6 +185,7 @@ $$\frac{\mathrm{d}}{\mathrm{d}t}R = -\beta N \;.$$
 Inizialmente, la quantità totale delle risorse è $R_0$ e la dimensione della popolazione è $N_0$. Considerando che $\alpha = 10^{-9}$ unità di risorse$^{-1}$s$^{-1}$, $\beta = 1$ unità di risorse/s, $R_0 = 10^6$ unità di risorse e cellula $N_0 = 1$, si trova il tempo totale necessario dall'inizio fino al momento in cui tutte le risorse sono esaurite (in ore).
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **2.1095 h**
 
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -222,6 +230,7 @@ Inizialmente, la quantità totale delle risorse è $R_0$ e la dimensione della p
 **Hyperdrive.** In hyperdrive, Spaceship-0 is relativistically moving at the velocity $\tfrac{1}{4}c$ with respect to reference frame $R_1$, as measured by Spaceship-1. Spaceship-1 is moving at $\tfrac{1}{4}c$ with respect to reference frame $R_2$, as measured by Spaceship-2. Spaceship-$k$ is moving at speed $v_k = \tfrac{k+1}{k+3}c$ with respect to reference frame $R_{k+1}$. The speed of Spaceship-0 with respect to reference frame $R_{20}$ can be expressed as a decimal fraction of the speed of light which has only $x$ number of 9s following the decimal point (i.e., in the form of $0.\underbrace{99\ldots9}_{x \text{ times}}c$). Find the value of $x$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **19**
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -234,6 +243,7 @@ Inizialmente, la quantità totale delle risorse è $R_0$ e la dimensione della p
 **Hyperdrive.** In iperdrive, lo Spaceship-0 si muove relativisticamente alla velocità $\tfrac{1}{4}c$ rispetto al quadro di riferimento $R_1$, misurato da Spaceship-1. La nave spaziale-1 si muove a $\tfrac{1}{4}c$ rispetto al quadro di riferimento $R_2$, misurato dalla nave spaziale-2. La nave spaziale-$k$ si muove a velocità $v_k = \tfrac{k+1}{k+3}c$ rispetto al quadro di riferimento $R_{k+1}$. La velocità della nave spaziale-0 rispetto al quadro di riferimento $R_{20}$ può essere espressa come una frazione decimale della velocità della luce che ha solo $x$ numero di 9s dopo il punto decimale (cioè sotto forma di $0.\underbrace{99\ldots9}_{x \text{ times}}c$). Trova il valore di $x$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **19**
 
 **Topic:** [[Special Relativity]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -317,6 +327,7 @@ Nota: Come i problemi di relatività standard, stiamo assumendo osservatori inte
 **Drag 1.** A ball of mass 1 kg is thrown vertically upwards and it faces a quadratic drag with a terminal velocity of 20 m/s. It reaches a maximum height of 30 m and falls back to the ground. Calculate the energy dissipated until the point of impact (in J).
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **515.83 J**
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -329,6 +340,7 @@ Nota: Come i problemi di relatività standard, stiamo assumendo osservatori inte
 **Raggio 1.** Una palla di massa di 1 kg viene lanciata verticalmente verso l'alto e si trova di fronte a un arrastamento quadratico con una velocità terminale di 20 m/s. L'albero raggiunge un'altezza massima di 30 m e ricadono a terra. Calcolare l'energia dissipata fino al punto di impatto (in J).
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **515.83 J**
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -369,6 +381,7 @@ Let's consider a smooth ball with a radius of $0.2$ m and a mass of $0.1$ kg dro
 **Note:** This problem is highly idealized as it assumes the atmosphere has air of constant density and temperature. In reality, this is not true!
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **4.98 m/s**
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -408,6 +421,7 @@ Consideriamo una palla liscia con un raggio di $0.2$ m e una massa di $0.1$ kg c
 Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosfera abbia un'aria di densità e temperatura costanti. In realtà, questo non è vero!
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **4.98 m/s**
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -458,6 +472,7 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 **Hysteresis 2.** The rubber experiences a phenomena known as *hysteresis* — it takes more force to stretch the rubber than allow it to return to equilibrium. Specifically, assume that the Young's Modulus when the rubber is stretched is the same to 12, and is $1/2$ of that when the rubber returns to equilibrium. Compute the power the car's engines has to deliver to overcome the hysteresis losses, if the car moves at 20 m/s. Remember that there are 4 tires!
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **914 W**
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -470,6 +485,7 @@ Nota: Questo problema è altamente idealizzato in quanto presuppone che l'atmosf
 **Isteresi 2.** La gomma subisce un fenomeno noto come *isteresis*  occorre più forza per allungare la gomma che per permetterle di tornare in equilibrio. In particolare, supponiamo che il modulo del Young quando la gomma è estesa sia uguale a 12, ed è $1/2$ di quello quando la gomma ritorna all'equilibrio. Calcolare la potenza che i motori dell'auto devono fornire per superare le perdite di isteresi, se l'auto si muove a 20 m/s. Ricordate che ci sono 4 pneumatici!
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **914 W**
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]]

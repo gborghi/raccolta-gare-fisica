@@ -139,7 +139,7 @@ $$\omega =$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-[12] Un involucro cilindrico isolante con carica uniforme del raggio $a$ si trova con il suo asse lungo l'asse $z$. Il momento di inerzia della conchiglia per unità di lunghezza circa l'asse $z$ e la densità di carica superficiale sono rispettivamente $I$ e $\sigma$. Il cilindro è collocato in un campo magnetico esterno uniforme $B_{ex}\hat{z}$ e iniziale a riposo. A partire da $t = 0$ il campo magnetico esterno viene lentamente ridotto a zero. Qual è la velocità angolare finale $\omega$ del cilindro?
+[12] Un guscio cilindrico isolante con carica uniforme del raggio $a$ si trova con il suo asse lungo l'asse $z$. Il momento di inerzia del guscio per unità di lunghezza circa l'asse $z$ e la densità di carica superficiale sono rispettivamente $I$ e $\sigma$. Il cilindro è collocato in un campo magnetico esterno uniforme $B_{ex}\hat{z}$ e iniziale a riposo. A partire da $t = 0$ il campo magnetico esterno viene lentamente ridotto a zero. Qual è la velocità angolare finale $\omega$ del cilindro?
 
 $$\omega =$$
 

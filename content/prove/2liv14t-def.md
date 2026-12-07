@@ -27,7 +27,7 @@ Un cannocchiale galileiano per osservazioni astronomiche è dunque realizzato co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **95 cm** · [[2liv14S-Def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -44,7 +44,7 @@ A Galilean cannochial for astronomical observations is therefore made with two s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **95 cm** · [[2liv14S-Def|Soluzioni]]
 
 
 
@@ -232,7 +232,7 @@ What's the thickness of the polystyrene layer?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **15 kg** · [[2liv14S-Def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -245,7 +245,7 @@ What's the thickness of the polystyrene layer?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **15 kg** · [[2liv14S-Def|Soluzioni]]
 
 
 
@@ -263,7 +263,7 @@ What's the thickness of the polystyrene layer?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **2.99 kW** · [[2liv14S-Def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -276,7 +276,7 @@ What's the thickness of the polystyrene layer?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **2.99 kW** · [[2liv14S-Def|Soluzioni]]
 
 
 
@@ -336,7 +336,7 @@ NOTA: il disegno **non** intende fornire una riproduzione in scala della situazi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **7.5 m** · [[2liv14S-Def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -391,7 +391,7 @@ Student throws a ball from a dirt road
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **7.5 m** · [[2liv14S-Def|Soluzioni]]
 
 
 
@@ -409,7 +409,7 @@ Student throws a ball from a dirt road
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **1.124 kg** · [[2liv14S-Def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -422,7 +422,7 @@ Student throws a ball from a dirt road
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** **1.124 kg** · [[2liv14S-Def|Soluzioni]]
 
 
 
@@ -446,7 +446,7 @@ Student throws a ball from a dirt road
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** $P < 2hF/d$ · [[2liv14S-Def|Soluzioni]]
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -465,7 +465,7 @@ The following table shows the number of lamps and the number of lamps and lamps.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF)](https://drive.google.com/file/d/1x32LiEWMJv5wilPjBuvT_ORUPGxXuUAV/view)
-**Soluzione:** [[2liv14S-Def|Soluzioni]]
+**Risposta:** $P < 2hF/d$ · [[2liv14S-Def|Soluzioni]]
 
 
 

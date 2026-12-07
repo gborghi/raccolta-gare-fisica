@@ -456,6 +456,7 @@ Una sostanza contiene una data concentrazione $c_0$ di un elemento altamente tos
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hbEj65AOkCxTe7AGvJRyTekJexkJGe5y/view)
+**Risposta:** **7.32 L** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -471,6 +472,7 @@ The unit of measurement:  litres. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hbEj65AOkCxTe7AGvJRyTekJexkJGe5y/view)
+**Answer:** **7.32 L** · *deduced answer, not official*
 
 
 
@@ -531,6 +533,7 @@ Un tubo di Venturi, o venturimetro, è uno strumento per misurare la velocità d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1hbEj65AOkCxTe7AGvJRyTekJexkJGe5y/view)
+**Risposta:** **1.955×10^{-2} m³/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -551,3 +554,4 @@ A Venturi tube, or venturometer, is a device for measuring the speed of a fluid,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1hbEj65AOkCxTe7AGvJRyTekJexkJGe5y/view)
+**Answer:** **1.955×10^{-2} m³/s** · *deduced answer, not official*

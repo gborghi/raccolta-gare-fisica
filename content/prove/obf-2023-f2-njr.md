@@ -32,6 +32,7 @@ apresentar quantas cores diferentes?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Risposta:** **2**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -49,6 +50,7 @@ quanti colori diversi presentano?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Risposta:** **2**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -65,6 +67,7 @@ How many different colors do you have?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Answer:** **2**
 
 
 
@@ -184,6 +187,7 @@ um recipiente contendo água pura. Quantos cubos irão afundar?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Risposta:** **2**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -197,6 +201,7 @@ un contenitore contenente acqua pura. Quanti cubetti affonderanno?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Risposta:** **2**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -209,6 +214,7 @@ a container containing pure water. How many cubes are going down?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Answer:** **2**
 
 
 
@@ -431,6 +437,7 @@ A baixa de 45,0 cm.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Risposta:** **1.25 cm**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -446,6 +453,7 @@ Sapendo che i cilindri accoppiati ai pistoni A e B hanno rispettivamente raggi r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Risposta:** **1.25 cm**
 
 <div class="qlang-split" data-lang="en"></div>
 
@@ -476,3 +484,4 @@ The low of 15.5 centimeters.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZeSfaBFHgTX6cyGMxAl7TAfHEW8tlMYh/view)
+**Answer:** **1.25 cm**

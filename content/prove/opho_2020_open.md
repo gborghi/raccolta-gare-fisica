@@ -1148,6 +1148,7 @@ Nota: Due punti adiacenti si riferiscono a due punti adiacenti sul tetraedro.
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **39**
 
 **Topic:** [[Rotational Dynamics]], [[Mathematics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Symmetry Argument (metodo)|Symmetry Argument]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1163,6 +1164,8 @@ Nota: Due punti adiacenti si riferiscono a due punti adiacenti sul tetraedro.
 ![[OPhO_2020_Open_p16_f33.png]]
 *Tre cerchi unitari, ciascuno avente come centro un punto d'intersezione degli altri due, con il triangolo centrale evidenziato.*
 <!--fig:end-->
+
+**Risposta:** **39**
 
 
 
@@ -1252,6 +1255,7 @@ Nota: L'emissività è il grado in cui un oggetto può emitare lunghezze d'onda 
 Note: The current-carrying wires are rigidly fixed. The units for distances on the graph should be taken in metres.
 
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **7.5398×10^{-6} N**
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -1271,6 +1275,7 @@ Note: The current-carrying wires are rigidly fixed. The units for distances on t
 Nota: i fili portanti corrente sono rigidamente fissati. Le unità di distanza del grafico devono essere prese in metri.
 
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **7.5398×10^{-6} N**
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -1290,6 +1295,7 @@ Nota: i fili portanti corrente sono rigidamente fissati. Le unità di distanza d
 Let us investigate this effect. Consider the warm, moist air mass colliding with the mountain and moving upwards on the mountain. Disregard heat exchange with the air mass and the mountain. Let the humidity of the air on the windward side correspond to a partial vapor pressure $0.5\text{ kPa}$ at $100.2\text{ kPa}$ and have a molar mass of $\mu_a = 28\text{ g/mole}$. The air predominantly consists of diatomic molecules of oxygen and nitrogen. Assume the mountain to be very high which means that at the very top of the mountain, all of the moisture in the air condenses and falls as precipitation. Let the precipitation have a heat of vaporization $L = 2.4 \cdot 10^6\text{ J/kg}$ and molar mass $\mu_p = 18.01\text{ g/mole}$. Calculate the total change in temperature from the windward side to the leeward side in degrees Celsius.
 
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **7.41 K**
 
 **Topic:** [[Thermodynamics]], [[Earth & Environmental Science]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -1304,6 +1310,7 @@ Le montagne hanno due lati: verso il vento e verso il levante. Il lato verso il 
 Esaminiamo questo effetto. Considerate la massa di aria calda e umida che colpisce la montagna e si muove verso l'alto. Ignorate lo scambio di calore con la massa dell'aria e la montagna. L'umidità dell'aria sul lato verso il vento corrisponde a una pressione parziale di vapore $0.5\text{ kPa}$ a $100.2\text{ kPa}$ e ha una massa molare di $\mu_a = 28\text{ g/mole}$. L'aria è costituita prevalentemente da molecole diatomiche di ossigeno e azoto. Supponiamo che la montagna sia molto alta, il che significa che in cima alla montagna, tutta l'umidità nell'aria si condensa e cade come precipitazione. Lasciate che le precipitazioni abbiano un calore di vaporizzazione $L = 2.4 \cdot 10^6\text{ J/kg}$ e una massa molare $\mu_p = 18.01\text{ g/mole}$. Calcolare il cambiamento totale di temperatura dal lato verso il vento al lato verso il leeward in gradi Celsius.
 
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **7.41 K**
 
 **Topic:** [[Thermodynamics]], [[Earth & Environmental Science]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -1326,6 +1333,7 @@ Esaminiamo questo effetto. Considerate la massa di aria calda e umida che colpis
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **6.84 m**
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -1343,6 +1351,7 @@ Esaminiamo questo effetto. Considerate la massa di aria calda e umida che colpis
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **6.84 m**
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -1371,6 +1380,7 @@ Note: The diagram is not to scale.
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **1.017**
 
 **Topic:** [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1394,6 +1404,7 @@ Nota: il diagramma non è scalabile.
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **1.017**
 
 **Topic:** [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1416,6 +1427,7 @@ Nota: il diagramma non è scalabile.
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **1.07 m/s**
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1433,6 +1445,7 @@ Una piramide a base quadrata (che è simmetrica) si trova in cima a un cubo con 
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **1.07 m/s**
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1500,6 +1513,7 @@ La porta della stanza si apre con una velocità angolare alta intorno alla sua c
 Note: the diagram above is a top down view.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **15.9395 m/s²**
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -1519,6 +1533,7 @@ Note: the diagram above is a top down view.
 Nota: il diagramma sopra è una vista da cima a basso.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **15.9395 m/s²**
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Calculus-Integration (metodo)|Calculus-Integration]]

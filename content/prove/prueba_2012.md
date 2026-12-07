@@ -221,10 +221,10 @@ Studiare il colpisce tra massa $M_1$ e massa $M_2$ e i risultati:
 h) Descriva il movimento di $M_1$ dopo l'impatto.
 
 (i) Qual è l'energia totale della massa $M_2$ immediatamente prima dell'impatto
-contro la primavera?
+contro la molla?
 
 j) Qual è l'energia cinetica della massa $M_2$ immediatamente prima di
-Colpire la primavera?
+Colpire la molla?
 
 k) Di quanto la massa $M_2$ comprime la molla?
 
@@ -773,18 +773,18 @@ i terminali $B_1$ e $B_2$ sono collegati al circuito di resistenza al riscaldame
 
 Il dispositivo è costituito da un magnete permanente soggetto all'estremità di una
 una barra di lunghezza $D = 4\ \text{cm}$, che può ruotare rispetto a un punto fisso p, e per
-una stazione di resorsione di costante elastica $k = 0{,}2\ \text{N}\,\text{m}^{-1}$, che collega la canna a una
-struttura rigida. La molla è collegata alla canna a una distanza $d = 2\ \text{cm}$
-di cui al punto p. Sia l'immagine che la primavera si muovono senza rughe all'interno di
+una molla di costante elastica $k = 0{,}2\ \text{N}\,\text{m}^{-1}$, che collega l'asta a una
+struttura rigida. La molla è collegata all'asta a una distanza $d = 2\ \text{cm}$
+di cui al punto p. Sia l'immagine che la molla si muovono senza rughe all'interno di
 Guida orizzontale (parallelamente al suolo) che non consente di modificare le loro
 direzioni di movimento.
 
 Quando non circola corrente attraverso la bobina, il magnete viene attratto verso il connettore C
-- La primavera. In questa situazione (caldazione accesa), la lunghezza del
+- La molla. In questa situazione (caldazione accesa), la lunghezza del
 La molla è il 1% più lunga della sua lunghezza naturale.
 
 Quando si circola corrente attraverso la bobina, il campo magnetico $B$ prodotto dalla bobina
-la bobina attira l'immagine, superando la resistenza imposta dalla primavera. Di questa
+la bobina attira l'immagine, superando la resistenza imposta dalla molla. Di questa
 modo in cui il circuito di riscaldamento si apre (caldazione spenta). Quando questo
 La molla è il 1% più lunga della sua lunghezza naturale.
 

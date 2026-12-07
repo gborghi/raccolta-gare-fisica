@@ -625,7 +625,7 @@ a) Trova l'estensione della molla dalla sua lunghezza non allungata nella posizi
 b) Trova l'energia potenziale del sistema in funzione del spostamento dall'equilibrio
 - La posizione.
 c) La molla è ora spostata dalla sua posizione di equilibrio per una distanza $c_0$ verso l'alto del piano, e
-- E' stato rilasciato. Segna un grafico del spostamento della massa sulla sorgente in funzione del tempo.
+- E' stato rilasciato. Segna un grafico del spostamento della massa sulla molla in funzione del tempo.
 d) Trova la differenza di posizione lungo la pendenza tra i punti successivi in cui la massa è
 di questo tipo di
 punti che possono verificarsi.

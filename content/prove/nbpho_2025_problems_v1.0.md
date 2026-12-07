@@ -349,13 +349,13 @@ con gas di elio fino a $p_0 = 2.5$ MPa. Durante l'operazione, mentre U235 contin
 all'interno delle barre di combustibile, si accumula
 gas all'interno delle barre. Con un prodotto non invasivo
 misurazione ad ultrasuoni possiamo misurare
-che la pressione del gas all'interno della canna dopo di essa
-è finalmente selezionato dal nucleo è $p = 6.5$ MPa. Supponendo che il gas rilasciato all'interno delle barre sia completamente di xenone
+che la pressione del gas all'interno della barra, dopo che è stata estratta dal nucleo,
+è $p = 6.5$ MPa. Supponendo che il gas rilasciato all'interno delle barre sia completamente di xenone
 l'isotopo $^{135}_{54}\text{Xe}$ e che il volume iniziale del gas
 scende da $V_0 = 18\ \text{cm}^3$ a $V = 9\ \text{cm}^3$
 a causa del gonfiore dei granelli di combustibile, come
 Molti mole di xenone vengono rilasciati dalla fissione? Qual è il rapporto dell'elio con il xenone?
-all'interno della canna? Le misure sono state fatte
+all'interno della barra? Le misure sono state fatte
 a $T_0 = 20\ ^\circ\text{C}$; costante universale del gas
 $R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$.
 

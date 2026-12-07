@@ -699,7 +699,7 @@ A uniform thin rod with mass $M$ and length $L$ is initially held at an angle $\
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una canna sottile uniforme di massa $M$ e lunghezza $L$ è inizialmente tenuta in un angolo $\theta_0$ con il terreno. Una piccola tazza è fissata all'estremità superiore del bastone con la bocca rivolta verso l'esterno e una piccola palla viene messa all'interno della tazza, come mostrato nella figura. La massa della tazza e della palla sono entrambi trascurabili. La canna viene poi rilasciata dal riposo per colpire il terreno. Si presume che l'attrito del terreno sia sufficientemente grande da mantenere lo stesso punto di contatto tra la canna e il terreno quando la canna cade. Si dà conto che l'energia cinetica di rotazione della canna che ruota intorno alla sua estremità con velocità angolare $\omega$ è $\frac{1}{6}ML^2\omega^2$. A quale angolo la palla inizierà a uscire dalla tazza, se l'attrito tra la tazza e la palla è trascurabile?
+Un'asta sottile e uniforme, di massa $M$ e lunghezza $L$, è tenuta inizialmente a un angolo $\theta_0$ rispetto al suolo. Una piccola tazza è fissata all'estremità superiore dell'asta, con l'apertura verso l'esterno, e nella tazza c'è una pallina, come in figura. La massa della tazza e della pallina è trascurabile. L'asta viene poi lasciata andare da ferma e cade a terra. Si assume che l'attrito col suolo basti a tenere fermo il punto di contatto tra l'asta e il suolo mentre l'asta cade. L'energia cinetica di rotazione dell'asta che ruota attorno a un'estremità con velocità angolare $\omega$ è $\frac{1}{6}ML^2\omega^2$. A quale angolo la palla inizierà a uscire dalla tazza, se l'attrito tra la tazza e la palla è trascurabile?
 
 ![[HKPhO_2017_p14_f1.png]]
 
@@ -1021,7 +1021,7 @@ Nel film *Spider-Man 2*, Spider-Man usa le sue ragnatele per salvare un treno in
 
 **(a)** Trova l'estensione di ogni fascia web. L'estensione può essere considerata come la distanza percorsa dal treno durante la sua decelerazione dalle reti.
 
-**(b)** Trova la costante di primavera $k$ di ogni fascia web.
+**(b)** Trova la costante elastica $k$ di ogni fascia web.
 
 **(c)** Trova la tensione in ogni fascia web poco prima che il treno si ferma.
 

@@ -166,7 +166,7 @@ Problema 3 (Ripuntare per sempre)
 Due anelli circolari fissi in contatto tra loro, in posizione verticale in modo che la palla rimbalzi in modo elastico
 - avanti e indietro. Le condizioni iniziali sono stabilite in modo tale che la palla rimbalzi per sempre in un'ellisse. Se la parabola
 colpisce l'anello ad un angolo $\theta$ dall'orizzontale, quale angolo massimizzerà $\Delta p_x$, il massimo cambiamento nella palla
-- Impulso orizzontale? (Fonte: Morin)
+- Quantità di moto orizzontale? (Fonte: Morin)
 Risposta: $\cos\theta = 1/\phi$.
 Soluzione: $v$ deve essere la velocità iniziale dopo un rimbalzo. È noto che la portata di un proiettile è data da:
 $$x = \frac{v^2}{g}\sin 2\theta$$
@@ -213,8 +213,8 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il problema 4 (due sorgenti, una parete)
-Due sorgenti identiche e due masse identiche sono attaccate a un muro come mostrato di seguito. Determina le frequenze.
+Il problema 4 (due molle, una parete)
+Due molle identiche e due masse identiche sono attaccate a un muro come mostrato di seguito. Determina le frequenze.
 (Fonte: Morin)
 Risposta: $\omega_1 = \sqrt{\frac{k}{m}} = \phi$ e $\omega_2 = \sqrt{\frac{k}{m}} = 1/\phi$
 Soluzione: La prima massa è indicata come 1 e la seconda massa come 2. Le equazioni di movimento sono:
@@ -270,16 +270,16 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Problema 5 (Massa di primavera sul bordo)
+Problema 5 (Massa e molla sul bordo)
 Una massa $m$ può scivolare liberamente lungo un bordo liscio di una ruota di raggio $R$ che ruota senza scivolare sul terreno. Il
-la ruota è senza massa, ad eccezione di una massa $m$ situata al centro. La massa è fissata ad una sorgente di lunghezza zero con
+la ruota è senza massa, ad eccezione di una massa $m$ situata al centro. La massa è fissata ad una molla di lunghezza zero con
 costante $k$ e l'altra estremità è fissata a un punto sul bordo. Si assuma che la molla sia vincolata a scorrere lungo
 la gomma, e supponiamo che la massa possa passare liberamente sul punto in cui la molla è attaccata alla gomma. Per il
 in caso speciale in cui $g/R = k/m$, determinare la frequenza delle oscillazioni. (Fonte: Morin)
 Risposta: $\omega_1 = \sqrt{\frac{k}{m\phi}}$ e $\omega_2 = \sqrt{\frac{k}{m}\frac{1}{\phi}}$
 Soluzione: $\theta$ sia l'angolo in cui la ruota è rotata, rispetto alla posizione in cui il punto di contatto della molla è sul
 - A terra. Sia $\alpha$ l'angolo in senso orario sotteso dalla molla. Poi la posizione e la velocità della massa alla fine di
-le sorgenti sono:
+le molle sono:
 $$(x, y) = (R\theta - R\sin(\theta + \alpha),\ R - R\cos(\theta + \alpha))$$
 $$(\dot{x}, \dot{y}) = (R\dot{\theta} - R(\dot{\theta} + \dot{\alpha})\cos(\theta + \alpha),\ R(\dot{\theta} + \dot{\alpha})\sin(\theta + \alpha))$$
 Possiamo dimostrare, trascurando termini di ordine superiore che la velocità è $v = R\dot{\alpha}$. Presumendo angoli piccoli, la posizione orizzontale
@@ -651,7 +651,7 @@ which equals zero when $n = \phi$.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 12 (Fuerza Zero dalla Sfera)
-Una carica puntologica $Q$ si trova a una distanza $r > R$ dal centro di un guscio sferico conduttore non arrotondata con
+Una carica puntologica $Q$ si trova a una distanza $r > R$ dal centro di un guscio sferico conduttore non collegato a terra con
 il raggio $R$ e la carica netta che è anche $Q$. A che distanza dal centro dovremmo posizionare la carica in modo tale che
 La forza è zero? (Fonte: Purcell)
 Risposta: $r = R\phi$
@@ -821,7 +821,7 @@ Determina le due frequenze naturali più grandi del circuito mostrato di seguito
 Coppa della fisica 2012)
 Risposta: $\omega_1 = \dfrac{\phi}{\sqrt{L_1C_1}}$ e $\omega_2 = \dfrac{1}{\phi\sqrt{L_1C_1}}$
 Vedi le soluzioni qui. Possiamo scegliere di forzare il problema attraverso impedanze complesse, ma possiamo anche disegnare un
-analogo alle sorgenti, come illustrato nel collegamento. Per esempio, il primo scenario è esattamente identico al problema 4!
+analogo alle molle, come illustrato nel collegamento. Per esempio, il primo scenario è esattamente identico al problema 4!
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]

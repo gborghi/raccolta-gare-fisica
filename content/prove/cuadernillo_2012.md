@@ -357,10 +357,10 @@ g) Quanto vale l'energia cinetica di M1 immediatamente dopo tale
 h) Descriva il movimento di M1 dopo l'impatto. 
  
 i) Qual è l'energia totale della massa M2 immediatamente prima dell'impatto 
-contro la primavera? 
+contro la molla? 
  
 j) Qual è l'energia cinetica della massa M2 immediatamente prima di 
-Colpire la primavera? 
+Colpire la molla? 
  
 k) Di quanto comprime la massa M2 la molla? 
 
@@ -1312,19 +1312,19 @@ B1 e B2 sono collegati al circuito di resistenza al riscaldamento).
 Il dispositivo è costituito da un magnete permanente soggetto all'estremità di una
 di lunghezza, che può ruotare rispetto a un punto fisso p, e per 
 una stagione di costante elastica , che collega la bacchetta a una
-struttura rigida. La sorgente è legata alla verga a distanza.
-di cui al punto p. Sia l'immagine che la primavera si muovono senza rughe all'interno.
+struttura rigida. La molla è legata alla verga a distanza.
+di cui al punto p. Sia l'immagine che la molla si muovono senza rughe all'interno.
 Guide orizzontali (parallelamente al suolo) che non permettono di cambiare i loro
 direzioni di movimento. 
  
 Quando non circola corrente attraverso la bobina, il magnete è attratto verso il connettore C
-- La primavera. In questa situazione (caldo acceso), la lunghezza del caldo è di
+- La molla. In questa situazione (caldo acceso), la lunghezza del caldo è di
 La molla è il 1% più lunga della sua lunghezza naturale. 
 
  
 OAF 2012 - 12
 Quando si circola corrente attraverso la bobina, il campo magnetico B prodotto dalla bobina
-la bobina attira l'immagine, superando la resistenza imposta dalla primavera. Di questa .
+la bobina attira l'immagine, superando la resistenza imposta dalla molla. Di questa .
 modo in cui il circuito di riscaldamento si apre (caldazione spenta). Quando questo
 La molla è il 1% più lunga della sua lunghezza naturale. 
  
@@ -6292,13 +6292,13 @@ PT8. Scuola Nicola Avellaneda
 Aguilar, Tucumán. 
  
 Un fucile meccanico, ha la forma tradizionale, ma dentro un'uscita per...
-lanciare i proiettili. Quando la primavera è non compressa ha un certo 
+lanciare i proiettili. Quando la molla è non compressa ha un certo 
 lunghezza x0 e il cannone dall'estremità fino alla fine (bocca di uscita 
 di pallottola) hanno una lunghezza di 0,60m (o una pallottola da quando è 
 - E ' un'altra volta. - E ' un'altra volta.
 0,60 m di altezza. Un proiettile di massa di 0,020 kg usce a velocità di
 vs = 40 m/s; per conseguire questo è necessario comprimere la molla 0,10 m. Se disprezza la
-la frizione che potrebbe esistere tra la sprint e la pallottola con l'interno del cannone; più 
+l'attrito che potrebbe esistere tra la molla e la pallottola con l'interno del cannone; più 
 che il retrocesso della pistola (al momento del fuoco) è anche sconsiderato: 
  
  
@@ -6312,7 +6312,7 @@ che il retrocesso della pistola (al momento del fuoco) è anche sconsiderato:
  
  
  
-a) Qual è la costante di elasticità della primavera? 
+a) Qual è la costante di elasticità della molla? 
  
 b) Quanto grande deve essere la forza esercitata per comprimere la resorsa? 
  
@@ -9088,7 +9088,7 @@ Coefficiente di rottura
 c
 
 fino al punto C. Calcola: 
-a- La distanza x che si comprime la primavera. 
+a- La distanza x che si comprime la molla. 
 b- La velocità con cui arriva al punto C. 
 c- La distanza massima tra le rampe, per poterle aggirare. 
 Passando le rampine, percorre il percorso DEF di coefficiente di rottura 
@@ -9097,7 +9097,7 @@ Passando le rampine, percorre il percorso DEF di coefficiente di rottura
 
 c
 
-fino a comprimere la seconda sorgente una lunghezza 
+fino a comprimere la seconda molla una lunghezza 
 cm
 x
 6
@@ -9106,7 +9106,7 @@ x
 E poi ritorno indietro. Calcola: 
 d- Costante elastica 
 2
-K della seconda primavera. 
+K della seconda molla. 
 e- Grafica v=f(t) per il tratto AF. 
 f- L'altezza raggiunta dal corpo nel suo ritorno. 
 Supponiamo che , passando per E , il corpo si schianti con un altro corpo .
@@ -11889,8 +11889,8 @@ Calcolare:
 5) Velocità in C
 6) Spazio e cd 
 7) Lavoro di rasatura nel tratto DE 
-8) Costante elastica della sorgente K 
-Per l'elasticità della primavera, il corpo viene spinto indietro, per questo.
+8) Costante elastica della molla K 
+Per l'elasticità della molla, il corpo viene spinto indietro, per questo.
 effetto, 
 Calcolare: 
 9) e cd Velocità con cui il corpo passa di nuovo attraverso il punto D.
@@ -19882,18 +19882,18 @@ Figura 1
  
 OAF 2012 - 113
 D, nel vuoto. La placca superiore è collegata al tetto della stanza da un
-la resorsione di costante k e la lunghezza naturale x0. La base blu è messa a terra e la
-La connessione tra la sorgente e la scheda superiore è collegata a una tensione V. 
+la molla di costante $k$ e lunghezza naturale $x_0$. La base blu è messa a terra e la
+La connessione tra la molla e la scheda superiore è collegata a una tensione V. 
 Calcola: 
  
 a. Capacità del condensatore (C). 
  
 b. Il carico su ogni targa. 
  
-c. L'allungamento della sorgente (Δx), considerando che il campo prodotto 
+c. L'allungamento della molla (Δx), considerando che il campo prodotto 
 per ogni placca è la metà del campo totale tra di loro. 
  
-d. L'energia immagazzinata nel condensatore e nella sorgente. 
+d. L'energia immagazzinata nel condensatore e nella molla. 
  
 Si spegne la fonte di tensione, lasciando le schede cariche. Si inserisce una
 massa di 50 g sulla piastra superiore, si spostano la piastra superiore una 
@@ -20311,7 +20311,7 @@ scivola una macchina da gioco da 950 grammi da un'altezza di 1,5 metri. Quando a
 OAF 2012 - 115
 Il punto B è lungo 2 metri con una F roz costante di 5 N, arrivando così al 
 punto C. 
-Quando esce dal punto C continua a muoversi colpendo con una primavera nel suo
+Quando esce dal punto C continua a muoversi colpendo con una molla nel suo
 posizione di equilibrio di costante elastica k= 90 N/m. 
 Calcolare: 
 1. La E meccanica in A 
@@ -22350,25 +22350,25 @@ fundamento.
 PE4. Scuola tecnica ORT Nro. 2 
 Città di Buenos Aires. 
  
-Determinazione della costante elastica di una primavera e legge di Hooke. 
+Determinazione della costante elastica di una molla e legge di Hooke. 
  
 In laboratorio abbiamo un peso di massa sconosciuto, ma sappiamo che
 è superiore a 200 g. La bilancia che possiedono per misurare il peso di tale corpo 
 ha un limite di 200 g, quindi non è appropriato per la misurazione. 
 Un strumento che può risultare appropriato per effettuare la misurazione potrebbe essere
 un dinamometro. Questo strumento è usato per pesare oggetti o misurare forze, 
-basandosi sullo allungamento di una sorgente interna. 
+basandosi sullo allungamento di una molla interna. 
 Tuttavia, nel laboratorio non abbiamo alcun dinamometro. 
 Pensate a come si potrebbe misurare la massa di tale oggetto usando il principio di 
-- il dinamometro, utilizzando una o più sorgenti, tenendo conto che come si 
-Non conosce la costante elastica di tali sorgenti, sarà necessario previamente
+- il dinamometro, utilizzando una o più molle, tenendo conto che come si 
+Non conosce la costante elastica di tali molle, sarà necessario previamente
 trovarli. 
  
 Obiettivi 
  Calcolare sperimentalmente la costante elastica K di una resorte per 
 mezzo di due metodi (metodo statico, metodo dinamico). 
  Descrivere gli errori di misurazione e spiegare le loro cause. 
-• Trovare la massa di un corpo utilizzando le sorgenti. Determinare la massa di 
+• Trovare la massa di un corpo utilizzando le molle. Determinare la massa di 
 mediante un'accelerazione accettabile,
 conta che la massa supera il valore massimo ammissibile per il bilanciamento 
 digitale. 
@@ -22378,18 +22378,18 @@ Resorte, corpo di diverse masse, regola graduata, calibro, piede metallico, aro
 metallo, cronometro, bilancia. 
  
 Introduzione 
-L'estensione di una primavera è determinata dalla legge di Hooke, che 
+L'estensione di una molla è determinata dalla legge di Hooke, che 
 stabilisce che il spostamento che ogni materiale elastico prova è 
 proporzionale alla forza applicata. 
  
          
  
 Dove F è la forza applicata, k è la costante elastica e x è lo stretching 
-della primavera. La costante k dipende dal materiale della sorgente, dalla sua forma.
-la geometria e la sua costruzione. Se la forza applicata sulla primavera supera
+della molla. La costante k dipende dal materiale della molla, dalla sua forma.
+la geometria e la sua costruzione. Se la forza applicata sulla molla supera
 Un certo limite, il limite sarà distorto in modo permanente e la legge di
 Hooke non si sarebbe più rivelato. 
-Quando un pesce viene appeso alla primavera, si allunga; se poi lo si libera, il pesce si allunga.
+Quando un pesce viene appeso alla molla, si allunga; se poi lo si libera, il pesce si allunga.
 La stessa si svolge un movimento oscillatorio che può essere caratterizzato come 
 movimento armonico semplice (MAS). Si tratta di un movimento accelerato.
 variabile prodotto dalle forze che si originano quando la risorsa è separata 
@@ -22409,7 +22409,7 @@ OAF 2012 - 127
      
  
 Considerando che è un movimento armonico, si può correlare il
-periodo di oscillazione (il tempo necessario per effettuare un oscillazione durante la primavera 
+periodo di oscillazione (il tempo necessario per effettuare un oscillazione durante la molla 
 La velocità angolare, la costante elastica e lo stretching
 le seguenti relazioni: 
    
@@ -22432,7 +22432,7 @@ le seguenti relazioni:
 Procedura 
 Metodo statico 
 1. Posizionare la molla in posizione verticale sospesa dal supporto. 
-Considerare la lunghezza iniziale della primavera. 
+Considerare la lunghezza iniziale della molla. 
 2. Appendere di esso un peso di massa nota. 
 3. Misurare l'allungamento che si verifica quando si colloca la massa. 
 4. Ripetere i passaggi precedenti con diverse masse 
@@ -22455,7 +22455,7 @@ K:
  
 Metodo dinamico 
 1. Posizionare la molla in posizione verticale sospesa dal supporto. 
-Considerare la lunghezza iniziale della primavera. 
+Considerare la lunghezza iniziale della molla. 
 2. Appendere di esso un peso di massa nota e allungare la molla. 
 3. Lasciare la molla nella sua posizione di estensione e prendere il tempo che 
 Ci vuole 20 oscillazioni. Trovare il periodo di una oscillazione. 
@@ -22463,7 +22463,7 @@ Ci vuole 20 oscillazioni. Trovare il periodo di una oscillazione.
 5. Realizzare una tabella che include la massa (m), la forza che produce 
 la massa (F), il periodo (T), il periodo a quadrato (T2). 
 6. Grafica T2 vs. m. Dal rapporto periodo-massa, trovare la
-la costante elastica della sorgente a partire dalla formula seguente: 
+la costante elastica della molla a partire dalla formula seguente: 
       
   
 
@@ -22486,11 +22486,11 @@ Calcolo della massa di un corpo di massa sconosciuta:
 Calcolare la massa di un corpo con il relativo e assoluto errore corrispondente
 utilizzando come strumenti: il resorso utilizzato nei punti precedenti, 
 supporto metallico, cronometro e regola graduata. 
-Si deve tenere presente che se appendendo la massa della primavera si estende troppo e
-si distorsione. Una volta distorta la primavera non sarà più utile. Quindi,
-Se questo fosse il caso, si possono utilizzare due sorgenti posizionate in parallelo (una al
+Si deve tenere presente che se appendendo la massa della molla si estende troppo e
+si distorsione. Una volta distorta la molla non sarà più utile. Quindi,
+Se questo fosse il caso, si possono utilizzare due molle posizionate in parallelo (una al
 considerando che le costanti elastiche di ciascuna di esse, si sommano 
-per dare una costante elastica totale maggiore di quella di ogni primavera separatamente. 
+per dare una costante elastica totale maggiore di quella di ogni molla separatamente. 
  
 Trattamento dei dati: 
 Presentare un rapporto dettagliato dei passi compiuti in ciascun punto per 

@@ -202,7 +202,7 @@ $\mu = 0{,}08$ e la lunghezza AB è $0{,}25\ \text{m}$, trovi:
 - **C.** la compressione massima della molla destra.
 
 Dopo aver compresso la molla a destra, il blocco passa di nuovo attraverso il tratto AB e
-Rilassato nella primavera di sinistra,
+Rimbalza sulla molla di sinistra,
 
 d) Quanto tempo ci vuole per fermarsi dopo che il tratto AB ha iniziato a passare
 Per la terza volta?
@@ -890,7 +890,7 @@ Un blocco A di $20\ \text{kg}$ è collegato ad un altro blocco B di $30\ \text{k
 inextensible senza massa. La corda passa attraverso una polea senza attrito come mostrato nella
 - Figura.
 
-Il blocco B è collegato ad una sorgente che ha una massa dispregiata, una lunghezza
+Il blocco B è collegato ad una molla che ha una massa dispregiata, una lunghezza
 un'intensità di $20\ \text{cm}$ e una costante di forza di $250\ \text{N/m}$. Il piano su cui è
 supporto del blocco A non presenta attrito. Inizialmente il blocco B è a riposo a $40\ \text{cm}$
 - dal pavimento. Quando il blocco B viene rilasciato, entrambi i blocchi iniziano a oscillare.
@@ -1213,7 +1213,7 @@ m s
 Kg
 
 c) Noi abbiamo di nuovo posto la conservazione dell'energia tra la posizione B e quella massima
-compressione della sorgente destra:
+compressione della molla destra:
 
 2
 2
@@ -1279,7 +1279,7 @@ v
 m s
 Kg
 
-Dopo aver rimbalzato nella primavera sinistra, non ha abbastanza energia per
+Dopo aver rimbalzato sulla molla di sinistra, non ha abbastanza energia per
 attraversare la zona rugosa, poiché il radicando è inferiore a zero:
 2
 2
@@ -1361,7 +1361,7 @@ Corpo B
 
 : Peso di B.
 : Tensione della corda su B.
-: Forza restitutiva della primavera.
+: Forza restitutiva della molla.
 
 b) Il diagramma del corpo isolato,
 Corpo A:

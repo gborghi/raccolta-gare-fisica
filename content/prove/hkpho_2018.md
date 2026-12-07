@@ -1171,7 +1171,7 @@ Find the maximum amplitude of oscillation such that the top block will not slip 
 
 <div class="qlang-split" data-lang="it"></div>
 
-*(Le domande 1819 hanno la seguente configurazione.) * Un blocco di massa $M = 1\ \text{kg}$ si posa su una superficie senza attrito ed è collegato a una sorgente orizzontale di forza costante $k = 50\ \text{N/m}$. L'altra estremità della sorgente è attaccata a un muro. Un secondo blocco con massa $m = 0.2\ \text{kg}$ si trova sopra il primo blocco. Il coefficiente di attrito statico tra i blocchi è $\mu_s = 0.2$.
+*(Le domande 1819 hanno la seguente configurazione.) * Un blocco di massa $M = 1\ \text{kg}$ si posa su una superficie senza attrito ed è collegato a una molla orizzontale di forza costante $k = 50\ \text{N/m}$. L'altra estremità della molla è attaccata a un muro. Un secondo blocco con massa $m = 0.2\ \text{kg}$ si trova sopra il primo blocco. Il coefficiente di attrito statico tra i blocchi è $\mu_s = 0.2$.
 
 Trova l'ampiezza massima di oscillazione in modo che il blocco superiore non scivoli sul blocco inferiore.
 
@@ -1257,7 +1257,7 @@ A small ball of mass $m$ rests on a frictionless surface and is connected to a h
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una piccola palla di massa $m$ si posa su una superficie senza attrito e è collegata a una sorgente orizzontale di forza costante $k$. L'altra estremità della sorgente è attaccata a un muro. Al momento $t = 0$, la molla non è allungata e la palla si muove a destra con la velocità iniziale $u$ all'origine. C'è un altro muro a distanza $L$ dall'origine dove $L^2 < \dfrac{4mu^2}{k}$. Le collisioni tra la palla e la parete sono elastiche. Trova l'ora in cui la palla tornerà all'origine per la prima volta.
+Una piccola palla di massa $m$ si posa su una superficie senza attrito e è collegata a una molla orizzontale di forza costante $k$. L'altra estremità della molla è attaccata a un muro. Al momento $t = 0$, la molla non è allungata e la palla si muove a destra con la velocità iniziale $u$ all'origine. C'è un altro muro a distanza $L$ dall'origine dove $L^2 < \dfrac{4mu^2}{k}$. Le collisioni tra la palla e la parete sono elastiche. Trova l'ora in cui la palla tornerà all'origine per la prima volta.
 
 - **(A)** $t = \pi\sqrt{\dfrac{m}{k}}$
 - **(B)** $t = \dfrac{1}{2}\sqrt{\dfrac{m}{k}}\,\dfrac{1}{\cos^{-1}\!\left(\dfrac{L}{u}\sqrt{\dfrac{k}{m}}\right)}$

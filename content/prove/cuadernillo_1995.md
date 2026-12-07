@@ -231,7 +231,7 @@ A- Ottenere la densità assoluta misurando la massa e il volume del campione. Pe
 B- Determinare la densità del campione rispetto a quella dell'acqua, senza usare le serrature o il cronometro.
 C- Determinare la densità del campione rispetto a quella dell'acqua, senza usare la regola o la seringa graduata.
 Presenta i risultati in un rapporto contenente: Descrizione dei metodi di misurazione utilizzati. I valori sperimentali ottenuti da misurazioni dirette, effettuate da voi. Trattamento dei valori misurati e calcolo degli errori. I risultati finali con i loro errori corrispondenti.
-Elementi forniti: Un corpo la cui densità deve essere determinata (il campione). Una siringa graduata. Una siringa senza diploma. Un recipiente con acqua. Un contenitore vuoto. Un dado di plastica perforato alla base. Un tubo simile a quello precedente, ma senza perforare. Un tappo, per uno dei due tubi precedenti, con un foro, un gancio da appendere e un fiel. Una primavera. Una regola graduata in millimetri. Un cronometro. Un marcatore di inchiostro indelebile. Papero assorbente.
+Elementi forniti: Un corpo la cui densità deve essere determinata (il campione). Una siringa graduata. Una siringa senza diploma. Un recipiente con acqua. Un contenitore vuoto. Un dado di plastica perforato alla base. Un tubo simile a quello precedente, ma senza perforare. Un tappo, per uno dei due tubi precedenti, con un foro, un gancio da appendere e un fiel. Una molla. Una regola graduata in millimetri. Un cronometro. Un marcatore di inchiostro indelebile. Papero assorbente.
 Informazioni utili: il periodo di oscillazione $T$ di una massa $m$ sospesa di una molla di costante elastica $k$ è espresso dal rapporto: $T^2=4\pi^2 m/k$.
 
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
@@ -975,7 +975,7 @@ b) Luego que pase por E con esa velocidad, se encuentra con el bloque B que esta
 
 Nella pista della figura ci sono 2 blocchi, che possono muoversi con scarsa rottura, eccetto nel tratto CD.
 a) Considerare quale altezza deve essere abbassata per far passare il blocco A attraverso il punto E con la minima velocità, senza cadere dal binario.
-b) Dopo aver attraversato E a questa velocità, si trova con il blocco B che era in riposo, e si accolgono per dirigere insieme verso la sorgente di costante elastica di K=1800 N.m. Determinare:
+b) Dopo aver attraversato E a questa velocità, si trova con il blocco B che era in riposo, e si accolgono per dirigere insieme verso la molla di costante elastica di K=1800 N.m. Determinare:
 - A che velocità si muoveranno dopo l'attacco?
 - Quanto si comprimerà la molla. (figura. Dati: m1=8 kg; m2=4 kg; CE=1 m; coeff m=0,4; x=1 m; g=9,8 m/s$^2$)
 
@@ -5289,11 +5289,11 @@ Pasos previos requeridos:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Local Exp 102 - Capitale federale (constantina elastica delle sorgenti)**
+**Local Exp 102 - Capitale federale (costante elastica delle molle)**
 
-Trovare la costante elastica equivalente del sistema che viene presentata nella figura e confrontare con il valore teorico. (Figura sorgenti k1, k2)
+Trovare la costante elastica equivalente del sistema che viene presentata nella figura e confrontare con il valore teorico. (Figura molle k1, k2)
 Passi precedenti richiesti:
-- Determinare la costante elastica di ogni primavera.
+- Determinare la costante elastica di ogni molla.
 - Sapendo che: $T=\frac{T(m)}{\sqrt{k}}$, dove T è il periodo di oscillazione, k è la costante elastica della resorsa, m è la massa che oscilla, trovare esplicitamente la dipendenza del periodo dalla massa.
 
 

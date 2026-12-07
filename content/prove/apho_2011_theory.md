@@ -85,9 +85,9 @@ Il Paradosso Shockley-James
 
 Nell'anno 1905, Albert Einstein propose la teoria speciale della relatività per risolvere l'incoerenza tra la meccanica di Newton e l'elettromagnetismo di Maxwell. Una corretta comprensione della teoria ha portato alla risoluzione di molti apparenti paradossi. All'epoca, la discussione si concentrava principalmente sulla propagazione delle onde elettromagnetiche.
 
-In questa domanda, risolviamo un paradosso di un altro tipo. Per un sistema di tariffe piuttosto semplice proposto da W. Shockley e R. P. James nel 1967, per capire la conservazione dell'impulso lineare è necessaria una attenta analisi relativistica. Se una carica puntaria si trova vicino a un magnete di mutazione di magnetizzazione, c'è una forza elettrica indotta sulla carica, ma nessuna apparente reazione sul magnete. Il processo può essere abbastanza lento da rendersi trascurabile qualsiasi radiazione elettromagnetica (e qualsiasi impulso che essa trasporta). Quindi, a quanto pare, abbiamo un cannone senza ritiro.
+In questa domanda, risolviamo un paradosso di un altro tipo. Per un sistema di tariffe piuttosto semplice proposto da W. Shockley e R. P. James nel 1967, per capire la conservazione della quantità di moto è necessaria una attenta analisi relativistica. Se una carica puntaria si trova vicino a un magnete di mutazione di magnetizzazione, c'è una forza elettrica indotta sulla carica, ma nessuna apparente reazione sul magnete. Il processo può essere abbastanza lento da rendersi trascurabile qualsiasi radiazione elettromagnetica (e qualsiasi impulso che essa trasporta). Quindi, a quanto pare, abbiamo un cannone senza ritiro.
 
-Nella nostra analisi di questo sistema, dimostreremo che nella meccanica relativistica, un corpo composto può mantenere un impulso meccanico non zero mentre rimane fermo.
+Nella nostra analisi di questo sistema, dimostreremo che nella meccanica relativistica, un corpo composto può mantenere una quantità di moto meccanica non nulla mentre rimane fermo.
 
 ### Parte I: Comprendere l'impulso sulla carica di punto (3,3 punti)
 
@@ -117,7 +117,7 @@ Ora capiremo l'origine del retrocesso del ciclo, utilizzando un ciclo di geometr
 ![[APhO_2011_theory_Q1_p2_f2.png]]
 *Figura 2: Un ciclo di corrente quadrato e una carica di punto $Q$.*
 
-Quando la corrente si ferma, questo momento lineare viene trasferito nel loop, e ottiene un impulso uguale a meno l'impulso ricevuto dalla carica di punto $Q$. Questo è il ritiro mancante che stavamo cercando (nota che nello stato iniziale c'è anche slancio nel campo elettromagnetico; questo è importante per la conservazione del slancio totale dell'intero sistema).
+Quando la corrente si ferma, questa quantità di moto viene trasferita al circuito, e ottiene un impulso uguale a meno l'impulso ricevuto dalla carica di punto $Q$. Questo è il ritiro mancante che stavamo cercando (nota che nello stato iniziale c'è anche quantità di moto nel campo elettromagnetico; questo è importante per la conservazione della quantità di moto totale dell'intero sistema).
 
 ### Parte III: Riassunto dei risultati (2,3 punti)
 
@@ -131,9 +131,9 @@ dove $c$ è la velocità della luce.
 
 A. (0,5 punti) La dinamica lineare del loop corrente è zero.
 
-B. (0,5 pts) Quando la corrente totale del circuito cambia da $I$ a zero, i portatori di carica rallentano, causando correnti indotte nel materiale conduttore del filo. A causa di queste correnti indotte, la carica puntologica $Q$ non riceverà una quantità di moto netto.
+B. (0,5 pts) Quando la corrente totale del circuito cambia da $I$ a zero, i portatori di carica rallentano, causando correnti indotte nel materiale conduttore del filo. A causa di queste correnti indotte, la carica puntologica $Q$ non riceverà un impulso netto.
 
-C. (0,5 pts) Le cariche superficiali sul filo, indotte dalla presenza della carica esterna, sperimenteranno una forza elettrica quando la corrente cambia da $I$ a zero. In questo modo, il ciclo otterrà lo stesso quantità di moto che si trova nella parte (f).
+C. (0,5 pts) Le cariche superficiali sul filo, indotte dalla presenza della carica esterna, sperimenteranno una forza elettrica quando la corrente cambia da $I$ a zero. In questo modo, il ciclo otterrà lo stesso impulso che si trova nella parte (f).
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wxiOZRCwnQ1oFR7D3FWnKr5G326R3iPv/view)
 
@@ -226,14 +226,14 @@ Il meccanismo fisico per il creccaggio si basa sull'elasticità combinata con la
 
 Considerate il seguente sistema (vedi figura 1):
 
-Una scatola con massa $m$ è attaccata a una molla ideale lunga con costante molla $k$, la cui altra estremità è guidata a velocità costante $u$. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono indicati rispettivamente da $\mu_s$ e $\mu_k$, dove $\mu_k < \mu_s$.
+Una scatola con massa $m$ è attaccata a una molla ideale lunga con costante elastica $k$, la cui altra estremità è guidata a velocità costante $u$. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono indicati rispettivamente da $\mu_s$ e $\mu_k$, dove $\mu_k < \mu_s$.
 
 Vorremmo capire perché questa configurazione supporta due forme di movimento diverse:
 
-1. La frizione è sempre cinetica. Questo è noto come modalità di scivolamento puro.
-2. Friczione cinetica e statica alternano. Questo è noto come modalità stick-slip. Il movimento di scivolamento è la fonte del grido che si verifica comunemente.
+1. L'attrito è sempre cinetico. Si chiama scorrimento puro.
+2. Attrito cinetico e statico si alternano. Questo è noto come modalità stick-slip. Il movimento di scivolamento è la fonte del grido che si verifica comunemente.
 
-**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente la frizione cinetica. Supponiamo $0 < v_0 < u$. L'allungamento della molla **** $x$ oscilla come funzione di $t$.
+**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente l'attrito cinetico. Supponiamo $0 < v_0 < u$. L'allungamento della molla **** $x$ oscilla come funzione di $t$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**a1. (0,6 punti)** Trova il periodo $T_0$ e l'ampiezza $A$ di queste oscillazioni.
 
@@ -250,7 +250,7 @@ Il valore di un'impresa è pari a quello di un'impresa. (0,4 punti)  Segnare un 
 
 Generalmente, il movimento di stick-slip si ferma ad alte velocità di guida $u$. Ora parleremo di uno dei possibili meccanismi che hanno causato questo effetto.
 
-**e. (2,4 pts.)** Supponiamo che durante ogni periodo $T$, una piccola quantità di energia venga dissipata in calore in primavera, tramite un meccanismo aggiuntivo. Il valore $\eta = |\Delta A/A|$ deve essere la perdita di ampiezza frazionaria per periodo dovuta alla dissipazione in movimento di scivolamento puro. Per $\eta \ll 1$, trovare la velocità di guida critica $u_c$ al di sopra della quale il scivolamento periodico diventa impossibile. *I risultati della parte (e) non sono necessari per la parte II.*
+**e. (2,4 pts.)** Supponiamo che durante ogni periodo $T$, una piccola quantità di energia venga dissipata in calore nella molla, tramite un meccanismo aggiuntivo. Il valore $\eta = |\Delta A/A|$ deve essere la perdita di ampiezza frazionaria per periodo dovuta alla dissipazione in movimento di scivolamento puro. Per $\eta \ll 1$, trovare la velocità di guida critica $u_c$ al di sopra della quale il scivolamento periodico diventa impossibile. *I risultati della parte (e) non sono necessari per la parte II.*
 
 ### Parte II: Applicazione alla porta a craccaggio (2,5 punti)
 

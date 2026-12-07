@@ -492,7 +492,7 @@ Ricordiamo prima alcuni concetti sulla meccanica quantistica. Considera un foton
 Le funzioni di $\lambda$ e le costanti fondamentali devono essere espresse.
 i. (0,5 pts) Esprimere la frequenza f del fotone.
 ii. (0,5 pts) Esprimere l'energia $E_0$ del fotone.
-iii. (1 pt) Esprimere il momento $p_0$ del fotone.
+iii. (1 pt) Esprimere la quantità di moto $p_0$ del fotone.
 Ora consideriamo un laser che emette fotoni di lunghezza d'onda $\lambda$. La potenza del laser è P.
 iv. (1 pt) Esprimere il numero di fotoni emessi
 - Per secondo.

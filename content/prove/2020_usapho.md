@@ -64,7 +64,7 @@ dove $\alpha$ è una costante di proporzionalità. Trova un'espressione per $\al
 
 <!--fig:start-->
 ![[_attachments/2020_USAPhO/2020_USAPhO_p2_f1.png]]
-*Gioometria della conchiglia e dei fili cilindrici*
+*Geometria del guscio e dei fili cilindrici*
 <!--fig:end-->
 
 **Topic:** [[Electromagnetism]], [[Electromagnetic Induction]], [[Electrostatics]]
@@ -595,11 +595,11 @@ a. Sul muro destro emerge un modello di interferenza. Qual è la distanza $y$ tr
 
 b. Si prevede di eseguire un esperimento per determinare $\lambda$ in una stanza con $L = 40$ m, e si sa che $\lambda$ è tra 550 e 750 nm. Misurare $d$ e $y_{10}$ (la distanza della decima periferia dall'angolo) con la stessa righello (con marcature di 1 mm). A quale punto $d$ si deve posizionare la fonte di punto per ridurre al minimo l'errore nella misura $\lambda$? In pratica, qual è l'errore minimo?
 
-c. Ora supponiamo di mettere una conchiglia emisferica trasparente di spessore $s$ e indice di rifrazione $n$ sopra la fonte in modo che tutta la luce dalla fonte che colpisce direttamente la parete destra passa attraverso la conchiglia, e tutta la luce dalla fonte che colpisce lo specchio prima non passa attraverso la conchiglia.
+c. Ora supponiamo di mettere un guscio emisferico trasparente di spessore $s$ e indice di rifrazione $n$ sopra la fonte in modo che tutta la luce dalla fonte che colpisce direttamente la parete destra passa attraverso il guscio, e tutta la luce dalla fonte che colpisce lo specchio prima non passa attraverso il guscio.
 
-A quale $y$ si trova ora il bordo più vicino all'angolo più in basso? (Potresti trovare conveniente usare $\lfloor x \rfloor$, il più grande numero intero minore di $x$.) Qual è l'intervallo tra i margini ora? Ignora qualsiasi riflessione o diffrazione provenienti dalla conchiglia emisferica.
+A quale $y$ si trova ora il bordo più vicino all'angolo più in basso? (Potresti trovare conveniente usare $\lfloor x \rfloor$, il più grande numero intero minore di $x$.) Qual è l'intervallo tra i margini ora? Ignora qualsiasi riflessione o diffrazione provenienti dal guscio emisferico.
 
-d. Supponiamo che il guscio emisfero sia rimosso, e invece osserviamo il modello di interferenza sulla parete superiore. Per il numero intero più vicino, qual è il numero totale di margini che appaiono sulla parete superiore? Si può supporre che $d \ll L$.
+d. Supponiamo che il guscio emisferico sia rimosso, e invece osserviamo il modello di interferenza sulla parete superiore. Per il numero intero più vicino, qual è il numero totale di margini che appaiono sulla parete superiore? Si può supporre che $d \ll L$.
 
 <!--fig:start-->
 

@@ -682,7 +682,7 @@ Usando los materiales disponibles (resorte, masas, regla, soporte), determinar l
 
 **1999  Sperimentale: misurazione della costante di una molla**
 
-Usando i materiali disponibili (resor, massa, regola, supporto), determinare la costante elastica della resorsione e la massa propria della resorsione.
+Usando i materiali disponibili (molla, massa, righello, supporto), determinare la costante elastica della molla e la massa della molla stessa.
 
 - **A.** Progettare il metodo sperimentale.
 - **B.** Fare le misurazioni con almeno 6 carichi diversi.
@@ -2027,7 +2027,7 @@ Una cadena de péndulos de longitud $l$ separados por distancia $a$ y acoplados 
 
 2005  Teoria P1: Isolamento in catena di pendoli accoppiati
 
-Una catena di penduli di lunghezza $l$ separati da distanza $a$ e accoppiati da sorgenti di torsione costante $k$ può supportare una soluzione solitonica: $\theta(x,t) = 4\arctan\left[\exp\left(\frac{x - vt}{\lambda}\right)\right]$.
+Una catena di penduli di lunghezza $l$ separati da distanza $a$ e accoppiati da molle di torsione costante $k$ può supportare una soluzione solitonica: $\theta(x,t) = 4\arctan\left[\exp\left(\frac{x - vt}{\lambda}\right)\right]$.
 
 - **A.** Trovare il rapporto di dispersione per onde di piccola ampiezza.
 - **B.** Sostituire l'ansatz solitario nell'equazione di sine-Gordon e trovare $\lambda$ in funzione di $v$.
@@ -4387,7 +4387,7 @@ Dos masas iguales $m$ separadas por distancia $d$ están conectadas por un resor
 
 **2015  Teoria P3: Collizione a prova di due masse uguali con resorzio**
 
-Due masse uguali $m$ separate da distanza $d$ sono collegate da una sorgente di costante $k$ e lunghezza naturale $d$ (senza compressione iniziale). Una massa si lancia a velocità $v_0$ verso l'altra.
+Due masse uguali $m$ separate da distanza $d$ sono collegate da una molla di costante $k$ e lunghezza naturale $d$ (senza compressione iniziale). Una massa si lancia a velocità $v_0$ verso l'altra.
 
 - **A.** Trovare le velocità delle due masse durante l'interazione.
 - **B.** Calcolare l'energia massima conservata nella risorsa.
@@ -4600,7 +4600,7 @@ Los acelerómetros capacitivos en smartphones detectan la aceleración. Un acele
 
 **2016  Teoria P2: Smartphone come laboratorio di fisica**
 
-Gli accelerometri capacitivi dei smartphone rilevano l'accelerazione. Un accelerometro semplice consiste in una massa di prova $m$ sospesa da sorgenti tra le schede di un condensatore.
+Gli accelerometri capacitivi dei smartphone rilevano l'accelerazione. Un accelerometro semplice consiste in una massa di prova $m$ sospesa da molle tra le schede di un condensatore.
 
 - **A.** Modellare l'accelerometro come un condensatore differenziale e trovare la variazione di capacità $\Delta C$ in funzione dell'accelerazione $a$.
 - **B.** Utilizzare il principio di equivalenza per modellare un pendolo fisico monitorato dall'accelerometro.
@@ -5033,10 +5033,10 @@ Un tubo metálico hueco de masa $M$, longitud $L$ y radio $r$ está suspendido d
 
 **2017  Sperimentale (oscillazioni tubo-risorsa): Sistema tubo-risorsa oscilante**
 
-Un tubo metallico vuoto di massa $M$, lunghezza $L$ e raggio $r$ è sospeso da una sorgente di costante $k$. Si studiano oscillazioni verticali e rotazionali.
+Un tubo metallico vuoto di massa $M$, lunghezza $L$ e raggio $r$ è sospeso da una molla di costante $k$. Si studiano oscillazioni verticali e rotazionali.
 
-- **A.** Misurare la costante della sorgente con metodo statico e dinamico.
-- **B.** Determinare la massa equivalente della sorgente a partire dalla frequenza di oscillazione.
+- **A.** Misurare la costante della molla con metodo statico e dinamico.
+- **B.** Determinare la massa equivalente della molla a partire dalla frequenza di oscillazione.
 - **C.** Misurare il momento di inerzia del tubo rispetto ad un asse trasversale ($I_{yy}$) e il momento di inerzia equivalente della scorsa.
 - **D.** Misurare il coefficiente di ammortizzazione $\lambda$ a partire dal declino delle oscillazioni.
 
@@ -5512,12 +5512,12 @@ Dos vasos comunicantes: uno fijo y uno suspendido de un resorte de constante $k_
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2019  Teoria T3: Vasole comunicanti con recipiente sospeso in primavera**
+**2019  Teoria T3: Vasole comunicanti con recipiente sospeso in molla**
 
 Due vasi comunicanti: uno fisso e uno sospeso di una molla di costante $k_{resorte}$ e area di sezione $S$. Il sistema contiene un gas ideale sopra il liquido nel recipiente mobile.
 
 - **A.** Calcolare il cambiamento di pressione del gas quando il livello del liquido cambia.
-- **B.** Dimostra che la costante di resorsione effettiva del sistema è $k_{ii} = \rho S g / 3$.
+- **B.** Dimostra che la costante elastica effettiva della molla del sistema è $k_{ii} = \rho S g / 3$.
 - **C.** Disegnare il diagramma $p$-$V$ per il processo di raffreddamento del gas.
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]], [[Oscillations & Waves]]
@@ -6102,7 +6102,7 @@ Dos bolas de igual masa $m$ se aproximan la una a la otra con velocidades opuest
 
 Due palle di massa uguale $m$ si avvicinano l'una all'altra con velocità opposte $\pm v_0$. Tra questi c'è una risorsa di costante $k$.
 
-- **A.** Trovare le velocità delle palle in base al tempo durante l'interazione con la sorgente.
+- **A.** Trovare le velocità delle palle in base al tempo durante l'interazione con la molla.
 - **B.** Calcolare la velocità del centro di massa e l'ampiezza di oscillazione della molla.
 - **C.** Determinare la condizione grafica per una seconda collisione (parametro $\gamma \approx 0.31$).
 

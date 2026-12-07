@@ -228,7 +228,7 @@ m
 =
  
 a. Che accelerazione riceverà ogni corpo se le forze F cessano di agire? 
-b. Determina l'energia cinetica di ogni viglia in 1 secondo, supponendo che l'azione della sorgente 
+b. Determina l'energia cinetica di ogni viglia in 1 secondo, supponendo che l'azione della molla 
 finisce 1sec, dopo che è scomparso F 
 c. Quante calorie produrrà il sistema finché non si fermerà completamente? 
 d. Se la produzione di calore si effettua a una potenza di 150 watt, quanto tempo ci vuole per
@@ -1628,7 +1628,7 @@ a) Quanto tempo ci vuole per arrivare fino a dove è Nemo? Chi arriva prima e si
 presa? 
  
 Ma il calcolo non è come pensiamo. Ogni corpo in caduta libera è accelerato e aumenta il suo
-velocità, ma c'è una frizione con l'aria che non permette che la sua velocità superi un 
+velocità, ma c'è un attrito con l'aria che non permette che la sua velocità superi un 
 una velocità limite determinata. Questo è per l'aquila a 200,7 km/h e supponiamo che sia in
 caduta libera fino a raggiungere questa velocità. 
 b) Calcola ora quanto più tardi arriva l'aquila che la piraina, se inoltre viene ritardato un altro 
@@ -3549,20 +3549,20 @@ Datos: R aire = 287 Joule/kg °K Cv aire = 0.17Kcal/kg °K = 711 joule/kg °K
 
 22. Città di Buenos Aires. Verde. 
  
-Per determinare la costante di resorsione si utilizzerà il dispositivo mostrato nella figura. 
+Per determinare la costante elastica della molla si utilizzerà il dispositivo mostrato nella figura. 
  
 Questo dispositivo consiste in un cilindro adiabatico fornito da un pistone adiabatico. 
 All'interno del cilindro viene inserito 0,1 kg di aria, considerata come un gas ideale, inizialmente a 300 
 °K e ad 1 atmosfera di pressione. La superficie del pistone è di 0,01 m2 e si scivola senza
-- Raggiudicazione. La primavera non esercita alcuna forza nella posizione iniziale. L'aria viene riscaldata da 
+- Raggiudicazione. La molla non esercita alcuna forza nella posizione iniziale. L'aria viene riscaldata da 
 un mezzo di resistenza elettrica di 50 Ω attraverso il quale circola un corrente di 2 A. Quando si
 quando raggiunge una temperatura di 597 °K si osserva che l'imbolo si spostano 0,1 m. Determinare: 
-a) La costante di primavera. 
+a) La costante di molla. 
 b) La variazione dell'energia interna dell'aria. 
 c) Il lavoro effettuato dall'aria per superare la pressione 
 all'esterno. 
 d) Il lavoro effettuato dall'aria per comprimere il
-Primavera. 
+Molla. 
 e) Il tempo di riscaldamento dell'aria. 
  
 Dati: R aria = 287 Joule/kg °K Cv aria = 0,17Kcal/kg °K = 711 joule/kg °K 
@@ -4689,12 +4689,12 @@ funde? Dato  CL del hielo= 80cal/gr, masa bloque 0,5Kg, u= 0,75
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Blocco in salita per piano inclinato con frizione**
+**Blocco in salita per piano inclinato con attrito**
 
 31. Santiago del Estero. Blu. 
  
 Un blocco scivola verso il basso su una pista curva senza attrito e poi sale su un piano.
-inclinato, come mostra la figura. Il coefficiente di frizione cinetica tra il blocco e la
+inclinato, come mostra la figura. Il coefficiente di attrito cinetico tra il blocco e la
 pendente è u. Con considerazioni energetiche 
 a) dimostrare che l'altezza massima 
 raggiunto dal blocco è: 
@@ -6032,7 +6032,7 @@ hanno una massa dispregiata e anche la corda che sostiene il carico. Supponiamo 
 La superficie è completamente liscia, è richiesto di calcolare: 
  
 a) velocità che il gru acquista al momento di distaccarsi dal contatto con il
-Primavera. 
+Molla. 
 
  
 b) L'angolo θ che forma la corda con la verticale all'istante del declino 
@@ -8118,7 +8118,7 @@ d) Con que velocidad se podría viajar por ella si no hubiese fricción?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pericolare curve, perlate e frizioni**
+**Pericolare curve, perlate e attriti**
 
 52. Città di Buenos Aires. Blu. 
  
@@ -11523,10 +11523,10 @@ a) Da che altezza deve essere abbassato il blocco A per far passare il punto E c
 velocità minima, senza cadere dal binario. 
  
 Dopo aver attraversato E a questa velocità, si trova al blocco B, che era in 
-riposano, e si accolgono per dirigere insieme verso la sorgente di costante elastica K = 
+riposano, e si accolgono per dirigere insieme verso la molla di costante elastica K = 
 1800 N/m. Determinare: 
 b) A che velocità si muovono dopo l'attacco. 
-c) Qual è la variazione di lunghezza della primavera.
+c) Qual è la variazione di lunghezza della molla.
 
 
 
@@ -12817,7 +12817,7 @@ Calcolare:
 5) Qual è il lavoro della forza di frattura in questo percorso? Quanta ghiaccio si è fatto?
 si trasforma in acqua sulla pendice, sotto lo scioglimento? 
 6) A che velocità arriva al piano? Giustificare. 
-7) Qual è la distanza orizzontale percorsa prima di comprimere la resorsione? 
+7) Qual è la distanza orizzontale percorsa prima di comprimere la molla? 
 8) Quale lavoro di attrito viene compiuto nel tratto in cui la molla viene compressa? 
 9) Calcolare la costante elastica della molla. 
 10) Con quale velocità il bambino e la slitta vengono spinti dalla molla quando questa si sgonfia? 
@@ -13114,7 +13114,7 @@ Un carrello di 50 kg si scivola su un ramp di 1 m di altezza, formando un angolo
 all'estremità inferiore si trova una molla. Dopo l'impatto, il carrello raggiunge 0,5 metri di altezza.
 sulla stessa rampa. 
 Si chiede di determinare: 
-a) Forza con cui il carrello colpirà la primavera. 
+a) Forza con cui il carrello colpirà la molla. 
 b) velocità del carrello immediatamente prima di colpire la stazione di partenza. 
 c) Energia dissipata colpiscendo la molla.
 
@@ -14151,7 +14151,7 @@ oscilación? Y con la amplitud?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Resorsione verticale, frequenza di vibrazione**
+**Molla verticale, frequenza di vibrazione**
 
 108. Santiago del Estero. Blu. 
  
@@ -14410,7 +14410,7 @@ cuerpo de masa m.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Corpo su tavola con frizione, forza orizzontale**
+**Corpo su tavola con attrito, forza orizzontale**
 
 112. Salta. Salta. Blu. 
  
@@ -16579,11 +16579,11 @@ elasticidad k  y dé una estimación de su error.
 130. Due maggio, missioni. Blu. 
  
 Determinazione della costante di elasticità di una stagione 
-Appendendo un corpo da una primavera, si allunga. L'allungamento è correlato al peso del 
-La struttura del corpo, poiché per i diversi pesi la primavera sperimenta diversi allungamenti. In ogni caso 
-la forza della primavera prende un valore diverso, pari al peso del corpo che bilancia. Cioè, se
-l'allungamento della primavera è maggiore, esercita una maggiore forza. Si osserva sperimentalmente in 
-Molti sorgenti che la forza che esercitano, è proporzionale al loro allungamento
+Appendendo un corpo da una molla, si allunga. L'allungamento è correlato al peso del 
+La struttura del corpo, poiché per i diversi pesi la molla sperimenta diversi allungamenti. In ogni caso 
+la forza della molla prende un valore diverso, pari al peso del corpo che bilancia. Cioè, se
+l'allungamento della molla è maggiore, esercita una maggiore forza. Si osserva sperimentalmente in 
+Molte molle che la forza che esercitano, è proporzionale al loro allungamento
 ∆ 
 l
 k
@@ -16592,10 +16592,10 @@ P
 ⋅
 =
  
-Dove k è una caratteristica di ogni primavera chiamata costante di elasticità
-P è il peso che la primavera sopporta
+Dove k è una caratteristica di ogni molla chiamata costante di elasticità
+P è il peso che la molla sopporta
 l
-∆ variazione della lunghezza della primavera 
+∆ variazione della lunghezza della molla 
  
 Attività: 
 Materiali disponibili: 
@@ -16617,7 +16617,7 @@ Sospenda la molla come indicato nella figura 1 (senza le dadi) e segni con
 la fascia adesiva di carta la parte inferiore del rimorchio per prenderla come 
 riferimento. 
 2. 
-Appendi una cricca della primavera e misura la variazione della lunghezza della primavera.
+Appendi una cricca della molla e misura la variazione della lunghezza della molla.
 l
 ∆. Ripeti le misure variando la forza P (il peso) appendendo diverse 
 quantità di noci. 
@@ -19489,12 +19489,12 @@ Cintura metrica
  
 Esplicazione teorica: 
 La costante elastica di una resorte quantifica la durezza della resorte, cioè, quanta forza c'è.
-che si applique per estendersi a una certa lunghezza. Quindi, se una primavera in riposo ha
+che si applique per estendersi a una certa lunghezza. Quindi, se una molla in riposo ha
 L'aumento di una longitudine l0 e l'applicazione di una forza F allungano fino a raggiungere una longitudine l, la costante 
-l'elastico k della primavera sarà: 
+l'elastico k della molla sarà: 
  
 k = F / (l - l0) 
-Quindi, misurando il tese che causano diverse forze applicate alla primavera, si può 
+Quindi, misurando il tese che causano diverse forze applicate alla molla, si può 
 ottenere la sua costante. 
  
 La velocità di diffusione (v) di un'onda sul slinky esteso e fisso nelle estremità è 
@@ -19502,7 +19502,7 @@ Distanza che attraversa un'onda per unità di tempo.
 La velocità media di diffusione di un polso (una breve e unica oscillazione, una porzione di
 L'equatoria di onda (L) è facilmente calcolabile con le equazioni di kinematica: 
 Se il polso si sposta da un lato all'altro e si torna indietro, la pulsazione si sposta verso l'altro.
-Distanza percorsa è doppia della lunghezza della sorgente (L) e 
+Distanza percorsa è doppia della lunghezza della molla (L) e 
 misurando il tempo (t) impiegato viene calcolato in base a: 
  
 v = 2·L / t 
@@ -19511,7 +19511,7 @@ Un corpo che può vibrare è sottoposto all'azione di una forza.
 Periodo di vibrazione corrispondente al periodo
 di vibrazione caratteristica di tale corpo; il corpo, 
 Allora, vibranti. Quindi, se si fa vibrare un slinky di 
-lunghezza (L) con un certo periodo (T) in modo che l'intera primavera 
+lunghezza (L) con un certo periodo (T) in modo che l'intera molla 
 vibratore laterale, tranne che gli estremi, che devono essere fissi.
 e tensioni, la velocità di diffusione può essere calcolata in base a: 
  
@@ -21095,7 +21095,7 @@ Obiettivo
 Determinare l'accelerazione della gravità g. 
  
 Introduzione teorica 
-Applicando una forza F ad una sorgente di costante elastica k, essa si estende e la sua lunghezza L 
+Applicando una forza F ad una molla di costante elastica k, essa si estende e la sua lunghezza L 
 varia secondo la seguente relazione: 
  
  
@@ -21114,7 +21114,7 @@ F
  
 dove L0 è la lunghezza della molla a riposo. 
  
-Se la massa della primavera è sospesa e viene allontanata dall'equilibrio, essa inizia a
+Se la massa della molla è sospesa e viene allontanata dall'equilibrio, essa inizia a
 oscillare. Se la massa sospesa è M e la molla ha una costante elastica k, il suo periodo di 
 oscillazione T sarà: 
  
@@ -21165,7 +21165,7 @@ Metti un certo numero di pesi nella portafogli.
  
  
  ii) 
-Misura la lunghezza della sorgente L. 
+Misura la lunghezza della molla L. 
  
  
 (iii) 

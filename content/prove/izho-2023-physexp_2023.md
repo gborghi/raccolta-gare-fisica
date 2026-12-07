@@ -110,6 +110,7 @@ $$x(t) = A\sin\left(\frac{2\pi}{T}(t - t_0)\right). \qquad (1)$$
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
+**Risposta:** **1.1) I = 2I₀(1 + cos Δφ) = 4I₀cos²(Δφ/2) · 1.2) Δφ = 4πx/λ, I(x) = 4I₀cos²(2πx/λ) · 1.3) massimi per x_m = mλ/2, minimi per x_m = (m + 1/2)λ/2 · 1.4) x_m = mλ/4 · 2.1) t_min = 67, t_max = 901, T = 2(901 − 67) = 1668 divisioni = 1/ν = 50 ms, quindi Δt = 0.030 ms · 2.2) m₀ = (0 + 54)/2 = 27, t₀ = 486; x(t) = A·sin(2π(t − t₀)/T), con A = (4.23 ± 0.01) μm e b = (0.04 ± 0.06) μm (b compatibile con zero, relazione di proporzionalità diretta) · 3.2) λ = 4a = (0.709 ± 0.003) μm, con a = (0.1771 ± 0.0008) μm · 4.1) 1/Λ = 1/λ₁ − 1/λ₂, Λ = (5.64 ± 0.04) μm; due soluzioni: λ₂ = 0.722 μm oppure λ₂ = 0.575 μm · 4.2) I₂/I₁ = (1 − ρ)/(1 + ρ) con ρ = U_max/U_min ≈ 4.25: I₂/I₁ ≈ 0.62 (oppure 1.62 per l'altra soluzione)**
 
 
 <div class="qlang-split" data-lang="it"></div>

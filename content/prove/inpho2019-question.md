@@ -53,6 +53,7 @@ Value of $x =$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) v(y) = v₀·√(1 − by) · b) θ = arccos[cos θ₀·√(1 − by)] · c) y = (1/b)·(1 − cos²θ/cos²θ₀), x = (1/(2b·cos²θ₀))·[2(θ − θ₀) + sin 2θ − sin 2θ₀] · d) x² = 4y/b, cioè y(x) = b·x²/4; per y = 2.00 m, x ≈ 590 m (intervallo accettato 585-600 m)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 
@@ -158,6 +159,7 @@ $L =$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) λ_dB = 2L/n · b) E_n = n²h²/(8mL²) = αn²/L² · c) U₀ = αN(N + 1)(N + 2)/(12L²) · d) U₁ = U₀ + α(N + 1)/L², U₂ = U₀ + 2αN/L² · e) F ≈ αN(N + 1)(N + 2)/(6L³) = 2U₀/L · f) r = 1 · g) U_G ∼ GM²/L = GN²m²/L (oppure con segno negativo), L = αN³/(12GM²) = Nh²/(96Gm³)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 
@@ -253,6 +255,7 @@ Qualitatively sketch $T(x)$ versus $x$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) P = λ·((l − x)/2)·ẋ · b) T = (Mg/2)·(1 + 3x/l) = (λlg/2)·(1 + 3x/l); per x = l, T = 2λlg · c) U = −(λg/4)·(l² + 2lx − x²) · d) ẋ = √(g(2lx − x²)/(l − x)) · e) T(x) = (λg/(4(l − x)))·(2l² + 2lx − 3x²)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 
@@ -395,6 +398,7 @@ $\Delta P \approx$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) P(z) = (P₀ + P_atm)·e^(ρ₀gz/(2P₀)) − P₀; M = (A/g)·(P₀ + P_atm)·(e^(ρ₀gh/(2P₀)) − 1) · b) ΔP ≈ (P_atm/P₀)·(ρ₀gz/2) (al primo ordine in ρ₀gz/(2P₀))**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 
@@ -524,6 +528,7 @@ $v_\text{final}(r = r_\text{max}) =$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) v_final = B·w·C·V₀/(M + B²w²C) (la soluzione ufficiale indica con m la massa M) · b) r_max = 1/4, per B²w²C/M = 1 · c) B = 31.6 T e v_final = 1.58×10³ m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 
@@ -609,6 +614,7 @@ possible, mention the numerical values of $T$, $V$, and $S$ on the diagrams.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) T_B = T_A·((V_B − b)/(V_A − b))^(−R/C_V) = T_A·((V_B − b)/(V_A − b))^(−2/3) · b) T_B = 407.5 K, P_C = P_B = 33.18 atm, la temperatura massima è T_C = 803.76 K ≈ 804 K · c) η = 67.7% ≈ 68% · d) grafici T-S e V-T con T_A = 100 K, T_B = 408 K, T_C = 803 K, T_D = 316 K e ΔS_BC = ΔS_DA = 1.73R**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 
@@ -734,6 +740,7 @@ Graph is plotted on page no. : ____
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Magnet (object)|Magnet]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1pFQ5tKYLhBw4z97a5HNyIhZYZIn6xfgv/view)
+**Risposta:** **a) V_T = mg(sin θ − µ cos θ)/b; S(t) = V_T·[t − (m/b)(1 − e^(−bt/m))] · valori della soluzione ufficiale (sperimentale): b) V_T = pendenza del grafico = 0.315 m/s (intervallo accettato 0.301-0.329 m/s) · c) dal grafico di V_T/cos θ in funzione di tan θ (V_T/cos θ = (mg/b)·tan θ − µmg/b): pendenza 0.91 m/s, cioè b = 0.21 N·s/m (intervallo accettato 0.19-0.22), intercetta 0.16 m/s in modulo, cioè µ = 0.18 (intervallo accettato 0.14-0.20)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1A0zacXP7xgjuDtHgxL5Wti-qrdPcQUL9/view)
 
 

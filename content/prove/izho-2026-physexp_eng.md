@@ -132,6 +132,7 @@ Choose the value of the coefficient $B$ in the formula $U = BN^{\beta}$ such tha
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
+**Risposta:** **valori della soluzione ufficiale (sperimentale): 1.1) con a = 25 cm e h = 15 cm, 1 Ku ≈ 6.35·10⁻³ J · 1.2) V(k) = k^(1−α)/(αA), E(k) = V² = (k^(1−α)/(αA))² · 1.3) γ = 1 − β/2 · 2.5) U(k) = −E(k) · 2.7) α = 0.684 ± 0.006, ln A = 1.50 ± 0.02, A = 4.48 Ku, ΔA = ±0.07 Ku · 3.4) per gli intervalli 35–25, 30–20, 25–15, 20–10, 15–5, 10–0: α = 0.672, 0.664, 0.680, 0.672, 0.676, 0.648 e A = 4.482, 4.807, 4.953, 5.366, 5.930, 7.029 · 3.5) E₅₋₁₀ = E(10) − E(5) = (10^(1−α)/(αA))² − (5^(1−α)/(αA))² = 0.182, 0.172, 0.138, 0.127, 0.100, 0.094 Ku · 3.6) E(k) per k = 5, 10, 15, 20, 25, 30: 0.182, 0.354, 0.492, 0.619, 0.719, 0.814 Ku · 4.4) γ = 0.45 · 4.5) β = 2(1 − γ) = 1.10 · 4.6) E′(k) = U′(30) − U′(N − k) con U′ = N^β, normalizzata con E(30) = 0.814 Ku: E(k) per k = 5, 10, 15, 20, 25, 30: 0.149, 0.294, 0.436, 0.572, 0.702, 0.814 Ku**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -44,7 +44,7 @@ Un bagno elettrico di 6.000 W è collegato per una media di 10 minuti al giorno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 1** *(only for 9th-year students (lower secondary))*
+**Question 1** *(only for students in the 9th year (lower secondary))*
 
 A 6,000 W electric shower is switched on for 10 minutes a day on average. In a 30-day month, how much will be paid on the electricity bill for this shower's consumption, if one kWh costs R\$ 0.10?
 
@@ -97,7 +97,7 @@ Sapendo che le dimensioni della permissività elettrica sono $[\varepsilon_0] = 
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 2** *(only for 9th-year students (lower secondary))*
+**Question 2** *(only for students in the 9th year (lower secondary))*
 
 Maxwell's electromagnetic theory made it possible to determine the value of the speed of light ($c$) in vacuum from the electric permittivity ($\varepsilon_0$) and the magnetic permeability ($\mu_0$) according to the relation:
 
@@ -516,7 +516,7 @@ Un asteroide si avvicina verso la Terra. Se non fosse per l'azione della forza d
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 9** *(only for 9th-year students (lower secondary))*
+**Question 9** *(only for students in the 9th year (lower secondary))*
 
 An asteroid approaches the Earth. If there were no action of the gravitational force, the asteroid would pass at a distance $d$ from the Earth. Draw a possible trajectory of this asteroid, with the influence of the action of gravity, indicating the asteroid at a point before and after the approach, and indicate the Earth.
 
@@ -561,7 +561,7 @@ La velocità di lancio di un proiettile è quattro volte superiore alla velocit�
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 10** *(only for 9th-year students (lower secondary))*
+**Question 10** *(only for students in the 9th year (lower secondary))*
 
 The launch speed of a projectile is four times greater than the speed at the maximum height. Determine the launch angle $\theta_0$.
 

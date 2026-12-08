@@ -5,7 +5,10 @@
     "2023t": "doppione OII 2023 1° livello (versione LaTeX con corsivi spuri): si tiene 1liv23t-fasc",
     "2022t": "doppione OII 2022 1° livello con 6 figure mancanti: si tiene 1liv22t",
     "ioqm2025-sep28-key": "pagina di prova senza titolo, contenuto «test»",
-    "2022_phods_mock_f_ma_": "nota indice doppia della PhODS Mock F=ma 2022: i quesiti stanno in 2022_phods_mock_f_ma"
+    "2022_phods_mock_f_ma_": "nota indice doppia della PhODS Mock F=ma 2022: i quesiti stanno in 2022_phods_mock_f_ma",
+    "regulamento_da_obf2017fi": "regolamento della OBF 2017, non è una prova (Kepler 8/12/2026; ok di Giovanni 8/12/2026 ore 8:56)",
+    "programaconteudo_obf2017": "programma dei contenuti della OBF 2017, non è una prova (Kepler 8/12/2026; ok di Giovanni 8/12/2026 ore 8:56)",
+    "translation_experiment_ae1_italy_attempt_4_final": "foglio risposte della prova sperimentale, non è un quesito (Kepler 8/12/2026; ok di Giovanni 8/12/2026 ore 8:56)"
   },
   "drop_paths": [
     "page1_temp.png",

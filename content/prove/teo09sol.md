@@ -19,7 +19,11 @@ tags:
 
 Nella prima giornata del *Dialogo sui massimi sistemi* Galileo contrasta l'idea che la superficie della Luna sia riflettente (tersa) come uno specchio, affermando che in quel caso la Luna dovrebbe apparire scura e non chiara. Dice Salviati:
 
-> Conforme è sicuramente la Luna alla Terra nella figura, la quale indubitabilmente è sferica […] Secondariamente, ella è, come la Terra, per se stessa oscura ed opaca, per la quale opacità è atta a ricevere ed a ripercuotere il lume del Sole, il che, quando ella non fusse tale, far non potrebbe. […] Noi cerchiamo, signor Simplicio, se per fare una riflessione di lume simile a quello che ci vien dalla Luna, sia necessario che la superficie da cui vien la riflessione sia così tersa e liscia come di uno specchio, o pur sia più accomodata una superficie non tersa e non liscia, ma aspra e mal pulita.
+> Conforme è sicuramente la Luna alla Terra nella figura, la quale indubitabilmente è sferica, come di necessità si conclude dal vedersi il suo disco perfettamente circolare […]. Secondariamente, ella è, come la Terra, per se stessa oscura ed opaca, per la quale opacità è atta a ricevere ed a ripercuotere il lume del Sole, il che, quando ella non fusse tale, far non potrebbe.
+>
+> Noi cerchiamo, signor Simplicio, se per fare una reflession di lume simile a quello che ci vien dalla Luna, sia necessario che la superficie da cui vien la reflessione sia così tersa e liscia come di uno specchio, o pur sia più accomodata una superficie non tersa e non liscia, ma aspra e mal pulita. Ora, quando a noi venisser due reflessioni, una più lucida e l'altra meno, da due superficie opposteci, io vi domando, qual delle due superficie voi credete che si rappresentasse a gli occhi nostri più chiara e qual più oscura.
+
+*(Citazione da: G. Galilei, *Dialogo sopra i due massimi sistemi del mondo*, Giornata prima, in *Le opere di Galileo Galilei*, Edizione Nazionale a cura di A. Favaro, vol. VII, Firenze 1897, pp. 87 e 96.)*
 
 Si ipotizzi dunque che la superficie della Luna sia di forma perfettamente sferica e riflettente come uno specchio; in fase di plenilunio — cioè quando Sole, Terra e Luna sono approssimativamente allineati in quest'ordine — guardando la Luna si vedrebbe l'immagine virtuale del Sole, prodotta da uno specchio sferico.
 
@@ -61,7 +65,17 @@ In realtà la magnitudine integrata della Luna è maggiore di quella trovata sop
 
 On the first day of the *Dialogue Concerning the Two Chief World Systems*, Galileo challenges the idea that the surface of the Moon is reflective (polished) like a mirror, asserting that in that case the Moon should appear dark rather than bright. Salviati says:
 
-The Moon is certainly conformed to the Earth in the figure, and the Earth is undoubtedly spherical […] Secondly, like the Earth, the Moon is dark and opaque in itself; by virtue of this opacity, it is capable of receiving and reflecting the light of the Sun—something it could not do if it were not thus […] We are asking, Mr. Simplicio, whether, in order to produce a reflection of light similar to that which comes to us from the Moon, it is necessary for the surface from which the reflection comes to be as polished and smooth as a mirror, or whether a surface that is neither polished nor smooth but rough and poorly cleaned is more suitable.
+> Conforme è sicuramente la Luna alla Terra nella figura, la quale indubitabilmente è sferica, come di necessità si conclude dal vedersi il suo disco perfettamente circolare […]. Secondariamente, ella è, come la Terra, per se stessa oscura ed opaca, per la quale opacità è atta a ricevere ed a ripercuotere il lume del Sole, il che, quando ella non fusse tale, far non potrebbe.
+>
+> Noi cerchiamo, signor Simplicio, se per fare una reflession di lume simile a quello che ci vien dalla Luna, sia necessario che la superficie da cui vien la reflessione sia così tersa e liscia come di uno specchio, o pur sia più accomodata una superficie non tersa e non liscia, ma aspra e mal pulita. Ora, quando a noi venisser due reflessioni, una più lucida e l'altra meno, da due superficie opposteci, io vi domando, qual delle due superficie voi credete che si rappresentasse a gli occhi nostri più chiara e qual più oscura.
+
+> *[English translation, literal:]*
+>
+> *The Moon surely conforms to the Earth in shape, which is undoubtedly spherical, as is necessarily concluded from seeing its disc perfectly circular […]. Secondly, it is, like the Earth, in itself dark and opaque, and by this opacity it is able to receive and to throw back the light of the Sun, which, if it were not such, it could not do.*
+>
+> *We are inquiring, Signor Simplicio, whether, to produce a reflection of light similar to that which comes to us from the Moon, it is necessary that the surface from which the reflection comes should be as polished and smooth as that of a mirror, or whether a surface that is not polished and not smooth, but rough and badly polished, is more suitable. Now, if two reflections came to us, one brighter and the other less so, from two surfaces set before us, I ask you which of the two surfaces you think would present itself to our eyes as brighter and which as darker.*
+
+*Source: G. Galilei, Dialogue Concerning the Two Chief World Systems, First Day, in Le opere di Galileo Galilei, Edizione Nazionale, ed. A. Favaro, vol. VII, Florence 1897, pp. 87 and 96.*
 
 Let us therefore assume that the surface of the Moon is perfectly spherical and reflective like a mirror; at full moon—that is, when the Sun, Earth, and Moon are approximately aligned in that order—upon looking at the Moon, one would see the virtual image of the Sun, produced by a spherical mirror.
 

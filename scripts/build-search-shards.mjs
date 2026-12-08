@@ -86,11 +86,28 @@ export function buildShards(master) {
     ;(isAtom(slug) ? atoms : works).push([slug, d])
   }
 
+  // Gara pages in the two light tiers (the only ones a phone loads by default) also carry
+  // the most distinctive terms of their quesiti, taken from the master that is built on
+  // EVERY language block (original + IT/EN translations): «pendolo» or «circuito» then
+  // finds the gara of an English quesito even without the atom tier (8/12/2026).
+  const atomTerms = new Map() // work slug -> Map(term -> best score)
+  for (const [s, d] of atoms) {
+    const w = s.split("#")[0]
+    if (!atomTerms.has(w)) atomTerms.set(w, new Map())
+    const m = atomTerms.get(w)
+    for (const [t, sc] of (Array.isArray(d.terms) ? d.terms : []).slice(0, 20)) if (!(m.get(t) >= sc)) m.set(t, sc)
+  }
+  const garaTerms = (slug, cap) => {
+    const m = atomTerms.get(slug)
+    if (!m) return ""
+    return [...m].sort((a, b) => b[1] - a[1]).slice(0, cap).map(([t]) => t).join(" ")
+  }
+  const withGara = (c, slug, cap) => [c, garaTerms(slug, cap)].filter(Boolean).join(" ")
   const t0 = works.map(([s, d]) => ({
     s,
     t: d.title || "",
     g: d.tags || [],
-    c: contentFor(d, 30, 160),
+    c: withGara(contentFor(d, 30, 160), s, 120),
   }))
   // t1 and t3 include title/tags (not just {s,c} deltas) so each tier can be
   // selected on its own in any combination, without needing a previous shard.
@@ -98,7 +115,7 @@ export function buildShards(master) {
     s,
     t: d.title || "",
     g: d.tags || [],
-    c: contentFor(d, 150, 400),
+    c: withGara(contentFor(d, 150, 400), s, 400),
   }))
   const t2 = atoms.map(([s, d]) => ({
     s,

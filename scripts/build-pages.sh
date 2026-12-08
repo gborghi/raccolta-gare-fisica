@@ -28,6 +28,7 @@ cp -r staticgen/cl public/static/
 cp staticgen/quesiti.json staticgen/quesiti_kw.json staticgen/tagmap.json public/static/
 node scripts/make-search-index.mjs
 node scripts/build-search-tiers.mjs          # tiered search: static/search-t{0..3}.json + search-tiers.json
+node scripts/kw-translations.mjs             # quesiti_kw.json: anche le parole delle traduzioni IT/EN
 node shrink_build.mjs
 : > public/.nojekyll
 node scripts/fix-404.mjs

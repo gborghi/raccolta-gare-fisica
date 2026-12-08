@@ -355,7 +355,7 @@ How big is the smallest amount of current that flows through the ammeter?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Compito 5 — Pentagono di resistori (compito a scelta multipla)**
+**Compito 5 — Pentagono di resistori (compito a scelta multipla) (ufficiale: Aufgabe 6)**
 
 **German.** Una batteria con una tensione di $9{,}0\ \text{V}$ è collegata in serie con un amperimetro ideale. Il circuito di fila può essere collegato a due angoli del cinquecento di resistenza raffigurato.
 
@@ -388,7 +388,7 @@ Quanto è grande la minima quantità di corrente che scorre attraverso l'ammetro
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Task 5 — Resistor pentagon (Multiple-Choice Task)**
+**Task 5 — Resistor pentagon (Multiple-Choice Task) (official: Aufgabe 6)**
 
 A battery with a voltage of $9{,}0\ \text{V}$ is switched on in a row with an ideal ammeter. The series circuit may be connected to any two corners of the resistance fixture shown.
 
@@ -455,7 +455,7 @@ Which of the following circuit diagrams correctly represents the circuit used?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Compito 7 — Circuito RLC (compito a scelta multipla)**
+**Compito 7 — Circuito RLC (compito a scelta multipla) (ufficiale: Aufgabe 8)**
 
 Un resistore con resistenza $R$, un condensatore di capacità $C$ e una coil di induttura $L$ sono collegati a una sorgente di voltazione alternativa. L'amplitudine della tensione di cambio è $U$ e le componenti possono essere considerate ideali.
 
@@ -848,7 +848,7 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Compito 12 — Supernova nella Galassia di Barnard**
+**Compito 12 — Gara tra fotone e protone (ufficiale: Aufgabe 12)**
 
 **Tedesco.** In una supernova nella Galassia di Barnard, una galassia vicina della nostra Via Lattea, un fotone e un protone partono simultaneamente alla volta della Terra. Lì, il protone viene registrato $72$ ore dopo del fotone. L'energia totale del protone è
 
@@ -877,7 +877,7 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Task 12 — Supernova in Barnard’s Galaxy**
+**Task 12 — Race between photon and proton (official: Aufgabe 12)**
 
 **German.** In a supernova in Barnard's Galaxy, a neighboring galaxy of our Milky Way, a photon and a proton set off for Earth at the same time. There, the proton is recorded $72$ hours after the photon. The total energy of the proton is
 
@@ -951,7 +951,7 @@ The heat of condensation released during condensation reduces the cooling rate o
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Compito 13 — Porzioni d’aria in salita e nuvole cumuliformi**
+**Compito 13 — Formazione delle nuvole (ufficiale: Aufgabe 13)**
 
 **German.** Prima di un mattino di estate la temperatura dell'aria sul suolo è $\vartheta_0 = 13\ ^\circ\text{C}$. Con l'altezza del suolo, la temperatura diminuisce di $0{,}50\ \text{K}$ per $100\ \text{m}$. Supponiamo che questa stratificazione della temperatura dell'aria ambiente rimanga costante durante tutto il giorno.
 
@@ -989,7 +989,7 @@ Il calore di condensazione rilasciato durante la condensazione riduce il tasso d
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Task 13 — Rising air parcels and cumulus clouds**
+**Task 13 — Cloud formation (official: Aufgabe 13)**
 
 Early on a summer morning, the air temperature on the ground is $\vartheta_0 = 13\ ^\circ\text{C}$. The temperature decreases with the height above the ground by approximately $0{,}50\ \text{K}$ per $100\ \text{m}$ height. Assume that this temperature layer of ambient air remains constant throughout the day.
 

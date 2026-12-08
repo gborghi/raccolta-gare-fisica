@@ -75,7 +75,7 @@ On the first day of the *Dialogue Concerning the Two Chief World Systems*, Galil
 >
 > *We are inquiring, Signor Simplicio, whether, to produce a reflection of light similar to that which comes to us from the Moon, it is necessary that the surface from which the reflection comes should be as polished and smooth as that of a mirror, or whether a surface that is not polished and not smooth, but rough and badly polished, is more suitable. Now, if two reflections came to us, one brighter and the other less so, from two surfaces set before us, I ask you which of the two surfaces you think would present itself to our eyes as brighter and which as darker.*
 
-*(Citazione da: G. Galilei, *Dialogo sopra i due massimi sistemi del mondo*, Giornata prima, in *Le opere di Galileo Galilei*, Edizione Nazionale a cura di A. Favaro, vol. VII, Firenze 1897, pp. 87 e 96.)*
+*Source: Galileo Galilei, Le Opere, Edizione Nazionale, ed. A. Favaro, vol. VII, Florence 1897, pp. 87 and 96.*
 
 Let us therefore suppose that the surface of the Moon is perfectly spherical in shape and reflective like a mirror; at full moon — that is, when Sun, Earth and Moon are approximately aligned in this order — looking at the Moon one would see the virtual image of the Sun, produced by a spherical mirror.
 

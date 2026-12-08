@@ -162,9 +162,9 @@ Qual è l'approfondita percentuale di energia che arriva alle ruote del veicolo 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Text 2 MSK1/>  It is estimated that for every 100 litres (l) (or 100%) of petrol put into a car, 62% is the thermal losses of MCI by converting chemical energy into heat; 17% is lost in traffic lights, congestion, etc. So that's 21 percent left. Of this amount, 2% is spent on air conditioning, windscreen cleaning engine, radio etc.; 6% on friction on the different types of transmission needed to drive the car. Note that of every 100 liters purchased, only 13 are used to turn the tires of the car. Unfortunately, not all of this energy is used, as 4% is lost in the kinetic friction of the tires with the ground and 2% by air resistance when the car is moving, leaving only 7% for the car's movement.
+**Text 2** — It is estimated that, of every 100 litres (l) (or 100%) of petrol put into a car, 62% are thermal losses of the internal combustion engine in converting chemical energy into heat; 17% are lost while stopped at traffic lights, in traffic jams, etc. So 21% remained. Of this amount, 2% is spent on air conditioning, the windscreen-wiper motor, the radio, etc.; 6% on friction in the different types of transmission needed to move the car. Note that of every 100 litres bought, only 13 are used to turn the car's tyres. Unfortunately, not all of this energy is used, because 4% is lost to kinetic friction between the tyres and the ground and 2% to air resistance when the car is moving, leaving only 7% for the motion of the car.
 
-Question 2 (compulsory for second year students)
+**Question 2** (compulsory for students in the 2nd year (upper secondary))
 
 What is the approximate percentage of energy that reaches the wheels of the vehicle and is used for its movement on the asphalt?
 
@@ -324,29 +324,29 @@ Podemos dizer das três afirmações anteriores que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il numero di persone che hanno ricevuto la domanda è stato risolto.
+**Quesito 4**
 
-Dopo aver visto come si consuma il carburante in un'auto, facciamo un esercizio per ricordare alcuni concetti. In primo luogo, in un contesto astratto, disegniamo il seguente grafico del movimento lineare di un'auto con tratti 1, 2 e 3, velocità $v_1$, $v_2$, $v_3$ e tempi $t_1$, $t_2$, $t_3$.
+Dopo aver visto come avviene il consumo di carburante in un'automobile, facciamo un esercizio per richiamare alcuni concetti. Innanzitutto, in un contesto astratto, tracciamo il seguente grafico del moto lineare di un'automobile con tratti 1, 2 e 3, velocità $v_1$, $v_2$, $v_3$ e tempi $t_1$, $t_2$, $t_3$.
 
-Per quanto riguarda questo grafico possiamo dire che:
+In relazione a questo grafico possiamo dire che:
 
-I) Da $t = 0$ fino a $t_1$ la vettura ha mantenuto velocità zero e poi nell'intervallo $\Delta t = t_2 - t_1$ la vettura ha una media di accelerazione $a_1 = (v_2 - v_1)/(t_2 - t_1)$.
+I) Da $t = 0$ fino a $t_1$ l'automobile ha mantenuto velocità nulla e poi, nell'intervallo $\Delta t = t_2 - t_1$, l'auto ha un'accelerazione media $a_1 = (v_2 - v_1)/(t_2 - t_1)$.
 
-II) Da $t_2$ a $t_3$ l'automobile si rallenta secondo l'accelerazione media di $a_2 = -(v_3 - v_2)/(t_3 - t_2)$.
+II) Da $t_2$ fino a $t_3$ l'automobile decelera con un'accelerazione media $a_2 = -(v_3 - v_2)/(t_3 - t_2)$.
 
-III) Nel tratto 3 la vettura fa Movimento Retilineo Uniformamente Variabile (MRUV), nel tratto 1 MRU e, infine, nel tratto 2 anche MRUV.
+III) Nel tratto 3 l'auto compie un Moto Rettilineo Uniformemente Variato (MRUV), nel tratto 1 un MRU e, infine, nel tratto 2 ancora un MRUV.
 
-Possiamo dire dalle tre affermazioni precedenti che:
+Possiamo dire delle tre affermazioni precedenti che:
 
-- MSK1 - Tutti corretti.
-- **B.** Solo I e III sono corretti.
-Solo l'I è giusto.
-- **D.** Solo III è corretto.
-- **E** II e III sono corretti.
+- **A.** Sono tutte giuste.
+- **B.** Solo la I e la III sono corrette.
+- **C.** Solo la I è giusta.
+- **D.** Solo la III è corretta.
+- **E.** La II e la III sono corrette.
 
 <!--fig:start-->
 ![[_attachments/OBF2007_1Fase_1&2serie_prova1/OBF2007_1Fase_1&2serie_prova1_p4_f1.png]]
-*velocity-time graph for car motion*
+*grafico velocità-tempo del moto dell'automobile*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -917,21 +917,21 @@ III) Em 1 está ganhando velocidade, em 2 está em MRU e em 3 está desacelerand
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il numero di persone che hanno ricevuto il messaggio è stato di circa un milione di persone.
+**Quesito 12**
 
-Un pendolo è fissato sul tetto di un'auto. Questo pendolo può essere chiamato accelerometro. Considerate le tre possibili situazioni per l'accelerometro, con la macchina che viene da destra a sinistra:
+Un pendolo è fissato al soffitto di un'automobile. Questo pendolo può essere chiamato accelerometro. Considera le tre situazioni possibili per l'accelerometro, con l'automobile che viene da destra verso sinistra:
 
-I) In 1 la macchina sta perdendo velocità, in 3 sta guadagnando velocità e in 2 sta in MRU.
+I) In 1 l'auto sta perdendo velocità, in 3 sta guadagnando velocità e in 2 è in MRU.
 
-II) In 1 si sta accelerando, in 3 si sta rallentando e in 2 si sta in MRU.
+II) In 1 sta accelerando, in 3 sta decelerando e in 2 è in MRU.
 
-III) In 1 sta aumentando di velocità, in 2 sta aumentando di velocità e in 3 sta rallentando.
+III) In 1 sta guadagnando velocità, in 2 è in MRU e in 3 sta decelerando.
 
-- MSK1 - Tutti sbagliati.
-- **B.** Solo II è corretto.
-- **C.** II e III sono corretti.
-- **D.** Solo I è corretto.
-- E' tutto corretto.
+- **A.** Sono tutte sbagliate.
+- **B.** Solo la II è corretta.
+- **C.** La II e la III sono corrette.
+- **D.** Solo la I è corretta.
+- **E.** Sono tutte corrette.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -999,21 +999,21 @@ III) Numa estrada plana, ao aumentarmos a velocidade, obviamente estamos usando 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il numero di persone che hanno ricevuto il servizio è stato di circa un milione di persone.
+**Quesito 13**
 
-Poiché parliamo di accelerometro, rifletti su queste affermazioni:
+Dato che abbiamo parlato di accelerometro, rifletti su queste affermazioni:
 
-I) Quando si calza il freno dell'auto, si varia la velocità. Quindi il freno è un acceleratore.
+I) Quando premiamo il freno dell'automobile, variamo la velocità. Quindi il freno è un acceleratore.
 
-II) Quando ruotiamo il volante dell'auto e facciamo una curva, usiamo un acceleratore che cambia la direzione della velocità vetorale dell'auto.
+II) Quando giriamo il volante dell'automobile e facciamo una curva, stiamo usando un acceleratore, il quale cambia la direzione della velocità vettoriale dell'automobile.
 
-III) Su una strada piana, aumentando la velocità, ovviamente stiamo usando un acceleratore.
+III) Su una strada piana, aumentando la velocità, stiamo ovviamente usando un acceleratore.
 
-- MSK1/ A solo I è sbagliato.
-- **B** I e II sono sbagliati.
-Solo III è giusto.
-- D. Tutti corretti.
-- **E** I e III sono corretti.
+- **A.** Solo la I è sbagliata.
+- **B.** La I e la II sono sbagliate.
+- **C.** Solo la III è giusta.
+- **D.** Sono tutte corrette.
+- **E.** La I e la III sono corrette.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1826,15 +1826,15 @@ Vamos supor que o motor de 4 cilindros (texto 5) tenha eficiência de 0,21, como
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito 24** (obbligo per i secondari)
+**Quesito 24** (obbligatorio per gli studenti del 2º anno, scuola superiore)
 
-Supponiamo che il motore a 4 cilindri (testo 5) abbia un'efficienza di 0.21 come nel testo 2, e fornisca 140 J per ciclo per cilindro. Se il motore esplode a 25 cicli al secondo e la quantità di energia è $30 \times 10^6$ J per litro, quanto tempo ci vorrà per un'auto per consumare un serbatoio da 40 litri?
+Supponiamo che il motore a 4 cilindri (testo 5) abbia un'efficienza di 0,21, come nel testo 2, e fornisca 140 J per ciclo per cilindro. Se il motore esplode con una frequenza di 25 cicli al secondo e la quantità di energia è $30 \times 10^6$ J per litro, quanto tempo impiegherà un'automobile per consumare un serbatoio da 40 litri?
 
-- MSK1/> 300 minuti.
-- B, 360 minuti.
-- **C** 280 minuti.
-- 320 minuti.
-- 240 minuti.
+- **A.** 300 minuti.
+- **B.** 360 minuti.
+- **C.** 280 minuti.
+- **D.** 320 minuti.
+- **E.** 240 minuti.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -1845,15 +1845,15 @@ Supponiamo che il motore a 4 cilindri (testo 5) abbia un'efficienza di 0.21 come
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 24 (compulsory for second year students)
+**Question 24** (compulsory for students in the 2nd year (upper secondary))
 
-Let's say the 4-cylinder engine (text 5) has an efficiency of 0.21 as in text 2, and delivers 140 J per cycle per cylinder. If the engine explodes at a rate of 25 cycles per second and the amount of energy is $30 \times 10^6$ J per liter, how long will it take a car to run out of a 40-liter tank?
+Let us suppose that the 4-cylinder engine (text 5) has an efficiency of 0.21, as in text 2, and delivers 140 J per cycle per cylinder. If the engine explodes at a rate of 25 cycles per second and the amount of energy is $30 \times 10^6$ J per litre, how long will it take a car to use up a 40-litre tank?
 
-- MSK1/> 300 minutes.
-- MSK0/>B  360 minutes.
-- MSK1/> 280 minutes.
-- MSK1/> 320 minutes.
-- MSK1/> 240 minutes.
+- **A.** 300 minutes.
+- **B.** 360 minutes.
+- **C.** 280 minutes.
+- **D.** 320 minutes.
+- **E.** 240 minutes.
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]

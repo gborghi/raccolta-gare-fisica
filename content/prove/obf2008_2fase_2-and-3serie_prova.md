@@ -597,9 +597,9 @@ Figure 6
 
 <div class="qlang-split" data-lang="en"></div>
 
-14. A set of Christmas lights contains 100 small identical lamps. They are arranged in the form of 10 parallel associated lamps and in each branch there are 10 associated lamps in series. The total electrical power dissipated in this set is $P_0$. Suppose 10 lamps have burned and we have 10 lamps available whose individual power, when subjected to the same voltage, is four times greater than each of the original lamps. What would be the total power, in terms of $P_0$ if:
-Replace all the branches with just one lamp.
-- MSK1/>B. Replace 10 lamps of a single branch, leaving the other branches unchanged.
+14. A set of Christmas lights contains 100 small identical lamps. They are arranged in the form of 10 "branches" connected in parallel, and in each branch there are 10 lamps connected in series. The total electric power dissipated in this set is $P_0$. Suppose that 10 lamps have burnt out and that we have available 10 lamps whose individual power, when subjected to the same voltage, is 4 times greater than that of each original lamp. What would the total power be, as a function of $P_0$, if:
+- **A.** We replace only one lamp in all the branches.
+- **B.** We replace 10 lamps of a single branch, leaving the other branches unchanged.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Physical Modeling (metodo)|Physical Modeling]]

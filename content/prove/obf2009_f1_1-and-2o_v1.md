@@ -1278,19 +1278,19 @@ Qual è il fenomeno fisico che spiega il principio di funzionamento della galass
 
 <div class="qlang-split" data-lang="en"></div>
 
-A telescope called a Kepler lens is made up of two converging lenses, objective and ocular, of respective focuses $F_1$ and $F_2$ with their optical axes aligned on a single straight line. The distance between the lenses is $d$.
+A telescope called a Keplerian telescope is formed by two converging lenses, objective and eyepiece, with respective foci $F_1$ and $F_2$, with their optical axes aligned on the same straight line. The distance between the lenses is $d$.
 
-Which of the following physical phenomena explains the principle of operation of the Kepler lunar system:
+**20)** Which of the physical phenomena below explains the principle of operation of the Keplerian telescope:
 
-- The MRLs for the MRLs are set at:
-- **B** refraction.
-- **C** diffraction.
-- **D** polarization.
-- MSK0/>E dispersion
+- **A.** reflection.
+- **B.** refraction.
+- **C.** diffraction.
+- **D.** polarization.
+- **E.** dispersion.
 
 <!--fig:start-->
 ![[_attachments/OBF2009_F1_1&2o_v1/OBF2009_F1_1&2o_v1_p6_f3.png]]
-The following is the list of the main types of locks in the LNG range:
+*Diagram of the Keplerian telescope, objective–eyepiece*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]

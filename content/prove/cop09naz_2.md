@@ -61,39 +61,43 @@ In astronomia si chiama **albedo** di un corpo opaco (pianeta, satellite, astero
 
 <div class="qlang-split" data-lang="en"></div>
 
-The moon of Galileo
+**Galileo's Moon** — 75 Points
 
-On the first day of the MSK1 Dialogue, Galileo opposes the idea that the Moon's surface is reflective (third) like a mirror, stating that in that case the Moon should appear dark and not clear. He says Salviati:
+On the first day of the *Dialogue Concerning the Two Chief World Systems*, Galileo opposes the idea that the surface of the Moon is reflective (polished) like a mirror, stating that in that case the Moon should appear dark and not bright. Salviati says:
 
-> The Moon is in the shape of the Earth, which is undoubtedly spherical, and it is necessary to conclude by seeing its perfectly circular disc. Secondly, it is, like the Earth, dark and opaque in itself, for which opacity is apt to receive and re-impact the light of the Sun, which, if it were not so, it could not do.
+> Conforme è sicuramente la Luna alla Terra nella figura, la quale indubitabilmente è sferica, come di necessità si conclude dal vedersi il suo disco perfettamente circolare […]. Secondariamente, ella è, come la Terra, per se stessa oscura ed opaca, per la quale opacità è atta a ricevere ed a ripercuotere il lume del Sole, il che, quando ella non fusse tale, far non potrebbe.
 >
-> We are trying, Mr Simplicio, to see if to make a reflection of light similar to that which comes to us from the Moon, it is necessary that the surface from which the reflection comes is as flat and smooth as that of a mirror, or even more accommodated a surface not flat and smooth but rough and poorly clean. Now, when we have two reflections, one more luminous and the other less, from two opposite surfaces, I ask you, which of the two surfaces do you think is the clearest to our eyes and which is the darker...
+> Noi cerchiamo, signor Simplicio, se per fare una reflession di lume simile a quello che ci vien dalla Luna, sia necessario che la superficie da cui vien la reflessione sia così tersa e liscia come di uno specchio, o pur sia più accomodata una superficie non tersa e non liscia, ma aspra e mal pulita. Ora, quando a noi venisser due reflessioni, una più lucida e l'altra meno, da due superficie opposteci, io vi domando, qual delle due superficie voi credete che si rappresentasse a gli occhi nostri più chiara e qual più oscura.
 
-It is assumed that the surface of the Moon is perfectly spherical and reflective like a mirror; in the full moon phase  that is, when the Sun, Earth and Moon are approximately aligned in this order  looking at the Moon you would see the virtual image of the Sun, produced by a spherical mirror.
+> *[English translation, literal:]*
+>
+> *The Moon surely conforms to the Earth in shape, which is undoubtedly spherical, as is necessarily concluded from seeing its disc perfectly circular […]. Secondly, it is, like the Earth, in itself dark and opaque, and by this opacity it is able to receive and to throw back the light of the Sun, which, if it were not such, it could not do.*
+>
+> *We are inquiring, Signor Simplicio, whether, to produce a reflection of light similar to that which comes to us from the Moon, it is necessary that the surface from which the reflection comes should be as polished and smooth as that of a mirror, or whether a surface that is not polished and not smooth, but rough and badly polished, is more suitable. Now, if two reflections came to us, one brighter and the other less so, from two surfaces set before us, I ask you which of the two surfaces you think would present itself to our eyes as brighter and which as darker.*
 
-1. What would the angle diameter of the image (virtual) of the Sun produced by the Moon be for a terrestrial observer?
+Let us therefore suppose that the surface of the Moon is perfectly spherical in shape and reflective like a mirror; at full moon — that is, when Sun, Earth and Moon are approximately aligned in this order — looking at the Moon one would see the virtual image of the Sun, produced by a spherical mirror.
 
-2. If we estimate what portion of the moon's surface would appear bright when viewed from Earth at full moon, how would a terrestrial observer view the moon?
+1. What would be, in this situation, the angular diameter of the (virtual) image of the Sun produced by the Moon, for an observer on Earth?
 
-The scale of stellar magnitudes  historically linked to the first classification made by Ptolemy  is a logarithmic function of the light flow collected by the detector; more precisely:
+2. Estimating what portion of the lunar surface would appear bright, seen from Earth at the moment of full moon, how would an observer on Earth see the Moon?
 
-$$m(\Phi) = m_0 - 2{,}5 \log_{10}(\Phi/\Phi_0)$$
+The scale of stellar magnitudes — historically linked to the first classification made by Ptolemy — is a logarithmic function of the luminous flux collected by the detector; more precisely:
 
-where $m_0$ is the reference magnitude of a star whose luminous flux is $\Phi_0$; note that the more luminous an object is the less the magnitude (which can also assume negative values); note also that the difference between the magnitudes of two objects is related to the inverse ratio of their luminous flows. So while Vega ($\alpha$ Lyrae) has a magnitude of about 0, the brightest star after the Sun (Sirio, $\alpha$ Canis Majoris) has a magnitude of $-1{,}45$, Venus can reach a magnitude of $-4{,}9$ and the Sun has a magnitude (integrated*) $-26{,}74$.
+$$m(\Phi) = m_0 - 2.5 \log_{10}(\Phi/\Phi_0)$$
 
-3. Calculate the integrated magnitude of the Moon always assuming that its surface is perfectly spherical and reflective, treating the virtual image of the Sun as a source that emits the same amount of light in each direction (i.e. isotropic).
+where $m_0$ is the reference magnitude of a star whose luminous flux is $\Phi_0$; note that the brighter an object is, the smaller the magnitude (which can also take negative values); note also that the difference between the magnitudes of two objects is related to the inverse ratio of the respective luminous fluxes. Thus, while Vega ($\alpha$ Lyrae) has magnitude about 0, the brightest star after the Sun (Sirius, $\alpha$ Canis Majoris) has magnitude $-1.45$, Venus can reach magnitude $-4.9$ and the Sun has (integrated*) magnitude $-26.74$.
 
-In fact, the Moon's integrated magnitude is greater than the one above because light is partly absorbed. In the case of the Moon, it should also be noted that the surface does not diffuse sunlight evenly (isotropically) so that at full moon the surface appears about 6 times brighter than average.
+3. Calculate the integrated magnitude of the Moon, still under the hypothesis that its surface were perfectly spherical and reflective, treating the virtual image of the Sun as a source that emits the same amount of light in every direction (that is, isotropic).
 
-In astronomy, it is called an albedo of an opaque body (planet, satellite, asteroid...), the fraction of incident light that is not absorbed by the surface. If the absorption in the visible is independent of wavelength, as is the case with the Moon, a surface illuminated by the Sun appears white when its albedo is equal to one, light gray, medium, dark, when the albedo is decreasing, until black when the albedo is equal to zero.
+In reality the integrated magnitude of the Moon is greater than the one found above because the light is partly absorbed. In the case of the Moon one must also keep in mind that the surface does not scatter sunlight uniformly (isotropically), so that at full moon the surface appears about 6 times brighter than average.
 
-4. In the above hypotheses, knowing that the integrated magnitude of the Moon at full moon is equal to $-12{,}7$, estimate its albedo and tell what color the lunar surface is.
+In astronomy, the **albedo** of an opaque body (planet, satellite, asteroid...) is the fraction of incident light that is not absorbed by the surface. If, moreover, the absorption in the visible is independent of the wavelength, as roughly happens for the Moon, a surface illuminated by the Sun appears white when its albedo is equal to one, of light, medium or dark grey colour as the albedo decreases, down to black when the albedo is equal to zero.
 
-**Data:** Earth Distance Moon $D = 384\,000\ \text{km}$, equal to approximately $1/400$ of Earth distance Sun; apparent angular diameter of the Sun and Moon as seen from Earth (are approximately equal): $\varepsilon \approx 32'$.
+4. Under the stated hypotheses, knowing that the integrated magnitude of the Moon at full moon is equal to $-12.7$, estimate its albedo and say what colour the lunar surface is.
 
-For extended sources the integrated magnitude is that which would have a point source emitting the same amount of light.
+**Data:** Earth–Moon distance $D = 384\,000\ \text{km}$, equal to about $1/400$ of the Earth–Sun distance; apparent angular diameter of the Sun and of the Moon as seen from Earth (they are about equal): $\varepsilon \approx 32'$.
 
----
+*For extended sources, the integrated magnitude is the one that a point source emitting the same amount of light would have.
 
 **Topic:** [[Astrophysics]], [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]

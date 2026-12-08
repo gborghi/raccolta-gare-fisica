@@ -197,16 +197,16 @@ In una fiera, Maria viene attratta da uno stand dove si gioca al tiro al bersagl
 
 <div class="qlang-split" data-lang="en"></div>
 
-The target shot is MSK1/>
+**Target shooting**
 
-At a fair, Maria is drawn to a booth where she plays target shooting. She's being told the game. There is a mass bar $M = 0.8\ \text{kg}$ and length $L = 1.2\ \text{m}$ coated with velcro and threaded in its centre $C$. The bar shall rotate clockwise with angular speed $\omega_0 = 10\ \text{rad/s}$, around a fixed, horizontal axis perpendicular to it and passing through $C$. The objective is to attach tennis balls of $m = 56\ \text{g}$ mass to the rotating shaft. The balls are fired in a horizontal direction and can be considered point-shaped. In addition, the balls are fired from close range so that their trajectory is approximate to a straight line parallel to the ground, travelling at a constant speed $v_0 = 20\ \text{m/s}$, as shown in Figure 1. Maria makes two different marks: she can have two balls attached to the lower end of the bar, hitting it while the bar is set vertically and the speed of that end is in line with the speed of the balls. What is the angular velocity of the shaft after the two shots?
+At a fair, Maria is attracted by a stall where people play target shooting. The game is explained to her. There is a rod of mass $M = 0.8\ \text{kg}$ and length $L = 1.2\ \text{m}$, covered with Velcro and pivoted at its centre $C$. The rod rotates clockwise with angular velocity $\omega_0 = 10\ \text{rad/s}$, about a fixed horizontal axis, perpendicular to it and passing through $C$. The aim is to attach tennis balls of mass $m = 56\ \text{g}$ to the rotating target. The balls are shot in a horizontal direction and can be considered point-like. Moreover, the balls are shot from a short distance so that their trajectory can be approximated by a straight line parallel to the ground, travelled with constant speed $v_0 = 20\ \text{m/s}$, as in the figure. Maria makes two different shots that hit the target: she manages to attach two balls to the lower end of the rod, hitting it while it is vertical and while the velocity of that end is in the same direction as the velocity of the balls. What is the angular velocity of the target after the two shots?
 
 
-The following shall be added to the list of the following: The following information is provided:
+*Unit of measurement:* rad/s. *Required precision:* 0.5%.
 
 <!--fig:start-->
 ![[_attachments/all_albertini_2025t/all_albertini_2025t_p4_f2.png]]
-*bar and bullet target*
+*rod and target with projectile*
 <!--fig:end-->
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]

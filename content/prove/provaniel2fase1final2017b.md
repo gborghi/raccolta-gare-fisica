@@ -1165,13 +1165,13 @@ Se si vede un fulmine prima di sentire il tuono che produce, si può spiegare:
 
 <div class="qlang-split" data-lang="en"></div>
 
-17. In times of harsh winter, we are often confronted with strong thunder and lightning. The fact that
-If we see the lightning before we hear the thunder it produces, it can be explained by:
-- **A.** For the difference between the propagation speeds of light and sound in the air.
-- **B.** For the production of thunder a few seconds after the occurrence of lightning;
-- **C.** By diffraction of sound waves in the clouds;
+17. In times of harsh winter it is common for us to come across strong thunder and lightning. The fact that we
+see the lightning before hearing the thunder produced by it can be explained:
+- **A.** By the difference between the propagation speeds of light and of sound in air.
+- **B.** By the production of the thunder a few seconds after the occurrence of the lightning;
+- **C.** By the diffraction of sound waves in the clouds;
 - **D.** By the phenomenon of polarization, which occurs with sound waves;
-- MSK1/>E by the phenomenon of light scattering.
+- **E.** By the phenomenon of the dispersion of light.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]

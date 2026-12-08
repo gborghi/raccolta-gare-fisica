@@ -107,13 +107,13 @@ In the Earth-Sun system, the Sun can be considered an inertial reference centre.
 
 <div class="qlang-split" data-lang="en"></div>
 
-02) Because a football can reach a higher speed in a football stadium at 3,000 metres of altitude than a stadium at sea level, considering the same player's kick as a parameter.
+02) Why can a football reach a greater speed in a football stadium at 3,000 metres of altitude compared with a stadium located at sea level, considering the kick of the same player as a parameter?
 
-- The mass of the ball is smaller.
+- **A.** The mass of the ball is smaller.
 - **B.** The weight of the ball varies.
-- MSK1/ The internal pressure of the ball is lower.
-The internal pressure of the ball is higher.
-- The air is more rarefied.
+- **C.** The internal pressure of the ball is smaller.
+- **D.** The internal pressure of the ball is greater.
+- **E.** The air is more rarefied.
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -796,13 +796,13 @@ $$\text{(E) } m = \frac{4\pi^2 T^2}{a^3}$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-13) Repeating the problem 12) If there is friction between the surfaces, the sphere rolls without slipping. Please indicate which of the alternatives below is **incorrect**.
+13) Returning to problem 12). If there is friction between the surfaces the sphere rolls without slipping. Indicate which of the alternatives below is **incorrect**.
 
-- **A.** The speed of rotation of the sphere remains constant throughout the slope.
-- **B.** Part of the gravitational potential energy is converted into rotational kinetic energy.
-- MSK1/ at the lowest point of the plane the gravitational potential energy will be minimal.
-- **D.** The kinetic energy of translation is maximum at the lowest point of the plane.
-- **E.** The translation speed at the lowest point of the plane is less than that obtained in problem 12).
+- **A.** The rotational speed of the sphere remains constant along the whole inclined plane.
+- **B.** Part of the gravitational potential energy is transformed into rotational kinetic energy.
+- **C.** At the lowest point of the plane the gravitational potential energy will be minimum.
+- **D.** The translational kinetic energy is maximum at the lowest point of the plane.
+- **E.** The translational speed at the lowest point of the plane is smaller than that obtained in problem 12).
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]

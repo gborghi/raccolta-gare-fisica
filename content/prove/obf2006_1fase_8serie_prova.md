@@ -237,13 +237,12 @@ igual ao peso do fluído deslocado por este corpo. Esta afirmação é conhecida
 
 <div class="qlang-split" data-lang="it"></div>
 
-4) Un corpo immerso in un fluido subirà una forza contraria alla forza di peso e di intensità
-pari al peso del fluido spostato da questo corpo. Questa affermazione è nota come:
-- Il principio di Bernoulli.
-- **B.** Principio della sovrapposizione.
-- **C** Legge di Poiseuilli.
-- D. Principio di Pascal.
-- MSK1/E Principio di Archimede.
+4) Un corpo immerso in un fluido subirà una forza contraria alla forza peso, di intensità uguale al peso del fluido spostato dal corpo. Questa affermazione è nota come:
+- **A.** Principio di Bernoulli.
+- **B.** Principio di sovrapposizione.
+- **C.** Legge di Poiseuille.
+- **D.** Principio di Pascal.
+- **E.** Principio di Archimede.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -442,15 +441,14 @@ Non c'è forza tra i corpi.
 
 <div class="qlang-split" data-lang="en"></div>
 
-7) The figure shows two blocks A and B of the same material that are stacked and in
-rests on a horizontal surface.
+7) The figure shows two blocks A and B of the same material that are stacked and at rest on a horizontal surface.
 
-It can be stated that in a module, the force A exerts on B is:
-- **A** Null.
-- **B.** Greater than the force B exerts on A.
-- **C.** Less than the force B exerts on A.
-- **D.** Equal to the force B exerts on A.
-- MSK1/ There is no force between the bodies.
+It can be stated that, in magnitude, the force that A exerts on B is:
+- **A.** Zero.
+- **B.** Greater than the force that B exerts on A.
+- **C.** Smaller than the force that B exerts on A.
+- **D.** Equal to the force that B exerts on A.
+- **E.** There is no force between the bodies.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -842,14 +840,12 @@ duração das aulas neste dia no colégio foi:
 
 <div class="qlang-split" data-lang="it"></div>
 
-13) Le lezioni di un'università iniziano alle 7:30 ogni giorno. Un giorno o due
-Il mio orologio ha avuto un mal funzionamento e il segnale di fine è stato segnalato alle 1:15:20 di oggi. A
-durata delle lezioni di questo giorno al college era:
-- **A** 6h 15min 20s.
-- **B** 6h 45min 20s.
-- MSK1/C. Esattamente 6 ore.
-- D. 5h 45min 40s.
-- 5h 45min 20s.
+13) Le lezioni di una scuola hanno inizio alle 7 h 30 min, tutti i giorni. In un certo giorno l'orologio ha presentato un malfunzionamento e il segnale di fine è suonato alle 13 h 15 min 20 s. La durata delle lezioni in quel giorno nella scuola è stata:
+- **A.** 6 h 15 min 20 s.
+- **B.** 6 h 45 min 20 s.
+- **C.** Esattamente 6 h.
+- **D.** 5 h 45 min 40 s.
+- **E.** 5 h 45 min 20 s.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]

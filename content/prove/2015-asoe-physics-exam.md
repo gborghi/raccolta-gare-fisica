@@ -140,14 +140,14 @@ reaction force to the weight of the book is:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 3
-Un libro giace a riposo su un tavolo. Il tavolo è a riposo sulla superficie della Terra. Secondo la terza legge di Newton, il
-la forza di reazione al peso del libro è:
+Quesito 3
+Un libro è fermo su un tavolo. Il tavolo è fermo sulla superficie della Terra. Per la terza legge di Newton, la
+forza di reazione al peso del libro è:
 - **A.** la forza gravitazionale della Terra sul libro.
-- **B.** la forza normale esercitata dalla tabella sul libro.
-- **C.** la forza gravitazionale esercitata dalla Terra sulla tavola.
-- **D.** la forza normale esercitata dalla Terra sulla tavola.
-- MSK1/> la forza gravitazionale del libro sulla Terra.
+- **B.** la forza normale esercitata dal tavolo sul libro.
+- **C.** la forza gravitazionale esercitata dalla Terra sul tavolo.
+- **D.** la forza normale esercitata dalla Terra sul tavolo.
+- **E.** la forza gravitazionale del libro sulla Terra.
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]

@@ -44,9 +44,9 @@ Un bagno elettrico di 6.000 W è collegato per una media di 10 minuti al giorno.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (MSK1/> *(exclusive to students in the ninth grade)
+**Question 1** *(only for 9th-grade students)*
 
-A 6,000 W electric shower is on for an average of 10 minutes a day. In a month of 30 days, what will be the amount paid for the electricity consumption of this shower on the bill, considering that the value of kWh is R\$0.10?
+A 6,000 W electric shower is switched on for 10 minutes a day on average. In a 30-day month, how much will be paid on the electricity bill for this shower's consumption, if one kWh costs R\$ 0.10?
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -97,13 +97,13 @@ Sapendo che le dimensioni della permissività elettrica sono $[\varepsilon_0] = 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (MSK1/> *(exclusive for students in the ninth grade)
+**Question 2** *(only for 9th-grade students)*
 
-Maxwell's electromagnetic theory allowed the value of the speed of light ($c$) in the vacuum to be determined from the electrical permissiveness ($\varepsilon_0$) and the magnetic permeability ($\mu_0$) according to the ratio:
+Maxwell's electromagnetic theory made it possible to determine the value of the speed of light ($c$) in vacuum from the electric permittivity ($\varepsilon_0$) and the magnetic permeability ($\mu_0$) according to the relation:
 
 $$c = \frac{1}{\sqrt{\varepsilon_0 \mu_0}}$$
 
-Knowing that the dimensions of the electrical permissibility are $[\varepsilon_0] = \mathrm{N^{-1} C^2 m^{-2}}$, determine by dimensional analysis the dimensions of the magnetic permeability.
+Knowing that the dimensions of the electric permittivity are $[\varepsilon_0] = \mathrm{N^{-1} C^2 m^{-2}}$, determine the dimensions of the magnetic permeability by means of dimensional analysis.
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -516,9 +516,9 @@ Un asteroide si avvicina verso la Terra. Se non fosse per l'azione della forza d
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 9 (MSK1/> *(exclusive for students in the ninth grade)
+**Question 9** *(only for 9th-grade students)*
 
-An asteroid is approaching towards Earth. If there were no gravitational pull, the asteroid would have passed a distance $d$ from Earth. Draw a possible trajectory of this asteroid, with the influence of gravity, pointing to the asteroid at a point before and after approach and pointing to the Earth.
+An asteroid approaches the Earth. If there were no action of the gravitational force, the asteroid would pass at a distance $d$ from the Earth. Draw a possible trajectory of this asteroid, with the influence of the action of gravity, indicating the asteroid at a point before and after the approach, and indicate the Earth.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -561,9 +561,9 @@ La velocità di lancio di un proiettile è quattro volte superiore alla velocit�
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 10 (MSK1/> *(exclusive for students in the ninth grade)
+**Question 10** *(only for 9th-grade students)*
 
-The launch speed of a projectile is four times the speed at maximum height. Determine the launch angle $\theta_0$.
+The launch speed of a projectile is four times greater than the speed at the maximum height. Determine the launch angle $\theta_0$.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]

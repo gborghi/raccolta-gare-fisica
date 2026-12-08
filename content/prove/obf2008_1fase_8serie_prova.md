@@ -1012,13 +1012,13 @@ La forza gravitazionale sulla stazione è nulla, perché è nel vuoto.
 
 <div class="qlang-split" data-lang="en"></div>
 
-About a space station orbiting the Earth it is correct to say that:
+About a space station in orbit around the Earth, it is correct to state that:
 
-- MSK1 it is subjected to a resulting force pointing towards the center of the Earth.
-The astronauts inside the spacecraft are independent of the Earth's gravitational force.
-The gravitational force over the station is zero because it's in the vacuum.
-- **D** it is subject to a constant acceleration tangent to the trajectory.
-- **E** it must necessarily orbit the Earth in a period equal to $1$ Earth day.
+- **A.** it is subject to a resultant force pointing towards the centre of the Earth.
+- **B.** the astronauts inside it are independent of the force of the Earth's gravity.
+- **C.** the gravitational force on the station is zero, because it is in vacuum.
+- **D.** it is subject to a constant acceleration tangent to the trajectory.
+- **E.** it must necessarily go around the Earth in a period equal to $1$ Earth day.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

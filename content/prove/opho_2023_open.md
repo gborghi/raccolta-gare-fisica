@@ -910,10 +910,10 @@ I valori specifici della funzione di errore possono essere calcolati su desmos.
 
 <div class="qlang-split" data-lang="it"></div>
 
-MSK1/> Per qualsiasi rete di circuiti realizzata in batterie e resistenti, se conosciamo le tensioni di tutte le batterie e i valori di resistenza di tutte le resistenze, possiamo calcolare tutte le correnti elettriche. Tuttavia, se conosciamo le tensioni di tutte le batterie e di tutte le correnti, non è ancora sufficiente determinare in modo unico i valori di resistenza di tutte le resistenze. Considera una rete di circuiti a vela, in cui colleghiamo i punti H e N con una carica di batteria $\mathcal{E}_{\text{HN}} = 10$V, i punti A e M con una carica di batteria $\mathcal{E}_{\text{AM}} = 20$V. Le correnti elettriche di questa rete hanno direzioni e magnitudini (in mA) come mostrato nella figura. I possibili valori di resistenza delle resistenze $R_\alpha$, $R_\beta$, $R_\gamma$ non sono un singolo punto (corrisponde a una soluzione unica), ma una regione limitata nello spazio tridimensionale $(R_\alpha, R_\beta, R_\gamma)$. Determinare il volume di questa regione (in $\Omega^3$).
+**Somos El Barco.** Per qualsiasi rete di circuiti composta da batterie e resistori, se conosciamo le tensioni di tutte le batterie e i valori di resistenza di tutti i resistori, possiamo calcolare tutte le correnti elettriche. Tuttavia, se conosciamo le tensioni di tutte le batterie e tutte le correnti, ciò non è ancora sufficiente a determinare in modo univoco i valori di resistenza di tutti i resistori. Si consideri una rete di circuiti a forma di vela, in cui colleghiamo i punti H e N con una batteria di $\mathcal{E}_{\text{HN}} = 10$ V, e i punti A e M con una batteria di $\mathcal{E}_{\text{AM}} = 20$ V. Le correnti elettriche in questa rete hanno direzioni e intensità (in mA) come mostrato nella figura. I possibili valori di resistenza dei resistori $R_\alpha$, $R_\beta$, $R_\gamma$ non sono un singolo punto (corrispondente a una soluzione unica) ma una regione limitata nello spazio tridimensionale $(R_\alpha, R_\beta, R_\gamma)$. Determina il volume di questa regione (in $\Omega^3$).
 
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p10_f1.png]]
-*Il titolo di questo problema significa "noi siamo la barca". *
+*Il titolo di questo problema significa «siamo la barca».*
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
 **Topic:** [[Circuits]], [[Mathematics]]

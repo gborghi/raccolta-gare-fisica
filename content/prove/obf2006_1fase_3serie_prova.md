@@ -145,13 +145,13 @@ The correct sequence is given by:
 
 <div class="qlang-split" data-lang="en"></div>
 
-02) Food placed together with water inside a pressure vessel is cooked faster than in a pressurized vessel. This is because:
+02) Food placed together with water inside a pressure cooker is cooked more quickly than in an uncovered pan. This happens because:
 
-- **A.** in the pressure vessel water remains in the liquid state even at a temperature above 100°C.
-- **B** due to increased pressure, heated water penetrates better into food.
-- **C.** due to increased pressure, the volume of food decreases leaving less external area to heat.
-- **D** with increasing pressure, the boiling temperature of the water decreases, thus requiring less heat to cook food.
-- MSK1/>E as the pan is sealed tightly, little water used for cooking evaporates and the food is always immersed in hot water.
+- **A.** in the pressure cooker the water remains in the liquid state even at a temperature above 100 °C.
+- **B.** due to the increase in pressure, the heated water penetrates better into the food.
+- **C.** due to the increase in pressure, the volume of the food decreases, leaving it with a smaller external area to be heated.
+- **D.** with the increase in pressure, the boiling temperature of water decreases, thus needing less heat to cook the food.
+- **E.** since the cooker is well sealed, little of the water used for cooking evaporates and the food always stays immersed in hot water.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

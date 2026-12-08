@@ -239,9 +239,9 @@ Vamos imaginar uma situação no plano. Qual(is) forma(s) geométrica(s) das apr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Quesito 5** Un cristallo ideale è una ripetizione di blocchi identici nello spazio tridimensionale. Ognuno di questi blocchi è chiamato base e può essere un atomo, una molecola o anche un gruppo di atomi o molecole. La base è la quantità di materia contenuta in una cellula unitaria  un certo volume nello spazio che può essere trasmessa per distanze discrete nelle tre dimensioni per riempire tutto lo spazio. La simmetria più evidente di un cristallo è la simmetria di traduzione MSK1/.
+**Quesito 5 –** Un cristallo ideale è una ripetizione di blocchi identici nello spazio tridimensionale. Ciascuno di questi blocchi è chiamato **base** e può essere un atomo, una molecola o anche un raggruppamento di atomi o molecole. La base è la quantità di materia contenuta in una cella unitaria — un certo volume nello spazio che può essere traslato di distanze discrete nelle tre dimensioni per riempire tutto lo spazio. La simmetria più ovvia di un cristallo è la **simmetria di traslazione**.
 
-Immaginiamo una situazione sul piano. Qual è la forma geometrica di quelle illustrate nella figura completa il piano quando sono aggregate solo attraverso traduzioni in due direzioni perpendicolari? giustifica la tua risposta con la figura (s).
+Immaginiamo una situazione nel piano. Quale/i forma/e geometrica/he tra quelle presentate nella figura riempie/ono completamente il piano quando viene/vengono raggruppata/e soltanto mediante traslazioni in due direzioni perpendicolari? Giustifica la tua risposta con figura/e.
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]

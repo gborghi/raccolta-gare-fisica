@@ -102,9 +102,9 @@ Un corpo ha un peso di $100\ \text{N}$ sulla superficie della Terra. Qual è il 
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (MSK1/> *(exclusive for secondary school students)
+**Question 2** *(only for students in the 2nd year (upper secondary))*
 
-A body has a mass of $100\ \text{N}$ on the Earth's surface. What is the equivalent weight of this body when placed at a distance of one Earth radius above the Earth's surface?
+A body has a weight of $100\ \text{N}$ on the surface of the Earth. What is the equivalent weight of this body when placed at a distance of one Earth radius above the surface of the Earth?
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -651,11 +651,11 @@ Determina i valori delle tensioni $T_1$, $T_2$ e $T_3$ come funzione di $W$.
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 11 (MSK1/> *(exclusive for secondary school students)
+**Question 11** *(only for students in the 2nd year (upper secondary))*
 
-A body of $W$ weight, suspended vertically, is in equilibrium as shown in the diagram below. The voltages on the strings supporting the $W$ weight are $T_1$, $T_2$ and $T_3$.
+A body of weight $W$, hanging vertically, is in equilibrium as indicated in the diagram below. $T_1$, $T_2$ and $T_3$ represent the tensions in the ropes that support the weight $W$.
 
-Determine the values of the voltages $T_1$, $T_2$ and $T_3$ as a function of $W$.
+Determine the values of the tensions $T_1$, $T_2$ and $T_3$ as a function of $W$.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p5_f10.png]]

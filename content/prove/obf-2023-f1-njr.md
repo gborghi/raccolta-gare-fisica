@@ -342,13 +342,13 @@ Em relação aos conceitos deslocamento e distância, para um movimento retilín
 
 <div class="qlang-split" data-lang="it"></div>
 
-Per quanto riguarda i concetti di spostamento e distanza, per un movimento reticolo, analizzate le affermazioni qui sotto e dite quale è vero.
+Riguardo ai concetti di spostamento e distanza, per un moto rettilineo, analizza le affermazioni seguenti e indica quella vera.
 
-- MSK1 - Sono sempre uguali.
-- **B.** La distanza è sempre maggiore del spostamento.
-- **C.** La distanza è sempre positiva mentre lo spostamento può essere negativo.
-- **D.** Il spostamento è sempre maggiore.
-- **E.** Lo spostamento e la distanza hanno sempre lo stesso segnale.
+- **A.** Sono sempre uguali.
+- **B.** La distanza è sempre maggiore dello spostamento.
+- **C.** La distanza è sempre positiva, mentre lo spostamento può essere negativo.
+- **D.** Lo spostamento è sempre maggiore.
+- **E.** Lo spostamento e la distanza hanno sempre lo stesso segno.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -359,13 +359,13 @@ Per quanto riguarda i concetti di spostamento e distanza, per un movimento retic
 
 <div class="qlang-split" data-lang="en"></div>
 
-With respect to the concepts of displacement and distance, for a reticle motion, analyze the statements below and tell which one is true.
+Regarding the concepts of displacement and distance, for a rectilinear motion, analyse the statements below and say which one is true.
 
-- They're always the same.
+- **A.** They are always equal.
 - **B.** The distance is always greater than the displacement.
-- **C.** The distance is always positive while the displacement can be negative.
-- MSK1/>D  The displacement is always greater.
-- The displacement and distance always have the same signal.
+- **C.** The distance is always positive whereas the displacement can be negative.
+- **D.** The displacement is always greater.
+- **E.** The displacement and the distance always have the same sign.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -626,19 +626,19 @@ Em relação a esse movimento podemos dizer que...
 
 <div class="qlang-split" data-lang="it"></div>
 
-I punti rappresentati nel grafico seguente sono stati ottenuti dal registro delle posizioni registrate in funzione del tempo durante il movimento reticolo di un corpo.
+I punti rappresentati nel grafico qui sotto sono stati ottenuti dalla registrazione delle posizioni registrate in funzione del tempo, durante il moto rettilineo di un corpo.
 
-In relazione a questo movimento possiamo dire che...
+In relazione a questo moto possiamo dire che...
 
-- **A.** È un movimento reticolo e uniforme.
-- MSK0/>B. È un movimento bidimensionale.
-- **C.** È un movimento a variabile accelerazione.
-- **D.** È un movimento con costante accelerazione.
-Non possiamo dire nulla sul movimento del corpo.
+- **A.** È un moto rettilineo e uniforme.
+- **B.** È un moto bidimensionale.
+- **C.** È un moto con accelerazione variabile.
+- **D.** È un moto con accelerazione costante.
+- **E.** Non possiamo dire nulla in relazione al moto del corpo.
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p4_f4.png]]
-*Position vs time graph for rectilinear motion*
+*Grafico posizione-tempo per il moto rettilineo*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]]
@@ -1003,13 +1003,13 @@ Na física, a ordem de grandeza e as unidades de medida são muito importantes p
 
 <div class="qlang-split" data-lang="it"></div>
 
-In fisica, l'ordine di grandezza e le unità di misura sono molto importanti per interpretare correttamente un problema. Quindi, vi faccio un elenco di oggetti di vita quotidiana, quale di questi oggetti ha un peso dell'ordine di 1 N?
+In fisica, l'ordine di grandezza e le unità di misura sono molto importanti per la corretta interpretazione di un problema. Di seguito elenchiamo vari oggetti della vita quotidiana: quale di questi oggetti ha un peso dell'ordine di 1 N?
 
-- MSK1/A. Un clip di carta.
-- B. Una moneta.
-- 1 litro d'acqua.
-- Una palla da tennis.
-- Un studente di fisica.
+- **A.** Una graffetta.
+- **B.** Una moneta.
+- **C.** Un litro d'acqua.
+- **D.** Una pallina da tennis.
+- **E.** Una studentessa di fisica.
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -1020,13 +1020,13 @@ In fisica, l'ordine di grandezza e le unità di misura sono molto importanti per
 
 <div class="qlang-split" data-lang="en"></div>
 
-In physics, order of magnitude and units of measurement are very important for correctly interpreting a problem. Next, we list several objects from everyday life, which of these objects has a weight of the order of 1 N?
+In physics, the order of magnitude and the units of measurement are very important for the correct interpretation of a problem. Below, we list several objects of everyday life; which of these objects has a weight of the order of 1 N?
 
-- A sheet of paper.
-- A currency.
-- **C** One liter of water.
-- A tennis ball.
-- MSK1 A physics student.
+- **A.** A paper clip.
+- **B.** A coin.
+- **C.** A litre of water.
+- **D.** A tennis ball.
+- **E.** A physics student.
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]

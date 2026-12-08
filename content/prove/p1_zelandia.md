@@ -109,13 +109,13 @@ En el siglo XX surgieron las **ecosondas**, sistemas de sonar que emiten ultraso
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nel XX secolo sono emersi gli ecosonde MSK1, sistemi sonari che emettono ultrasuoni e misurano la profondità del mare a partire dalla riflessione acustica.
+Nel XX secolo sono nati gli **ecoscandagli**, sistemi sonar che emettono ultrasuoni e misurano la profondità del mare a partire dalla riflessione acustica.
 
-**(b)** La nave dispone di un sonar che emette onde sonore di frequenza 12 kHz. Quando si naviga su una collina della Zelanda, il sonar registra l'eco del suono 2,4 secondi dopo essere stato emesso. Sappiamo che la velocità del suono in acqua marina è di 1500 m/s. Calcolare la profondità $h_m$ del piano di montagna.
+**(b)** La barca possiede un sonar che emette onde sonore di 12 kHz di frequenza. Quando naviga sopra un altopiano della Zelandia, il sonar registra l'eco del suono 2,4 s dopo che è stato emesso. Sappiamo che la velocità del suono nell'acqua marina è 1500 m/s. Calcola la profondità $h_m$ dell'altopiano.
 
 <!--fig:start-->
 ![[_attachments/P1_Zelandia/P1_Zelandia_p1_f2.png]]
-*Nave con sonar su Zeeland*
+*Barca con sonar sopra la Zelandia*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]

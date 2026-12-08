@@ -48,13 +48,13 @@ b) Qual è la densità del cristallo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 1 (MSK1/> *(exclusive for first year students)
+**Question 1** *(only for students in the 1st year (upper secondary))*
 
-Consider a simple cubic crystal with a $a$ network parameter, in which each unit cell has only 1 atom.
+Consider a simple cubic crystal with lattice parameter $a$, in which each unit cell contains only 1 atom.
 
-(a) What is the volume of a unit cell?
+a) What is the volume of a unit cell?
 
-(b) What is the density of the crystal?
+b) What is the density of the crystal?
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -103,13 +103,13 @@ b) Quale è il terzo vicinato dell'atomo 1?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 2 (MSK1/> *(exclusive to first-grade students)
+**Question 2** *(only for students in the 1st year (upper secondary))*
 
-Considering that only the cell with the numbered atoms, for atom 1, atoms 2, 4 and 5 are called **first neighbors** because they are the closest to 1. Similarly, second and third neighbors are defined. To this cell, answer:
+Considering only the cell with the numbered atoms, for atom 1 atoms 2, 4 and 5 are called **first neighbours** because they are the closest to 1. Second and third neighbours are defined analogously. For this cell, answer:
 
-(a) Which is the second nearest neighbor to atom 1?
+a) Which is (are) the second neighbour(s) of atom 1?
 
-(b) Which third is the neighbor of atom 1?
+b) Which is (are) the third neighbour(s) of atom 1?
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -388,15 +388,15 @@ c) Qual è l'accelerazione media tra $12$ e $18\,\text{s}$?
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 7 (MSK1/> *(exclusive to first-grade students)
+**Question 7** *(only for students in the 1st year (upper secondary))*
 
-A vehicle, traveling in a straight line from point A to point B, has an engine problem that causes oil leakage. One drop of oil falls from the engine every $3\,\text{s}$ and the figure below shows the pattern of oil marks on the highway asphalt.
+A vehicle, travelling in a straight line from point A to point B, has a problem with the engine that causes an oil leak. A drop of oil falls from the engine every $3\,\text{s}$ and the figure below shows the pattern of the oil marks on the asphalt of the road.
 
-(a) What is the average speed of the car between $0$ and $18\,\text{s}$?
+a) What is the average speed of the car between $0$ and $18\,\text{s}$?
 
-(b) What is the mean acceleration between $0$ and $6\,\text{s}$?
+b) What is the average acceleration between $0$ and $6\,\text{s}$?
 
-(c) What is the mean acceleration between $12$ and $18\,\text{s}$?
+c) What is the average acceleration between $12$ and $18\,\text{s}$?
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -443,12 +443,12 @@ Una palla da calcio viene lasciata cadere da una altezza di $2{,}4\,\text{m}$, s
 
 <div class="qlang-split" data-lang="en"></div>
 
-Question 8 (MSK1/> *(exclusive to first-grade students)
+**Question 8** *(only for students in the 1st year (upper secondary))*
 
-A football is dropped from a height of $2{,}4\,\text{m}$, collides with the rigid floor and returns to a height of $1{,}8\,\text{m}$. Disregarding air resistance:
+A football is dropped from a height of $2.4\,\text{m}$, collides with the rigid floor and returns to a height of $1.8\,\text{m}$. Neglecting air resistance:
 
-What fraction of the initial energy is lost in the collision?
-- What was the speed of the ball immediately after the collision?
+- What fraction of the initial energy is lost in the collision?
+- What is the speed of the ball immediately after the collision?
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation Laws (metodo)|Conservation Laws]]

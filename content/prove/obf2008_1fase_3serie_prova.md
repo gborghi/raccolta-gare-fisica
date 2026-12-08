@@ -1109,19 +1109,19 @@ Podemos afirmar que são sistemas ópticos convergentes:
 
 <div class="qlang-split" data-lang="it"></div>
 
-16) La figura rappresenta tre sistemi ottici trasparenti $S_1$, $S_2$ e $S_3$ attraversati dalla luce emessa da una fonte puntuale O e dai frunti d'onda (representati da linee) che emanano da questa fonte. La luce che penetra in $S_1$ emerge in $S_3$.
+16) La figura rappresenta tre sistemi ottici trasparenti $S_1$, $S_2$ e $S_3$ attraversati dalla luce emessa da una sorgente puntiforme O e i fronti d'onda (rappresentati da linee) che emanano da questa sorgente. La luce che penetra in $S_1$ emerge in $S_3$.
 
 Possiamo affermare che sono sistemi ottici convergenti:
 
-- **A** solo $S_3$.
+- **A.** solo $S_3$.
 - **B.** solo $S_1$ e $S_3$.
-- MSK1/C tutti e tre.
-- **D** solo $S_2$.
+- **C.** tutti e tre.
+- **D.** solo $S_2$.
 - **E.** solo $S_1$ e $S_2$.
 
 <!--fig:start-->
 ![[_attachments/OBF2008_1Fase_3serie_prova/OBF2008_1Fase_3serie_prova_p5_f7.png]]
-*Three optical systems with wavefronts*
+*Tre sistemi ottici con fronti d'onda*
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]], [[Wave Optics]]

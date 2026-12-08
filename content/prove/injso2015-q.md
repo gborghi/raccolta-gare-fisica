@@ -455,12 +455,12 @@ Virulent forms (Methicillin-resistant) of the bacterium *Staphylococcus aureus* 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Le forme virulenti (resistenti alla meticilina) del batterio *Staphylococcus aureus* (MRSA) sono un patogeno umano. Alcuni di questi ceppi causano "malattie da carne" e sono resistenti a più antibiotici. La storia dell'origine di questi ceppi è iniziata nel 1943 con l'uso della penicillina come antibiotico. Nel 1945 il 20% delle MSK0/>S. I ceppi aureus* negli ospedali erano resistenti alla penicillina. Nel 1959 i medici iniziarono a usare la potente antibiotica meticillina. Ma entro due anni sono apparsi ceppi resistenti alla meticillina, seguiti da ceppi resistenti a farmaci. Quale delle seguenti affermazioni riguardanti lo sviluppo di resistenza a molti farmaci nell' MRSA è corretta?
+Le forme virulente (resistenti alla meticillina) del batterio *Staphylococcus aureus* (MRSA) sono un patogeno umano. Alcuni di questi ceppi causano la "malattia mangia-carne" e sono resistenti a più antibiotici. La storia dell'origine di questi ceppi è iniziata nel 1943 con l'uso della penicillina come antibiotico. Nel 1945, il 20% dei ceppi di *S. aureus* negli ospedali era resistente alla penicillina. Nel 1959, i medici cominciarono a usare il potente antibiotico meticillina. Ma entro due anni comparvero ceppi resistenti alla meticillina, seguiti da ceppi resistenti a più farmaci. Quale delle seguenti affermazioni riguardanti lo sviluppo della resistenza a più farmaci nell'MRSA è corretta?
 
-- (a) Gli antibiotici hanno contribuito alla selezione di batteri con mutazioni nel DNA che conferiscono resistenza ai farmaci già presente nella popolazione.
-- (b) Gli antibiotici hanno innescato nella cellula ospitante una modificazione del DNA che ha indotto resistenza tra le cellule batteriche.
-- (c) Gli antibiotici hanno portato prima a mutazioni specifiche nel DNA dei batteri che conferiscono resistenza ai farmaci, per cui sono stati successivamente selezionati.
-- (d) L' MRSA si sarebbe sviluppata nello stesso ritmo anche se non si avessero utilizzati antibiotici.
+- (a) Gli antibiotici hanno aiutato la selezione di batteri con mutazioni nel DNA che conferiscono resistenza ai farmaci, già presenti nella popolazione.
+- (b) Gli antibiotici hanno innescato una modificazione del DNA nelle cellule ospiti che ha indotto resistenza tra le cellule batteriche.
+- (c) Gli antibiotici hanno prima portato a una mutazione specifica nel DNA dei batteri che conferisce resistenza ai farmaci, la quale è stata poi selezionata.
+- (d) L'MRSA si sarebbe sviluppato alla stessa velocità anche se non fossero stati usati antibiotici.
 
 **Topic:** [[Biology]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

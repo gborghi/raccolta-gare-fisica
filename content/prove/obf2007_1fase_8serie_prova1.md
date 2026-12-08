@@ -131,16 +131,15 @@ neve, nota-se um padrão geométrico comum, que é:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Domanda 2
+Quesito 2
 
-Osservando le quattro fotografie dei fiocchi di
-la neve, si noti un comune schema geometrico, che è:
+Osservando le quattro fotografie dei fiocchi di neve, si nota un motivo geometrico comune, che è:
 
-- **A** Octogonale.
-- **B** Esagonale.
-- MSK1 Pentagonale.
-- **D** Heptagonale.
-- MSK0/>E.
+- **A.** Ottagonale.
+- **B.** Esagonale.
+- **C.** Pentagonale.
+- **D.** Ettagonale.
+- **E.** Stellato.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -153,14 +152,13 @@ la neve, si noti un comune schema geometrico, che è:
 
 Question 2
 
-Looking at the four photographs of the flocks of
-snow, a common geometric pattern is noted, which is:
+Observing the four photographs of the snowflakes, one notices a common geometric pattern, which is:
 
-- **A** Octogonal.
-- **B** Hexagonal.
-- The Pentagon.
-- MSK1 - Heptagonal.
-- MSK0/>E Starred.
+- **A.** Octagonal.
+- **B.** Hexagonal.
+- **C.** Pentagonal.
+- **D.** Heptagonal.
+- **E.** Star-shaped.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

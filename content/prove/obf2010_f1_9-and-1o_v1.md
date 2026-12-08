@@ -450,17 +450,17 @@ Perché una palla di calcio può raggiungere una velocità maggiore in uno stadi
 
 <div class="qlang-split" data-lang="en"></div>
 
-Why can a football reach a higher speed in a football stadium at 3,000 metres of altitude than a stadium at sea level, considering the same player's kick as a parameter?
+**07)** Why can a football reach a greater speed in a football stadium at 3,000 metres of altitude compared with a stadium located at sea level, considering the kick of the same player as a parameter?
 
-- The mass of the ball is smaller.
+- **A.** The mass of the ball is smaller.
 - **B.** The weight of the ball varies.
-- MSK1/ The internal pressure of the ball is lower.
-The internal pressure of the ball is higher.
-- The air is more rarefied.
+- **C.** The internal pressure of the ball is smaller.
+- **D.** The internal pressure of the ball is greater.
+- **E.** The air is more rarefied.
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F1_9&1o_v1/OBF2010_F1_9&1o_v1_p3_f2.png]]
-The following table shows the results of the tests:
+*Illustration: football and altitude comparison*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]

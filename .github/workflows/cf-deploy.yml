@@ -35,6 +35,8 @@ jobs:
           node-version: 22
       - name: Mirror gh-pages into public/ (+ _headers)
         run: CF_MIRROR=1 node scripts/emit-cf-files.mjs
+      - name: Blocca le copie in conflitto di Dropbox
+        run: node scripts/check-conflict-copies.mjs public
       - name: Deploy Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:

@@ -390,8 +390,15 @@ function transform(content) {
 // Bilingual: mergeSiblings() / addSibling() live in scripts/siblings.mjs (skip rules:
 // no lang, duplicate lang -> newest mtime, lang === native lang; each with a WARN).
 
+// Dropbox conflict copies ("… (desktop-xyz's conflicted copy 2026-11-27).md", in Italian
+// "… (copia in conflitto di …).md") are never content: skip them everywhere, so a sync
+// conflict in the vault can't publish duplicate quesiti (case: 7/12/2026, 97 duplicates).
+const CONFLICT_RE = /conflicted copy|copia in conflitto/i
+let conflictSkipped = 0
+
 async function walk(dir, base = dir, out = []) {
   for (const ent of await fs.readdir(dir, { withFileTypes: true })) {
+    if (CONFLICT_RE.test(ent.name)) { conflictSkipped++; continue }
     if (ent.isDirectory()) {
       if (SKIP_DIRS.has(ent.name)) continue
       await walk(path.join(dir, ent.name), base, out)
@@ -514,6 +521,7 @@ async function main() {
   } catch { /* no icons yet */ }
   // NFC everywhere (keys, stems, output names); VAULT_REAL maps back to the on-disk name.
   const { rels: files, real: VAULT_REAL } = nfcIndex(await walk(VAULT))
+  if (conflictSkipped) console.warn(`WARN: skipped ${conflictSkipped} Dropbox conflicted copies in the vault`)
   const vaultPath = (rel) => path.join(VAULT, VAULT_REAL.get(rel) ?? rel)
   // pre-pass: stem (basename w/o .md) -> flag, so concept-list items (which link by
   // stem) can show the right flag without re-reading the target note.

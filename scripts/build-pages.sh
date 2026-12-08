@@ -10,6 +10,7 @@ cd "$(dirname "$0")/.."
 export NODE_OPTIONS="${NODE_OPTIONS:---max-old-space-size=12288}"
 CONC="${QUARTZ_CONCURRENCY:-}"            # set 1 on machines with <16 GB RAM
 
+node scripts/check-conflict-copies.mjs content   # stop subito se content/ ha copie in conflitto di Dropbox
 node scripts/inline-tikz.mjs               # tikz-svg/*.svg -> inline figures (same rule as preprocess)
 node scripts/fix-content-links.mjs         # figure paths, concept links, PDF -> Drive, ...
 node scripts/fix-comp-labels.mjs           # full competition names in prova titles ("Svizze" -> "Svizzera")
@@ -33,6 +34,8 @@ node scripts/fix-404.mjs
 # `immutable` for a week: a phone with an old cached postscript.js next to the new HTML got a lens
 # that opened nothing. ?v=<hash> in every HTML page => new release = new URL.
 node scripts/version-assets.mjs public
+
+node scripts/check-conflict-copies.mjs public    # e mai pubblicarle (caso: mate 59ca6b4, 7/12/2026)
 
 if [ "${PUBLISH:-0}" = 1 ]; then
   # figures -> olifis-assets (ADD/UPDATE only, never deletes), BEFORE they are stripped

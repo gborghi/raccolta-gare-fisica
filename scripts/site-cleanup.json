@@ -1,0 +1,53 @@
+{
+  "_doc": "Pulizia del sito applicata a ogni build (scripts/apply-site-cleanup.mjs, prima di Quartz) e redirect scritti dopo (scripts/write-redirects.mjs). Il vault in Dropbox non si tocca: qui si decide solo cosa NON pubblicare. Deciso da Giovanni l'8/12/2026 (QA 8/12, punto 4).",
+  "drop_prove": {
+    "1liv23t": "doppione OII 2023 1° livello (versione «Quiz» riassunta): si tiene 1liv23t-fasc, testo integrale del fascicolo",
+    "2023t": "doppione OII 2023 1° livello (versione LaTeX con corsivi spuri): si tiene 1liv23t-fasc",
+    "2022t": "doppione OII 2022 1° livello con 6 figure mancanti: si tiene 1liv22t",
+    "ioqm2025-sep28-key": "pagina di prova senza titolo, contenuto «test»",
+    "2022_phods_mock_f_ma_": "nota indice doppia della PhODS Mock F=ma 2022: i quesiti stanno in 2022_phods_mock_f_ma"
+  },
+  "drop_paths": [
+    "page1_temp.png",
+    "page2_temp.png",
+    "page3_temp.png",
+    "prove/_dec_s2.pdf",
+    "prove/_dec_s2b.pdf",
+    "prove/naz16teog_raw.txt",
+    "prove/_figwork",
+    "_attachments/1liv23t",
+    "_attachments/2023t",
+    "_attachments/2022t"
+  ],
+  "drop_name_patterns": [
+    "^page\\d+_temp\\.(png|jpe?g)$",
+    "^_dec_.*\\.pdf$",
+    "_raw\\.txt$"
+  ],
+  "drop_dir_names": [
+    "_figwork"
+  ],
+  "rename_prove": {
+    "prova-nãviel1-obf-2015-fase2": "prova-nivel1-obf-2015-fase2",
+    "prova-nãviel1-obf-2015-fase2_2": "prova-nivel1-obf-2015-fase2_2",
+    "prova-nãviel3-obf-2015-fase2": "prova-nivel3-obf-2015-fase2",
+    "prova-nãviel3-obf-2015-fase2_2": "prova-nivel3-obf-2015-fase2_2"
+  },
+  "redirects": {
+    "prove/1liv23t": "prove/1liv23t-fasc",
+    "prove/2023t": "prove/1liv23t-fasc",
+    "prove/2022t": "prove/1liv22t",
+    "prove/2022_phods_mock_f_ma_": "prove/2022_phods_mock_f_ma",
+    "prove/prova-nãviel1-obf-2015-fase2": "prove/prova-nivel1-obf-2015-fase2",
+    "prove/prova-nãviel1-obf-2015-fase2_2": "prove/prova-nivel1-obf-2015-fase2_2",
+    "prove/prova-nãviel3-obf-2015-fase2": "prove/prova-nivel3-obf-2015-fase2",
+    "prove/prova-nãviel3-obf-2015-fase2_2": "prove/prova-nivel3-obf-2015-fase2_2"
+  },
+  "alias_prove": {
+    "2022_phods_mock_f_ma_": "2022_phods_mock_f_ma"
+  },
+  "atom_prefix_fix": [
+    "2022_phods_mock_f_ma"
+  ],
+  "_doc_alias": "alias_prove: i link verso la nota indice doppia puntano al contenitore vero; atom_prefix_fix: ancore «_q01» (file vault ___Q01) diventano «q01»."
+}

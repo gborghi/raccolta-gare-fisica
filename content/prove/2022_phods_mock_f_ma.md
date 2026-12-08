@@ -1,11 +1,10 @@
 ---
-title: F=ma 2022
+title: PhODS Mock F=ma 2022 (simulazione non ufficiale)
 tipo: prova
 tags:
   - kg/prova
   - anno/2022
-  - paese/USA
-  - comp/F=ma
+  - comp/phods-mock
   - cluster/Meccanica
 ---
 <div class="atom-reader" data-prova="2022_phods_mock_f_ma"></div>
@@ -13,7 +12,7 @@ tags:
 
 
 
-<span class="atom-split" id="_q01" data-atom="_q01" data-title="F=ma 2022 — Quesito 1" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 1" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/spring,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -58,7 +57,7 @@ Viene posato a terra; il tuo peso W viene misurato tramite la deformazione delle
 
 
 
-<span class="atom-split" id="_q02" data-atom="_q02" data-title="F=ma 2022 — Quesito 2" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 2" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -101,7 +100,7 @@ Piccolo cubo fisso con lato di lunghezza $a$. Il sistema massa-filo viene esteso
 
 
 
-<span class="atom-split" id="_q03" data-atom="_q03" data-title="F=ma 2022 — Quesito 3" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 3" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -142,7 +141,7 @@ A velocità uguali. L'altezza massima raggiunta dall'acqua partendo dall'irrigat
 
 
 
-<span class="atom-split" id="_q04" data-atom="_q04" data-title="F=ma 2022 — Quesito 4" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/pipe-tube,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 4" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/pipe-tube,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -203,7 +202,7 @@ Ruota con una velocità angolare $\omega$ in senso antiorario e l'acqua fluisce 
 
 
 
-<span class="atom-split" id="_q05" data-atom="_q05" data-title="F=ma 2022 — Quesito 5" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 5" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/planet,topic/conservation-of-energy,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -258,7 +257,7 @@ Cavo foro cubico di lunghezza $L$, creato quando il materiale che inizialmente s
 
 
 
-<span class="atom-split" id="_q06" data-atom="_q06" data-title="F=ma 2022 — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics,topic/thermodynamics"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 6" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/cylinder,topic/rotational-dynamics,topic/newtonian-mechanics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -311,7 +310,7 @@ Coefficiente di attrito cinetico e statico pari a 0,3. Viene applicata una forza
 
 
 
-<span class="atom-split" id="_q07" data-atom="_q07" data-title="F=ma 2022 — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/block,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 7" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/block,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -356,7 +355,7 @@ $b$
 
 
 
-<span class="atom-split" id="_q08" data-atom="_q08" data-title="F=ma 2022 — Quesito 8" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/newtonian-mechanics,topic/gravitation"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 8" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/rod,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -403,7 +402,7 @@ $\vec{g}$
 
 
 
-<span class="atom-split" id="_q09" data-atom="_q09" data-title="F=ma 2022 — Quesito 9" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 9" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -446,7 +445,7 @@ sulla nave appena dopo che la nastro si è rotto.
 
 
 
-<span class="atom-split" id="_q10" data-atom="_q10" data-title="F=ma 2022 — Quesito 10" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 10" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/disk,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -487,7 +486,7 @@ Il disco presenta un foro molto piccolo, praticato a una distanza di $R/3$ dal s
 
 
 
-<span class="atom-split" id="_q11" data-atom="_q11" data-title="F=ma 2022 — Quesito 11" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 11" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -528,7 +527,7 @@ Il solido viene collocato nel piatto di sinistra e dei pesi metallici di densit�
 
 
 
-<span class="atom-split" id="_q12" data-atom="_q12" data-title="F=ma 2022 — Quesito 12" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 12" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/lever,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -569,7 +568,7 @@ Qual è l'altezza massima possibile che il lavoratore di costruzione può avere 
 
 
 
-<span class="atom-split" id="_q13" data-atom="_q13" data-title="F=ma 2022 — Quesito 13" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/fluid-mechanics"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 13" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -608,7 +607,7 @@ dam. How much compressive force acts from the water on the dam? The density of w
 
 
 
-<span class="atom-split" id="_q14" data-atom="_q14" data-title="F=ma 2022 — Quesito 14" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block,topic/conservation-of-energy,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 14" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/spring,object/block,topic/conservation-of-energy,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -650,7 +649,7 @@ Viene lasciato cadere da un'altezza $H$ in cui la massa continua a oscillare nel
 
 
 
-<span class="atom-split" id="_q15" data-atom="_q15" data-title="F=ma 2022 — Quesito 15" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/disk,topic/rotational-dynamics"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 15" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/disk,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -694,7 +693,7 @@ Velocità angolare $10\ \text{rad/s}$ attorno a un asse fisso che passa per il s
 
 
 
-<span class="atom-split" id="_q16" data-atom="_q16" data-title="F=ma 2022 — Quesito 16" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 16" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -773,7 +772,7 @@ B A
 
 
 
-<span class="atom-split" id="_q17" data-atom="_q17" data-title="F=ma 2022 — Quesito 17" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 17" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -828,7 +827,7 @@ $N$ $t$
 
 
 
-<span class="atom-split" id="_q18" data-atom="_q18" data-title="F=ma 2022 — Quesito 18" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,object/block,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 18" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/spring,object/block,topic/newtonian-mechanics,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -871,7 +870,7 @@ Se la lunghezza di una sorgente rilassata è di 50 cm, quante sorgenti sono nece
 
 
 
-<span class="atom-split" id="_q19" data-atom="_q19" data-title="F=ma 2022 — Quesito 19" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/rigid-body-statics"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 19" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/rigid-body-statics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -930,7 +929,7 @@ costante $k$. Il tavolo viene spinto delicatamente verso il basso al centro di u
 
 
 
-<span class="atom-split" id="_q20" data-atom="_q20" data-title="F=ma 2022 — Quesito 20" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 20" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/wheel,topic/newtonian-mechanics,topic/conservation-of-momentum,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -981,7 +980,7 @@ $v_2$
 
 
 
-<span class="atom-split" id="_q21" data-atom="_q21" data-title="F=ma 2022 — Quesito 21" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 21" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/satellite,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1040,7 +1039,7 @@ Dopo essere passato attraverso, la sua massa è aumentata del 2%. Se il tempo ne
 
 
 
-<span class="atom-split" id="_q22" data-atom="_q22" data-title="F=ma 2022 — Quesito 22" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 22" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/satellite,object/planet,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1083,7 +1082,7 @@ $R$ e massa $M$. La nave spaziale incontra polvere cosmica fin da subito al deco
 
 
 
-<span class="atom-split" id="_q23" data-atom="_q23" data-title="F=ma 2022 — Quesito 23" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/satellite,object/sphere,topic/rotational-dynamics,topic/gravitation,topic/astrophysics"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 23" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/satellite,object/sphere,topic/rotational-dynamics,topic/gravitation,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1126,7 +1125,7 @@ Rimane fermo all'interno di una nube di polvere non rotante, che ha una densità
 
 
 
-<span class="atom-split" id="_q24" data-atom="_q24" data-title="F=ma 2022 — Quesito 24" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/planet,object/star,topic/newtonian-mechanics,topic/astrophysics"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 24" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/planet,object/star,topic/newtonian-mechanics,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -1167,7 +1166,7 @@ $53^\circ$N. La velocità del Sole rispetto alla persona, misurata da quest'ulti
 
 
 
-<span class="atom-split" id="_q25" data-atom="_q25" data-title="F=ma 2022 — Quesito 25" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="PhODS Mock F=ma 2022 (simulazione non ufficiale) — Quesito 25" data-tags="kg/prova,comp/phods-mock,cluster/Meccanica,object/rod,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

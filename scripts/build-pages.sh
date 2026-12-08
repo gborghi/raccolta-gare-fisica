@@ -11,6 +11,7 @@ export NODE_OPTIONS="${NODE_OPTIONS:---max-old-space-size=12288}"
 CONC="${QUARTZ_CONCURRENCY:-}"            # set 1 on machines with <16 GB RAM
 
 node scripts/check-conflict-copies.mjs content   # stop subito se content/ ha copie in conflitto di Dropbox
+node scripts/apply-site-cleanup.mjs              # doppioni, pagine di prova e file di servizio da non pubblicare (scripts/site-cleanup.json)
 node scripts/inline-tikz.mjs               # tikz-svg/*.svg -> inline figures (same rule as preprocess)
 node scripts/fix-content-links.mjs         # figure paths, concept links, PDF -> Drive, ...
 node scripts/fix-comp-labels.mjs           # full competition names in prova titles ("Svizze" -> "Svizzera")
@@ -30,6 +31,8 @@ node scripts/build-search-tiers.mjs          # tiered search: static/search-t{0.
 node shrink_build.mjs
 : > public/.nojekyll
 node scripts/fix-404.mjs
+node scripts/write-redirects.mjs                 # vecchi URL delle prove tolte o rinominate -> nuova pagina (#qNN compreso)
+CANONICAL_BASE=https://gborghi.github.io/raccolta-gare-fisica node scripts/add-canonical.mjs public   # un solo host per Google
 # index.css/prescript.js/postscript.js keep their names on every release but Cloudflare serves them
 # `immutable` for a week: a phone with an old cached postscript.js next to the new HTML got a lens
 # that opened nothing. ?v=<hash> in every HTML page => new release = new URL.

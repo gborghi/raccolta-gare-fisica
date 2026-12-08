@@ -19,18 +19,10 @@ tags:
 
 **tdirect**
 
-Theory
-Italy
-AT2
-page 1 of 4
 Te
 pe
 vg
 
-Theory
-Italy
-AT2
-page 2 of 4
 vp
 
 tdirect
@@ -41,18 +33,10 @@ T
 
 T(p)
 
-Theory
-Italy
-AT2
-page 3 of 4
 Ep
 v
 A
 
-Theory
-Italy
-AT2
-page 4 of 4
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]

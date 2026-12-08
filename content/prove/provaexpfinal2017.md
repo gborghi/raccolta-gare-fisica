@@ -30,7 +30,7 @@ $$R_x = \frac{R_2 \cdot R_3}{R_4} \quad (1)$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questa 1** (5 punti): Dimostra il rapporto (1).
+**Quesito 1** (5 punti): Dimostra il rapporto (1).
 
 Il circuito di misura utilizzato è un ponte di Wheatstone. Considerando il circuito in equilibrio (galvanometro a corrente zero), dimostra che la resistenza sconosciuta $R_x$ soddisfa la relazione:
 
@@ -79,7 +79,7 @@ $$V_g = E \cdot \frac{R_x R_4 - R_2 R_3}{(R_x + R_3)(R_2 + R_4) + R_g\left(\frac
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questa 2** (5 punti): Dimostra il rapporto (2).
+**Quesito 2** (5 punti): Dimostra il rapporto (2).
 
 Considerando lo stesso circuito di ponte di Wheatstone con il galvanometro sostituito da un voltmeter di resistenza finita $R_g$, dimostra che la tensione rilevata dal voltmeter è:
 
@@ -133,7 +133,7 @@ Explique como determinar o valor do resistor desconhecido e determine o seu valo
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 3** (10 punti): Completa la tabella di seguito con i valori dei resistori utilizzati in Figura 8 ((a) con i rispettivi valori di errore delle misure.
+**Quesito 3** (10 punti): Completa la tabella di seguito con i valori dei resistori utilizzati in Figura 8 ((a) con i rispettivi valori di errore delle misure.
 
 *Table I  Risultati sperimentali di Fig. 8(a):*
 
@@ -203,7 +203,7 @@ Explain how to determine the value of the unknown resistor and determine its val
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 4** (20 punti): Completa la tabella seguente con i valori ottenuti in $R_2$ (decade) e $R_x$ quando in equilibrio e rispettiva temperatura con i valori di errore.
+**Quesito 4** (20 punti): Completa la tabella seguente con i valori ottenuti in $R_2$ (decade) e $R_x$ quando in equilibrio e rispettiva temperatura con i valori di errore.
 
 | Valor do resistor limitador ($\Omega$) | $R_2$ (década) | $R_x$ | Temperatura |
 |----------------------------------------|----------------|-------|-------------|
@@ -280,7 +280,7 @@ Explain how to determine the value of the unknown resistor and determine its val
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questa 5** (15 punti): Considerando che la condizione iniziale del problema sono i valori di temperatura iniziale $T_0$ e $R_0$  i valori ottenuti alla temperatura ambiente della domanda 3  scriva la possibile equazione del rapporto tra variabile elettrica (resistenza, voltage o corrente) e temperatura, giustificando la sua scelta e linearizzando l'equazione ottenuta.
+**Quesito 5** (15 punti): Considerando che la condizione iniziale del problema sono i valori di temperatura iniziale $T_0$ e $R_0$  i valori ottenuti alla temperatura ambiente della domanda 3  scriva la possibile equazione del rapporto tra variabile elettrica (resistenza, voltage o corrente) e temperatura, giustificando la sua scelta e linearizzando l'equazione ottenuta.
 
 **Dicen:** L'equazione presunta (escluse le costanti) assomiglia a una delle seguenti, dove $R$ è la resistenza $R_x$, $V$ è la tensione, $I$ il corrente, $A$ e $B$ sono costanti e $T$ è la temperatura in kelvin:
 
@@ -339,7 +339,7 @@ Explain how to determine the value of the unknown resistor and determine its val
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 6** (20 punti): Utilizza i risultati ottenuti dalle domande 4 e 5 e grafica appropriatamente il valore della resistenza decennale $R_2$ in equilibrio a temperatura.
+**Quesito 6** (20 punti): Utilizza i risultati ottenuti dalle domande 4 e 5 e grafica appropriatamente il valore della resistenza decennale $R_2$ in equilibrio a temperatura.
 
 (Foli di carta di millimetro forniti nelle pagine seguenti.)
 
@@ -380,7 +380,7 @@ Explain how to determine the value of the unknown resistor and determine its val
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questa 7** (10 punti): Ottieni i valori dei coefficienti lineari e angolari della linea retta e li relati alle costanti $A$ e $B$ della resistenza $R_x$ (termopar) con le rispettive unità.
+**Quesito 7** (10 punti): Ottieni i valori dei coefficienti lineari e angolari della linea retta e li relati alle costanti $A$ e $B$ della resistenza $R_x$ (termopar) con le rispettive unità.
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -425,7 +425,7 @@ Qual foi a função do potenciômetro Pot1? E do Pot2? Justifique a sua resposta
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questa 8 Defetto** (15 punti):
+**Quesito 8 Defetto** (15 punti):
 
 Dopo aver regolato i potenziometri Pot1 e Pot2, si consiglia di toglierli dal circuito con molta attenzione (evitare di muoversi sull'asse) e di misurare i rispettivi valori utilizzati, completando la tabella seguente:
 

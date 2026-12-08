@@ -19,10 +19,6 @@ tags:
 
 **vrms**
 
-Theory
-Italy
-T1
-page 1 of 5
 
 N
 R
@@ -40,10 +36,6 @@ i = 1 $\dots$ N f0
 N
 c
 
-Theory
-Italy
-T1
-page 2 of 5
 
 vrms
 N fi
@@ -71,10 +63,6 @@ N mg R
 vrms
 mg
 
-Theory
-Italy
-T1
-page 3 of 5
 
 Rg
 Rg
@@ -94,10 +82,6 @@ Rg
 v0
 Rg
 
-Theory
-Italy
-T1
-page 4 of 5
 
 r Rg v0 n
 mS
@@ -116,10 +100,6 @@ n(r)
 $m'$
 r
 
-Theory
-Italy
-T1
-page 5 of 5
 
 (r)
 $m'$
@@ -145,10 +125,6 @@ r
 
 **vrms**
 
-Theory
-Italy
-T1
-Page 1 of 5
 
 N
 R
@@ -166,10 +142,6 @@ i = 1 $\dots$ N f0
 N
 c
 
-Theory
-Italy
-T1
-Page 2 of 5
 
 Other
 N fi
@@ -197,10 +169,6 @@ N mg R
 Other
 mg
 
-Theory
-Italy
-T1
-Page 3 of 5
 
 Rg
 Rg
@@ -220,10 +188,6 @@ Rg
 v0
 Rg
 
-Theory
-Italy
-T1
-Page 4 of 5
 
 r Rg v0 n
 mS
@@ -242,10 +206,6 @@ n(r)
 $m'$
 r
 
-Theory
-Italy
-T1
-page 5 of 5
 
 (r)
 $m'$

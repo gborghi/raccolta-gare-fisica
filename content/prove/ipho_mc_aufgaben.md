@@ -36,7 +36,7 @@ D … the buoyant force on the body equals the drag force.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sinking body**
+**Corpo che affonda**
 
 Quando un corpo solido di densità $1{,}80\ \mathrm{g\,cm^{-3}}$ si scende a velocità costante in olio viscoso di densità $0{,}90\ \mathrm{g\,cm^{-3}}$, allora …
 
@@ -85,7 +85,7 @@ D The cork sinks to the bottom of the bucket.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cork in a bucket**
+**Sughero in un secchio**
 
 Un secchio pieno di acqua è sospeso da una corda. All'interno del secchio c'è un cannuccio attaccato al fondo del secchio da un filo. Quando il filo è tagliato, il canne si eleva alla superficie dell'acqua. Quando la corda che tiene il secchio viene tagliata, il secchio cade verso il basso insieme al suo contenuto.
 
@@ -191,7 +191,7 @@ D The water levels in all glasses are unchanged.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ice cubes in a glass**
+**Cubetti di ghiaccio in un bicchiere**
 
 Un cubo di ghiaccio flotta in ciascuno dei tre bicchieri pieni di acqua. Il cubo di ghiaccio in vetro 1 ha una bolla d'aria all'interno, il cubo di ghiaccio in vetro 2 ha un nucleo di acqua liquida, e in vetro 3 galleggia un cubo di ghiaccio con un nucleo di alluminio.
 
@@ -328,7 +328,7 @@ D At the bottom of the inclined planes both boxes have the same speed.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sliding boxes**
+**Scatole che scivolano**
 
 Due scatole slide frictionlessly giù piani inclinati dalla stessa altezza. I due piani inclinati hanno pendenze diverse, ma entrambe le scatole discendono la stessa differenza totale di altezza. Una scatola è doppia più pesante dell'altra.
 
@@ -418,7 +418,7 @@ D This cannot be answered as stated.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Puck on a thread**
+**Puck su un filo**
 
 Un piccolo puck può muoversi senza frattura su un tavolo a cuscino d'aria. È attaccato da un filo sottile a un bastone fisso e viene ora dato un push in modo che ruota intorno al bastone, con il filo sempre-taut che ruota intorno al bastone.
 
@@ -524,7 +524,7 @@ D $32\,I$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Rotating cube**
+**Cubo rotante**
 
 Let $I$ indica il momento di inerzia di un cubo che ruota intorno ad un asse attraverso i centri di due facce opposte. Lasciate che il lato lato del cubo sia $a$.
 
@@ -749,7 +749,7 @@ D $2{,}8\ \mathrm{Hz}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Double spring pendulum**
+**Pendolo a doppia molla**
 
 In each of the two spring pendulums shown, a body of mass $m$ oscillates frictionlessly. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse, cosicché i corpi oscillano con frequenze diverse:
 
@@ -802,7 +802,7 @@ D The force stays the same.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Coulomb force**
+**Forza di Coulomb**
 
 Due sfere di metallo cariche di dimensioni uguali sono a una grande distanza l'una dall'altra. La carica di una sfera è tre volte più grande di quella dell'altra. La forza che le sfere esercitano l'una sull'altra è $F$. Le sfere sono ora messe in contatto e poi posizionate a una distanza due volte più grande dell'inizio.
 
@@ -855,7 +855,7 @@ D 3
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Coaxial cable**
+**Cavo coassiale**
 
 Un cavo coaxial consiste di un lungo cilindro sottile con resistività $\rho_1$, circondato da un cilindro vuoto con resistività $\rho_2 > \rho_1$. Un flusso di grandezza $I$ scorre attraverso il cavo.
 
@@ -1128,7 +1128,7 @@ Which of the graphs shows a physically possible process?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Conducting Loop Falling in a Magnetic Field**
+**Spira conduttrice che cade in un campo magnetico**
 
 Un quadrato conduttore loop di lunghezza di bordo $a$, resistenza $R$ e massa $m$ cade da rest in una regione di larghezza $b > a$ che contiene un campo magnetico uniforme di densità di flusso $\vec{B}$, orientato verso il piano del disegno. I grafici A, B, C e D sono destinati a rappresentare la velocità del loop conduttore come funzione di tempo per varie forze di campo magnetico.
 
@@ -1171,7 +1171,7 @@ D $2{,}3\ \mathrm{A}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pentagon of Resistors**
+**Pentagono di resistori**
 
 Una batteria con una voltage di $9{,}0\ \mathrm{V}$ è collegata in serie con un ammetro ideale. Questa combinazione di serie può essere collegata a due angoli del pentagono resistente mostrato (con resistenze $4{,}0\ \Omega$, $5{,}0\ \Omega$, $6{,}0\ \Omega$, $7{,}0\ \Omega$, $8{,}0\ \Omega$).
 
@@ -1363,7 +1363,7 @@ Which of the following circuit diagrams (A–D) correctly represents the circuit
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Alternating current circuit**
+**Circuito in corrente alternata**
 
 Un resistore con valore di resistenza $R$, un condensatore di capacità $C$ e una bobina di induttanza $L$ sono collegati a una fonte di voltaggio alternato con ampiezza $U$. Il grafico seguente mostra l'ampiezza $I$ del corrente nel circuito come funzione della frequenza $f$ del sinusoidal alternating voltage.
 
@@ -2336,7 +2336,7 @@ D $6{,}0\ \mathrm{GHz}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Two transmitters**
+**Due trasmettitori**
 
 Due identici dipoli elettrici trasmettenti, orientati perpendicolare al piano del disegno, irradiano nello spazio in fase con frequenza $f$ dai punti $S_1$ e $S_2$. Un ricevitore E è spostato, partendo da $S_2$, lungo un cerchio intorno a $S_1$. La distanza $S_1 S_2 = 20\ \mathrm{cm}$. L'intensità misurata come funzione dell'angolo $\alpha$ mostra clear maxima e minima.
 
@@ -2434,7 +2434,7 @@ Which of the spectra shown below (A–D), scaled linearly in wavelength, correct
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spectra**
+**Spettri**
 
 Gli atomi di un elemento fittizio occupano stati sui livelli energetici.
 
@@ -2599,7 +2599,7 @@ D $8\,P$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Power of wind turbines**
+**Potenza delle turbine eoliche**
 
 Le turbine eoliche generano energia elettrica utilizzando energia da vento a generatori di guida. A moderata velocità del vento, la potenza resa disponibile dal vento di una turbina, e quindi teoricamente la massima potenza utilizzabile, è $P$.
 

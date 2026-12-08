@@ -19,19 +19,11 @@ tags:
 
 **Italy**
 
-Theory
-Italy
-T2
-page 1 of 6
 mm
 Tm
 mw
 Tw
 
-Theory
-Italy
-T2
-page 2 of 6
 
 cVw
 cVm
@@ -49,15 +41,7 @@ P
 S
 P
 
-Theory
-Italy
-T2
-page 3 of 6
 
-Theory
-Italy
-T2
-page 4 of 6
 
 P
 P
@@ -89,10 +73,6 @@ $\delta z2$
 $\delta z3$
 percorsa
 
-Theory
-Italy
-T2
-page 5 of 6
 
 (where
 ) and height of .
@@ -103,10 +83,6 @@ $\lambda L/2$
 L $\gg\lambda$
 h
 
-Theory
-Italy
-T2
-page 6 of 6
 d
 $\rho$
 d0
@@ -124,19 +100,11 @@ A0
 
 **Italy**
 
-Theory
-Italy
-T2
-Page 1 of 6
 mm
 Tm
 mw
 Tw
 
-Theory
-Italy
-T2
-Page 2 of 6
 
 CW
 Cvm
@@ -154,15 +122,7 @@ P
 S
 P
 
-Theory
-Italy
-T2
-Page 3 of 6
 
-Theory
-Italy
-T2
-Page 4 of 6
 
 P
 P
@@ -194,10 +154,6 @@ $\delta z2$
 $\delta z3$
 route
 
-Theory
-Italy
-T2
-Page 5 of 6
 
 (where
 ) and height of .
@@ -208,10 +164,6 @@ $\lambda L/2$
 L $\gg\lambda$
 h
 
-Theory
-Italy
-T2
-Page 6 of 6
 d
 $\rho$
 d0

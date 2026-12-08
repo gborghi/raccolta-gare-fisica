@@ -17,24 +17,12 @@ tags:
 
 
 
-Experiment
-Italy
-E2
-page 1 of 13
 
-Experiment
-Italy
-E2
-page 2 of 13
 
 x
 y
 $y_0$
 
-Experiment
-Italy
-E2
-page 3 of 13
 Il potenziale a gobba di cammello della trappola magnetica funziona come un oscillatore
 unidimensionale. Ciò vuol dire che se si allontana di poco la grafite dalla posizione di equilibrio
 lungo l'asse
@@ -46,10 +34,6 @@ $\chi$
 Q
 $\mu\text{A}$
 
-Experiment
-Italy
-E2
-page 4 of 13
 
 1.
 2.
@@ -64,10 +48,6 @@ di rompere le sbarrette di grafite riducendole alla lunghezza richiesta dal prob
 8.
 9.
 
-Experiment
-Italy
-E2
-page 5 of 13
 10.
 11.
 12.
@@ -97,10 +77,6 @@ $-23$
 g
 2
 
-Experiment
-Italy
-E2
-page 6 of 13
 
 M
 m
@@ -127,10 +103,6 @@ $x_P$
 x
 x
 
-Experiment
-Italy
-E2
-page 7 of 13
 
 $B_0$
 B
@@ -148,10 +120,6 @@ M
 x
 R
 
-Experiment
-Italy
-E2
-page 8 of 13
 
 6.
 7.
@@ -201,16 +169,8 @@ $u^2$
 $(1+u^2)^5$
 $y_0$
 
-Experiment
-Italy
-E2
-page 9 of 13
 $\chi$
 
-Experiment
-Italy
-E2
-page 10 of 13
 
 $\chi$
 y0
@@ -236,16 +196,8 @@ $C_1$
 l
 A
 
-Experiment
-Italy
-E2
-page 11 of 13
 $\chi$
 
-Experiment
-Italy
-E2
-page 12 of 13
 
 Si osserva che l'oscillazione della barra di grafite è frenata dall'attrito con l'aria. Si vuole capire
 qual è la dipendenza dell'attrito dalla forma della sbarretta di grafite (diametro e lunghezza) per
@@ -297,10 +249,6 @@ T
 mR
 $\tau$
 
-Experiment
-Italy
-E2
-page 13 of 13
 
 $a_n$
 S

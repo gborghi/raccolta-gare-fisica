@@ -103,7 +103,7 @@ Usando $\theta$ para indicar a temperatura do café e $t$ para o tempo transcorr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 2** *(esclusiva per gli studenti del corso 9°)*
+**Quesito 2** *(esclusiva per gli studenti del corso 9°)*
 
 Le risposte alle domande 1, 2 e 3 sono basate sulle informazioni del grafico di raffreddamento (temperatura in funzione del tempo) di 1,0 kg di caffè caldo conservato in una bottiglia termico.
 
@@ -416,7 +416,7 @@ Qual a aceleração ascendente do foguete entre 0 e 2 segundos?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 7** *(esclusiva per gli studenti del corso 9°)*
+**Quesito 7** *(esclusiva per gli studenti del corso 9°)*
 
 Il diagramma di seguito mostra i quattro passaggi del lancio di un razzo:
 
@@ -815,7 +815,7 @@ Um submarino é projetado para resistir a pressões de até 10 atm. Qual a profu
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 12** *(esclusiva per gli studenti del corso 9°)*
+**Quesito 12** *(esclusiva per gli studenti del corso 9°)*
 
 Un sottomarino è progettato per resistere a pressioni fino a 10 atm. Qual è la profondità massima che questo sottomarino può immergere?
 

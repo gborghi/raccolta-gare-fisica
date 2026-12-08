@@ -32,7 +32,7 @@ Um chuveiro elétrico de 6.000 W fica ligado em média 10 minutos por dia. Num m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 1** *(esclusiva per i 9° anno di età) *
+**Quesito 1** *(esclusiva per i 9° anno di età) *
 
 Un bagno elettrico di 6.000 W è collegato per una media di 10 minuti al giorno. In un mese di 30 giorni, qual è il prezzo di consumo di questa doccia, considerato che il valore di kWh è di R\$0,10?
 
@@ -80,7 +80,7 @@ Sabendo que as dimensões da permissividade elétrica são $[\varepsilon_0] = \m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 2** *(esclusiva per i bambini del 9° anno)*
+**Quesito 2** *(esclusiva per i bambini del 9° anno)*
 
 La teoria elettromagnetica di Maxwell ha permesso di determinare il valore della velocità della luce ($c$) nel vuoto a partire dalla permissività elettrica ($\varepsilon_0$) e dalla permeabilità magnetica ($\mu_0$) secondo il rapporto:
 
@@ -504,7 +504,7 @@ Um asteróide se aproxima em direção à Terra. Caso não houvesse a ação da 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 9** *(esclusiva per i bambini del 9° anno) *
+**Quesito 9** *(esclusiva per i bambini del 9° anno) *
 
 Un asteroide si avvicina verso la Terra. Se non fosse per l'azione della forza di gravità l'asteroide passerebbe a una distanza $d$ dalla Terra. Disegna un possibile percorso di questo asteroide, con l'influenza dell'azione della gravità, indicando l'asteroide in un punto prima e dopo l'avvicinamento e indicando la Terra.
 
@@ -548,7 +548,7 @@ A velocidade de lançamento de um projétil é quatro vezes maior que a velocida
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 10** *(esclusiva per i bambini di 9° anno)*
+**Quesito 10** *(esclusiva per i bambini di 9° anno)*
 
 La velocità di lancio di un proiettile è quattro volte superiore alla velocità massima. Determina l'angolo di lancio $\theta_0$.
 

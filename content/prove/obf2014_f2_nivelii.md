@@ -32,7 +32,7 @@ b) Qual a densidade do cristal?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 1** *(esclusiva per studenti della prima elementare)*
+**Quesito 1** *(esclusiva per studenti della prima elementare)*
 
 Considerate un semplice cristallo cubo con parametro di rete $a$, in cui ogni cellula unitaria ha solo 1 atomo.
 
@@ -87,7 +87,7 @@ b) Qual(is) o(s) terceiro(s) vizinho(s) do átomo 1?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 2** *(esclusiva per i bambini della prima elementare)*
+**Quesito 2** *(esclusiva per i bambini della prima elementare)*
 
 Considerando solo la cellula con gli atomi numerati, per l'atomo 1 gli atomi 2, 4 e 5 sono chiamati **primi vicini** perché sono i più vicini a 1. Analogamente si definiscono secondi e terzi vicini. Rispondi a questa cellula:
 
@@ -370,7 +370,7 @@ c) Qual a aceleração média entre $12$ e $18\,\text{s}$?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 7** *(esclusiva per studenti della prima elementare)*
+**Quesito 7** *(esclusiva per studenti della prima elementare)*
 
 Un veicolo che viaggia in linea retta dal punto A al punto B ha un problema motore che causa una perdita di olio. Una goccia di olio cade dal motore ogni $3\,\text{s}$ e la figura seguente mostra il modello dei marchi di olio sull'asfalto della strada.
 
@@ -428,7 +428,7 @@ Uma bola de futebol é deixada cair de uma altura de $2{,}4\,\text{m}$, colide c
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 8** *(esclusiva per studenti della prima elementare)*
+**Quesito 8** *(esclusiva per studenti della prima elementare)*
 
 Una palla da calcio viene lasciata cadere da una altezza di $2{,}4\,\text{m}$, si incollerà con il pavimento rigido e ritornerà a una altezza di $1{,}8\,\text{m}$. Sotto l'aspetto della resistenza all'aria:
 

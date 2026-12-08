@@ -19,20 +19,12 @@ tags:
 
 **Kave**
 
-Theory
-Italy
-AT1
-page 1 of 5
 U
 Vrc
 Kave
 $\gamma$
 Mdm
 
-Theory
-Italy
-AT1
-page 2 of 5
 r
 Rg
 v(r)
@@ -43,15 +35,7 @@ r
 Rg
 r $\geq Rg$
 
-Theory
-Italy
-AT1
-page 3 of 5
 
-Theory
-Italy
-AT1
-page 4 of 5
 =
 (
 )
@@ -71,10 +55,6 @@ $m'$
 (r)
 $\rho dm$
 
-Theory
-Italy
-AT1
-page 5 of 5
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Fluid Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -88,20 +68,12 @@ page 5 of 5
 
 **Kave**
 
-Theory
-Italy
-AT1
-Page 1 of 5
 U
 Other
 Kave
 $\gamma$
 Mdm
 
-Theory
-Italy
-AT1
-Page 2 of 5
 r
 Rg
 v(r)
@@ -112,15 +84,7 @@ r
 Rg
 r $\geq Rg$
 
-Theory
-Italy
-AT1
-Page 3 of 5
 
-Theory
-Italy
-AT1
-Page 4 of 5
 =
 (
 )
@@ -140,10 +104,6 @@ $m'$
 (r)
 $\rho dm$
 
-Theory
-Italy
-AT1
-page 5 of 5
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Fluid Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]

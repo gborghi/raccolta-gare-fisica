@@ -53,7 +53,7 @@ Podemos dizer das quatro afirmações acima que:
 
 **Testo 1**  Il design del modello PRIUS di Toyota è innovativo. Il suo Motore Multiplo Ibrido (Hybrid Synergy Drive) sintetizza la conoscenza della fisica fino alla fine del XIX secolo: la Meccanica Classica, la Termodinamica e l'Elettromagnetismo. Il MCI è rappresentato da 4 pistoni avvolti da cilindri da 1500 cm3. Due Motori/Generatori elettromagnetici (MEG-1 e MEG-2) funzionano come motori che consumano elettricità o come generatori. L'insieme consuma in media 4,3 litri di benzina per 100 km. Al raggiungimento di una velocità di circa 27 km/h, il MCI entra in scena. Il sistema di frenata rigenerativa sfrutta l'energia cinetica del veicolo per ricaricare le batterie. La consumazione reale varia da 17,0 km/l a 42,5 km/l.
 
-**Questione 1** (obbligo per i secondari)
+**Quesito 1** (obbligo per i secondari)
 
 Dopo aver letto il testo sopra, due studenti hanno discusso di ciò che avevano capito e hanno avuto il seguente dialogo:
 
@@ -143,7 +143,7 @@ Qual é a porcentagem aproximada de energia que chega às rodas do veículo e é
 
 **Testo 2**  Si stima che per ogni 100 litri (l) (o 100%) di benzina inseriti in un'automobile, il 62% sono le perdite termiche dell'MCI nel trasformare l'energia chimica in calore; il 17% sono perdute nei semafori, nei congestioni, ecc. Così è rimasto il 21%. Il 2% di tale importo viene speso per l'aria condizionata, il motore di pulitore del parabrezza, la radio, ecc.; il 6% per lo scatto dei diversi tipi di trasmissione necessari per la movimentazione dell'automobile. Vedete che su ogni 100 litri acquistati, solo 13 vengono utilizzati per girare le gomme dell'auto. Purtroppo non tutta questa energia viene utilizzata, poiché il 4% viene perso per lo scatto cinetico delle gomme con il suolo e il 2% per la resistenza dell'aria quando l'auto si muove, lasciando solo il 7% per il movimento dell'auto.
 
-**Questione 2** (obbligo per i secondari)
+**Quesito 2** (obbligo per i secondari)
 
 Qual è l'approfondita percentuale di energia che arriva alle ruote del veicolo e che viene utilizzata per la sua mobilità sull'asfalto?
 
@@ -1203,7 +1203,7 @@ Aproximando-se a energia química contida em um litro de gasolina para $30 \time
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 16** (obbligo per i secondari)
+**Quesito 16** (obbligo per i secondari)
 
 Approfondendo l'energia chimica contenuta in un litro di benzina per $30 \times 10^6$ J e considerando che una tipica auto di 1000 cm3 (un Mille, per esempio) fa circa 15 km/l sulla strada, sapendo anche che solo il 13% dell'energia generata nel MCI va ai pneumatici, si chiede: qual è il valore medio della forza prodotta dai pneumatici sull'asfalto per mantenere l'auto alla velocità costante per 15 km?
 
@@ -1826,7 +1826,7 @@ Vamos supor que o motor de 4 cilindros (texto 5) tenha eficiência de 0,21, como
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 24** (obbligo per i secondari)
+**Quesito 24** (obbligo per i secondari)
 
 Supponiamo che il motore a 4 cilindri (testo 5) abbia un'efficienza di 0.21 come nel testo 2, e fornisca 140 J per ciclo per cilindro. Se il motore esplode a 25 cicli al secondo e la quantità di energia è $30 \times 10^6$ J per litro, quanto tempo ci vorrà per un'auto per consumare un serbatoio da 40 litri?
 
@@ -2240,7 +2240,7 @@ Destas afirmações conclui-se que:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questa 30**
+**Quesito 30**
 
 Dopo tutta questa discussione, andiamo in macchina. Il sistema di frenatura di un'automobile utilizza un fluido per i frenati che collega la forza applicata al pedal alle ruote dell'automobile:
 

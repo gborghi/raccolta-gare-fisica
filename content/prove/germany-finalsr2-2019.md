@@ -47,7 +47,7 @@ How does the cork move relative to the bucket immediately after the rope and thr
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Testione 1  Cork in scatola (Testione MC) (5 Pt.)**
+**Compito 1 — Sughero nel secchio (compito a scelta multipla) (5 punti)**
 
 Un vassoio pieno di acqua è appeso a una corda. Nel bacino, come illustrato qui, è presente una forca, fissata con un filo al fondo dell'eimer. Quando il filo viene tagliato, la forca sale sulla superficie dell'acqua. Se la corda viene tagliata dal bidone, il contenuto cade.
 
@@ -78,7 +78,7 @@ Come si muove il canne rispetto al secchio immediatamente dopo che la corda e il
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Task 1  Cork in the bucket (MC task) (5%)**
+**Task 1 — Cork in the bucket (Multiple-Choice Task) (5 pts.)**
 
 A bucket filled with water is hung on a rope. The bucket contains, as shown below, a cork attached to the bottom of the bucket by a thread. When the thread is cut, the cork rises to the water's surface. If the rope is cut from the bucket, the bucket will fall down with content.
 
@@ -139,7 +139,7 @@ Which of the following graphs correctly represents the speed $v$ of the body as 
 
 <div class="qlang-split" data-lang="it"></div>
 
-- La missione 2 - Movimento! (Tasso MC) (5%)
+**Compito 2 — Movimento! (compito a scelta multipla) (5 punti)**
 
 **German.** Il grafico di seguito mostra l'accelerazione $a$ di un corpo in movimento unidimensional come funzione del tempo $t$.
 
@@ -355,7 +355,7 @@ How big is the smallest amount of current that flows through the ammeter?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Testione 5  Fino a resistenza (Testione MC)**
+**Compito 5 — Pentagono di resistori (compito a scelta multipla)**
 
 **German.** Una batteria con una tensione di $9{,}0\ \text{V}$ è collegata in serie con un amperimetro ideale. Il circuito di fila può essere collegato a due angoli del cinquecento di resistenza raffigurato.
 
@@ -388,7 +388,7 @@ Quanto è grande la minima quantità di corrente che scorre attraverso l'ammetro
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the types of tests to be performed:
+**Task 5 — Resistor pentagon (Multiple-Choice Task)**
 
 A battery with a voltage of $9{,}0\ \text{V}$ is switched on in a row with an ideal ammeter. The series circuit may be connected to any two corners of the resistance fixture shown.
 
@@ -455,7 +455,7 @@ Which of the following circuit diagrams correctly represents the circuit used?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Testione 7  Circuito RLC (Testione MC)**
+**Compito 7 — Circuito RLC (compito a scelta multipla)**
 
 Un resistore con resistenza $R$, un condensatore di capacità $C$ e una coil di induttura $L$ sono collegati a una sorgente di voltazione alternativa. L'amplitudine della tensione di cambio è $U$ e le componenti possono essere considerate ideali.
 
@@ -526,7 +526,7 @@ Which of the following graphs represent the cycle correctly?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Testione 9  Circolo (Testione MC)**
+**Compito 9 — Processo ciclico (compito a scelta multipla)**
 
 Un gas ideale passa attraverso un processo circolare. Partendo dallo stato $A$, si riscaldano a un volume costante fino a uno stato $B$, poi si espandono fino a uno stato $C$ senza cambiamento di temperatura e, infine, si ripreso isobaramente allo stato di partenza $A$.
 
@@ -563,7 +563,7 @@ Quali dei seguenti grafici rappresentano correttamente il ciclo?
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following table shows the results of the calculation of the total number of samples:
+**Task 9 — Cyclic process (Multiple-Choice Task)**
 
 The ideal gas is going through a circular process. Starting from the $A$ state, it is first heated to a constant volume to a state $B$, then expands to a state $C$ without temperature change and is finally compressed back to the starting state $A$.
 
@@ -677,7 +677,7 @@ Gli elementi riscaldanti sono progettati in modo tale da riscaldare simultaneame
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the main types of ice cream:
+**Task 10 — Melting ice (Multiple-Choice Task)**
 
 On a cold winter's day, three identical, non-isolated wooden boxes are placed in front of the house, each filled with the same amount of ice of $0{,}0\ ^\circ\text{C}$ temperature. To melt the ice, an electric heating element is placed in each of the boxes. The heating elements are identical but operate at different voltages.
 
@@ -750,7 +750,7 @@ Determine both the capacitance of the capacitor and the resistance value of the 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tasso 11  Discarico del condensatore**
+**Compito 11 — Scarica del condensatore**
 
 **German.** Un condensatore carico viene scaricato con una resistenza sconosciuta. Nella parte sinistra delle tabelle riportate sotto è indicato il flusso di scarica $I$ del condensatore, a seconda del tempo $t$.
 
@@ -781,7 +781,7 @@ Nota: non è noto a quali voltaggi il condensatore è stato caricato nei due esp
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the types of electrical equipment used:
+**Task 11 — Capacitor discharge**
 
 **German.** A charged capacitor is discharged via an unknown resistance. The output current $I$ of the capacitor is shown in the left of the tables below depending on the time $t$.
 
@@ -877,7 +877,7 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 
 <div class="qlang-split" data-lang="en"></div>
 
-Task 12 — Supernova in Barnard's Galaxy
+**Task 12 — Supernova in Barnard’s Galaxy**
 
 **German.** In a supernova in Barnard's Galaxy, a neighboring galaxy of our Milky Way, a photon and a proton set off for Earth at the same time. There, the proton is recorded $72$ hours after the photon. The total energy of the proton is
 
@@ -951,7 +951,7 @@ The heat of condensation released during condensation reduces the cooling rate o
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Tasso 13  Pacchi di aria ascendenti e nuvole di sorgente**
+**Compito 13 — Porzioni d’aria in salita e nuvole cumuliformi**
 
 **German.** Prima di un mattino di estate la temperatura dell'aria sul suolo è $\vartheta_0 = 13\ ^\circ\text{C}$. Con l'altezza del suolo, la temperatura diminuisce di $0{,}50\ \text{K}$ per $100\ \text{m}$. Supponiamo che questa stratificazione della temperatura dell'aria ambiente rimanga costante durante tutto il giorno.
 
@@ -989,7 +989,7 @@ Il calore di condensazione rilasciato durante la condensazione riduce il tasso d
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following is the list of the airlines that are responsible for the operation of the airline:
+**Task 13 — Rising air parcels and cumulus clouds**
 
 Early on a summer morning, the air temperature on the ground is $\vartheta_0 = 13\ ^\circ\text{C}$. The temperature decreases with the height above the ground by approximately $0{,}50\ \text{K}$ per $100\ \text{m}$ height. Assume that this temperature layer of ambient air remains constant throughout the day.
 

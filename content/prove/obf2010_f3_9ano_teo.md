@@ -280,7 +280,7 @@ máxima $(\Delta x)$ da mola? (desconsidere todos os efeitos de quaisquer tipos 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Questione 6  Un carrello di massa m a velocità v si muove su una superficie orizzontale in conformità a
+Quesito 6  Un carrello di massa m a velocità v si muove su una superficie orizzontale in conformità a
 figura qui sotto. Questo carro si scontrerà con un'uscita di k-constant. Determina qual è la deformazione
 massimale $(\Delta x)$ della mola? (non si considerano tutti gli effetti di qualsiasi tipo di attrito in questo sistema).
 

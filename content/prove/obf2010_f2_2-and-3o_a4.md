@@ -37,7 +37,7 @@ Dois blocos são posicionados sobre uma superfície horizontal e sem atrito e co
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 1** *(esclusiva per studenti della seconda elementare)*
+**Quesito 1** *(esclusiva per studenti della seconda elementare)*
 
 Due blocchi sono posizionati su una superficie orizzontale e senza attrito e collegati da una molla che viene compressa. Immediatamente dopo la liberazione dei blocchi, il blocco di massa $m_1 = 1{,}8\ \text{kg}$ acquista una velocità $2{,}0\ \text{m/s}$. Determina la velocità del blocco $m_2 = 1{,}2\ \text{kg}$ immediatamente dopo la liberazione della mola (valore e unità).
 
@@ -90,7 +90,7 @@ Um corpo tem um peso de $100\ \text{N}$ na superfície da Terra. Qual é o peso 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 2** *(esclusiva per studenti della seconda elementare)*
+**Quesito 2** *(esclusiva per studenti della seconda elementare)*
 
 Un corpo ha un peso di $100\ \text{N}$ sulla superficie della Terra. Qual è il peso equivalente di questo corpo quando posizionato a una distanza di un raggio terrestre sopra la superficie della Terra?
 
@@ -501,7 +501,7 @@ Determine a magnitude de uma força $f$, sua direção e sentido, e o ponto em q
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 9** *(esclusiva per studenti della seconda elementare)*
+**Quesito 9** *(esclusiva per studenti della seconda elementare)*
 
 Una barra di lunghezza $3d$ (massa scarsa) articolata al punto W è sottoposta alle estremità a due forze di magnitudo $F$ come illustrato nella figura seguente.
 
@@ -632,7 +632,7 @@ Determine os valores das tensões $T_1$, $T_2$ e $T_3$ como função de $W$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Questione 11** *(esclusiva per studenti della seconda classe)*
+**Quesito 11** *(esclusiva per studenti della seconda classe)*
 
 Un corpo di peso $W$, appeso verticalmente, è in equilibrio come indicato nel diagramma seguente. $T_1$, $T_2$ e $T_3$ rappresentano le tensioni delle corde che supportano il peso $W$.
 

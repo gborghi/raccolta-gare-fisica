@@ -19,10 +19,6 @@ tags:
 
 **Italy**
 
-Theory
-Italy
-AT3
-page 1 of 4
 
 A1
 A2
@@ -31,10 +27,6 @@ wr
 wm
 $w\Lambda$
 
-Theory
-Italy
-AT3
-page 2 of 4
 
 a(t)
 a(t)
@@ -44,10 +36,6 @@ $(\Omega -1$)
 
 $(\Omega -1$)
 
-Theory
-Italy
-AT3
-page 3 of 4
 
 ε $\approx$
 $\approx$
@@ -60,10 +48,6 @@ $\phi end$
 
 r
 
-Theory
-Italy
-AT3
-page 4 of 4
 
 ns
 
@@ -79,10 +63,6 @@ ns
 
 **Italy**
 
-Theory
-Italy
-AT3
-Page 1 of 4
 
 A1
 A2
@@ -91,10 +71,6 @@ wr
 wm
 $w\Lambda$
 
-Theory
-Italy
-AT3
-Page 2 of 4
 
 a(t)
 a(t)
@@ -104,10 +80,6 @@ $(\Omega -1$)
 
 $(\Omega -1$)
 
-Theory
-Italy
-AT3
-Page 3 of 4
 
 ε $\approx$
 $\approx$
@@ -120,10 +92,6 @@ $\phi end$
 
 r
 
-Theory
-Italy
-AT3
-Page 4 of 4
 
 ns
 

@@ -19,8 +19,7 @@ tags:
 
 
 
-1) Fixe a haste na base com a
-arruela e a porca borboleta.
+1) Fixe a haste na base com a arruela e a porca borboleta.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -31,8 +30,7 @@ arruela e a porca borboleta.
 
 <div class="qlang-split" data-lang="it"></div>
 
-1) Fissare la stella alla base con la
-la marmellata e il porco motone.
+1) Fissa l'asta alla base con la rondella e il dado a farfalla.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -42,8 +40,7 @@ la marmellata e il porco motone.
 
 <div class="qlang-split" data-lang="en"></div>
 
-1) Fix the stem at the base with the
-The motherfucker and the butterfly pig.
+1) Fix the rod to the base with the washer and the wing nut.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]

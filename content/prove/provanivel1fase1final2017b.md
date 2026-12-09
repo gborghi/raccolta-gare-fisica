@@ -258,40 +258,79 @@ Twenty questions.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2017 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Metodi-Trasversali,topic/mathematics,argomento/metodi-trasversali,difficolta/1,multidisciplina/mono"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Brasile 2017 — Quesito 5" data-tags="kg/prova,paese/Brasile,comp/Brasil,cluster/Meccanica,object/tank-container,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
 
-02) Cada questão contém cinco alternativas, das quais apenas uma é correta.
+5. Em outra experiência, realizada em nível do mar, o Professor Physicson solicitou de um grupo de alunos que colocassem um litro de água num recipiente pequeno e outro litro de água numa bacia grande, ambos abertos conforme as figuras abaixo, deixando-os exposto ao sol entre os horários de 10 h às 14 h. Ao final da experiência, os alunos recolheram a água dos recipientes, mediram os seus volumes e constataram acertadamente que:
 
-**Topic:** [[Mathematics]]
+I. Havia mais água no recipiente menor do que na bacia, pois quanto maior a área de exposição, maior será o processo de evaporação;
+
+II. Havia mais água no recipiente menor do que na bacia, pois quanto maior a área de exposição, menor será o processo de evaporação;
+
+III. Havia mais água no recipiente menor, pois quanto menor a área de exposição, maior será a intensidade da radiação solar;
+
+- **A.** I e II estão corretas;
+- **B.** II e III estão corretas;
+- **C.** I e III estão corretas;
+- **D.** Somente I está correta;
+- **E.** Todas corretas
+
+**Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** -
-**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-02) Ogni questione contiene cinque alternative, di cui solo una è corretta.
+5. In un'altra esperienza, a livello del mare, il professor Physicson chiese a un gruppo di studenti di mettere un litro d'acqua in un recipiente piccolo e un altro litro in una bacinella grande, entrambi aperti come nelle figure, e di lasciarli al sole dalle 10 alle 14. Alla fine raccolsero l'acqua dai recipienti, ne misurarono i volumi e constatarono, correttamente, che:
 
-**Topic:** [[Mathematics]]
+I. Nel recipiente più piccolo c'era più acqua che nella bacinella, perché più è ampia la superficie esposta, più intensa è l'evaporazione;
+
+II. Nel recipiente più piccolo c'era più acqua che nella bacinella, perché più è ampia la superficie esposta, meno intensa è l'evaporazione;
+
+III. Nel recipiente più piccolo c'era più acqua, perché più è piccola la superficie esposta, più intensa è la radiazione solare;
+
+- **A.** La I e la II sono corrette;
+- **B.** La II e la III sono corrette;
+- **C.** La I e la III sono corrette;
+- **D.** Solo la I è corretta;
+- **E.** Sono tutte corrette
+
+**Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** -
-**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Risposta:** **D**
 
 <div class="qlang-split" data-lang="en"></div>
 
-02) Each question contains five alternatives, of which only one is correct.
+5. In another experiment, at sea level, Professor Physicson asked a group of students to put one litre of water in a small container and another litre in a large basin, both open as in the figures, and to leave them in the sun from 10:00 to 14:00. At the end they collected the water from the containers, measured the volumes, and correctly found that:
 
-**Topic:** [[Mathematics]]
+I. There was more water in the smaller container than in the basin, because the larger the exposed surface, the stronger the evaporation;
+
+II. There was more water in the smaller container than in the basin, because the larger the exposed surface, the weaker the evaporation;
+
+III. There was more water in the smaller container, because the smaller the exposed surface, the stronger the solar radiation;
+
+- **A.** I and II are correct;
+- **B.** II and III are correct;
+- **C.** I and III are correct;
+- **D.** Only I is correct;
+- **E.** All are correct
+
+**Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** -
-**Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Objects:** [[Tank-Container (object)|Tank/Container]]
+**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Risposta:** **D**
 
 
 

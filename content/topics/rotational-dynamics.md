@@ -11,4 +11,4 @@ tags:
 
 ## Problemi e quesiti
 
-<div class="paged-list" data-src="cl/166.json" data-count="924"></div>
+<div class="paged-list" data-src="cl/166.json" data-count="923"></div>

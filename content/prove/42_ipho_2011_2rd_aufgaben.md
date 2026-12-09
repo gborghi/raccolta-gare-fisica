@@ -154,7 +154,6 @@ f) Describe qualitatively what happens if, in the funnel considered in e), the
 coin is replaced by a sphere of the same radius and the same, homogeneously distributed mass.
 (3 points)
 
-
 <!--fig:start-->
 ![[_attachments/42_IPhO_2011_2Rd_Aufgaben/42_IPhO_2011_2Rd_Aufgaben_p2_f1.png]]
 *Funnel with z-axis and radius R(z)*
@@ -319,7 +318,6 @@ f) Using the data above, estimate the effect of the train leakage currents on th
 at the LEP collider, assuming suitable values. This part is about
 estimating the correct order of magnitude and not about an exact result. (7 points)
 
-
 <!--fig:start-->
 ![[_attachments/42_IPhO_2011_2Rd_Aufgaben/42_IPhO_2011_2Rd_Aufgaben_p5_f2.png]]
 *Cross-section of the LEP vacuum chamber*
@@ -345,7 +343,6 @@ d) Calcolare l'energia disponibile nel sistema del centro di massa quando due fa
 Dovrebbe essere molto maggiore dell'energia a riposo di un protone. (2 punti)
 e) Ripetere questo calcolo per il caso in cui un fascio di protoni con un'energia
 di $E_\text{Proton} = 2 E_0$ colpisce un bersaglio di idrogeno fermo. Il bersaglio di idrogeno può essere considerato un insieme di protoni praticamente liberi con energia cinetica trascurabile. (5 punti) 3.3 Variazioni dell'energia del fascio al LEP Al collisore LEP è stato osservato un effetto sorprendente: durante il giorno si potevano rilevare variazioni piccole ma misurabili dell'energia del fascio, attribuite ai treni in transito. I treni nelle vicinanze del collisore LEP sono alimentati a corrente continua con una tensione di $1500\ \text{V}$, ricevendo l'alimentazione da una linea elettrica; il circuito si chiude principalmente attraverso i binari, ma anche attraverso il terreno e quindi anche attraverso il tunnel del LEP, che si trova a 80 metri sotto terra. Più precisamente, il circuito si chiude attraverso la camera a vuoto messa a terra, che è costituita essenzialmente da alluminio e, come mostrato nella Figura 2, ha una forma asimmetrica. La cavità ellittica contiene i fasci di elettroni e positroni, lo spazio di destra contiene la pompa a vuoto e lo spazio di sinistra è un canale per il fluido di raffreddamento. La corrente di dispersione modifica il campo magnetico nell'anello di accumulazione, e l'energia del fascio deve essere modificata di conseguenza per mantenere il fascio di particelle nell'anello di accumulazione con la stessa configurazione magnetica. Figura 2: Sezione trasversale della camera a vuoto del LEP (CERN-PHOTO-83051701). La camera è larga circa 25 cm e alta 10 cm. Per una spiegazione approssimativa di questo effetto si possono fare le seguenti ipotesi: il treno passa vicino al tunnel dell'acceleratore in due punti dell'anello dell'acceleratore opposti tra loro, a una distanza di circa 1 km da esso. Altrimenti, il percorso si svolge lontano dal tunnel dell'acceleratore. La caduta di tensione lungo i binari tra questi due punti è di circa 10 V. Le correnti di dispersione che attraversano la camera a vuoto possono essere modellate mediante un filo conduttore di corrente che corre lungo il centro della camera, nella zona della pompa a vuoto. Inoltre, per le resistività specifiche del terreno e dell'alluminio, si possono assumere rispettivamente i valori di $100\ \Omega\,\text{m}$ e $2{,}7\cdot10^{-8}\ \Omega\,\text{m}$. Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik, Olshausenstr. 62, D - 24098 Kiel 42ª IPhO 2011 - Problemi del 2° Turno f) Utilizzando i dati sopra riportati, stimare l'effetto delle correnti di dispersione dei treni sull'energia del fascio al collisore LEP, assumendo valori appropriati. Questa parte riguarda la stima dell'ordine di grandezza corretto e non un risultato esatto. (7 punti)
-
 
 <!--fig:start-->
 ![[_attachments/42_IPhO_2011_2Rd_Aufgaben/42_IPhO_2011_2Rd_Aufgaben_p5_f2.png]]

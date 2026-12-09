@@ -251,7 +251,7 @@ Immaginiamo una situazione nel piano. Quale/i forma/e geometrica/he tra quelle p
 
 <div class="qlang-split" data-lang="en"></div>
 
-**Question 5** An ideal crystal is a repetition of identical blocks in three-dimensional space. Each of these blocks is called a base and can be an atom, a molecule or even a cluster of atoms or molecules. The basis is the amount of matter contained in a unit cell  a certain volume in space that can be translated by discrete distances in the three dimensions to fill the whole space. The most obvious symmetry of a crystal is the** translation symmetry**.**
+**Question 5** An ideal crystal is a repetition of identical blocks in three-dimensional space. Each of these blocks is called a base and can be an atom, a molecule or even a cluster of atoms or molecules. The basis is the amount of matter contained in a unit cell  a certain volume in space that can be translated by discrete distances in the three dimensions to fill the whole space. The most obvious symmetry of a crystal is the **translation symmetry**.
 
 Let's imagine a situation on the plan. What is the geometrical shape of the figures in the complete figure when grouped together only by translations in two perpendicular directions? Please justify your answer by the figure (s).
 

@@ -380,7 +380,6 @@ c
 d
 e
 
-
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p5_f1.png]]
 *grafico posizione y(t) con curve a-d*
@@ -396,7 +395,6 @@ e
 <div class="qlang-split" data-lang="it"></div>
 
 Domanda 8 Un ascensore in un edificio di quattro piani si muove verso l'alto con accelerazione costante. La curva tratteggiata mostra la posizione y del soffitto dell'ascensore in funzione del tempo t. Nel momento indicato dall'insieme di curve ramificate (continue), un bullone si stacca e cade dal soffitto. In assenza di resistenza dell'aria, quale curva rappresenta meglio la posizione del bullone in funzione del tempo, secondo quanto osservato da un osservatore che non si trova nell'ascensore? a b c d e
-
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p5_f1.png]]
@@ -430,7 +428,6 @@ Page 5 of 12
 2015 Australian Science Olympiads Exam – Physics
 ©Australian Science Innovations 2015 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p5_f2.png]]
 *foto cucchiaino con cannella*
@@ -453,7 +450,6 @@ Domanda 9: Matt preparerà una torta per il compleanno di Alix. La ricetta preve
 - **D.** 10g
 - **E.** 100 g
 Pagina 5 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p5_f2.png]]
@@ -558,7 +554,6 @@ Page 7 of 12
 2015 Australian Science Olympiads Exam – Physics
 ©Australian Science Innovations 2015 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p7_f3.png]]
 *cono invertito cavo con etichette r, h, θ*
@@ -580,7 +575,6 @@ b) L'oggetto di massa m viene raccolto e rilasciato di nuovo, ma questa volta in
 velocità v. Scivola lungo una traiettoria circolare attorno all'interno del cono. Pertanto, la sua accelerazione è di $a = v^2/r$ verso l'asse centrale del cono. (i) Disegna uno schema che mostri le forze che agiscono sulla massa. (ii) Determina il modulo della forza normale agente sulla massa. (iii) Trova un'espressione per l'altezza della massa.
 c) L'oggetto di massa m prosegue lungo la sua traiettoria circolare finché non viene urtato leggermente, in modo che la sua velocità
 Rimane invariato, ma ora è diretto leggermente lungo il cono (pur restando per lo più attorno al cono). Descrivi ed explica il moto della massa. Pagina 7 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p7_f3.png]]
@@ -669,7 +663,6 @@ Page 9 of 12
 2015 Australian Science Olympiads Exam – Physics
 ©Australian Science Innovations 2015 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p8_f4.png]]
 *spirale logaritmica e cam a lobi (pannelli a,b,c)*
@@ -704,7 +697,6 @@ c) Che cosa significa la forma a spirale logaritmica dei lobi della camma per la
 Quantità diverse di ritrazione?
 d) Quando un arrampicatore sale sopra un nut, potrebbe, involontariamente, spostare il nut da un lato all'altro. Si consideri
 Le forze delle molle sulle lobi di una camma posta in una fessura e tirata da un lato all'altro. (i) Descrivi l'effetto che ciò avrà sulla camma. Spiega il tuo ragionamento avvalendoti di diagrammi. (ii) Cerchia, a pagina 5 del Quaderno delle risposte, il diagramma che mostra la fessura più sicura da utilizzare per un arrampicatore. Motiva la tua risposta. Pagina 9 di 12 Esame delle Olimpiadi australiane di scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p8_f4.png]]
@@ -754,7 +746,6 @@ Page 10 of 12
 2015 Australian Science Olympiads Exam – Physics
 ©Australian Science Innovations 2015 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p10_f6.png]]
 *temperatura dentro/fuori casa vs tempo*
@@ -776,7 +767,6 @@ b) Dopo che il fuoco si fu spento, la casa cominciò a raffreddarsi.
 (i) Traccia una retta di miglior adattamento per la regione lineare del grafico a p. 6 del Quaderno delle risposte. (ii) Scrivi un'equazione che descriva la relazione rappresentata dalla retta di miglior adattamento. (iii) In quali casi questa relazione si applica a questa casa? (iv) La relazione che hai trovato utilizzando i dati corrisponde alle tue aspettative su come si raffredderebbe la casa? Spiega la tua risposta, indicando quali sono le tue aspettative e quali ne sono le ragioni fisiche.
 c) Utilizza la tua risposta a 13b per fornire una stima migliore della capacità termica totale della casa. Giustifica.
 la tua stima. Pagina 10 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p10_f6.png]]
@@ -844,7 +834,6 @@ Page 12 of 12
 2015 Australian Science Olympiads Exam – Physics
 ©Australian Science Innovations 2015 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p11_f7.png]]
 *pattern di diffrazione e fenditure campione*
@@ -878,7 +867,6 @@ c) Quando una fenditura stretta viene sostituita da una piccola apertura rettang
 direzioni e forma un motivo come quello contrassegnato con "Esempio" a p. 8 del Quaderno delle risposte. Disegna diagrammi per compilare gli spazi vuoti dei motivi di diffrazione o delle forme delle aperture nella tabella alle pp. 8–9 del Quaderno delle risposte.
 d) Spiega perché la larghezza della regione luminosa centrale è proporzionale alla distanza dalla fenditura a
 lo schermo. Pagina 11 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309 Integrità della competizione Se vi sono prove di collusione o di altra disonestà accademica, gli studenti saranno squalificati. Le decisioni dei correttori sono definitive. Pagina 12 di 12 Esame delle Olimpiadi Australiane di Scienze 2015 – Fisica ©Australian Science Innovations 2015 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2015-asoe-physics-exam/2015-asoe-physics-exam_p11_f7.png]]

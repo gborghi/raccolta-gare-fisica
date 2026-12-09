@@ -241,7 +241,6 @@ Suppose that the Earth's atmosphere is composed of $N$ identical molecules, each
 
 Si consideri il circuito in figura. Tutte le resistenze $R$ sono uguali e valgono $R = 220\ \Omega$. Quanto vale la resistenza equivalente tra i punti $A$ e $B$?
 
-
 *Unità di misura:* $\Omega$. *Precisione richiesta:* $0.5\%$.
 
 <!--fig:start-->
@@ -262,7 +261,6 @@ Si consideri il circuito in figura. Tutte le resistenze $R$ sono uguali e valgon
 **Circuito simmetrico**
 
 Consider the circuit in the figure. All resistances $R$ are equal and are $R = 220\ \Omega$. What is the equivalent resistance between $A$ and $B$?
-
 
 *Unità di misura:* $\Omega$. *Precisione richiesta:* $0.5\%$.
 

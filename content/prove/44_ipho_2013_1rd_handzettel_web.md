@@ -21,7 +21,6 @@ tags:
 
 Problem 1 (12 points)
 
-
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p2_f1.png]]
 *pendolo conico con tre masse e angoli*
@@ -37,7 +36,6 @@ Problem 1 (12 points)
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 1 (12 punti)
-
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p2_f1.png]]
@@ -122,7 +120,6 @@ an error estimate and explain why this
 method for determining the surface tension is poorly
 suited.
 
-
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p2_f2.png]]
 *tubo a raggi catodici con campo B*
@@ -144,7 +141,6 @@ b) Si consideri il caso R1 < R2 e si indichi quale dei
 Le bolle di sapone si contraggono. Determinare il raggio R3 della bolla di sapone risultante quando la pressione dell'aria è molto maggiore della pressione prodotta dalla membrana di una bolla di sapone. In un esperimento, a una pressione dell'aria di 1,0 $\cdot$ 105 N m-2, sono stati determinati i seguenti valori dei raggi delle bolle di sapone, ciascuno con un errore di $\pm$ 0,1 cm. Raggio R1 / cm 2,0 2,5 3,2 3,8 4,5 Raggio R2 / cm 5,1 4,4 5,3 5,7 6,1 Raggio R3 / cm 5,2 4,7 5,7 6,2 6,8
 c) A partire dai dati presenti nella tabella, determina il valore della tensione superficiale tra la pellicola di sapone e l'aria. Esegui
 una stima dell'errore e spiegare perché questo metodo per determinare la tensione superficiale è poco adatto.
-
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p2_f2.png]]
@@ -401,7 +397,6 @@ your picture with a short explanation to info@ipho.info. For the best pictures t
 prize and the chance that the picture will be printed on one of the upcoming IPhO posters.
 Information on the four selection rounds for the 44th IPhO 2013
 
-
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p3_f4.png]]
 *bruco che scala uno scalino alto 10 cm*
@@ -446,7 +441,6 @@ Information on the four selection rounds for the 44th IPhO 2013
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 (14 punti) Bruchi che arrampicano: entrambi i bruchi hanno una massa di 10 g. Uno è lungo 20 cm ed è sottile, mentre l'altro bruco è lungo 10 cm ed è robusto. I bruchi strisciano, come indicato nella figura, sopra un bordo sottile alto 10 cm. Determina quale dei due bruchi deve spendere più energia per vincere la forza di gravità mentre sale, e determina il rapporto tra le energie che i due bruchi spendono per vincere la forza di gravità. Problema junior (10 punti) Round 1 Quando? Le iscrizioni sono aperte da aprile 2012. I termini per la consegna si possono trovare sul sito web dell'IPhO. Chi? Chiunque sia interessato, che nell'anno scolastico 2012/2013 frequenti una scuola tedesca di istruzione generale e sia nato dopo il 30.06.1993. Dove? I problemi si risolvono come compiti a casa. Si consegna il proprio lavoro all'insegnante della materia affinché lo corregga. Come? Bisogna risolvere quattro problemi, tratti da tutti i rami della fisica. Le soluzioni possono essere scritte a mano o al computer e devono essere comprensibili ma non eccessivamente lunghe. Si possono usare i libri di testo, a condizione di citare le fonti. Non è necessario ricavare le formule presenti nei libri di testo comuni. È ammesso solo il lavoro individuale. Chiunque, nell'anno scolastico 2012/13, non abbia ancora raggiunto il penultimo livello scolastico può ottenere un bonus di punti con il problema junior. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di partecipazione o un certificato di premiazione. Round 2 Quando? Da settembre a ottobre 2012. Chi? I problemi vengono pubblicati sul sito web dell'IPhO alla fine di agosto e inviati a tutti i vincitori del primo round. Possono partecipare anche i candidati che hanno avuto successo nelle competizioni di fisica di livello intermedio o a Jugend Forscht. Dove? Si risolvono di nuovo i problemi a casa e, entro il 30 ottobre 2012, si invia il proprio lavoro, non corretto, al coordinatore regionale per la correzione. Successivamente verrà riesaminato un'ultima volta all'IPN. Come? Bisogna lavorare su problemi di fisica teorica ed esperimentale. Questi sono più impegnativi rispetto al primo round. Per il resto valgono le stesse regole. Cosa si può vincere? Tutti i partecipanti ricevono un certificato di premiazione con una scheda di valutazione. I circa 50 migliori vengono invitati al terzo round. I coordinatori regionali coordinano lo svolgimento dei primi due round nei singoli Länder. Sono i vostri referenti fino al terzo round. Round 3 Quando? Dal 27 gennaio al 2 febbraio 2013. Chi? I circa 50 migliori del secondo round. Dove? Il terzo round si svolge come seminario della durata di una settimana presso il DESY di Amburgo. Come? Ora il compito è lavorare su due esami teorici e due esami sperimentali senza letteratura di riferimento. Nel pomeriggio si svolgono seminari ed escursioni. Cosa si può vincere? Tutti i partecipanti ricevono, oltre a un buono libro e un abbonamento, un certificato di premio con una scheda di valutazione. Ai giovani talenti viene offerta l'opportunità di partecipare all'Olimpiade Europea di Scienze (EUSO), una competizione di squadra di scienze naturali. Round 4 Quando? Aprile 2013. Chi? I 15 migliori del terzo round. Dove? Per il quarto round, i partecipanti vengono invitati per una settimana in un centro di ricerca. Come? Anche qui sono in programma esami teorici e sperimentali. Per prepararsi all'IPhO, si tengono seminari sui problemi specificamente orientati alle tipiche domande dell'IPhO. Cosa si può vincere? I cinque più meritevoli non solo formano la squadra olimpica ma, con questo round, superano anche il processo di selezione per la Studienstiftung des deutschen Volkes (Fondazione tedesca per le borse di studio accademiche). Per gli altri, oltre a un premio in denaro di 500 euro, ci sono viaggi linguistici e tirocini. Inoltre, la Deutsche Physikalische Gesellschaft conferisce il proprio premio studentesco ai membri della squadra. Baden-Württemberg OStR Fabian Bühler Schülerforschungszentrum Südwürttemberg Gutenbergstr. 18 88348 Bad Saulgau baden-wuerttemberg@ipho.info Baviera StD Richard Reindl Werdenfels-Gymnasium Wettersteinstraße 30 82467 Garmisch-Partenkirchen bayern@ipho.info Berlino StD Dr. Ingo Wilken Lise-Meitner-Schule Rudower Str. 184 12351 Berlino berlin@ipho.info Brandeburgo Christian Kaspar Carl-Friedrich-Gauß-Gymnasium Friedrich-Ebert-Str. 52 15234 Frankfurt/Oder brandenburg@ipho.info Brema OStR Peter Weinhold Lloyd Gymnasium Grazer Str. 61 27568 Bremerhaven bremen@ipho.info Amburgo I recapiti attuali si possono trovare sul sito web dell'IPhO. hamburg@ipho.info Assia StR Jörg Steiper Albert-Schweitzer-Schule Schülerforschungszentrum Nordhessen Kölnische Str. 89 34119 Kassel hessen@ipho.info Meclemburgo-Pomerania Anteriore PD Dr. Heidi Reinholz Institut für Physik Universität Rostock Universitätsplatz 3 18051 Rostock mecklenburg-vorpommern@ipho.info Bassa Sassonia OStR Dirk Brockmann-Behnsen Krausenstraße 39 30171 Hannover e Prof. Dr. Gunnar Friege IDMP Universität Hannover Welfengarten 1 30167 Hannover niedersachsen@ipho.info NRW Arnsberg LRSD Thomas Daub Bezirksregierung Arnsberg Dezernat 43 Laurentiusstraße 1 59821 Arnsberg nrw-arnsberg@ipho.info NRW Detmold StD Peter Goldkuhle e StD Stefan Blumenthal Bezirksregierung Detmold Fachberatung Physik Leopoldstraße 13-15 32756 Detmold nrw-detmold@ipho.info NRW Düsseldorf LRSD Norbert Stirba Bezirksregierung Düsseldorf Am Bonneshof 35 40474 Düsseldorf nrw-duesseldorf@ipho.info NRW Köln StD Dieter Stauder Zentrum für schulpraktische Lehrerausbildung Bonn Godesberger Allee 136 53175 Bonn nrw-koeln@ipho.info NRW Münster LRSD Klaus Dingemann e Reinhard Beer Bezirksregierung Münster Albrecht-Thaer-Str. 9 48147 Münster nrw-muenster@ipho.info Rheinland-Pfalz OStR Christoph Holtwiesche Rabanus-Maurus-Gymnasium 117er Ehrenhof 2 55118 Mainz rheinland-pfalz@ipho.info Saarland Dr. Doris Simon Theodor-Heuss-Gymnasium Quierschieder Weg 4 66280 Sulzbach saarland@ipho.info Sachsen Joachim Brucherseifer Wilhelm-Ostwald-Gymnasium Willi-Bredel-Str. 15 04279 Leipzig sachsen@ipho.info Sachsen-Anhalt Lutz Bothendorf Werner-von-Siemens Gymnasium Stendaler Str. 10 39106 Magdeburg sachsen-anhalt@ipho.info Schleswig-Holstein OStR Stefan Burzin Werner-Heisenberg-Gymnasium Rosenstraße 41 25746 Heide schleswig-holstein@ipho.info Thüringen SR Harald Ensslen Staatliches Studienseminar für Lehrerausbildung Außenstelle Jena Philosophenweg 26 07743 Jena thueringen@ipho.info Indirizzi dei coordinatori regionali Sul fronte sono raffigurate bolle di sapone illuminate di lato con un raggio laser. Per il liquido delle bolle di sapone, si sono mescolati 200 mL di acqua distillata con 60 mL di detersivo per piatti verde e 25 mL di sciroppo di barbabietola da zucchero. Hai scattato tu stesso delle ottime foto che hanno a che fare con la fisica? Allora inviaci la tua foto con una breve spiegazione a info@ipho.info. Per le migliori foto c'è un premio e la possibilità che la foto venga stampata su uno dei prossimi poster dell'IPhO. Informazioni sui quattro turni di selezione per la 44ª IPhO 2013
-
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_1Rd_Handzettel_web/44_IPhO_2013_1Rd_Handzettel_web_p3_f4.png]]

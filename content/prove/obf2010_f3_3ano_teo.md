@@ -19,7 +19,6 @@ A **velocidade de escape** da Terra é a velocidade mínima necessária para que
 
 Determine o valor da velocidade de escape para um corpo na superfície da Terra.
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
@@ -36,7 +35,6 @@ La velocità di scarico della Terra è la velocità minima necessaria per far sa
 
 Determina il valore della velocità di fuga per un corpo sulla superficie terrestre.
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
@@ -51,7 +49,6 @@ Determina il valore della velocità di fuga per un corpo sulla superficie terres
 The Earth's escape velocity is the minimum velocity required for a body on the surface to be launched and no longer under the influence of Earth's gravitational pull.
 
 Determine the value of the escape velocity to a body on the Earth's surface.
-
 
 ---
 
@@ -78,7 +75,6 @@ a) Determine a altura máxima que as massas $M$ e $m$ atingem após a colisão e
 
 b) Qual será o tempo necessário, após a primeira colisão entre as massas, para que as massas voltem a colidir novamente?
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -98,7 +94,6 @@ a) Determina l'altezza massima che le masse $M$ e $m$ raggiungono dopo l'impatto
 
 b) Qual è il tempo necessario dopo il primo collasso tra le masse per che le masse ricontrino di nuovo?
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -116,7 +111,6 @@ When released, the mass $M$ starts the movement and collides with the mass $m$ (
 (a) Determine the maximum height that the masses $M$ and $m$ reach after collision relative to the horizontal. Use $g$ for the local gravitational acceleration.
 
 (b) What time will it take, after the first collision between the masses, for the masses to collide again?
-
 
 ---
 
@@ -140,7 +134,6 @@ a) Qual a distância entre o turista e o barco?
 
 b) A que distância deve estar o turista do barco para que a imagem preencha toda a largura do filme?
 
-
 ---
 
 **Topic:** [[Geometric Optics]]
@@ -158,7 +151,6 @@ a) Qual è la distanza tra il turista e la barca?
 
 b) A che distanza deve essere il turista dalla barca per far riempire l'immagine in tutta la larghezza del film?
 
-
 ---
 
 **Topic:** [[Geometric Optics]]
@@ -174,7 +166,6 @@ A traveling tourist bought a focal length $35\ \mathrm{mm}$ camera, which uses a
 (a) What is the distance between the tourist and the boat?
 
 (b) How far away must the tourist be from the boat for the image to fill the full width of the film?
-
 
 ---
 
@@ -200,7 +191,6 @@ b) Se o freezer mantém a temperatura interna em $-5\ °\mathrm{C}$ num ambiente
 
 c) Qual é a máxima quantidade de gelo que este freezer consegue produzir em $1$ hora, a partir de água a $20\ °\mathrm{C}$?
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -220,7 +210,6 @@ b) Se il congelatore mantiene la temperatura interna a $-5\ °\mathrm{C}$ in un 
 
 c) Qual è la quantità massima di ghiaccio che questo congelatore può produrre in $1$ ora, da acqua a $20\ °\mathrm{C}$?
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -238,7 +227,6 @@ A manufacturer of freezers indicates that a given model has an annual consumptio
 (b) If the freezer maintains the internal temperature at $-5\ °\mathrm{C}$ in an environment at $20\ °\mathrm{C}$, what is the maximum theoretical performance (COP) of this model?
 
 (c) What is the maximum amount of ice that this freezer can produce in $1$ hours from water to $20\ °\mathrm{C}$?
-
 
 ---
 
@@ -260,7 +248,6 @@ Um peso de $250\ \mathrm{kg}$ é preso ao teto de uma sala por um fio fino de co
 
 Sabendo que o coeficiente de dilatação linear do cobre é $\alpha = 1{,}7\times10^{-5}\ °\mathrm{C}^{-1}$, faça uma estimativa razoável da variação da frequência do modo fundamental de vibração do conjunto com o aumento da temperatura.
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
@@ -276,7 +263,6 @@ Un peso $250\ \mathrm{kg}$ è attaccato al soffitto di una stanza da un filo di 
 
 Sapendo che il coefficiente di dilatazione lineare del rame è $\alpha = 1{,}7\times10^{-5}\ °\mathrm{C}^{-1}$, si fa una ragionevole stima della variazione della frequenza del modo fondamentale di vibrazione dell'insieme con l'aumento della temperatura.
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Thermodynamics]]
@@ -290,7 +276,6 @@ Sapendo che il coefficiente di dilatazione lineare del rame è $\alpha = 1{,}7\t
 A weight of $250\ \mathrm{kg}$ is attached to the ceiling of a room by a fine copper wire. The system composed of the wire and the weight has its fundamental vibration mode at $440\ \mathrm{Hz}$. The room temperature increases by $40\ °\mathrm{C}$.
 
 Knowing that the coefficient of linear copper dilation is $\alpha = 1{,}7\times10^{-5}\ °\mathrm{C}^{-1}$, make a reasonable estimate of the frequency change of the fundamental vibration mode of the joint with temperature increase.
-
 
 ---
 
@@ -314,7 +299,6 @@ a) Qual o tempo total de colisão entre o carrinho e a mola (tempo em que ambos 
 
 b) Faça uma estimativa razoável do impulso total fornecido pela mola após o choque.
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
@@ -332,7 +316,6 @@ a) Qual è il tempo totale di collisione tra carro e molla (il tempo di contatto
 
 b) Fare una ragionevole stima del impulso totale fornito dalla mola dopo il colpo.
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
@@ -348,7 +331,6 @@ A mass cart $m$ with speed $v$ moves over a horizontal surface and collides with
 (a) What is the total time of collision between the cart and the spring (time when both are in contact)?
 
 (b) Make a reasonable estimate of the total impulse provided by the spring after the shock.
-
 
 ---
 
@@ -374,7 +356,6 @@ b) Determine o valor da distância $d$ na tela do tubo.
 
 *Obs.: utilize a mesma nomenclatura definida no enunciado do problema.*
 
-
 ---
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -394,7 +375,6 @@ b) Determina il valore della distanza $d$ sullo schermo del tubo.
 
 *Obs.: utilizzare la stessa nomenclatura definita nella frase del problema.*
 
-
 ---
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
@@ -412,7 +392,6 @@ A beam of electrons (charge $e$, mass $m$) is generated from the heating of the 
 (b) Determine the distance $d$ on the tube screen.
 
 *Obs.: use the same nomenclature as defined in the problem statement.*
-
 
 ---
 

@@ -36,7 +36,6 @@ In questa relazione $\sim$ indica un fattore adimensionale il cui valore è dell
 
 Trova $\alpha$, $\beta$ e $\gamma$ usando l'analisi dimensionale.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
@@ -65,7 +64,6 @@ $$\sigma \sim \hbar^{\alpha}\, c^{\beta}\, k_B^{\gamma}.$$
 In this report, $\sim$ denotes a dimensionless factor whose value is of order unity (which we set equal to 1).
 
 Find $\alpha$, $\beta$, and $\gamma$ using dimensional analysis.
-
 
 ---
 
@@ -107,7 +105,6 @@ $$\eta \sim \hbar^{\alpha}\, c^{\beta}\, G^{\gamma}\, k_B^{\delta}.$$
 
 Trova $\alpha$, $\beta$, $\gamma$ e $\delta$.
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Thermodynamics]], [[Order-of-Magnitude Estimation]]
@@ -136,7 +133,6 @@ To find the dimensions of entropy ($dQ$ represents the heat exchanged, and $T$ i
 $$\eta \sim \hbar^{\alpha}\, c^{\beta}\, G^{\gamma}\, k_B^{\delta}.$$
 
 Find $\alpha$, $\beta$, $\gamma$ and $\delta$.
-
 
 ---
 
@@ -169,7 +165,6 @@ Find $\alpha$, $\beta$, $\gamma$ and $\delta$.
 
 Trova la capacità termica $C$ di un buco nero di massa $M$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Gravitation]], [[Modern-Quantum Physics]]
@@ -195,7 +190,6 @@ Trova la capacità termica $C$ di un buco nero di massa $M$.
 **3.4** *(0.6 pt)* From a thermodynamic point of view black holes exhibit strange behaviours; for example the thermal capacity of a black hole is negative.
 
 Find the thermal capacity $C$ of a black hole of mass $M$.
-
 
 ---
 

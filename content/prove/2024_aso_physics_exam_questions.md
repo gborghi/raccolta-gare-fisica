@@ -272,7 +272,6 @@ Our violinist wants to create a new musical system called the **'decimal scale'*
 
 **8.** Find a relationship between the note number $N$ and the frequency $f$ in Hz in terms of $f_0$. What frequency in Hz would the note 27 correspond to? (5 marks)
 
-
 <!--fig:start-->
 ![[_attachments/2024_ASO_Physics_Exam_Questions/2024_ASO_Physics_Exam_Questions_p6_f1.png]]
 *Schema violino: piroli, capotasto, ponte, cassa*
@@ -339,7 +338,6 @@ Il nostro violinista vuole creare un nuovo sistema musicale chiamato **'scala de
 
 **8.** Trova una relazione tra il numero della nota $N$ e la frequenza $f$ in Hz in termini di $f_0$. A quale frequenza in Hz corrisponderebbe la nota 27? (5 punti)
 
-
 <!--fig:start-->
 ![[_attachments/2024_ASO_Physics_Exam_Questions/2024_ASO_Physics_Exam_Questions_p6_f1.png]]
 *Schema del violino: piroli, capotasto, ponte, cassa*
@@ -389,7 +387,6 @@ Her mirror is made up of a layer of glass backed by a reflective metal layer. Th
 
 **1.** Explain using a drawing of light ray paths how these three reflections may have been formed. You may wish to use a diagram. (5 marks)
 
-
 <!--fig:start-->
 ![[_attachments/2024_ASO_Physics_Exam_Questions/2024_ASO_Physics_Exam_Questions_p9_f3.png]]
 *Foto specchio con tre riflessioni smiley*
@@ -427,7 +424,6 @@ Un giorno Jane si stava guardando allo specchio quando notò che il suo riflesso
 Il suo specchio è costituito da uno strato di vetro sostenuto da uno strato metallico riflettente. Il vetro riflette circa il 4% della luce che colpisce la sua superficie e trasmette il resto all'interno dello specchio o all'esterno di esso.
 
 **1.** Spiega, servendoti di un disegno dei percorsi dei raggi di luce, come potrebbero essersi formate queste tre riflessioni. Puoi voler utilizzare uno schema. (5 punti)
-
 
 <!--fig:start-->
 ![[_attachments/2024_ASO_Physics_Exam_Questions/2024_ASO_Physics_Exam_Questions_p9_f3.png]]
@@ -501,7 +497,6 @@ You find that the horizontal tower was able to hold 44 Lego bricks before collap
 You find that the coefficient of friction is unrealistically high. You realise there must be extra forces: compressive forces from the tightly fitting Lego bricks! The coefficient of friction of ABS (Lego) is $\mu = 0.09$.
 
 **6.** Using your experimental results, determine the compressive force acting between stacked Lego bricks. Show your working. (4 marks)
-
 
 <!--fig:start-->
 ![[_attachments/2024_ASO_Physics_Exam_Questions/2024_ASO_Physics_Exam_Questions_p10_f6.png]]
@@ -586,7 +581,6 @@ Hai scoperto che la torre orizzontale è riuscita a contenere 44 mattoncini Lego
 Rilevi che il coefficiente di attrito è irrealisticamente elevato. Ti rendi conto che devono esserci forze aggiuntive: forze di compressione dovute ai mattoncini Lego che calzano stretti! Il coefficiente di attrito dell'ABS (Lego) è $\mu = 0.09$.
 
 **6.** Utilizzando i tuoi risultati sperimentali, determina la forza di compressione che agisce tra i mattoncini Lego impilati. Mostra i calcoli svolti. (4 punti)
-
 
 <!--fig:start-->
 ![[_attachments/2024_ASO_Physics_Exam_Questions/2024_ASO_Physics_Exam_Questions_p10_f6.png]]

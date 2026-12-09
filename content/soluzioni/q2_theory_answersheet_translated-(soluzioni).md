@@ -9,8 +9,8 @@ title: IPhO 2011 · Problema 2 · Teorica · Foglio risposte · Soluzioni
 
 ## Prove collegate (stessa cartella)
 
-- [[q1_theory_question_translated|IPhO 2011 — Teorica — Q1]]
-- [[q2_theory_question_translated|IPhO 2011 — Teorica — Q2]]
-- [[q3_theory_question_translated|IPhO 2011 — Teorica — Q3]]
+- [[Q1_Theory_Question_translated|IPhO 2011 — Teorica — Q1]]
+- [[Q2_Theory_Question_translated|IPhO 2011 — Teorica — Q2]]
+- [[Q3_Theory_Question_translated|IPhO 2011 — Teorica — Q3]]
 
 #kg/soluzione

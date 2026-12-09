@@ -1,5 +1,5 @@
 ---
-title: OII 2024 Nazionale Sperimentale
+title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OII 2024 Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OII Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -62,7 +62,7 @@ Q.1 [42 pts] Tabulate the results of the measurements and calculations specified
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OII 2024 Nazionale Sperimentale — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/oscillations-e-waves,topic/newtonian-mechanics,argomento/fisica-moderna,object/pendulum"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OII Nazionale Sperimentale — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/oscillations-e-waves,topic/newtonian-mechanics,argomento/fisica-moderna,object/pendulum"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -103,7 +103,7 @@ Q.2 [20 pts] By analyzing the results obtained, what can you conclude regarding 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OII 2024 Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/newtonian-mechanics,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OII Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/newtonian-mechanics,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum,object/rod"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -157,7 +157,7 @@ Q.3 [17 pts] Letting Mg denote the mass of a large washer, Mm the mass of a medi
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OII 2024 Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/oscillations-e-waves,topic/newtonian-mechanics,argomento/fisica-moderna,object/pendulum"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OII Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/oscillations-e-waves,topic/newtonian-mechanics,argomento/fisica-moderna,object/pendulum"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -196,7 +196,7 @@ Q.4 [38 pts] For all the selected loads, calculate the value of the ratio M/m. T
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OII 2024 Nazionale Sperimentale — Problema 5" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum,object/rod"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OII Nazionale Sperimentale — Problema 5" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum,object/rod"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -238,7 +238,7 @@ Q.5 [30 pts] On a single Cartesian plane, plot the course of the function T/T0 =
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OII 2024 Nazionale Sperimentale — Problema 6" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OII Nazionale Sperimentale — Problema 6" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -278,7 +278,7 @@ Q.6 [28 pts] Calculate the values of the parameters a and b, and compare your me
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OII 2024 Nazionale Sperimentale — Problema 7" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OII Nazionale Sperimentale — Problema 7" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/mono,topic/oscillations-e-waves,argomento/fisica-moderna,object/pendulum"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 

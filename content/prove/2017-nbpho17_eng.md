@@ -36,7 +36,6 @@ from the water surface can be seen?
 ii) (3 points)What is the highest angle above the
 horizon from which this reflection can be seen?
 
-
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p1_f1.png]]
 *Foto drago sott'acqua in ciotola*
@@ -54,7 +53,6 @@ horizon from which this reflection can be seen?
 
 1. DRAGO (5 punti) — Aigar Vaigu. Qui
 È una foto di un drago sott'acqua (c'è una foto più grande su un foglio separato). La lunghezza del drago è $l = 8\ \text{cm}$ e la sua altezza è $h = 3\ \text{cm}$. Il diametro del fondo della ciotola è $d = 10\ \text{cm}$ e l'angolo tra il tavolo e il lato della ciotola è $\alpha = 60^\circ$. L'indice di rifrazione dell'acqua è $n = 1.33$. La foto è stata scattata con la fotocamera puntata direttamente lungo la superficie dell'acqua. Nelle domande seguenti, l'angolo rispetto all'orizzonte quando si guarda un certo punto sull'immagine del drago è definito come l'angolo tra la superficie orizzontale dell'acqua (o qualsiasi altra superficie orizzontale) e la retta che va dall'occhio a quel punto sull'immagine. i) (2 punti) Qual è il più grande angolo al di sotto dell'orizzonte da cui si può vedere il riflesso del drago sulla superficie dell'acqua? ii) (3 punti) Qual è il più alto angolo al di sopra dell'orizzonte da cui si può vedere questo riflesso?
-
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p1_f1.png]]
@@ -133,7 +131,6 @@ ii) (3 points) What is the potential at point D
 after we have closed the switch and waited for
 all the potentials to stabilize?
 
-
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p1_f2.png]]
 *Circuito RC con batteria e switch*
@@ -151,7 +148,6 @@ all the potentials to stabilize?
 
 3. RESISTORI E CONDENSATORI (5 punti)
 — Mihkel Heidelberg. Un circuito è costituito da una batteria, un interruttore, resistori e condensatori come mostrato nell'immagine. Tutti i resistori hanno una resistenza di $R$, tutti i condensatori hanno una capacità di $C$ e la batteria ha una tensione di $U$. Il punto A è collegato a massa e pertanto ha un potenziale di $0\ \text{V}$. All'inizio l'interruttore è aperto e tutti i condensatori sono scarichi. i) (2 punti) Qual è il potenziale nei punti B e C dopo aver chiuso l'interruttore e aver atteso che tutti i potenziali si siano stabilizzati? ii) (3 punti) Qual è il potenziale nel punto D dopo aver chiuso l'interruttore e aver atteso che tutti i potenziali si siano stabilizzati?
-
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p1_f2.png]]
@@ -366,7 +362,6 @@ the inductor.
 ii) (2 points)Find the peak-to-peak amplitude of
 the current changes $\Delta I$ in the inductor.
 
-
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p2_f3.png]]
 *Circuito Zener con caratteristica I-V*
@@ -384,7 +379,6 @@ the current changes $\Delta I$ in the inductor.
 
 7. ZENER (7 punti) — Jaan Kalda. Un Zener
 Il diodo è collegato a una sorgente di corrente alternata come mostrato nella figura. La corrente è sinusoidale $I = I_0 \cos\omega t$ con ampiezza costante. L'induttanza $L$ dell'induttore è tale che $L\omega I_0 \gg V_1, V_2$, dove $V_1$ e $V_2$ sono le tensioni di rottura ($V_1 > V_2$). La caratteristica corrente-tensione del diodo Zener è mostrata nella figura. Nel seguito si assuma che sia trascorso un tempo molto lungo da quando la sorgente di corrente è stata accesa per la prima volta. i) (5 punti) Determinare la corrente media $\langle I\rangle$ che passa attraverso l'induttore. ii) (2 punti) Determinare l'ampiezza picco-picco delle variazioni di corrente $\Delta I$ nell'induttore.
-
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p2_f3.png]]
@@ -432,7 +426,6 @@ elastic modulus or Young modulus $E$ is defined by
 the formula $F/A = E\,\Delta l/l$, where $F$ is the force, $A$
 is the area and $\Delta l/l$ is the relative lengthening.
 
-
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p2_f4.png]]
 *Tre travi tra piastre rigide*
@@ -454,7 +447,6 @@ is the area and $\Delta l/l$ is the relative lengthening.
 
 8. TRAVI (6 punti) — Andres Põldaru. Lì
 Ci sono tre travi tra due piastre assolutamente rigide. Il peso delle piastre e delle travi può essere trascurato. Il coefficiente di dilatazione termica delle travi è $\alpha = 1.0\times10^{-5}\ \text{K}^{-1}$. La deformazione massima (variazione relativa della lunghezza rispetto al caso a carico nullo) prima che nel materiale della trave si verifichino deformazioni inelastiche permanenti è $\beta = 0.40\%$. Le travi possono sostenere un peso massimo sulla piastra superiore; a quel punto, in alcune travi iniziano a verificarsi deformazioni permanenti. i) (2 punti) Inizialmente tutte le travi sono alla stessa temperatura. Poi la temperatura della trave centrale viene aumentata di $\Delta T = 100\ \text{K}$. Rispetto al caso in cui le travi avevano temperature uguali, quale frazione del peso massimo iniziale possono ora sostenere le travi sulla piastra superiore? Si assuma che le proprietà dei materiali (in particolare la deformazione massima e il modulo elastico) non cambino durante il riscaldamento. ii) (4 punti) Inizialmente tutte le travi sono alla temperatura $T_0 = 0\ ^\circ\text{C}$. Sulla piastra superiore viene applicato un carico pari al 20% del carico massimo. Mantenendo lo stesso carico applicato, fino a quale temperatura si può riscaldare la trave centrale affinché non si verifichino deformazioni permanenti? Questa volta il modulo elastico del materiale varia in funzione della temperatura come mostrato nella figura sottostante (una figura più grande è fornita su un foglio aggiuntivo). Suggerimento (aggiunto durante la competizione): il modulo elastico o modulo di Young $E$ è definito dalla formula $F/A = E\,\Delta l/l$, dove $F$ è la forza, $A$ è l'area e $\Delta l/l$ è l'allungamento relativo.
-
 
 <!--fig:start-->
 ![[_attachments/2017 NBPhO17_eng/2017 NBPhO17_eng_p2_f4.png]]

@@ -95,7 +95,6 @@ In what direction does the cylinder start? How does its response depend on the $
 is the cylinder at rest? The adhesive friction is large enough to prevent the cylinder from slipping. Disregard the
 resistance due to rolling!
 
-
 <!--fig:start-->
 ![[_attachments/Eotvos-2018/Eotvos-2018_p1_f1.png]]
 *Sezione solenoide con cilindro carico*
@@ -112,7 +111,6 @@ resistance due to rolling!
 
 3. Una lunga solenoide con asse orizzontale fisso ha una sezione trasversale circolare di raggio $R$. All'interno della bobina c'è una
 Cilindro solido di raggio $r$, realizzato in materiale isolante (non magnetico). Il cilindro isolante è caricato positivamente con una distribuzione uniforme nel volume. Al solenoide viene applicata, nel tempo, una corrente costante ma in rapido aumento, secondo la circonferenza mostrata nella figura. In quale direzione il cilindro inizia a muoversi? In che modo la sua risposta dipende dal rapporto $r/R$? A quale rapporto $r/R$ il cilindro è fermo? L'attrito adesivo è sufficientemente grande da impedire al cilindro di scivolare. Si trascuri la resistenza dovuta al rotolamento!
-
 
 <!--fig:start-->
 ![[_attachments/Eotvos-2018/Eotvos-2018_p1_f1.png]]

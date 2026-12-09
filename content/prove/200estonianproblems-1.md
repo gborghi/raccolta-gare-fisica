@@ -1,5 +1,5 @@
 ---
-title: Estonia 2018 · 200 problemi · 2012–2018
+title: Estonia · 200 problemi · 2012–2018
 tipo: prova
 tags:
   - kg/prova

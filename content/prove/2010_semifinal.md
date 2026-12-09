@@ -76,7 +76,7 @@ Ignore any effects due to magnetism or radiation; do not assume that $b - a$ is 
 
 **Domanda A2**
 
-Una conchiglia sferica con raggio interno $a$ e raggio esterno $b$ è costituita da un materiale avente resistività $\rho$ e un'attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è situata al centro della conchiglia. Al tempo $t = 0$, tutto il materiale della conchiglia è elettricamente neutro, comprese sia la superficie interna sia quella esterna. Qual è la carica totale sulla superficie esterna della conchiglia in funzione del tempo per $t > 0$?
+Un guscio sferica con raggio interno $a$ e raggio esterno $b$ è costituita da un materiale avente resistività $\rho$ e un'attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è situata al centro del guscio. Al tempo $t = 0$, tutto il materiale del guscio è elettricamente neutro, comprese sia la superficie interna sia quella esterna. Qual è la carica totale sulla superficie esterna del guscio in funzione del tempo per $t > 0$?
 
 Ignora eventuali effetti dovuti al magnetismo o alle radiazioni; non supporre che $b - a$ sia piccolo.
 

@@ -424,7 +424,7 @@ Figure 2.b.2 shows an uncharged massive spherical shell. Show that the gravitati
 
 La Figura 2.b.1 mostra una sfera metallica cava caricata positivamente. Le linee del campo elettrico sono collegate a cariche negative molto distanti. Dimostrare che, se il campo elettrico $E$ dovuto a una carica molto piccola $q$ è dato da $$E = \frac{q}{4\pi r^2 \varepsilon_0}$$, dove $\varepsilon_0$ è la costante dielettrica del vuoto, allora il campo elettrico all'interno della sfera è nullo.
 
-La Figura 2.b.2 mostra una guscio sferico massiccio non carico. Dimostrare che anche il campo gravitazionale all'interno della sfera, dovuto al guscio massiccio uniforme, è nullo.
+La Figura 2.b.2 mostra un guscio sferico massiccio non carico. Dimostrare che anche il campo gravitazionale all'interno della sfera, dovuto al guscio massiccio uniforme, è nullo.
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2010_QP/BPhO_Paper3_2010_QP_p6_f9.png]]

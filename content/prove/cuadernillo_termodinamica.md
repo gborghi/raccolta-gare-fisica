@@ -21,7 +21,6 @@ La temperatura es una magnitud:
 - [ ] vectorial.
 - [ ] tensorial.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -39,7 +38,6 @@ La temperatura è una magnitudo:
 - [ ] vettoriale.
 - [ ] tenso.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -55,7 +53,6 @@ The temperature is a magnitude:
 - [ ] climbing.
 - [ ] vector.
 - [ ] tensor.
-
 
 ---
 
@@ -79,7 +76,6 @@ Para construir un termómetro se necesita una sustancia tal que:
 - [ ] ninguna de sus propiedades dependa monótonamente de la temperatura.
 - [ ] tenga alguna propiedad que dependa de la temperatura.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -97,7 +93,6 @@ Per costruire un termometro è necessaria una sostanza tale che:
 - [ ] nessuna delle sue proprietà dipende monotonoamente dalla temperatura.
 - [ ] ha qualche proprietà che dipende dalla temperatura.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -113,7 +108,6 @@ To build a thermometer, a substance such as:
 - [ ] have some property that has monotonous temperature behavior.
 - [ ] none of its properties depend monotonously on temperature.
 - [ ] has some temperature-dependent property.
-
 
 ---
 
@@ -137,7 +131,6 @@ Para definir el grado Celsius o centígrado ($^\circ\text{C}$) se pueden utiliza
 - [ ] mezcla de hielo y agua (cero grado) y agua en ebullición (cien grados) a 1033 atmósferas de presión.
 - [ ] mezcla de hielo y agua (cien grados) y agua en ebullición (cero grado) a una atmósfera de presión.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -155,7 +148,6 @@ Per definire il grado Celsius o il centimetro ($^\circ\text{C}$) possono essere 
 - [ ] miscela di ghiaccio e acqua (zero grado) e acqua in fiamma (cent' gradi) a 1033 atmosfere di pressione.
 - [ ] miscela di ghiaccio e acqua (cento gradi) e acqua in ebollizione (zero gradi) ad un'atmosfera di pressione.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -171,7 +163,6 @@ For the definition of degree Celsius or degree Celsius ($^\circ\text{C}$) the fo
 - [ ] mix of ice and water (zero degree) and boiling water (one hundred degrees) to a pressure atmosphere.
 - [ ] mix of ice and water (zero degree) and boiling water (one hundred degrees) at 1033 atmospheres of pressure.
 - [ ] mix of ice and water (one hundred degrees) and boiling water (zero degree) at a pressure atmosphere.
-
 
 ---
 
@@ -195,7 +186,6 @@ La temperatura de una mezcla de hielo y agua en equilibrio, expresada en grados 
 - [ ] cien grados.
 - [ ] doscientos setenta y tres grados con dieciséis centésimas de grado ($273{,}16\,\text{K}$).
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -213,7 +203,6 @@ La temperatura di un miscela di ghiaccio e acqua in equilibrio, espressa in grad
 - [ ] cento gradi.
 - [ ] 237 gradi con 16°C ($273{,}16\,\text{K}$).
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -229,7 +218,6 @@ The temperature of a mixture of ice and water in equilibrium, expressed in degre
 - [ ] zero degree.
 - [ ] a hundred degrees.
 - [ ] two hundred and seventy-three degrees with sixteen hundredths of a degree ($273{,}16\,\text{K}$).
-
 
 ---
 
@@ -253,7 +241,6 @@ Una variación de un grado Celsius de temperatura corresponde a:
 - [ ] una variación de diez grados Kelvin de temperatura.
 - [ ] una variación de una décima parte de grado Kelvin de temperatura.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -271,7 +258,6 @@ Una variazione di un grado Celsius di temperatura corrisponde a:
 - [ ] una variazione di 10 gradi Kelvin di temperatura.
 - [ ] una variazione di una decima parte di grado Kelvin di temperatura.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -287,7 +273,6 @@ A temperature change of one degree Celsius corresponds to:
 - [ ] a variation of one degree Kelvin in temperature.
 - [ ] a variation of ten degrees Kelvin in temperature.
 - [ ] a variation of one tenth of a degree Kelvin in temperature.
-
 
 ---
 
@@ -311,7 +296,6 @@ La materia puede presentarse naturalmente en las siguientes fases:
 - [ ] sólida, líquida, gaseosa y plasmática.
 - [ ] sólida, líquida y gaseosa.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -329,7 +313,6 @@ La materia può presentarsi naturalmente nelle seguenti fasi:
 - [ ] solido, liquido, gassoso e plasmatico.
 - [ ] solido, liquido e gassoso.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -345,7 +328,6 @@ The material can naturally occur in the following phases:
 - [ ] solid and liquid.
 - [ ] solid, liquid, gaseous and plasma.
 - [ ] solid, liquid and gaseous.
-
 
 ---
 
@@ -369,7 +351,6 @@ El cambio de estado de agregación de la materia de líquido a sólido se denomi
 - [ ] fusión.
 - [ ] congelamiento.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -387,7 +368,6 @@ Il cambiamento di stato di aggregato della materia liquida a solida è denominat
 - [ ] fusione.
 - [ ] congelazione.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -403,7 +383,6 @@ The change in the aggregate state from liquid to solid is called:
 - [ ] solidification.
 - [ ] merger.
 - [ ] freezing.
-
 
 ---
 
@@ -427,7 +406,6 @@ El cambio de estado de agregación de la materia de líquido a vapor se denomina
 - [ ] condensación.
 - [ ] fusión.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -445,7 +423,6 @@ Il cambiamento di stato di aggregazione della materia liquida a vapore è denomi
 - [ ] condensamento.
 - [ ] fusione.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -461,7 +438,6 @@ The change in the aggregate state of the liquid to vapor material is called:
 - [ ] evaporation.
 - [ ] condensation.
 - [ ] merger.
-
 
 ---
 
@@ -485,7 +461,6 @@ El "gas ideal" es un modelo físico simple que sirve para describir sistemas for
 - [ ] gases reales en general.
 - [ ] líquidos.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -503,7 +478,6 @@ Il "gas ideale" è un modello fisico semplice che serve a descrivere sistemi for
 - [ ] gas reali in generale.
 - [ ] liquidi.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -519,7 +493,6 @@ Il "gas ideale" è un modello fisico semplice che serve a descrivere sistemi for
 - [ ] real gases with low density.
 - [ ] real gases in general.
 - [ ] fluids.
-
 
 ---
 
@@ -543,7 +516,6 @@ Variables termodinámicas correspondientes a un sistema son aquellas cantidades 
 - [ ] se determina la temperatura del sistema.
 - [ ] se describe el comportamiento mecánico del sistema.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -561,7 +533,6 @@ Variabili termodinamici di un sistema sono quelle quantità da cui:
 - [ ] determina la temperatura del sistema.
 - [ ] descrive il comportamento meccanico del sistema.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -577,7 +548,6 @@ The thermodynamic variables of a system are those quantities from which:
 - [ ] determines the thermodynamic state of the system.
 - [ ] the system temperature is determined.
 - [ ] describes the mechanical behaviour of the system.
-
 
 ---
 
@@ -601,7 +571,6 @@ Una transformación reversible es aquella en la que:
 - [ ] evoluciona rápidamente.
 - [ ] no se tienen bien determinadas las variables termodinámicas.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -619,7 +588,6 @@ Una trasformazione reversibile è quella in cui:
 - [ ] si evolve rapidamente.
 - [ ] non sono ben determinate le variabili termodinamiche.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -635,7 +603,6 @@ A reversible transformation is one in which:
 - [ ] the system evolves quasi-statically and at all times its thermodynamic variables are well defined.
 - [ ] evolves rapidly.
 - [ ] thermodynamic variables are not well defined.
-
 
 ---
 
@@ -659,7 +626,6 @@ Una transformación isotérmica es aquella en la que:
 - [ ] la temperatura del sistema se mantiene constante.
 - [ ] el volumen del sistema se mantiene constante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -677,7 +643,6 @@ Una trasformazione isotermica è quella in cui:
 - [ ] la temperatura del sistema è costante.
 - [ ] il volume del sistema è mantenuto costante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -693,7 +658,6 @@ An isothermal transformation is one in which:
 - [ ] system pressure is kept constant.
 - [ ] the temperature of the system remains constant.
 - [ ] the volume of the system is kept constant.
-
 
 ---
 
@@ -717,7 +681,6 @@ Una transformación isobárica es aquella en la que:
 - [ ] la temperatura del sistema se mantiene constante.
 - [ ] el volumen del sistema se mantiene constante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -735,7 +698,6 @@ Una trasformazione isobarica è quella in cui:
 - [ ] la temperatura del sistema è costante.
 - [ ] il volume del sistema è mantenuto costante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -751,7 +713,6 @@ An isobaric transformation is one in which:
 - [ ] system pressure is kept constant.
 - [ ] the temperature of the system remains constant.
 - [ ] the volume of the system is kept constant.
-
 
 ---
 
@@ -775,7 +736,6 @@ Una transformación isocórica es aquella en la que:
 - [ ] la temperatura del sistema se mantiene constante.
 - [ ] el volumen del sistema se mantiene constante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -793,7 +753,6 @@ Una trasformazione isocorica è quella in cui:
 - [ ] la temperatura del sistema è costante.
 - [ ] il volume del sistema è mantenuto costante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -809,7 +768,6 @@ An isocoric transformation is one in which:
 - [ ] system pressure is kept constant.
 - [ ] the temperature of the system remains constant.
 - [ ] the volume of the system is kept constant.
-
 
 ---
 
@@ -833,7 +791,6 @@ Cuando un sistema compuesto por $n$ moles de un "gas ideal" experimenta, manteni
 - [ ] el cociente de la presión del sistema y la temperatura del sistema se mantiene constante.
 - [ ] la temperatura del sistema varía linealmente.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -851,7 +808,6 @@ Quando un sistema composto da $n$ molli di un "gas ideale" subisce, mantenendo l
 - [ ] il coefficiente di pressione del sistema e temperatura del sistema è mantenuto costante.
 - [ ] la temperatura del sistema varia linealmente.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -867,7 +823,6 @@ When a system composed of $n$ moles of an "ideal gas" undergoes, while maintaini
 - [ ] the output of the system pressure and the volume of the system is kept constant.
 - [ ] the ratio of system pressure to system temperature is kept constant.
 - [ ] system temperature varies linearly.
-
 
 ---
 
@@ -891,7 +846,6 @@ Cuando un sistema compuesto por $n$ moles de un "gas ideal" experimenta, manteni
 - [ ] el cociente de la temperatura del sistema y el volumen del sistema se mantiene constante.
 - [ ] el volumen del sistema se mantiene constante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -909,7 +863,6 @@ Quando un sistema composto da $n$ molli di "gas ideale" prova, mantenendo la sua
 - [ ] il coefficiente di temperatura del sistema e di volume del sistema è mantenuto costante.
 - [ ] il volume del sistema è mantenuto costante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -925,7 +878,6 @@ When a system composed of $n$ moles of an "ideal gas" experiences, while maintai
 - [ ] the output of the system pressure and the volume of the system is kept constant.
 - [ ] the system temperature and system volume ratio is kept constant.
 - [ ] the volume of the system is kept constant.
-
 
 ---
 
@@ -949,7 +901,6 @@ Cuando un sistema compuesto por $n$ moles de un "gas ideal" experimenta, manteni
 - [ ] el cociente de la temperatura del sistema y la presión del sistema se mantiene constante.
 - [ ] la presión del sistema se mantiene constante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -967,7 +918,6 @@ Quando un sistema composto da $n$ molli di "gas ideale" prova, mantenendo la sua
 - [ ] il coefficiente di temperatura del sistema e di pressione del sistema è mantenuto costante.
 - [ ] la pressione del sistema è costante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -983,7 +933,6 @@ When a system composed of $n$ moles of an "ideal gas" experiences, while maintai
 - [ ] the output of the system pressure and the volume of the system is kept constant.
 - [ ] the ratio of system temperature to system pressure is kept constant.
 - [ ] system pressure is kept constant.
-
 
 ---
 
@@ -1007,7 +956,6 @@ Un sistema compuesto por $n$ moles de un "gas ideal" experimenta cualquier trans
 - [ ] El cociente de la temperatura del sistema y la presión del sistema, multiplicado por el volumen del sistema, se mantiene constante.
 - [ ] El producto de la presión del sistema por el volumen del sistema dividido por la temperatura del sistema (expresada en grados Celsius) se mantiene constante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -1025,7 +973,6 @@ Un sistema composto da $n$ molli di un "gas ideale" sperimenta qualsiasi trasfor
 - [ ] Il coefficiente di temperatura del sistema e pressione del sistema, moltiplicato per il volume del sistema, è mantenuto costante.
 - [ ] Il prodotto della pressione del sistema per il volume del sistema diviso per la temperatura del sistema (espressa in gradi Celsius) è mantenuto costante.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -1041,7 +988,6 @@ A system composed of $n$ moles of an "ideal gas" undergoes any transformation wh
 - [ ] The product of the system pressure by the volume of the system divided by the system temperature (expressed in Kelvin degrees) is kept constant.
 - [ ] The ratio of system temperature to system pressure, multiplied by system volume, is kept constant.
 - [ ] The product of the system pressure by the volume of the system divided by the system temperature (expressed in degrees Celsius) is kept constant.
-
 
 ---
 
@@ -1065,7 +1011,6 @@ Para un sistema compuesto por $n$ moles de un "gas ideal" se cumple que el produ
 - [ ] al cociente de $n$ y $R$ (constante universal de los gases ideales): $\dfrac{PV}{T} = \dfrac{n}{R}$.
 - [ ] a $R$ (constante universal de los gases ideales): $\dfrac{PV}{T} = R$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -1083,7 +1028,6 @@ Per un sistema composto da $n$ molli di un "gas ideale" si ottengono che il prod
 - [ ] al coefficiente di $n$ e $R$ (constante universale dei gas ideali): $\dfrac{PV}{T} = \dfrac{n}{R}$.
 - [ ] a $R$ (constante universale dei gas ideali): $\dfrac{PV}{T} = R$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -1099,7 +1043,6 @@ For a system composed of $n$ moles of an "ideal gas", the product $\dfrac{PV}{T}
 - [ ] to the product of $n$ and $R$ (universal ideal gas constant): $\dfrac{PV}{T} = nR$.
 - [ ] to the coefficient of $n$ and $R$ (universal ideal gas constant): $\dfrac{PV}{T} = \dfrac{n}{R}$.
 - [ ] to $R$ (universal ideal gas constant): $\dfrac{PV}{T} = R$.
-
 
 ---
 
@@ -1123,7 +1066,6 @@ Cuando en física se habla de Calor se está pensando en:
 - [ ] altas temperaturas.
 - [ ] el paso de energía térmica de un cuerpo a otro.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1141,7 +1083,6 @@ Quando in fisica si parla di Calor si pensa:
 - [ ] alte temperature.
 - [ ] il passaggio di energia termica da un corpo all'altro.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1157,7 +1098,6 @@ When you talk about heat in physics, you're thinking:
 - [ ] the calorie fluid.
 - [ ] high temperatures.
 - [ ] the transfer of thermal energy from one body to another.
-
 
 ---
 
@@ -1181,7 +1121,6 @@ El primer principio de la termodinámica establece que la variación de energía
 - [ ] variaciones de altura del sistema.
 - [ ] cantidades de masa intercambiadas por el sistema.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1199,7 +1138,6 @@ Il primo principio della termodinamica stabilisce che la variazione di energia i
 - [ ] variazioni di altezza del sistema.
 - [ ] quantità di massa scambiate dal sistema.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1215,7 +1153,6 @@ The first principle of thermodynamics states that the variation in internal ener
 - [ ] a quantity of heat and a quantity of work received or given by the system.
 - [ ] variations in the system height.
 - [ ] quantities of mass exchanged by the system.
-
 
 ---
 
@@ -1239,7 +1176,6 @@ La energía interna correspondiente a un sistema compuesto por un gas ideal es u
 - [ ] la presión.
 - [ ] el volumen.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -1257,7 +1193,6 @@ L'energia interna di un sistema composto da un gas ideale è una funzione che di
 - [ ] la pressione.
 - [ ] il volume.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
@@ -1273,7 +1208,6 @@ The internal energy of an ideal gas system is a function that depends on the mas
 - [ ] the temperature.
 - [ ] the pressure.
 - [ ] the volume.
-
 
 ---
 
@@ -1297,7 +1231,6 @@ El trabajo realizado por o sobre un sistema compuesto por un gas ideal está rep
 - [ ] el área bajo la curva con la que se representa la transformación que experimentó el sistema en un diagrama $PT$.
 - [ ] la longitud de la curva con la que se representa la transformación que experimentó el sistema en un diagrama $PV$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1308,12 +1241,6 @@ El trabajo realizado por o sobre un sistema compuesto por un gas ideal está rep
 
 ## Problema 24 — Situación 1
 
-
-
-
-
-
-
 Suponga un sistema que inicialmente estaba a $123\,^\circ\text{C}$, al cual se le entrega calor hasta que su temperatura se eleva a $150\,^\circ\text{C}$.
 
 a) Esquematice la situación propuesta.
@@ -1321,7 +1248,6 @@ a) Esquematice la situación propuesta.
 b) Determine la variación de temperatura que experimentó el sistema; exprésela en grados Celsius y en grados Kelvin.
 
 c) Exprese la temperatura inicial y final del sistema en grados Kelvin.
-
 
 ---
 
@@ -1332,12 +1258,6 @@ c) Exprese la temperatura inicial y final del sistema en grados Kelvin.
 
 ## Problema 25 — Situación 2
 
-
-
-
-
-
-
 Suponga que un sistema compuesto por $n = 2$ moles de gas ideal experimenta una transformación isotérmica, de tal manera que su presión pasa de $6000\,\text{Pa}$ a $3000\,\text{Pa}$.
 
 a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado para contener el mencionado gas.
@@ -1345,7 +1265,6 @@ a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado 
 b) Determine el cambio de volumen que experimentó el sistema.
 
 c) Determine el volumen inicial que tenía el sistema.
-
 
 ---
 
@@ -1356,12 +1275,6 @@ c) Determine el volumen inicial que tenía el sistema.
 
 ## Problema 26 — Situación 3
 
-
-
-
-
-
-
 Considere un sistema compuesto por $n = 3$ moles de gas ideal. Suponga que el mismo tenía inicialmente una temperatura de $T = 300\,\text{K}$ y ocupaba un volumen $V = 0{,}030\,\text{m}^3$. Luego de una determinada transformación, su volumen resultó $V' = 0{,}020\,\text{m}^3$ y su presión $P' = 200\,000\,\text{Pa}$.
 
 a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado para contener el mencionado gas.
@@ -1369,7 +1282,6 @@ a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado 
 b) Determine la presión $P$ que tenía inicialmente el gas.
 
 c) Determine la temperatura $T'$ final del gas.
-
 
 ---
 
@@ -1380,12 +1292,6 @@ c) Determine la temperatura $T'$ final del gas.
 
 ## Problema 27 — Situación 4
 
-
-
-
-
-
-
 En un diagrama cuyo eje de ordenadas corresponda a la presión $P$ de un sistema compuesto por un mol de gas ideal y cuyo eje de abscisas corresponda al volumen $V$ que ocupa dicho sistema:
 
 a) Represente una transformación isobárica.
@@ -1393,7 +1299,6 @@ a) Represente una transformación isobárica.
 b) Represente una transformación isocórica.
 
 c) Represente una transformación isotérmica.
-
 
 ---
 
@@ -1403,12 +1308,6 @@ c) Represente una transformación isotérmica.
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 28 — Situación 5
-
-
-
-
-
-
 
 Considerando que una cantidad de calor $Q$ es positiva cuando ingresa al sistema y que una cantidad de trabajo $W$ es positiva cuando sale del sistema (el sistema trabaja sobre el exterior), la variación de energía interna del sistema $\Delta U = U_f - U_i$ se puede escribir, según el primer principio de la termodinámica, de la forma:
 
@@ -1420,7 +1319,6 @@ a) La relación entre la variación de la energía interna del sistema y el trab
 
 b) La relación entre la variación de la energía interna del sistema y el calor involucrado en una transformación isocórica; esto es, aquella en la cual no hay trabajo involucrado ($W = 0$).
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1430,18 +1328,11 @@ b) La relación entre la variación de la energía interna del sistema y el calo
 
 ## Problema 29 — Situación 6
 
-
-
-
-
-
-
 Considere un sistema compuesto por $n$ moles de un gas ideal. Recordando que el trabajo realizado por o sobre el sistema está representado por el área bajo la curva de la transformación en un diagrama $PV$, dé una expresión para:
 
 a) El trabajo asociado a una expansión isobárica que en un diagrama $PV$ une los puntos $(V_i,\, P_0)$ y $(V_f,\, P_0)$. Realice una representación gráfica de la transformación.
 
 b) El trabajo asociado a una expansión en la que la presión y el volumen están relacionados linealmente (una recta en el diagrama $PV$). La transformación une los puntos $(V_i,\, P_i)$ y $(V_f,\, P_f)$. Suponga $P = \alpha V + \beta$, donde $\alpha$ y $\beta$ son constantes (con $\alpha$ teniendo las unidades apropiadas). Realice una representación gráfica de la transformación; considere valores tanto positivos como negativos para $\alpha$.
-
 
 ---
 
@@ -1451,12 +1342,6 @@ b) El trabajo asociado a una expansión en la que la presión y el volumen está
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 30 — McGyver
-
-
-
-
-
-
 
 McGyver ha sido atrapado por unos malhechores, quienes han fijado a su muñeca derecha uno de los anillos de unas "esposas". El otro anillo fue apretado por una cortina metálica que pesa $280\,\text{kgf}$. La cortina solo puede moverse deslizando a lo largo de guías verticales. McGyver puede levantar hasta $80\,\text{kgf}$, de modo que debe conseguir alguna ayuda para liberarse.
 
@@ -1477,7 +1362,6 @@ b) Determine, mediante cálculos explícitos, si McGyver logra efectivamente lib
 
 *(Olimpíada Argentina de Física, instancia nacional, 1991)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -1486,12 +1370,6 @@ b) Determine, mediante cálculos explícitos, si McGyver logra efectivamente lib
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 31 — Con un inflador
-
-
-
-
-
-
 
 Se ha improvisado un sistema que permite controlar el tiempo que demora un dispositivo desde que se lo activa hasta que permite el paso de la corriente eléctrica. El mismo fue construido usando un inflador manual cuya válvula está cerrada. El émbolo, que puede deslizarse sin rozamiento, tiene una masa de $100\,\text{g}$ y su volumen es despreciable.
 
@@ -1509,7 +1387,6 @@ Suponiendo que el aire dentro del inflador se comporte como gas ideal y que la t
 
 *(Olimpíada Argentina de Física, instancia nacional, 1992)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -1518,12 +1395,6 @@ Suponiendo que el aire dentro del inflador se comporte como gas ideal y que la t
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 32 — Una huída riesgosa
-
-
-
-
-
-
 
 A fines del siglo pasado, un funcionario de la corte Británica abandonó sus tareas llevando consigo cuatro lingotes de oro de $10\,\text{kg}$ cada uno, que pertenecían al tesoro real. Su plan contemplaba cruzar el canal de la Mancha utilizando un globo aerostático (de aire caliente). La masa del globo, incluyendo el sistema de calentamiento y la canastilla, era de $100\,\text{kg}$ y el volumen de aire contenido, cuando éste estaba inflado, de $1200\,\text{m}^3$. El día de la huída la temperatura ambiente era de $T_a = 288{,}16\,\text{K}$ ($15\,^\circ\text{C}$) y el sistema de calentamiento le permitía calentar el aire del globo hasta $333{,}16\,\text{K}$ ($60\,^\circ\text{C}$).
 
@@ -1555,7 +1426,6 @@ e) Cuando estaba a mitad de camino, sobre el canal de la Mancha, ocurrió un des
 
 *(Olimpíada Argentina de Física, instancia nacional, 1993)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -1564,12 +1434,6 @@ e) Cuando estaba a mitad de camino, sobre el canal de la Mancha, ocurrió un des
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 33 — Un regador nocturno para las vacaciones
-
-
-
-
-
-
 
 Cuando se sale de vacaciones y no queda ninguna persona en la casa, uno de los problemas que se plantea es mantener regadas las plantas con cierta cantidad de agua diaria. Uno de los recursos utiliza un aparatito (regador nocturno) que aprovecha la variación de temperatura entre la noche y el día. El agua que ingresa desde el botellón a la ampolla se difunde a través del algodón húmedo hacia la tierra de la maceta.
 
@@ -1592,7 +1456,6 @@ b) Calcule la cantidad mínima de agua que deberá contener el botellón si se q
 
 *(Olimpíada Argentina de Física, instancia nacional, 1994)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -1601,12 +1464,6 @@ b) Calcule la cantidad mínima de agua que deberá contener el botellón si se q
 **Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 34 — Elevador neumático
-
-
-
-
-
-
 
 En un bloque de acero se ha perforado un hueco cilíndrico dentro del cual puede desplazarse un pistón macizo de plomo. La cavidad cilíndrica, sellada por el pistón, puede llenarse con un gas a presión controlada. A través de un émbolo el pistón puede desplazar verticalmente una carga. La masa total del sistema (pistón + émbolo + carga) es de $1000\,\text{kg}$.
 
@@ -1650,7 +1507,6 @@ g) Suponga que la presión del gas es la máxima presión que permite mantener l
 
 *(Olimpíada Argentina de Física, instancia nacional, 1996)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
@@ -1659,12 +1515,6 @@ g) Suponga que la presión del gas es la máxima presión que permite mantener l
 **Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 35 — Un termómetro novedoso
-
-
-
-
-
-
 
 Considere un tubo vertical abierto por ambos extremos y con secciones diferentes arriba y abajo (ver figura). En su interior se encuentran dos émbolos de masas $M = 0{,}35\,\text{kg}$ y $m = 0{,}15\,\text{kg}$ respectivamente, unidos por una barra rígida de peso y volumen despreciable y longitud $L$. En el espacio comprendido entre los émbolos hay $0{,}1\,\text{mol}$ de un gas ideal. El radio del émbolo de mayor área es $a = 13{,}47\,\text{cm}$ y el del émbolo de menor área es $b = 12{,}47\,\text{cm}$. Considere efectos de rozamiento despreciables. La presión atmosférica es $P_0$.
 
@@ -1690,7 +1540,6 @@ e) Con estas condiciones, ¿hasta qué temperatura podrá ser utilizado el term�
 
 *(Olimpíada Argentina de Física, instancia nacional, 2004)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -1699,12 +1548,6 @@ e) Con estas condiciones, ¿hasta qué temperatura podrá ser utilizado el term�
 **Fonte:** [Testo (PDF) — p.29](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 36 — Un trabajo en el aire bajo el agua
-
-
-
-
-
-
 
 Una campana de buceo es utilizada por un equipo de trabajo para descender hasta una cierta profundidad en el mar y realizar diversas tareas en un ambiente libre de agua. Un modelo sencillo de dicha campana lo constituye un cilindro de altura $D$ cerrado en su parte superior y abierto en su parte inferior. Los trabajadores se ubican sobre un piso tipo rejilla que está encima de la marca de seguridad, ubicada a la distancia $a$ de la parte superior.
 
@@ -1749,7 +1592,6 @@ Il lavoro svolto da o su un sistema composto da un gas ideale è rappresentato d
 - [ ] l'area sotto la curva con cui è rappresentata la trasformazione del sistema in un diagramma $PT$.
 - [ ] la lunghezza della curva con cui è rappresentata la trasformazione del sistema in un diagramma $PV$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1760,12 +1602,6 @@ Il lavoro svolto da o su un sistema composto da un gas ideale è rappresentato d
 
 ## Problema 24  Situazione 1
 
-
-
-
-
-
-
 Supponiamo un sistema che inizialmente era $123\,^\circ\text{C}$, al quale viene fornito calore fino a quando la temperatura sale a $150\,^\circ\text{C}$.
 
 a) Squamatizzare la situazione proposta.
@@ -1773,7 +1609,6 @@ a) Squamatizzare la situazione proposta.
 b) Determina la variazione di temperatura che il sistema ha sperimentato; esprimala in gradi Celsius e in gradi Kelvin.
 
 c) Indicare la temperatura iniziale e la temperatura finale del sistema in Kelvin.
-
 
 ---
 
@@ -1784,12 +1619,6 @@ c) Indicare la temperatura iniziale e la temperatura finale del sistema in Kelvi
 
 ## Problema 25  Situazione 2
 
-
-
-
-
-
-
 Supponiamo che un sistema composto da $n = 2$ molli di gas ideale subisca una trasformazione isotermica, in modo tale che la sua pressione passa da $6000\,\text{Pa}$ a $3000\,\text{Pa}$.
 
 a) Squamatizzare la situazione proposta; proporre un tipo di recipiente adeguato per contenere il gas di cui sopra.
@@ -1797,7 +1626,6 @@ a) Squamatizzare la situazione proposta; proporre un tipo di recipiente adeguato
 b) Determina il cambiamento di volume che il sistema ha sperimentato.
 
 c) Determina il volume iniziale del sistema.
-
 
 ---
 
@@ -1808,12 +1636,6 @@ c) Determina il volume iniziale del sistema.
 
 ## Problema 26  Situazione 3
 
-
-
-
-
-
-
 Considerare un sistema composto da $n = 3$ molli di gas ideale. Supponiamo che esso avesse inizialmente una temperatura di $T = 300\,\text{K}$ e occupasse un volume $V = 0{,}030\,\text{m}^3$. Dopo una certa trasformazione, il volume è risultato $V' = 0{,}020\,\text{m}^3$ e la pressione $P' = 200\,000\,\text{Pa}$.
 
 a) Squamatizzare la situazione proposta; proporre un tipo di recipiente adeguato per contenere il gas di cui sopra.
@@ -1821,7 +1643,6 @@ a) Squamatizzare la situazione proposta; proporre un tipo di recipiente adeguato
 b) Determina la pressione $P$ che il gas ha avuto inizialmente.
 
 c) Determina la temperatura finale $T'$ del gas.
-
 
 ---
 
@@ -1832,12 +1653,6 @@ c) Determina la temperatura finale $T'$ del gas.
 
 ## Problema 27  Situazione 4
 
-
-
-
-
-
-
 In un diagramma il cui asse di ordinazione corrisponde alla pressione $P$ di un sistema composto da un mol di gas ideale e il cui asse di abcissioni corrisponde al volume $V$ di tale sistema:
 
 a) Rappresenta una trasformazione isobarica.
@@ -1845,7 +1660,6 @@ a) Rappresenta una trasformazione isobarica.
 b) Rappresenta una trasformazione isocorica.
 
 c) Rappresenta una trasformazione isotermica.
-
 
 ---
 
@@ -1855,12 +1669,6 @@ c) Rappresenta una trasformazione isotermica.
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 28  Situazione 5
-
-
-
-
-
-
 
 Considerando che una quantità di calore $Q$ è positiva quando entra nel sistema e una quantità di lavoro $W$ è positiva quando esce dal sistema (il sistema lavora sull'esterno), la variazione di energia interna del sistema $\Delta U = U_f - U_i$ può essere scritta, secondo il primo principio della termodinamica, come segue:
 
@@ -1872,7 +1680,6 @@ a) Relazione tra variazione dell'energia interna del sistema e lavoro coinvolto 
 
 b) Il rapporto tra la variazione dell'energia interna del sistema e il calore coinvolto in una trasformazione isocorica; cioè quella in cui non vi è lavoro coinvolto ($W = 0$).
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -1882,18 +1689,11 @@ b) Il rapporto tra la variazione dell'energia interna del sistema e il calore co
 
 ## Problema 29  Situazione 6
 
-
-
-
-
-
-
 Considera un sistema composto da $n$ molli di gas ideale. Ricordando che il lavoro svolto da o su un sistema è rappresentato dall'area sotto la curva di trasformazione in un diagramma $PV$, date un'espressione per:
 
 a) Il lavoro associato ad un'espansione isobarica che unisce i punti $(V_i,\, P_0)$ e $(V_f,\, P_0)$ su un diagramma $PV$. Realizza una rappresentazione grafica della trasformazione.
 
 b) Il lavoro associato ad un'espansione in cui la pressione e il volume sono correlati linealmente (una retta nel diagramma $PV$). La trasformazione unisce i punti $(V_i,\, P_i)$ e $(V_f,\, P_f)$. Supponiamo $P = \alpha V + \beta$, dove $\alpha$ e $\beta$ sono costanti (con $\alpha$ avendo le appropriate unità). Rendi una rappresentazione grafica della trasformazione; considera valori sia positivi che negativi per $\alpha$.
-
 
 ---
 
@@ -1903,12 +1703,6 @@ b) Il lavoro associato ad un'espansione in cui la pressione e il volume sono cor
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 30  McGyver
-
-
-
-
-
-
 
 McGyver è stato catturato da alcuni malfattori che hanno fissato al suo polso destro uno degli anelli di una "moglie". L'altro anello è stato strettamente strettamente appiccato da una cortina metallica che pesa $280\,\text{kgf}$. Il sipario può muoversi solo scivolando lungo le linee di guida verticali. McGyver può sollevare fino a $80\,\text{kgf}$, quindi deve ottenere aiuto per liberarsi.
 
@@ -1929,7 +1723,6 @@ b) Determina, mediante calcoli espliciti, se McGyver riesce effettivamente a lib
 
 *(Olimpiade Argentina di Fisica, istanza nazionale, 1991) *
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -1938,12 +1731,6 @@ b) Determina, mediante calcoli espliciti, se McGyver riesce effettivamente a lib
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 31  Con un gonfiatore
-
-
-
-
-
-
 
 È stato improvvisato un sistema che consente di controllare il tempo che un dispositivo dura dal momento in cui viene attivato fino a quando permette il passaggio del corrente elettrica. Lo stesso fu costruito utilizzando un gonfiatore manuale la cui valvola è chiusa. Il pallone, che può scivolare senza rottura, ha una massa di $100\,\text{g}$ e il suo volume è sconsiderato.
 
@@ -1961,7 +1748,6 @@ Supponendo che l'aria all'interno dell'inflatore si comporti come gas ideale e c
 
 *(Olimpiade Argentina di Fisica, istanza nazionale, 1992) *
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -1970,12 +1756,6 @@ Supponendo che l'aria all'interno dell'inflatore si comporti come gas ideale e c
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 32  Un'escursione rischiosa
-
-
-
-
-
-
 
 Alla fine del secolo scorso, un funzionario della corte britannica abbandonò i suoi compiti portando con sé quattro lingotti d'oro di $10\,\text{kg}$ ciascuno, che appartenevano al tesoro reale. Il suo piano prevedeva di attraversare il canale della Mancha utilizzando un globo aerosstatico (a aria calda). La massa del globo, compreso il sistema di riscaldamento e la canastella, era di $100\,\text{kg}$ e il volume di aria contenuto, quando tale era gonfiato, di $1200\,\text{m}^3$. Il giorno della fuga la temperatura ambiente era di $T_a = 288{,}16\,\text{K}$ ($15\,^\circ\text{C}$) e il sistema di riscaldamento gli permetteva di riscaldare l'aria del pallone fino a $333{,}16\,\text{K}$ ($60\,^\circ\text{C}$).
 
@@ -2007,7 +1787,6 @@ e) Mentre era a metà strada, sul canale della Mancha, si verificò un guasto ne
 
 *(Olimpiade Argentina di Fisica, istanza nazionale, 1993) *
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -2016,12 +1795,6 @@ e) Mentre era a metà strada, sul canale della Mancha, si verificò un guasto ne
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 33  Un irrigatore notturno per le vacanze
-
-
-
-
-
-
 
 Quando si va in vacanza e non c'è nessuno in casa, uno dei problemi che si pone è quello di regare le piante con una certa quantità di acqua ogni giorno. Una delle risorse utilizza un apparecchio (regatore notturno) che sfrutta la variazione di temperatura tra la notte e il giorno. L'acqua che entra dal bottiglio alla lampadina si diffonde attraverso il cotone umido verso la terra della macchia.
 
@@ -2044,7 +1817,6 @@ b) Calcolare la quantità minima di acqua che deve contenere la bottiglia per as
 
 *(Olimpiade Argentina di Fisica, istanza nazionale, 1994) *
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -2053,12 +1825,6 @@ b) Calcolare la quantità minima di acqua che deve contenere la bottiglia per as
 **Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 34  Ascensore pneumatico
-
-
-
-
-
-
 
 Un blocco di acciaio ha perforazione di un buco cilindrico all'interno del quale può spostarsi un piston di piombo massiccio. La cavità cilindrica, sigillata dal pistone, può essere riempita con un gas a pressione controllata. Attraverso un embolsito il pistone può spostare verticalmente una carica. La massa totale del sistema (piston + emblema + carico) è $1000\,\text{kg}$.
 
@@ -2102,7 +1868,6 @@ g) Supponiamo che la pressione del gas sia la massima pressione che permette di 
 
 *(Olimpiade Argentina di Fisica, istanza nazionale, 1996) *
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
@@ -2111,12 +1876,6 @@ g) Supponiamo che la pressione del gas sia la massima pressione che permette di 
 **Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 35  Un termometro nuovo
-
-
-
-
-
-
 
 Considera un tubo verticale aperto da entrambe le estremità e con sezioni diverse sopra e sotto (vedi figura). All'interno sono presenti due emollizioni di massa $M = 0{,}35\,\text{kg}$ e $m = 0{,}15\,\text{kg}$ rispettivamente, unite da una rigida barra di peso e volume scarsa e lunghezza $L$. Nel spazio compreso tra gli emboli c'è $0{,}1\,\text{mol}$ di un gas ideale. Il raggio del cimbolo più grande è $a = 13{,}47\,\text{cm}$ e quello del cimbolo più piccolo è $b = 12{,}47\,\text{cm}$. Considerate gli effetti scarsa di ruggine. La pressione atmosferica è $P_0$.
 
@@ -2142,7 +1901,6 @@ e) In queste condizioni, fino a che temperatura può essere utilizzato il termom
 
 *(Olimpiade Argentina di Fisica, istanza nazionale, 2004) *
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -2151,12 +1909,6 @@ e) In queste condizioni, fino a che temperatura può essere utilizzato il termom
 **Fonte:** [Testo (PDF) — p.29](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 36  Un lavoro in aria sotto l'acqua
-
-
-
-
-
-
 
 Una campana di immersione è utilizzata da un equipaggio di lavoro per scendere fino a una certa profondità nel mare e svolgere diversi compiti in un ambiente libero dall'acqua. Un modello semplice di questa campana è costituito da un cilindro di altezza $D$ chiuso nella parte superiore e aperto nella parte inferiore. I lavoratori sono posti su un pavimento a forma di griglia che si trova sopra il marchio di sicurezza, situato a $a$ distanza dalla parte superiore.
 
@@ -2200,7 +1952,6 @@ The work done by or on a system consisting of an ideal gas is represented by:
 - [ ] the area under the curve that represents the transformation undergone by the system in a $PT$ diagram.
 - [ ] the length of the curve that represents the transformation undergone by the system in a $PV$ diagram.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -2211,12 +1962,6 @@ The work done by or on a system consisting of an ideal gas is represented by:
 
 ## Problema 24 — Situación 1
 
-
-
-
-
-
-
 Suponga un sistema que inicialmente estaba a $123\,^\circ\text{C}$, al cual se le entrega calor hasta que su temperatura se eleva a $150\,^\circ\text{C}$.
 
 a) Esquematice la situación propuesta.
@@ -2224,7 +1969,6 @@ a) Esquematice la situación propuesta.
 b) Determine la variación de temperatura que experimentó el sistema; exprésela en grados Celsius y en grados Kelvin.
 
 c) Exprese la temperatura inicial y final del sistema en grados Kelvin.
-
 
 ---
 
@@ -2235,12 +1979,6 @@ c) Exprese la temperatura inicial y final del sistema en grados Kelvin.
 
 ## Problema 25 — Situación 2
 
-
-
-
-
-
-
 Suponga que un sistema compuesto por $n = 2$ moles de gas ideal experimenta una transformación isotérmica, de tal manera que su presión pasa de $6000\,\text{Pa}$ a $3000\,\text{Pa}$.
 
 a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado para contener el mencionado gas.
@@ -2248,7 +1986,6 @@ a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado 
 b) Determine el cambio de volumen que experimentó el sistema.
 
 c) Determine el volumen inicial que tenía el sistema.
-
 
 ---
 
@@ -2259,12 +1996,6 @@ c) Determine el volumen inicial que tenía el sistema.
 
 ## Problema 26 — Situación 3
 
-
-
-
-
-
-
 Considere un sistema compuesto por $n = 3$ moles de gas ideal. Suponga que el mismo tenía inicialmente una temperatura de $T = 300\,\text{K}$ y ocupaba un volumen $V = 0{,}030\,\text{m}^3$. Luego de una determinada transformación, su volumen resultó $V' = 0{,}020\,\text{m}^3$ y su presión $P' = 200\,000\,\text{Pa}$.
 
 a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado para contener el mencionado gas.
@@ -2272,7 +2003,6 @@ a) Esquematice la situación propuesta; proponga un tipo de recipiente adecuado 
 b) Determine la presión $P$ que tenía inicialmente el gas.
 
 c) Determine la temperatura $T'$ final del gas.
-
 
 ---
 
@@ -2283,12 +2013,6 @@ c) Determine la temperatura $T'$ final del gas.
 
 ## Problema 27 — Situación 4
 
-
-
-
-
-
-
 En un diagrama cuyo eje de ordenadas corresponda a la presión $P$ de un sistema compuesto por un mol de gas ideal y cuyo eje de abscisas corresponda al volumen $V$ que ocupa dicho sistema:
 
 a) Represente una transformación isobárica.
@@ -2296,7 +2020,6 @@ a) Represente una transformación isobárica.
 b) Represente una transformación isocórica.
 
 c) Represente una transformación isotérmica.
-
 
 ---
 
@@ -2306,12 +2029,6 @@ c) Represente una transformación isotérmica.
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 28 — Situación 5
-
-
-
-
-
-
 
 Considerando que una cantidad de calor $Q$ es positiva cuando ingresa al sistema y que una cantidad de trabajo $W$ es positiva cuando sale del sistema (el sistema trabaja sobre el exterior), la variación de energía interna del sistema $\Delta U = U_f - U_i$ se puede escribir, según el primer principio de la termodinámica, de la forma:
 
@@ -2323,7 +2040,6 @@ a) La relación entre la variación de la energía interna del sistema y el trab
 
 b) La relación entre la variación de la energía interna del sistema y el calor involucrado en una transformación isocórica; esto es, aquella en la cual no hay trabajo involucrado ($W = 0$).
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -2333,18 +2049,11 @@ b) La relación entre la variación de la energía interna del sistema y el calo
 
 ## Problema 29 — Situación 6
 
-
-
-
-
-
-
 Considere un sistema compuesto por $n$ moles de un gas ideal. Recordando que el trabajo realizado por o sobre el sistema está representado por el área bajo la curva de la transformación en un diagrama $PV$, dé una expresión para:
 
 a) El trabajo asociado a una expansión isobárica que en un diagrama $PV$ une los puntos $(V_i,\, P_0)$ y $(V_f,\, P_0)$. Realice una representación gráfica de la transformación.
 
 b) El trabajo asociado a una expansión en la que la presión y el volumen están relacionados linealmente (una recta en el diagrama $PV$). La transformación une los puntos $(V_i,\, P_i)$ y $(V_f,\, P_f)$. Suponga $P = \alpha V + \beta$, donde $\alpha$ y $\beta$ son constantes (con $\alpha$ teniendo las unidades apropiadas). Realice una representación gráfica de la transformación; considere valores tanto positivos como negativos para $\alpha$.
-
 
 ---
 
@@ -2354,12 +2063,6 @@ b) El trabajo asociado a una expansión en la que la presión y el volumen está
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 30 — McGyver
-
-
-
-
-
-
 
 McGyver ha sido atrapado por unos malhechores, quienes han fijado a su muñeca derecha uno de los anillos de unas "esposas". El otro anillo fue apretado por una cortina metálica que pesa $280\,\text{kgf}$. La cortina solo puede moverse deslizando a lo largo de guías verticales. McGyver puede levantar hasta $80\,\text{kgf}$, de modo que debe conseguir alguna ayuda para liberarse.
 
@@ -2380,7 +2083,6 @@ b) Determine, mediante cálculos explícitos, si McGyver logra efectivamente lib
 
 *(Olimpíada Argentina de Física, instancia nacional, 1991)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -2389,12 +2091,6 @@ b) Determine, mediante cálculos explícitos, si McGyver logra efectivamente lib
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 31 — Con un inflador
-
-
-
-
-
-
 
 Se ha improvisado un sistema que permite controlar el tiempo que demora un dispositivo desde que se lo activa hasta que permite el paso de la corriente eléctrica. El mismo fue construido usando un inflador manual cuya válvula está cerrada. El émbolo, que puede deslizarse sin rozamiento, tiene una masa de $100\,\text{g}$ y su volumen es despreciable.
 
@@ -2412,7 +2108,6 @@ Suponiendo que el aire dentro del inflador se comporte como gas ideal y que la t
 
 *(Olimpíada Argentina de Física, instancia nacional, 1992)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -2421,12 +2116,6 @@ Suponiendo que el aire dentro del inflador se comporte como gas ideal y que la t
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 32 — Una huída riesgosa
-
-
-
-
-
-
 
 A fines del siglo pasado, un funcionario de la corte Británica abandonó sus tareas llevando consigo cuatro lingotes de oro de $10\,\text{kg}$ cada uno, que pertenecían al tesoro real. Su plan contemplaba cruzar el canal de la Mancha utilizando un globo aerostático (de aire caliente). La masa del globo, incluyendo el sistema de calentamiento y la canastilla, era de $100\,\text{kg}$ y el volumen de aire contenido, cuando éste estaba inflado, de $1200\,\text{m}^3$. El día de la huída la temperatura ambiente era de $T_a = 288{,}16\,\text{K}$ ($15\,^\circ\text{C}$) y el sistema de calentamiento le permitía calentar el aire del globo hasta $333{,}16\,\text{K}$ ($60\,^\circ\text{C}$).
 
@@ -2458,7 +2147,6 @@ e) Cuando estaba a mitad de camino, sobre el canal de la Mancha, ocurrió un des
 
 *(Olimpíada Argentina de Física, instancia nacional, 1993)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -2467,12 +2155,6 @@ e) Cuando estaba a mitad de camino, sobre el canal de la Mancha, ocurrió un des
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 33 — Un regador nocturno para las vacaciones
-
-
-
-
-
-
 
 Cuando se sale de vacaciones y no queda ninguna persona en la casa, uno de los problemas que se plantea es mantener regadas las plantas con cierta cantidad de agua diaria. Uno de los recursos utiliza un aparatito (regador nocturno) que aprovecha la variación de temperatura entre la noche y el día. El agua que ingresa desde el botellón a la ampolla se difunde a través del algodón húmedo hacia la tierra de la maceta.
 
@@ -2495,7 +2177,6 @@ b) Calcule la cantidad mínima de agua que deberá contener el botellón si se q
 
 *(Olimpíada Argentina de Física, instancia nacional, 1994)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
@@ -2504,12 +2185,6 @@ b) Calcule la cantidad mínima de agua que deberá contener el botellón si se q
 **Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 34 — Elevador neumático
-
-
-
-
-
-
 
 En un bloque de acero se ha perforado un hueco cilíndrico dentro del cual puede desplazarse un pistón macizo de plomo. La cavidad cilíndrica, sellada por el pistón, puede llenarse con un gas a presión controlada. A través de un émbolo el pistón puede desplazar verticalmente una carga. La masa total del sistema (pistón + émbolo + carga) es de $1000\,\text{kg}$.
 
@@ -2553,7 +2228,6 @@ g) Suponga que la presión del gas es la máxima presión que permite mantener l
 
 *(Olimpíada Argentina de Física, instancia nacional, 1996)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]], [[Newtonian Mechanics]]
@@ -2562,12 +2236,6 @@ g) Suponga que la presión del gas es la máxima presión que permite mantener l
 **Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 35 — Un termómetro novedoso
-
-
-
-
-
-
 
 Considere un tubo vertical abierto por ambos extremos y con secciones diferentes arriba y abajo (ver figura). En su interior se encuentran dos émbolos de masas $M = 0{,}35\,\text{kg}$ y $m = 0{,}15\,\text{kg}$ respectivamente, unidos por una barra rígida de peso y volumen despreciable y longitud $L$. En el espacio comprendido entre los émbolos hay $0{,}1\,\text{mol}$ de un gas ideal. El radio del émbolo de mayor área es $a = 13{,}47\,\text{cm}$ y el del émbolo de menor área es $b = 12{,}47\,\text{cm}$. Considere efectos de rozamiento despreciables. La presión atmosférica es $P_0$.
 
@@ -2593,7 +2261,6 @@ e) Con estas condiciones, ¿hasta qué temperatura podrá ser utilizado el term�
 
 *(Olimpíada Argentina de Física, instancia nacional, 2004)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
@@ -2602,12 +2269,6 @@ e) Con estas condiciones, ¿hasta qué temperatura podrá ser utilizado el term�
 **Fonte:** [Testo (PDF) — p.29](https://drive.google.com/file/d/1kBKhrZocn8d3IgsOdlcq5PMCpSSY8lPQ/view)
 
 ## Problema 36 — Un trabajo en el aire bajo el agua
-
-
-
-
-
-
 
 Una campana de buceo es utilizada por un equipo de trabajo para descender hasta una cierta profundidad en el mar y realizar diversas tareas en un ambiente libre de agua. Un modelo sencillo de dicha campana lo constituye un cilindro de altura $D$ cerrado en su parte superior y abierto en su parte inferior. Los trabajadores se ubican sobre un piso tipo rejilla que está encima de la marca de seguridad, ubicada a la distancia $a$ de la parte superior.
 

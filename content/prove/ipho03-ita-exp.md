@@ -197,34 +197,6 @@ Italy – Experimental problem
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="IPhO 2003 — Sperimentale — Quesito 3" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/bi,topic/wave-optics,topic/geometric-optics,argomento/elettromagnetismo"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-
-p. 3 di 15
-Italy – Experimental problem
-
-**Topic:** [[Wave Optics]], [[Geometric Optics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-p. 3 of 15 Italy – Experimental problem
-
-**Topic:** [[Wave Optics]], [[Geometric Optics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
-
-
-
 <span class="atom-split" id="q04" data-atom="q04" data-title="IPhO 2003 — Sperimentale — Quesito 4" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/bi,topic/circuits,topic/oscillations-e-waves,argomento/elettromagnetismo"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -1073,30 +1045,3 @@ Italy – Experimental problem
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-
-
-
-<span class="atom-split" id="q15" data-atom="q15" data-title="IPhO 2003 — Sperimentale — Quesito 15" data-tags="kg/prova,paese/International,comp/IPhO,tipo-gara/individuale,livello/internazionale,difficolta/5,multidisciplina/bi,topic/wave-optics,topic/geometric-optics,argomento/elettromagnetismo"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-
-p. 15 di 15
-
-**Topic:** [[Wave Optics]], [[Geometric Optics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-p. 15 of 15
-
-**Topic:** [[Wave Optics]], [[Geometric Optics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1ftZ4xXMoqPm6hJ23ToKPsxYE8wkWduZu/view)

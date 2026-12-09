@@ -98,7 +98,6 @@ satisfied?
 m) What must be the minimal value of the coefficient of static friction $\mu$ for the motion
 to occur?
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p1_f1.png]]
 *diagramma trottola (1a e 1b)*
@@ -168,7 +167,6 @@ Per risolvere il problema riscontrato nella domanda precedente, possiamo adottar
 l) A quale distanza d deve trovarsi la forza normale N affinché sia soddisfatta la condizione di rotolamento puro?
 
 m) Quale deve essere il valore minimo del coefficiente di attrito statico $\mu$ affinché il moto abbia luogo?
-
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p1_f1.png]]
@@ -283,7 +281,6 @@ as functions of B_0, B_1 and B_2 only. In this question, consider that the body 
 mass m and magnetic moment
 . The local gravity is g.
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p4_f3.png]]
 *rana in levitazione diamagnetica*
@@ -351,7 +348,6 @@ h) Verificare se l'equazione è soddisfatta con i termini dati.
 Nota: Ricorda che bisogna tenere conto della simmetria cilindrica.
 
 i) Riscrivi le condizioni di equilibrio sia nella direzione verticale sia in quella orizzontale come funzioni di B_0, B_1 e B_2 soltanto. In questa domanda, considera che il corpo abbia massa m e momento magnetico . La gravità locale è g.
-
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p4_f3.png]]
@@ -481,7 +477,6 @@ direction as functions of n and $\omega_0$. Show that this period is always larg
 orbital period of the electron in the betatron. Also determine what is the condition on
 n so that both movements (z direction and radial) have the same period.
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p8_f5.png]]
 *schema orbita circolare betatrone*
@@ -555,7 +550,6 @@ k) Sapendo che in coordinate cilindriche è nullo nel piano dell'orbita dell'ele
 l) Riscrivi il risultato della domanda j) e determina la condizione sull'indice n affinché l'orbita sia stabile.
 
 m) Determina il periodo dei moti sia in direzione radiale sia in direzione verticale come funzioni di n e di $\omega_0$. Dimostra che questo periodo è sempre maggiore del periodo orbitale dell'elettrone nel betatrone. Determina inoltre quale condizione deve soddisfare n affinché entrambi i moti (in direzione z e radiale) abbiano lo stesso periodo.
-
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-2/Brazil-TST-2013-2_p8_f5.png]]

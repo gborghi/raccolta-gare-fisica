@@ -183,12 +183,6 @@ c) $\vec{v} = 2 \times 10^5\,\hat{j}\ \text{m/s}$
 
 ## Problema 4 (Experimental)
 
-
-
-
-
-
-
 **Objetivo:** Estudiar la potencia calorífica de una vela.
 
 **Breve descripción**
@@ -261,12 +255,6 @@ c) $\vec{v} = 2 \times 10^5\,\hat{j}\ \text{m/s}$
 
 ## Problema 4 (Experimental)
 
-
-
-
-
-
-
 **Objetivo:** Estudiar la potencia calorífica de una vela.
 
 **Breve descripción**
@@ -337,12 +325,6 @@ c) $\vec{v} = 2 \times 10^5\,\hat{j}\ \text{m/s}$
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1iCxyaxBX2RyrEJi1A-Cn4O582d0zzKXU/view)
 
 ## Problema 4 (Experimental)
-
-
-
-
-
-
 
 **Objetivo:** Estudiar la potencia calorífica de una vela.
 

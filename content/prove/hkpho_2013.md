@@ -531,10 +531,10 @@ Un autobus gira intorno a un angolo su una strada orizzontale. Il diagramma most
 ![[HKPhO_2013_p6_f12b.png]]
 
 - **(A)** Le forze di reazione su entrambe le ruote, il peso verso il basso, l'attrito che punta a destra (in direzione del centro della curva).
-- **(B)** Le forze di reazione su entrambe le ruote, il peso verso il basso, la frizione puntando a destra (verso il centro della curva).
+- **(B)** Le forze di reazione su entrambe le ruote, il peso verso il basso, l'attrito puntando a destra (verso il centro della curva).
 - **(C)** Le forze di reazione sono verso l'alto su entrambe le ruote, il peso verso il basso, nessuna attrito orizzontale.
-- **(D)** Le forze di reazione sono in salita su entrambe le ruote, il peso in discesa, la frizione puntando a sinistra.
-- **(E)** Le forze di reazione sono verso l'alto su entrambe le ruote, il peso verso il basso, la frizione puntando a sinistra.
+- **(D)** Le forze di reazione sono in salita su entrambe le ruote, il peso in discesa, l'attrito puntando a sinistra.
+- **(E)** Le forze di reazione sono verso l'alto su entrambe le ruote, il peso verso il basso, l'attrito puntando a sinistra.
 
 (Vedi figura: opzioni AC nella riga superiore, DE nella riga inferiore).
 

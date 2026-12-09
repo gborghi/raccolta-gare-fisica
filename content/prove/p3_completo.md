@@ -355,7 +355,7 @@ Nell'interferometro dell'osservatorio di Livingston, i due braccia hanno la stes
 
 Si lavora solitamente in funzione della deformazione unitaria ("strain" in inglese) definita come $h = \Delta L / L_0$, dove $\Delta L$ è la differenza tra le lunghezze delle due braccia. Questa magnitudine dimensionale $h$ è quella che appare in ordinati del grafico di figura 1, in cui si osservano chiaramente le oscillazioni di $h$ prodotte dall'arrivo dell'onda gravitazionale. L'ampiezza di questa oscillazione raggiunge il valore $h_{\max} = 10^{-21}$ quando i buchi neri iniziano a fondere.
 
-**f)** Fai una stima della massima amplitudine di oscillazione degli bracci dell'interferometro di Livingston, $A_{\max}$, quando hai ricevuto questo segnale. Confronta il risultato con il raggio di un protone.
+**f)** Fai una stima della massima ampiezza di oscillazione degli bracci dell'interferometro di Livingston, $A_{\max}$, quando hai ricevuto questo segnale. Confronta il risultato con il raggio di un protone.
 
 Data: raggio di un protone $r_p = 0{,}88 \times 10^{-15}\ \text{m}$.
 

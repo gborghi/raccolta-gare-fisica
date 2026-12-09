@@ -59,7 +59,6 @@ motivate your methods.
 vi) (2 points) Find the ratio of the speed of the
 bodies at point $O$ to the speed at point $P$.
 
-
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f1.png]]
 *traiettoria a forma di 8 tre masse*
@@ -81,7 +80,6 @@ bodies at point $O$ to the speed at point $P$.
 
 1. GRAVITATIONAL RACING (11 punti) —
 Maté Vigh e Jaan Kalda. Sebbene, nel caso generale, la dinamica di tre corpi che interagiscono gravitazionalmente sia complicata e caotica, esistono casi particolari in cui la dinamica è regolare. In particolare, vi sono casi in cui i corpi compiono un moto periodico. Il caso più semplice di tale moto periodico si ha quando tutti e tre i corpi, disposti ai vertici di un triangolo equilatero, ruotano come un corpo rigido. Nel seguito consideriamo un moto periodico più complicato. Relativamente di recente $^1$, è stato scoperto che tre masse puntiformi uguali possono muoversi periodicamente lungo una traiettoria comune a forma di 8, mostrata nella figura (la freccia indica il verso del moto). Questa figura si basa su una simulazione al computer e ha una forma corretta. Se necessario, si possono misurare le distanze a partire dalla versione ingrandita della figura (su un foglio separato) usando un righello. Numeriamo i tre corpi con i numeri 1, 2 e 3, nell'ordine in cui essi passano per il punto più a sinistra $P$ mostrato nella figura. Siano $O_2$ e $O_3$ le posizioni dei corpi 2 e 3, rispettivamente, nel momento in cui il corpo 1 sta passando per il punto medio $O$. Analogamente, siano $P_2$ e $P_3$ le posizioni dei corpi 2 e 3, rispettivamente, nel momento in cui il corpo 1 sta passando per il punto più a sinistra $P$. Sia $T$ il periodo completo del moto di ciascuno dei corpi lungo questa traiettoria a forma di 8. i) (2 punti) Esprimi i seguenti tempi di percorrenza per uno dei corpi: (a) da $O_2$ a $O$; (b) da $O_3$ a $P_2$. ii) (1 punto) Siano $\vec{v}_1$, $\vec{v}_2$ e $\vec{v}_3$ le velocità dei tre corpi in un certo istante. Scrivi un'uguaglianza che metta in relazione tra loro questi tre vettori. iii) (2 punti) Dimostra che il momento angolare totale di questo sistema è nullo. iv) (2 punti) Costruisci le posizioni dei punti $O_2$ e $O_3$ (usa la figura sul foglio separato). Motiva la tua costruzione. v) (2 punti) Costruisci le posizioni dei punti $P_2$ e $P_3$ (usa la figura sul foglio separato). Trova due modi indipendenti di costruzione e motiva i tuoi metodi. vi) (2 punti) Trova il rapporto tra la velocità dei corpi nel punto $O$ e la velocità nel punto $P$.
-
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f1.png]]
@@ -173,7 +171,6 @@ Coriolis force given by $F_C/m =
 2v\Omega\sin\varphi$, where the angle $\varphi$ and the directions
 are indicated in the figure below.
 
-
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f2.png]]
 *diagramma forza di Coriolis velocità angolare*
@@ -199,7 +196,6 @@ are indicated in the figure below.
 
 3. PREVISIONI DEL TEMPO (7 punti) — Johan
 Runeson. La mappa mostrata su una pagina separata riporta le isobare a un'altezza costante vicina al livello del mare. Si può supporre che il pattern delle isobare sia stazionario nel tempo (cambi molto lentamente). i) (2 punti) Disegna lo schizzo della direzione della velocità del vento nei punti A e B. ii) (2,5 punti) Stima il modulo della velocità del vento nel punto A. Avvaliti del fatto che, nel punto A, le linee di pressione costante sono quasi rettilinee. La densità dell'aria vicino al suolo $\rho = 1.23\ \text{kg/m}^3$. iii) (2,5 punti) Stima il modulo della velocità del vento nel punto B. Suggerimento. Quando un oggetto di massa $m$ (ad esempio uno strato d'aria) si muove con velocità $v$ in un sistema di riferimento che ruota con velocità angolare $\Omega$, subisce una forza fittizia detta forza di Coriolis, data da $F_C/m = 2v\Omega\sin\varphi$, dove l'angolo $\varphi$ e le direzioni sono indicati nella figura sottostante.
-
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f2.png]]
@@ -252,7 +248,6 @@ iii) (4 points) Assuming that in the range of visible light, the refraction inde
 Fresnel prism material is a linear function of
 wavelength $\lambda$, determine the chromatic dispersion $\dfrac{dn}{d\lambda}$.
 $^1$Cristopher Moore, Phys. Rev. Lett. 70, 3675 (1993)
-
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p1_f4.png]]
@@ -421,7 +416,6 @@ E, and F are know to have the following values:
 $V_{DE} = 7\ \text{V}$, $V_{DF} = 15\ \text{V}$, and $V_{EF} = 20\ \text{V}$; what
 is the value of the input voltage $V_0$?
 
-
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p2_f5.png]]
 *circuito LCR con generatore e resistori*
@@ -439,7 +433,6 @@ is the value of the input voltage $V_0$?
 
 7. CIRCUITO LCR (5 punti) — Jaan Kalda.
 Si consideri il circuito mostrato nella figura. i) (2 punti) Disegnare un diagramma dei fasori per questo circuito, mostrando i vettori di tensione tra i seguenti nodi: $V_{AD}$, $V_{DB}$, $V_{AB}$, $V_{AE}$, $V_{EB}$, $V_{AF}$ e $V_{FB}$. ii) (3 punti) Si sa che le tensioni tra i nodi D, E e F hanno i seguenti valori: $V_{DE} = 7\ \text{V}$, $V_{DF} = 15\ \text{V}$ e $V_{EF} = 20\ \text{V}$; qual è il valore della tensione di ingresso $V_0$?
-
 
 <!--fig:start-->
 ![[_attachments/2018 NBPhO18_eng/2018 NBPhO18_eng_p2_f5.png]]

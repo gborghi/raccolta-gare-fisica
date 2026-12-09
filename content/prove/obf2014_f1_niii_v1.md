@@ -13,43 +13,6 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics,topic/rotational-dynamics,topic/fluid-mechanics"></span>
-
-<div class="qlang-switch" data-default="pt"></div>
-
-
-
-P1
-
-**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VTPYvgRaGF443kSzE6qY2J65UYOLWX0u/view)
-
-
-<div class="qlang-split" data-lang="it"></div>
-
-P1
-
-**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VTPYvgRaGF443kSzE6qY2J65UYOLWX0u/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-P1
-
-**Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]], [[Fluid Mechanics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VTPYvgRaGF443kSzE6qY2J65UYOLWX0u/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gear,object/coil,object/resistor,object/disk,object/gas,topic/rotational-dynamics,topic/electromagnetic-induction,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

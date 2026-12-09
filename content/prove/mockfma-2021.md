@@ -278,7 +278,7 @@ the bottom.
 <div class="qlang-split" data-lang="it"></div>
 
 6. Ci sono due rampe che hanno un angolo di $\theta_1$ e $\theta_2$ rispettivamente. La prima rampa ha un coefficiente di
-Una frizione quasi infinita, mentre il secondo presenta un coefficiente di attrito pari a 0. Le rampe sono realizzate in modo che abbiano la stessa lunghezza orizzontale. Su entrambe le rampe vengono collocati due cilindri di uguale densità uniforme e di uguali dimensioni, e si misura che il tempo per raggiungere il fondo è lo stesso. In queste condizioni, determinare l'angolo $\theta_2$ che minimizza il tempo necessario ai cilindri per scendere lungo le rampe.
+Un attrito quasi infinita, mentre il secondo presenta un coefficiente di attrito pari a 0. Le rampe sono realizzate in modo che abbiano la stessa lunghezza orizzontale. Su entrambe le rampe vengono collocati due cilindri di uguale densità uniforme e di uguali dimensioni, e si misura che il tempo per raggiungere il fondo è lo stesso. In queste condizioni, determinare l'angolo $\theta_2$ che minimizza il tempo necessario ai cilindri per scendere lungo le rampe.
 - **A.** $19^\circ$
 - **B.** $21^\circ$
 - **C.** $30^\circ$

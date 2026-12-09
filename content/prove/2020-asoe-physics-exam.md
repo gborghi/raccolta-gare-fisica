@@ -385,7 +385,7 @@ che fa muovere la scatola a velocità costante? Ignora la resistenza dell'aria.
 A.
 Forza applicata
 B.
-Forza di frizione
+Forza di attrito
 C.
 Forza gravitazionale
 D.

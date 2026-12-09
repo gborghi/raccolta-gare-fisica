@@ -135,7 +135,6 @@ Velocidad angular del rotor
  
 OAF 2014 - 5
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p03_f1.png]]
 <!--fig:end-->
@@ -241,7 +240,6 @@ h) Velocità angolare del rotore
  
 OAF 2014 - 5
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p03_f1.png]]
 <!--fig:end-->
@@ -345,7 +343,6 @@ h) Rotor angular velocity
 
  
 OAF 2014 - 5
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p03_f1.png]]
@@ -493,7 +490,6 @@ m g = 𝑒𝑖= 𝑒𝑓    (empujes)
  
 OAF 2014 - 8
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p05_f1.png]]
 ![[cuadernillo_2014_p05_f2.png]]
@@ -517,18 +513,6 @@ La densità di una soluzione di acqua e sale dipende dalla salinità della soluz
 Figura 1. Dipendenza della densità dell'acqua dalla salinità.
 
 Nella Figura 2 è mostrata una sezione trasversale di una nave. Si consideri che la stessa abbia iniziato la sua traversata in qualche luogo dell'oceano atlantico vicino all'est del Brasile dove c'è una salinità di 36,5 o/oo e l'abbia conclusa in qualche luogo dell'oceano atlantico vicino a Puerto Santa Cruz, situato nella provincia argentina di Santa Cruz dove c'è una salinità di 34o/oo .
-
-
-
-
-
-
-
-
-
-
-
-
 
 a) Stabilire le densità corrispondenti al luogo di partenza e al luogo di fine della traversata.
 
@@ -556,26 +540,19 @@ Acqua oceanica nave
 1,032
 1,034
 
-
 Densità (g/cm
 3)
 Salinità ( o/oo  )
-
 
 OAF 2014 - 6
 Il pescaggio (Ca) è la profondità che raggiunge nell'acqua la parte sommersa di una nave; cioè, la distanza che separa la superficie dell'acqua (linea di galleggiamento) dalla "base" o "fondo" della nave
  
 b) Determinare il pescaggio alla fine della traversata se all'inizio della stessa era di 12 m. Supporre che il vascello sia come quello della Figura 2. Esprimere il risultato con 6 cifre significative.
 
-
-
-
-
 OAF 2014 - 7
 Problema N. 2: Riguardo alla linea di galleggiamento… (LIVELLO 1)
 Foglio delle Risposte
 Esprimere tutte le risposte nel sistema MKS
-
 
 Punteggio
 a)
@@ -588,9 +565,7 @@ densità corrispondente al luogo di fine traversata
 
 2
 
-
 +
-
 
 2
 b)
@@ -602,19 +577,11 @@ pescaggio alla fine della traversata m g = 𝑒𝑖= 𝑒𝑓    (spinte)
  𝜌𝑓
 𝐶𝑎𝑖= 12,0234 𝑚
 
-
-
-
 5
-
 
 +
 
 1(cifre)
-
-
-
-
 
 OAF 2014 - 8
 
@@ -638,18 +605,6 @@ The density of a solution of water and salt depends on the salinity of the solut
 Figure 1. Dependence of the density of water on salinity.
 
 Figure 2 shows a cross-section of a ship. Consider that it began its voyage somewhere in the Atlantic Ocean near the east of Brazil where there is a salinity of 36.5 o/oo and concluded it somewhere in the Atlantic Ocean near Puerto Santa Cruz, located in the Argentine province of Santa Cruz where there is a salinity of 34 o/oo.
-
-
-
-
-
-
-
-
-
-
-
-
 
 a) Establish the densities corresponding to the place of departure and the place of the end of the voyage.
 
@@ -677,26 +632,19 @@ Ocean water ship
 1.032
 1.034
 
-
 Density (g/cm
 3)
 Salinity ( o/oo  )
-
 
 OAF 2014 - 6
 The draft (Ca) is the depth reached in the water by the submerged part of a ship; that is, the distance that separates the surface of the water (waterline) from the "base" or "bottom" of the ship
  
 b) Determine the draft at the end of the voyage if at the start of it it was 12 m. Assume that the vessel is like the one in Figure 2. Express the result with 6 significant figures.
 
-
-
-
-
 OAF 2014 - 7
 Problem No. 2: About the waterline… (LEVEL 1)
 Answer Sheet
 Express all answers in the MKS system
-
 
 Score
 a)
@@ -709,9 +657,7 @@ density corresponding to the location at the end of the voyage
 
 2
 
-
 +
-
 
 2
 b)
@@ -723,19 +669,11 @@ draft at the end of the voyage m g = 𝑒𝑖= 𝑒𝑓    (buoyant forces)
  𝜌𝑓
 𝐶𝑎𝑖= 12.0234 m
 
-
-
-
 5
-
 
 +
 
 1(digits)
-
-
-
-
 
 OAF 2014 - 8
 
@@ -1177,7 +1115,6 @@ Nivel 2
  
 OAF 2014 - 17
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p08_f1.png]]
 ![[cuadernillo_2014_p09_f2.png]]
@@ -1462,7 +1399,6 @@ Sessione Nazionale Prova Teorica Livello 2
  
 OAF 2014 - 17
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p08_f1.png]]
 ![[cuadernillo_2014_p09_f2.png]]
@@ -1746,7 +1682,6 @@ National Instance Theoretical Test Level 2
  
 OAF 2014 - 17
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p08_f1.png]]
 ![[cuadernillo_2014_p09_f2.png]]
@@ -1924,7 +1859,6 @@ eólica
  
 OAF 2014 - 20
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p17_f1.png]]
 <!--fig:end-->
@@ -2053,7 +1987,6 @@ l) Percentuale dell'energia elettrica derivante dall'energia eolica
  
 OAF 2014 - 20
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p17_f1.png]]
 <!--fig:end-->
@@ -2108,89 +2041,46 @@ OAF 2014 - 18 j) If it were necessary to generate alternating current with a fre
 k) Assuming that only 90% of the absorbed wind energy is transformed into electrical energy and that this is generated at an effective voltage of 13kV, calculate what the effective current generated is.
 l) The annual electricity demand of the Punilla Córdoba department is approximately 2.5 1011 MWh and the available annual wind energy is 2.68 108 MWh. Calculate what percentage of the energy consumed in the Punilla department can be produced by wind energy.
 
-
-
-
-
 OAF 2014 - 19
 Problem No. 1: Taking advantage of the wind (LEVEL 2)
 Answer Sheet  (Express all answers in the MKS system)
-
 
 Score
 a)
 Value of the area
 
-
-
 b)
 Volume of air per unit of time
-
-
-
 
 c)
 Wind power
 
-
-
-
 d)
 Power absorbed by the generator.
-
-
-
 
 e)
 Wind speed
 
-
-
-
 f)
 Speed of the tip of the blades
-
-
-
 
 g)
 Acceleration of the tip of the blades
 
-
-
-
 h)
 Angular speed of the rotor
-
-
-
 
 i)
 Torque
 
-
-
-
 j)
 Multiplication ratio
-
-
-
 
 k)
 Effective current
 
-
-
 l)
 Percentage of electrical energy from wind energy
-
-
-
-
-
-
-
 
 OAF 2014 - 20
 
@@ -2497,7 +2387,6 @@ que no se produzca una colisión.
  
 OAF 2014 - 24
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p20_f1.png]]
 ![[cuadernillo_2014_p20_f2.png]]
@@ -2520,43 +2409,9 @@ A proposito della linea di galleggiamento…
 Il grado di salinità delle acque in diversi luoghi degli oceani non è lo stesso. I marinai esperti lo sanno e sanno come influisce sulla linea di galleggiamento della loro nave.
 La densità di una soluzione di acqua e sale dipende dalla salinità della soluzione come mostrato nella Figura 1.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figura 1. Dipendenza della densità dell'acqua dalla salinità.
 
 Nella Figura 2 è mostrata una sezione trasversale di una nave. Si consideri che essa abbia iniziato la sua traversata in qualche luogo dell'oceano atlantico vicino alla costa orientale del Brasile dove c'è una salinità di 36,5 o/oo e l'abbia conclusa in qualche luogo dell'oceano atlantico vicino a Puerto Santa Cruz, situato nella provincia argentina di Santa Cruz dove c'è una salinità di 34o/oo .
-
-
-
-
-
-
-
-
-
-
-
 
 a) Stabilire le densità corrispondenti al luogo di partenza e al luogo di fine della traversata.
 
@@ -2586,7 +2441,6 @@ Acqua oceanica nave
 1,032
 1,034
 
-
 Densità (g/cm
 3)
 Salinità ( o/oo  )
@@ -2599,7 +2453,6 @@ Sugli urti tra navi.
 I vecchi lupi di mare, cioè i marinai esperti, sanno perfettamente che le navi che navigano vicine si attraggono tra loro con una forza piuttosto intensa. Per questo i capitani tengono conto di questo fenomeno quando manovrano con la loro nave.
 Cercheremo di comprendere questo fenomeno applicando il teorema di Bernoulli (equazione di Bernoulli) e il principio di conservazione della massa.
 Nella Figura 3 si possono vedere due navi uguali che navigano con velocità v=40km/h una accanto all'altra in acque tranquille lasciando tra loro un "canale" di larghezza d=20m; questo è lo stesso che se le due navi fossero ferme e l'acqua scorresse in senso opposto "circondandole". Supporre che la salinità dell'acqua sia 34o/oo :
-
 
 Figura 3 
  
@@ -2614,14 +2467,10 @@ g) Dare un'espressione della distanza minima (dm) tra i vascelli, affinché non 
 
 Dati:   L= 294m, a =32m, d=20m, v=40km/h
 
-
-
-
 OAF 2014 - 22
 Problema Nº2: A proposito della linea di galleggiamento… (LIVELLO 2)
 Foglio di Risposte
 Esprimere tutte le risposte nel sistema MKS
-
 
 Punteggio
 a)
@@ -2632,9 +2481,7 @@ densità corrispondente al luogo di partenza
 
 2
 
-
 +
-
 
 2
 b)
@@ -2646,11 +2493,7 @@ pescaggio alla fine della traversata m g = 𝑒𝑖= 𝑒𝑓    (spinte)
  𝜌𝑓
 𝐶𝑎𝑖= 12,0234 𝑚
 
-
-
-
 5
-
 
 +
 
@@ -2660,24 +2503,12 @@ velocità dell'acqua
 
 grafico esplicativo
 
-
-
-
-
-
 L'acqua ha rispetto a terra velocità zero (vat = 0) .
 Il battello ha rispetto a terra velocità 40 km/h (vbt) .
 
 Vale vat= vab + vbt
 
 così, vab = - 40km/h = - 11,11 m/s
-
-
-
-
-
-
-
 
 1
 d)
@@ -2692,7 +2523,6 @@ velocità dell'acqua che circola tra i natanti
 1
 Ot
 Ob vbt
-
 
 OAF 2014 - 23
 
@@ -2718,7 +2548,6 @@ forza netta su ciascun natante.
 
 𝐹= 𝐶𝑎𝑓 𝐿 ∆P = 1289894483,5 N
 
-
 1
 g)
 espressione della distanza minima (dm) tra i natanti, affinché non si produca una collisione.
@@ -2729,7 +2558,6 @@ espressione della distanza minima (dm) tra i natanti, affinché non si produca u
 
 2
 −1  vab 2
-
 
 𝐹𝑐≥𝐶𝑎𝑓 𝐿  𝜌𝑓
 2   𝑎+ 𝑑𝑚
@@ -2747,15 +2575,7 @@ espressione della distanza minima (dm) tra i natanti, affinché non si produca u
 1/2
 −1
 
-
-
 2
-
-
-
-
-
-
 
 OAF 2014 - 24
 
@@ -2778,68 +2598,9 @@ About the waterline…
 The degree of salinity of the waters in different places of the oceans is not the same. Experienced sailors know this and how it influences the waterline of their ship.
 The density of a solution of water and salt depends on the salinity of the solution as shown in Figure 1.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figure 1. Dependence of water density on salinity.
 
 Figure 2 shows a cross-section of a ship. Consider that it began its voyage somewhere in the Atlantic Ocean near the east of Brazil where there is a salinity of 36.5 o/oo and concluded it somewhere in the Atlantic Ocean near Puerto Santa Cruz, located in the Argentine province of Santa Cruz where there is a salinity of 34 o/oo.
-
-
-
-
-
-
-
 
 a) Establish the densities corresponding to the place of departure and the place of the end of the voyage.
 
@@ -2869,7 +2630,6 @@ Ocean water ship
 1.032
 1.034
 
-
 Density (g/cm
 3)
 Salinity ( o/oo )
@@ -2883,7 +2643,6 @@ Old sea dogs, that is, experienced sailors, know perfectly well that ships saili
 We will try to understand this phenomenon by applying Bernoulli's theorem (Bernoulli's equation) and the principle of conservation of mass.
 In Figure 3 two identical vessels can be seen sailing with speed v=40 km/h side by side in calm waters, leaving between them a "channel" of width d=20 m; this is the same as if the two ships were stationary and the water flowed in the opposite direction "around them". Assume that the salinity of the water is 34o/oo:
 
-
 Figure 3 
  
 c) Find the magnitude and direction of the velocity of the water as seen from a reference frame that moves at 40 km/h, parallel to the ships and in the same direction as the ships. Make an explanatory graph showing the corresponding velocities.
@@ -2896,14 +2655,10 @@ g) Give an expression for the minimum distance (dm) between ships, so that a col
 
 Data:   L= 294m, a =32m, d=20m, v=40km/h
 
-
-
-
 OAF 2014 - 22
 Problem No. 2: About the waterline… (LEVEL 2)
 Answer Sheet
 Express all answers in the MKS system
-
 
 Score
 a)
@@ -2914,9 +2669,7 @@ density corresponding to the departure location
 
 2
 
-
 +
-
 
 2
 b)
@@ -2928,11 +2681,7 @@ draft at the end of the voyage m g = 𝑒𝑖= 𝑒𝑓    (buoyancies)
  𝜌𝑓
 𝐶𝑎𝑖= 12.0234 𝑚
 
-
-
-
 5
-
 
 +
 
@@ -2942,24 +2691,12 @@ speed of the water
 
 explanatory graph
 
-
-
-
-
-
 The water has zero velocity with respect to land (vat = 0) .
 The boat has velocity 40 km/h with respect to land (vbt) .
 
 It holds that vat= vab + vbt
 
 thus, vab = - 40km/h = - 11.11 m/s
-
-
-
-
-
-
-
 
 1
 d)
@@ -2974,7 +2711,6 @@ speed of the water that circulates between the ships
 1
 Ot
 Ob vbt
-
 
 OAF 2014 - 23
 
@@ -3000,7 +2736,6 @@ net force on each ship.
 
 𝐹= 𝐶𝑎𝑓 𝐿 ∆P = 1289894483.5 N
 
-
 1
 g)
 expression for the minimum distance (dm) between ships, so that a collision does not occur.
@@ -3011,7 +2746,6 @@ expression for the minimum distance (dm) between ships, so that a collision does
 
 2
 −1  vab 2
-
 
 𝐹𝑐≥𝐶𝑎𝑓 𝐿  𝜌𝑓
 2   𝑎+ 𝑑𝑚
@@ -3029,15 +2763,7 @@ expression for the minimum distance (dm) between ships, so that a collision does
 1/2
 −1
 
-
-
 2
-
-
-
-
-
-
 
 OAF 2014 - 24
 
@@ -4016,7 +3742,6 @@ Problemas Teóricos
  
 OAF 2014 - 44
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p28_f3.png]]
 <!--fig:end-->
@@ -4038,7 +3763,6 @@ L'anatra bevitrice è un giocattolo, brevettato nel 1946, in cui una figura a fo
 L'anatra è fatta di vetro e consta di due sfere collegate da un tubo come mostrato nella figura 1. La sfera inferiore, che simula il corpo dell'anatra, contiene una sostanza volatile, la cui temperatura di ebollizione è vicina alla temperatura ambiente. La sfera superiore, che simula la testa, è ricoperta di un materiale assorbente. L'anatra può ruotare attorno a un asse, il quale è appoggiato su una struttura che simula le zampe dell'anatra.
 Per iniziare il movimento si bagna la testa dell'anatra con acqua, e dopo alcuni momenti, l'anatra si inclina per bere l'acqua dal bicchiere, poi recupera la sua posizione verticale. Pochi secondi dopo, l'anatra si inclina nuovamente a bere e ripete questo movimento finché c'è acqua nel bicchiere. Nella figura 1, è schematizzato il movimento dell'anatra.
 
-
 Figura 1. Anatra bevitrice. 
  
 Per capire il suo funzionamento, dobbiamo prima capire la meccanica del movimento. Nella sfera inferiore (corpo) coesistono liquido e vapore della stessa sostanza, per cui per una data temperatura si avrà una determinata pressione. Nella sfera superiore (testa) c'è solo vapore di tale sostanza, sebbene coesista con il liquido presente nel collo. Cioè, la pressione del vapore nella testa sarà determinata dalla sua temperatura di coesistenza. Se si stabilisce una piccola differenza di temperatura tra la testa e il corpo dell'anatra, si produrrà una differenza di pressione tra i due ambienti. Per contrastare questa differenza di pressione, parte del liquido sale o scende attraverso il tubo (collo dell'anatra) finché non si raggiunge una situazione di equilibrio in cui non fluisce più liquido. Questa ridistribuzione del liquido produce un cambiamento nella posizione del centro di massa dell'anatra. A causa della forma in cui è costruita l'anatra, il cambiamento nella posizione del centro di massa ha associato un momento della forza tale da produrre l'oscillazione dell'anatra.
@@ -4047,7 +3771,6 @@ La differenza di temperatura tra la testa e il corpo dell'anatra si stabilisce p
  
 Modello
 Nella figura 2 è mostrato il nostro modello dell'anatra bevitrice. La parte inferiore dell'anatra è formata da un cubo di 6 cm di lato e la parte superiore (testa) da una sfera di 4 cm di diametro. Entrambe le parti sono collegate da un tubo di 2 cm di diametro e di 12 cm di lunghezza, misurata dalla parte superiore del cubo fino alla parte inferiore della testa.
-
 
 OAF 2014 - 25
 Il cubo contiene un liquido la cui temperatura di ebollizione è 40°C e la cui densità è 1,336 g cm-3. Il resto dell'anatra è pieno del vapore della stessa sostanza che riempie il corpo.
@@ -4062,7 +3785,6 @@ Attività
 1) Determinare la massa di liquido contenuta nel cubo (Massa del corpo,
 𝑀𝑐𝑜𝑟𝑝𝑜). Considerare trascurabile la massa del vetro.
 
-
 OAF 2014 - 26
 2) La coesistenza della fase liquida e gassosa di qualsiasi sostanza avviene a una pressione di equilibrio (P) e a una temperatura (T) legate dall'equazione di Clausius-Clapeyron (Equazione 1),
 𝑃 𝑇 = 𝑃0𝑒𝑥𝑝 −
@@ -4072,7 +3794,6 @@ OAF 2014 - 26
 𝑇−
 1
 𝑇𝑏
-
 
 (1)
 dove 𝑃0 = 1.013 × 105 𝑃𝑎, 𝑅= 8.3145 𝐽 𝐾−1𝑚𝑜𝑙−1 è la costante universale dei gas, ∆𝑕= 28094,5 𝐽 𝑚𝑜𝑙−1 è la "variazione di entalpia di vaporizzazione molare" della sostanza e 𝑇𝑏 è la sua temperatura di ebollizione in Kelvin.
@@ -4105,7 +3826,6 @@ b) In base al punto precedente, determinare la posizione del centro di massa del
 
 9) Determinare il modulo (𝜏) del momento della forza generato dal peso del papero se questo si inclina di un angolo di 5° rispetto alla verticale. Supporre che l'angolo sia sufficientemente piccolo da poter considerare che la posizione del
 
-
 OAF 2014 - 27 centro di massa non cambi a causa dello spostamento del liquido prodotto dall'inclinazione.
  
 10) Determinare l'accelerazione angolare iniziale (𝛾) dell'anatra quando è inclinata di 5º rispetto alla verticale.
@@ -4121,11 +3841,7 @@ Il momento d'inerzia di un cilindro di massa M rispetto a un asse come quello mo
 𝐼= 1
 12 𝑀(3𝑅2 + 𝐿2)
 
-
-
 Figura 3a. Parallelepipedo retto rettangolare, b. Cilindro di massa M
-
-
 
 Dati e costanti
 Parametro
@@ -4168,41 +3884,31 @@ Unità
 80
 𝑔
 
-
-
-
 OAF 2014 - 28
 Problema Nº3: L'anatra bevitrice. (LIVELLO 2)
 Foglio delle Risposte
 Esprimere tutte le risposte nel sistema MKS
 
-
 Punteggio
 1)
 𝑀𝑐𝑢𝑒𝑟𝑝𝑜=
-
 
 2)
 𝑃𝑐𝑢𝑏𝑜=
 
            𝑃𝑐𝑎𝑏𝑒𝑧𝑎=
 
-
 3)
 𝑇𝑐𝑎𝑏𝑒𝑧𝑎=
-
 
 4)
 𝑃′𝑐𝑎𝑏𝑒𝑧𝑎=
 
-
 5)
 𝑕=
 
-
 6)
 Δ𝑧=
-
 
 7)
 𝑀𝑐𝑢𝑒𝑙𝑙𝑜=
@@ -4211,8 +3917,6 @@ Punteggio
 
 8a)
 Punteggio
-
-
 
 OAF 2014 - 29
 Tabella I
@@ -4225,19 +3929,9 @@ Massa
 
 Cappello
 
-
-
-
 Corpo
 
-
-
-
 Liquido contenuto nel Collo
-
-
-
-
 
 8b) 𝑥𝐶𝑀=
 
@@ -4245,38 +3939,15 @@ Liquido contenuto nel Collo
 
       𝑧𝐶𝑀=
 
-
 9)  𝜏=
-
 
 10) 𝛾=
 
-
-
-
-
-
-
-
-
 OAF 2014 - 30
-
-
-
-
-
-
-
-
-
-
 
 Istanza Nazionale
 Prova Sperimentale
 Livello 2
-
-
-
 
 OAF 2014 - 31
 La Fisica della clessidra.  
@@ -4287,7 +3958,6 @@ La materia granulare o materia granulata è quella che è formata da un insieme 
 Nello studio dei mezzi granulari, esiste un ampio capitolo che comprende i problemi del flusso di materia sotto forma di grani. Questo interesse risale all'antichità quando si usavano, per misurare il tempo, le clessidre.
 
 Nei liquidi che fuoriescono attraverso un orifizio, il flusso, massa per unità di tempo, dipende principalmente dall'altezza del liquido all'interno del recipiente. Il fenomeno si spiega attraverso il teorema di Torricelli ed è dovuto all'aumento della pressione idrostatica sul fondo del recipiente all'aumentare dell'altezza del fluido. Tuttavia, nei mezzi granulari, la pressione sul fondo del contenitore smette di aumentare quando il materiale raggiunge un'altezza di circa due volte il diametro dello stesso. Per questa ragione se un contenitore di materia granulare viene perforato nella sua parte inferiore, i grani fluiranno verso l'esterno in modo tale che il loro flusso è costante.
-
 
  Il flusso f (massa per unità di tempo) di un materiale granulare che passa attraverso un'apertura di diametro D sotto l'azione del campo gravitatorio terrestre, è:
 
@@ -4303,7 +3973,6 @@ e dipende dal diametro del foro secondo l'espressione:
 
 AD f 
 
-
 dove  e A sono costanti .
 
 Obiettivo:
@@ -4312,41 +3981,20 @@ Determinare sperimentalmente l'esponente 
 Elementi disponibili
 - Supporto portabottiglia
 
-
-
-
-
 -  2 contenitori con coperchio
 - 1 kg di sabbia
-
-
-
-
 
 -  Bilancia
 - Cronometro
 
-
-
-
-
-
 -  Righello
 - Nastro adesivo di carta
-
-
-
 
 -  Una mascherina antipolvere
 - Bottiglia di plastica con tappo forato
 
 -  1 cucchiaino
 - 6 dischetti circolari con fori di diverso diametro
-
-
-
-
-
 
 OAF 2014 - 32
 Procedure
@@ -4387,7 +4035,6 @@ ln(
 )
 ln( a b ab 
 
-
 Incertezza associata alla funzione logaritmo naturale ( ln ) è:
 
 
@@ -4398,13 +4045,10 @@ Incertezza associata alla funzione logaritmo naturale ( ln ) è:
 )
 ln(
 
-
-
 Bilancia
 Recipiente
 BottigliaB
 Figura 1
-
 
 OAF 2014 - 33
 FOGLIO DI RISPOSTA LIVELLO 2
@@ -4413,129 +4057,34 @@ Punteggio
 1-
 Tabelle: Preparare le tabelle nei fogli forniti e identificarle chiaramente
 
-
-
 2-
 Grafici: Fare i grafici nei fogli millimetrati forniti e identificarli chiaramente.
-
-
 
 3-
 Flussi: Descrizione del metodo e calcoli. (completare i calcoli nei fogli forniti)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 4-
 Tabella
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 5-
 Relazione lineare
 
-
-
-
-
-
-
-
-
-
 OAF 2014 - 34
-
-
-
-
 
 Grafico: Fare il grafico nei fogli millimetrati forniti e identificarlo chiaramente
  
 6-
 Determinazione di 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 7-
 Confronto del valore ottenuto di 
 
-
-
-
-
-
-
-
-
-
-
-
-
 PUNTEGGIO TOTALE
-
-
-
-
-
-
-
-
-
 
 OAF 2014 - 35
 
-
-
-
-
-
-
-
-
 Prima Prova Preparatoria
 Meccanica
-
-
-
 
 OAF 2014 - 36
 Problema Teorico 1
@@ -4563,8 +4112,6 @@ a) Determinare la forza che si deve applicare all'estremo B della barra per otte
 b) Determinare la reazione del pavimento sull'appoggio (A).
 c) Trovare un'espressione per la forza che si deve applicare per ottenere una situazione di equilibrio "orizzontale", in funzione della distanza tra il punto di applicazione della forza (un punto qualsiasi tra A e B) e il punto di appoggio.
 
-
-
 OAF 2014 - 37
 Problema Teorico 3
 Una particella puntiforme di massa m1 cade dalla rampa della figura e urta contro un'altra particella puntiforme di massa m2 situata all'estremo orizzontale della rampa.
@@ -4583,8 +4130,6 @@ Obiettivo:
 Breve descrizione
 Una trave incastrata per una delle sue estremità e a sbalzo, subisce sollecitazioni che producono la sua flessione; cioè, la trave si inarca, si deforma. Se la trave sopporta, oltre al proprio peso, un carico extra, la flessione che subisce aumenta. Le sollecitazioni applicate deformano la trave, a seconda della sua geometria e del materiale che la compone, ma se sono tali che le deformazioni sono elastiche (limite elastico), allora quando cessano la trave riprende la sua forma originale.
 Supponiamo una trave "senza peso" di sezione rettangolare e lunghezza L, incastrata, alla quale viene applicata all'estremità libera una forza F (vedi figura). La trave si deforma, perdendo la sua orizzontalità, e la sua estremità libera scende di una quantità z (freccia). Si può dimostrare che:
-
-
 
 OAF 2014 - 38
 Con:
@@ -4608,23 +4153,7 @@ d) Realizzare grafici (quanti siano necessari) di lunghezza alla terza potenza v
 e) Costruire una tabella con i prodotti FL3 e realizzare un grafico FL3 vs freccia. Determinare il valore del modulo di Young della plastica (denominarlo E3).
 f) Confrontare i valori del modulo di Young trovati e dire se sono o no indistinguibili (giustificare).
 
-
-
-
-
-
-
-
-
 OAF 2014 - 39
-
-
-
-
-
-
-
-
 
 Seconda Prova Preparatoria
 Termodinamica, Elettricità e
@@ -4641,21 +4170,8 @@ a) il recipiente di sinistra
 b) il recipiente di destra
 Supporre che l'acqua venga riscaldata in modo tale che la temperatura dell'acqua nell'altro recipiente rimanga invariata.
 
-
-
-
-
-
-
-
-
-
 Problema Teorico 2
 Un recipiente come quello in figura, con un setto e un pistone come parete del lato destro, viene riempito con elio gassoso.
-
-
-
-
 
 La valvola nella parete centrale che divide il recipiente si apre se la pressione della parte destra dello stesso supera quella del lato sinistro. L'area della superficie del pistone è A=100cm2. Considerare che tutte le pareti del recipiente e il pistone sono costruiti con materiali che non conducono il calore (recipiente perfettamente adiabatico).
 La posizione iniziale del pistone è tale che la lunghezza li della parte destra e sinistra del recipiente (a ciascun lato della parete con la valvola) è la stessa, li =112cm. All'inizio dell'esperimento c'è una massa m1=12g di elio nel setto sinistro e m2=2g nella destra.
@@ -4678,7 +4194,6 @@ a) Qual è il volume della sfera quando la sua temperatura aumenta
 10ºC?
 b) Qual è il diametro del foro della piastra di rame quando la temperatura di quest'ultima aumenta 10ºC?
 c) Qual è la temperatura minima alla quale devono trovarsi entrambi gli oggetti affinché la sfera possa scivolare attraverso il foro della piastra di rame?
-
 
 Problema Sperimentale 
  
@@ -4731,15 +4246,6 @@ i) Con i dati ottenuti, stimare il valore della temperatura dell'aria, dentro il
 j) Ripetere questo procedimento più volte.
 k) Spiegare le osservazioni e i risultati.
 
-
-
-
-
-
-
-
-
-
 OAF 2014 - 43
  
  
@@ -4752,7 +4258,6 @@ OAF 2014 - 43
  
 Prove Locali
 Problemi Teorici
-
 
 OAF 2014 - 44
 
@@ -5307,7 +4812,6 @@ Local Instances Theoretical Problems
  
 OAF 2014 - 44
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p28_f3.png]]
 <!--fig:end-->
@@ -5350,8 +4854,6 @@ b. Calcula el valor del potencial aplicado
 c. ¿Cuál es el valor de la corriente que pasa por R5? 
 d. Determina la potencia del sistema 
 e. ¿Qué cantidad de energía consume el circuito en 1h?
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -5463,8 +4965,6 @@ suspender la fuerza F suponiendo que la acción del resorte se acabe
 1seg, después de desaparecer F 
 e. ¿Cuántas calorías producirá el sistema hasta detenerse por completo 
 con un coeficiente de rozamiento dinámico µ=0,08?
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -5679,7 +5179,6 @@ Figura 1
  
 OAF 2014 - 46
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p45_f1.png]]
 <!--fig:end-->
@@ -5720,7 +5219,6 @@ Figura 1
  
 OAF 2014 - 46
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p45_f1.png]]
 <!--fig:end-->
@@ -5760,7 +5258,6 @@ Data: MEARTH = 5.98. 1024  kg  MMOON= 7.34.1022 kg  RadiusE = 6370 km
 RadiusM = 1740 km
 
 Figure 1
-
 
 OAF 2014 - 46
 
@@ -5826,8 +5323,6 @@ tiene rapidez) y cuando pasa por la vertical (cuando su rapidez es
 máxima). 
  
 Datos: g = 9,8 m/s2   -   En todo momento despreciar la fricción con el aire.
-
-
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -5988,7 +5483,6 @@ cparafina sól = 0,52 cal/g°C
 parafina líq= 6,2. 10-4 1/ºC      
 cvidrio = 0,2 cal/g°C
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p47_f1.png]]
 <!--fig:end-->
@@ -6023,7 +5517,6 @@ abbassare? La potenza fornita dalla lampadina è di 40 W e si sfrutta l'80% dell
  
 Dati: 1J = 0,24 cal; calore fusivo della paraffina = 34 cal/g; acqua = 1 g/cm3; g = 9,82 m/s2; cacqua = 1 cal/g°C; vetro = 8 g/cm3; cparaffina liquida = 0,55 cal/g°C; paraffina a 20º°C = 1,017 g/cm3; cparaffina solida = 0,52 cal/g°C; paraffina liquida = 6,2·10-4 1/°C; cvetro = 0,2 cal/g°C
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p47_f1.png]]
 <!--fig:end-->
@@ -6043,7 +5536,6 @@ City of Buenos Aires.
 
 The Lava Lamp
 A lava lamp is a nice decorative lighting device in which several physical laws come into play. When it is in full operation, bubbles of lava are seen rising and falling inside the lamp in a beautiful dance. The key to this device is the ingredients that are placed inside the bottle that forms the lamp. It is necessary that the paraffin and the water it contains have very close densities. The bottle is heated from below with a small lamp, which in addition to heat provides the lighting.
-
 
 OAF 2014 - 47
 Let's see how it works. The bottle is made of glass and contains 254.25 g of paraffin and
@@ -6101,8 +5593,6 @@ h2= 22 cm.
 L2= 1.5 m 
 Coef.  μ1 = 0.2  Coef.  μ2 = 0.31    
 Tomar gravedad g = 10 m/seg2
-
-
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -6319,8 +5809,6 @@ e) ¿Cuál es la máxima velocidad que podría alcanzar la bicicleta en esa
 curva? 
 f) Determine la fuerza media que actúo en el choque sobre la bicicleta si el 
 impacto duro 0,1 segundo.
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -6579,8 +6067,6 @@ muestra.
 
  
 OAF 2014 - 51
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -6990,8 +6476,6 @@ A
 B
 C
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7072,8 +6556,6 @@ defecto la posición donde encuentra el equilibrio
  
 HA                   B      30 º 
 10 m
-
-
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -7188,8 +6670,6 @@ esfera superior teniendo en cuenta el rozamiento
 c) Cuanto deberá ser la carga de la esfera inferior para que el sistema se 
 mantenga en equilibrio una vez que se suelta la esfera superior 
 teniendo en cuenta el rozamiento.
-
-
 
 **Topic:** [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -7462,8 +6942,6 @@ siguientes consignas expresados en función del resultado anterior.
  
 Datos:
 
-
-
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7618,7 +7096,6 @@ transformación?
  
 Datos:
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p57_f2.png]]
 <!--fig:end-->
@@ -7659,7 +7136,6 @@ Una volta gonfiato il palloncino e riempito di Idrogeno il cilindro, si colloca 
 d) Quale forza deve esercitare il pistone affinché il palloncino galleggi all'interno del cilindro?
 Figura 3: Cilindro e pistone da sviluppare
 Figura 4. Il palloncino gonfiato si introduce dentro il cilindro.
-
 
 OAF 2014 - 56
 e) Quanto è dovuto scendere il pistone per raggiungere l'obiettivo?
@@ -7704,7 +7180,6 @@ Once the balloon is inflated and the cylinder is filled with Hydrogen, the forme
 d) What force must the piston exert so that the balloon floats inside the cylinder?
 Figure 3: Cylinder and piston to be developed
 Figure 4. The inflated balloon is inserted inside the cylinder.
-
 
 OAF 2014 - 56
 e) How far did the piston have to descend to achieve the objective?
@@ -7994,7 +7469,6 @@ OAF 2014 - 58
 la masa M están conectadas por una tercera cuerda, diferente de las anteriores, 
 por lo tanto, se debe considerar una nueva y diferente tensión.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p59_f1.png]]
 <!--fig:end-->
@@ -8040,7 +7514,6 @@ Esiste un unico cavo che collega le pulegge B e C; pertanto, su entrambi i lati 
  
 OAF 2014 - 58 le masse M sono collegate da una terza corda, diversa dalle precedenti; pertanto, si deve considerare una tensione nuova e diversa.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p59_f1.png]]
 <!--fig:end-->
@@ -8062,22 +7535,11 @@ PT26.  Instituto Educativo Génesis
 Find the force F necessary to lift the mass M with constant velocity by means of the pulley system shown in Fig. (1). Pulleys A and B are movable and pulley C is fixed, but all the pulleys are ideal.
 Note: The system moves with constant velocity, therefore its acceleration is zero, which implies that the net force is zero, and the system is in dynamic equilibrium. Since the system is in equilibrium, each body must be in equilibrium separately. On the other hand, if the pulleys are ideal, then we consider them massless and frictionless, therefore, ideal pulleys only change the direction of the tension in the rope.
 
-
 ceiling
-
 
 A-B-C= pulleys
 
-
-
-
-
-
 F
-
-
-
-
 
 Figure 1
 
@@ -8086,7 +7548,6 @@ A
 B
 C
     M
-
 
 OAF 2014 - 58 the mass M are connected by a third rope, different from the previous ones, therefore, a new and different tension must be considered.
 
@@ -8505,8 +7966,6 @@ total
 producido por 𝑞1 y 𝑞2 sobre la carga 
 𝑞3.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8592,7 +8051,6 @@ OAF 2014 - 60
 inclinado es 𝜇= 0,3¿Cuánto tiempo tardan ambas masas en llegar al 
 suelo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p60_f1.png]]
 <!--fig:end-->
@@ -8626,7 +8084,6 @@ coefficiente di attrito dinamico sulla superficie del piano
  
 OAF 2014 - 60 inclinato, µ=0,3. Quanto tempo impiegano entrambe le masse ad arrivare a terra?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p60_f1.png]]
 <!--fig:end-->
@@ -8658,7 +8115,6 @@ Coefficient of dynamic friction on the plane surface
 
  
 OAF 2014 - 60° incline, μ = 0.3. How long does it take both masses to reach the ground?
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p60_f1.png]]
@@ -8838,7 +8294,6 @@ AC.
 i) Calcule la tensión T que hace el cable.  
 j) Calcule la potencia del motor en HP, si la subida dura 3 minutos.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p61_f1.png]]
 <!--fig:end-->
@@ -8870,7 +8325,6 @@ d) Calcoli la forza di attrito f e il coefficiente di attrito nel tratto
 EF orizzontale.
 e) Il lavoro compiuto dalla forza di attrito f nel tratto EF.
 In una certa occasione, Paulo vede un piccolo orso che corre verso di lui con una velocità il cui modulo è 10 m/s; non può evitarlo e l'urto avviene a metà strada (a 100 m da E); prima della collisione lascia cadere lo zaino da 10 kg e quasi simultaneamente urta contro l'orso, che ha una massa di circa 60 kg: f) calcoli la velocità di Paulo prima dell'impatto. g) calcoli la velocità di Paulo dopo l'urto, supponendo che l'urto sia perfettamente elastico. Infine, va menzionato che gli sciatori salgono sulla montagna, partendo dalla base in A verso la cima C, con velocità costante, trascinati da un cavo azionato da un motore. In questa parte del versante c'è attrito e la forza d'attrito ha un valore medio di 120 N; l'angolo di inclinazione è di 37º h) Tracci un diagramma del corpo libero quando Paulo si trova sul versante AC. i) Calcola la tensione T esercitata dal cavo. j) Calcola la potenza del motore in HP, se la salita dura 3 minuti.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p61_f1.png]]
@@ -9470,8 +8924,6 @@ iluminación sin quemar la lámpara.
 Con los valores de A y B encontrados en el punto anterior, reajuste el 
 valor máximo de corriente que circulará en la lámpara sin quemarla.
 
-
-
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9675,7 +9127,6 @@ una
 conclusión y represente (en el grafico P vs 
 V) el trabajo efectuado en cada proceso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p66_f1.png]]
 <!--fig:end-->
@@ -9697,7 +9148,6 @@ General Alvear, Mendoza.
  
 Un campione di gas costituito da 0,34 mol viene compresso da un volume di 5 m³ a 1 m³ mentre la sua pressione aumenta da 10 Pa a 40 Pa. Confronti il lavoro compiuto lungo (da b a a) le tre diverse traiettorie mostrate nella figura. Sulla base dei risultati ottenuti, formuli una conclusione e rappresenti (nel grafico P vs V) il lavoro compiuto in ciascun processo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p66_f1.png]]
 <!--fig:end-->
@@ -9717,7 +9167,6 @@ PT41. School of Agriculture
 General Alvear, Mendoza.
  
 A sample of gas consisting of 0.34 mol is compressed from a volume of 5 m³ to 1 m³ while its pressure increases from 10 Pa to 40 Pa. Compare the work done along (from b to a) the three different paths shown in the figure. Based on the results obtained, draw a conclusion and plot (on the P vs V graph) the work done in each process.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p66_f1.png]]
@@ -9852,7 +9301,6 @@ es el largo del catalejo? ¿Cuál es el radio de curvatura del lente?
 d) 5 segundos después el tamaño de la imagen formada es 1/5 del tamaño 
 del objeto. ¿Cuál es la velocidad del durazno con respecto a Beto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p67_f1.png]]
 ![[cuadernillo_2014_p67_f2.png]]
@@ -9890,7 +9338,6 @@ In direzione del pesco, lo osserva con un cannocchiale dalle dimensioni esagerat
 d) 5 secondi dopo, le dimensioni dell'immagine formata sono 1/5 delle dimensioni
 dell'oggetto. Qual è la velocità del pesco rispetto a Beto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p67_f1.png]]
 ![[cuadernillo_2014_p67_f2.png]]
@@ -9926,7 +9373,6 @@ Direction toward the peach: it is observed with a telescope of exaggerated dimen
  
 d) 5 seconds later, the size of the formed image is 1/5 of the size
 of the object. What is the speed of the peach relative to Beto?
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p67_f1.png]]
@@ -9973,8 +9419,6 @@ Calcular la potencia disipada sobre la lamparita.
 e) Hallar el valor de r tal que la potencia disipada sobre la lamparita sea 
 máxima. 
 (Ayuda: Recordar que el mínimo de una parabola se encuentra sobre su vertice.)
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -10094,7 +9538,6 @@ Masa uranio = 3.902996×10^-22 gr
 Masa Kr = 1.3915×10^-22 gr 
 Masa Ba = 2.28037×10^-22 gr
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p68_f1.png]]
 <!--fig:end-->
@@ -10127,7 +9570,6 @@ Se il sistema si comporta come un gas ideale, quale pressione sopporterà il rec
  
 OAF 2014 - 69 Dati: massa del neutrone = 1,674927×10^-27 kg Massa dell'uranio = 3,902996×10^-22 g Massa del Kr = 1,3915×10^-22 g Massa del Ba = 2,28037×10^-22 g
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p68_f1.png]]
 <!--fig:end-->
@@ -10153,7 +9595,6 @@ b) The uranium atom disintegrated into 92Kr,
 c) If I now increase the scale and completely fission a nanogram of 235U and everything fissions by the process of the previous points, what do you estimate will be the temperature of the Ba and Kr gas inside the cylinder? (
 )
 d) If the cylinder initially has a volume of ½ liter, assuming that the system behaves as an ideal gas, what pressure will the vessel withstand?
-
 
 OAF 2014 - 69
 Data:  neutron mass = 1.674927×10^-27 kg
@@ -10202,7 +9643,6 @@ f) Sabiendo que el paracaidista tiene una masa de 75 kg, determinar la
 fuerza de rozamiento con el aire que actúa sobre el mismo en los 
 siguientes instantes: 10 s, 50 s, 67 s y 80 s.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p69_f1.png]]
 <!--fig:end-->
@@ -10233,7 +9673,6 @@ d) Con l'aiuto del grafico, determini l'altezza da cui è stato lasciato cadere.
 e) Rappresenti il grafico cartesiano della posizione in funzione del tempo.
 f) Sapendo che il paracadutista ha una massa di 75 kg, determinare la forza di attrito con l'aria che agisce su di lui nei seguenti istanti: 10 s, 50 s, 67 s e 80 s.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p69_f1.png]]
 <!--fig:end-->
@@ -10262,7 +9701,6 @@ In each section.
 d) Using the graph, determine the height from which it was dropped.
 e) Represent the Cartesian graph of position as a function of time.
 f) Given that the parachutist has a mass of 75 kg, determine the air friction force acting on the parachutist at the following times: 10 s, 50 s, 67 s, and 80 s.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p69_f1.png]]
@@ -10314,8 +9752,6 @@ cerrado se te pide:
 d) Calcular la corriente que pasa por el 
 interruptor. 
 e) Hallar la resistencia equivalente del circuito con el interruptor cerrado.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -10422,7 +9858,6 @@ jugador haya perdido, el tejo regrese justo hasta el punto C?
  
 OAF 2014 - 71
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p70_f1.png]]
 <!--fig:end-->
@@ -10461,7 +9896,6 @@ Tra i punti HG, affinché, dopo essere passato per C senza che il giocatore abbi
  
 OAF 2014 - 71
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p70_f1.png]]
 <!--fig:end-->
@@ -10487,13 +9921,6 @@ A, for it to pass point C?
 b) For the previous case and assuming that the coefficient of friction between the tejo and the track on the segment HG is 0.8, determine the height it will reach at point D.
 c) What is the maximum speed with which the tejo can start, from A, so that it is always in contact with the track? (That is, so that it does not fly off; if it loses contact with the track the player loses).
 d) What is the maximum coefficient of kinetic friction that can exist between points HG, so that, having passed through C without the player having lost, the tejo returns exactly to point C?
-
-
-
-
-
-
-
 
 OAF 2014 - 71
 
@@ -10559,7 +9986,6 @@ de A con f.
  (Ii) Explica, con referencia a la gráfica en (d) (i), lo que se entiende por 
 resonancia.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p71_f1.png]]
 ![[cuadernillo_2014_p71_f2.png]]
@@ -10605,7 +10031,6 @@ Per ciascun valore della frequenza di azionamento si raggiunge una velocità cos
  
 (Ii) Spiega, con riferimento al grafico in (d)(i), cosa si intende per risonanza.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p71_f1.png]]
 ![[cuadernillo_2014_p71_f2.png]]
@@ -10628,21 +10053,16 @@ PT49.  San Andrés High School
 This question is about the simple pendulum.
 (A) A pendulum consists of a bob suspended by a light inextensible string from a rigid support. The pendulum is moved to one side and then released. The sketch graph shows how the displacement of the pendulum mass undergoing simple harmonic motion varies with time over a period of time.
 
-
-
 On the graph drawn above, (I) label with the letter A a point at which the acceleration of the pendulum mass is a maximum.
 (II) label with the letter V a point at which the velocity of the pendulum mass is a maximum.
 (B) Explain why the magnitude of the tension in the string at the midpoint of the oscillation is greater than the weight of the pendulum mass.
 (C) The pendulum is moved to one side until its center is 25 mm above its rest position and then released.
-
-
 
 (I) show that the velocity of the pendulum at the midpoint of the oscillation is
 0.70 ms -1.
 (II) The mass of the pendulum is 0.057 kg. The center of mass of the pendulum is
 0.80 m below the support. Calculate the magnitude of the tension in the string when the pendulum is in the vertical position below the suspension point.
 (D) The suspension point of the pendulum moves from side to side with a small amplitude and with a variable driving frequency of f.
-
 
 OAF 2014 - 72
  
@@ -10693,7 +10113,6 @@ negativo o cero.
  
 OAF 2014 - 73
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p72_f1.png]]
 <!--fig:end-->
@@ -10726,7 +10145,6 @@ pianeta. A tal fine, i motori della sonda verranno accesi per un tempo molto bre
  
 OAF 2014 - 73
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p72_f1.png]]
 <!--fig:end-->
@@ -10748,15 +10166,11 @@ PT50.  San Andrés High School
 This question refers to a probe in orbit.
 A probe of mass m is in a circular orbit of radius r around a spherical planet of mass M.
 
-
-
 (A) Deduce for the probe in orbit that its (I) speed is v =  .
 (II) the total energy is E =  .
 (C) It is now required to place the probe in another circular orbit farther from the planet.
 To do this, the probe's engines will be fired for a very short time.
 State and explain whether the work done on the probe by the engines is positive, negative or zero.
-
-
 
 OAF 2014 - 73
 
@@ -10807,7 +10221,6 @@ en el filamento es de 0,25 A.
 (Ii) Calcular la potencia disipada en el circuito externo. 
 (Iii) Determinar la resistencia de la resistencia R.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p73_f1.png]]
 ![[cuadernillo_2014_p73_f2.png]]
@@ -10845,7 +10258,6 @@ Con una batteria. La batteria ha una f.e.m. di 12 V e una resistenza interna di 
  
 (I) Calcolare la potenza totale fornita dalla batteria. (Ii) Calcolare la potenza dissipata nel circuito esterno. (Iii) Determinare la resistenza della resistenza R.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p73_f1.png]]
 ![[cuadernillo_2014_p73_f2.png]]
@@ -10881,7 +10293,6 @@ With a battery. The battery has an emf of 12 V and an internal resistance of 4.0
  
  
 (I) Calculate the total power supplied by the battery. (Ii) Calculate the power dissipated in the external circuit. (Iii) Determine the resistance of resistor R.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p73_f1.png]]
@@ -11224,8 +10635,6 @@ PT56.  Escuela Normal Dr. Fernando Piragine Niveiro
 Calcular la dirección e intensidad de las fuerzas actuantes sobre la pared en los 
 puntos A y B
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -11319,7 +10728,6 @@ h
  
 OAF 2014 - 76
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p76_f1.png]]
 <!--fig:end-->
@@ -11368,7 +10776,6 @@ m1 m2 m1 m2 h
  
 OAF 2014 - 76
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p76_f1.png]]
 <!--fig:end-->
@@ -11397,21 +10804,7 @@ d) Calculate the stretching of the spring joining both masses when the system is
 Suppose mass m2 is raised a height h (vertically).
 e) Determine the tension supported by the string in terms of the stretching of the spring joining both masses.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 m1 m2 m1 m2 h
-
 
 OAF 2014 - 76
 
@@ -11506,8 +10899,6 @@ Basándose en las reglas de Kirchhoff, encuentre
 a) La corriente en cada una de las resistencias que aparecen en la figura 
 b) La diferencia de potencal entre los puntos c y f.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -11544,8 +10935,6 @@ I'm from Navarro, Buenos Aires.
 Based on Kirchhoff's rules, find out
 (a) The current in each of the resistors shown in Figure 
 (b) The difference in potency between points (c) and (f).
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -11595,8 +10984,6 @@ expresándolo en kg.
 
  
 OAF 2014 - 77
-
-
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -11730,8 +11117,6 @@ valen de un precario sistema de comunicaciones que emite señales
 electromagnéticas de frecuencia f = 350 MHz . 
 e) Si el planeta se encuentra a 7.5x109 km ¿cuánto tiempo tardará en 
 llegar la señal? y ¿qué longitud de onda tiene la misma?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -11889,8 +11274,6 @@ i) Sabiendo que la densidad del hielo es de 917 kg/m3 y la del agua dulce
 
  
 OAF 2014 - 80
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
@@ -12200,7 +11583,6 @@ f) Indicar con que aceleración se desplaza dentro del agua.
 g) Calcular la variación de presión que soporta la persona entre el fondo y 
 la superficie del agua.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p81_f1.png]]
 <!--fig:end-->
@@ -12250,7 +11632,6 @@ pentola.
 e) Calcolare a che distanza dal bordo della pentola la persona entra in acqua
 e il valore della velocità un istante prima di entrare. f) Indicare con quale accelerazione si sposta all'interno dell'acqua. g) Calcolare la variazione di pressione che la persona subisce tra il fondo e la superficie dell'acqua.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p81_f1.png]]
 <!--fig:end-->
@@ -12276,22 +11657,6 @@ The Las Mojarras stream, which flows into Lake San Roque, over the years eroded 
 Tourists, with the aim of having fun, with the help of an old weeping willow, an inextensible rope of negligible mass and a length of 1.7 m, set up a pendulum.
 The rope hangs from a branch of the willow located 3 m from the ground. Helped by a large stone 2 m high, located to the right of the pendulum, with the rope taut over the stone (point A), the person is dropped to gain speed and reach the minimum height (point B).
 Upon reaching B the person lets go of the rope and with the acquired speed falls, with luck, into the pot.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Data
 Estimate the dimensions of the pot.
@@ -12375,7 +11740,6 @@ velocidad con que se aproxima el submarino y el tiempo que demorará
 en llegar hasta donde está el barco. Considere la velocidad del sonido 
 en el agua 1530m/s.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p82_f1.png]]
 <!--fig:end-->
@@ -12425,7 +11789,6 @@ OAF 2014 - 83
 e) Una barca naviga furtivamente in acque vicine al sottomarino.
 Repentinamente il sonar rileva la vicinanza del nostro sottomarino. Se il sonar emette un segnale sonoro di frequenza 1000 Hz e 6 secondi più tardi riceve di rimando un'eco di frequenza 1020 Hz, calcolare la velocità con cui il sottomarino si avvicina e il tempo che impiegherà per arrivare dove si trova la nave. Si consideri la velocità del suono nell'acqua pari a 1530 m/s.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p82_f1.png]]
 <!--fig:end-->
@@ -12447,19 +11810,8 @@ PT65.  Colegio Pablo Apóstol
 Yellow Submarine
 One of the most famous musical groups in history, The Beatles, imagined traveling through wonderful places aboard a yellow submarine, like the one shown below:
 
-
-
-
-
-
-
-
-
-
  Now I propose to you that you embark with three of your friends, imitating the FabFour to submerge ourselves in the blue ocean.
 Data:  R=0.15m    L=7R     ρ seawater =1.03g/cm3
-
-
 
 You are asked:
 a) The mass of the submarine is 5 tons, considering the mass of the crew, what volume must it have to float halfway in the water at a depth H.
@@ -12597,7 +11949,6 @@ h) ¿En qué momento le debe disparar a Batman para alcanzarlo?
 Datos  𝐻= 25 pisos; 𝑕𝐵= 2 m; 1 piso = 3 m; 𝑚𝐵= 80 kg; 𝑣ascensor = 0,8 m/s; 
 𝑔= 9,8 m/s²; 𝑚bala = 3,8 kg.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p83_f1.png]]
 ![[cuadernillo_2014_p83_f2.png]]
@@ -12639,7 +11990,6 @@ f) Quanta energia le serve per arrivare e che forza ha impiegato con le gambe se
 g) Con quanta energia cinetica deve uscire il proiettile per centrarlo? h) In quale momento deve sparare a Batman per colpirlo? Sarà la fine di Batman? Lo scopriremo nella prossima local!
  
 Dati: 𝐻= 25 piani; 𝑕𝐵= 2 m; 1 piano = 3 m; 𝑚𝐵= 80 kg; 𝑣ascensor = 0,8 m/s; 𝑔= 9,8 m/s²; 𝑚bala = 3,8 kg.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p83_f1.png]]
@@ -12689,9 +12039,6 @@ Robin calls Batman's batcommunicator to let him know that the Penguin escaped an
 e) How much time does Batman spend in the air?
 f) How much energy does he need to get there and what force did he use with his legs if he applied it for 0.5 s?
 One of the Penguin's henchmen sees this happen from the hotel rooftop. His plan is to shoot Batman with a cannon very conveniently placed and hit him right at Q (Figure 1.3b). The cannon is aimed horizontally, and is at the tip of the rooftop.
-
-
-
 
 g) With how much kinetic energy must the bullet leave to hit him?
 h) At what moment must he shoot at Batman to reach him?
@@ -12814,7 +12161,6 @@ En aire, las fracciones molares son
  
 .
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p85_f1.png]]
 ![[cuadernillo_2014_p85_f2.png]]
@@ -12864,7 +12210,6 @@ Dati
  
 .
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p85_f1.png]]
 ![[cuadernillo_2014_p85_f2.png]]
@@ -12888,7 +12233,6 @@ Fueling Up
 Cecilio wants to investigate how the gasoline engine of his car works. It consists of 4 cylinders like those in Figure 2.1a. In the combustion chamber of each of them, there is a mixture of gases that undergoes the
 Otto cycle, schematized in Figure 2.1b. Broadly speaking, the combustion of gasoline heats the gas, which, upon expanding (increasing its volume), pushes a piston, thereby doing work. That is, it transfers kinetic energy, which
 Fig. 1.3: (a) Batman (exaggeratedly small) crossing to the adjacent building, held by the rope. P is the starting point and Q the arrival point. (b) Desired trajectory of the cannonball fired at Batman.
-
 
 OAF 2014 - 85 can be transmitted mechanically to the wheels, making the car's movement possible.
 
@@ -13067,7 +12411,6 @@ inciso f)?
  se alcanza cuando 
 ).
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p86_f1.png]]
 ![[cuadernillo_2014_p87_f2.png]]
@@ -13118,7 +12461,6 @@ OAF 2014 - 88
  
 f) Inviando un protone con velocità di modulo 15000 m/s, si misura un tempo di volo. Calcolane la massa, se . Come si vede, il tempo di volo dipende dalla velocità iniziale con cui la particella entra. In generale, è difficile determinare tale velocità con molta precisione, il che comporta tempi di volo misurati diversi per lo stesso tipo di particella e genera incertezza sulla massa calcolata. Questo dispositivo consente di alleviare un po' il problema, regolando i suoi parametri in modo che, per una serie di particelle con velocità prossime a , l'intervallo dei tempi di volo sia il più piccolo possibile. g) Trovare un'espressione per il tempo di volo in termini di , della carica , della massa , della velocità iniziale e del campo elettrico . h) Supponendo che e siano costanti, trovare il valore di che rende minimo il tempo di volo, in termini di tali costanti. i) Tenendo conto della condizione trovata in h), quale valore di sceglierebbe per misurare con precisione la massa di un protone nelle condizioni del punto f)? (Aiuto: il minimo della funzione si raggiunge quando ).
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p86_f1.png]]
 ![[cuadernillo_2014_p87_f2.png]]
@@ -13151,9 +12493,7 @@ a) What is the work done on an ion that crosses the chamber completely, if the e
 The second part consists of a velocity selector. In it, an electric field of magnitude 1400 V/m and a magnetic field of magnitude 0.10 T coexist, as shown in Figure 3.2, which exert forces in opposite directions on a particle traveling to the right.
 Figure 3.1. Ion accelerating chamber. Each ion travels a distance of 0.3 m subject to the electric field  𝐸  1.
 
-
 OAF 2014 - 87
-
 
 b) What is the force felt by a particle with a speed of magnitude
 11000 m/s?
@@ -13168,7 +12508,6 @@ e) After turning through a semicircle, the ion strikes a photographic plate, lea
 Another more advanced mass spectrometry technique consists of measuring the time of flight of an ion on its way out and back through the two regions of a reflectron (Figure 3.4). The first has length and no electromagnetic field; in the second there is an electric field in the direction opposite to the initial velocity, with magnitude 270 N/C.
 Figure 3.2. Velocity selector, where an electric field 𝐸 2 pointing downward and a magnetic field 𝐵 2 pointing inward coexist. The electric force 𝐹 𝑒 and magnetic force 𝐹 𝑚 experienced by each ion traveling to the right are shown.
 Figure 3.3. Exit of the selector. The particle is subject to the magnetic field 𝐵 3, which makes it follow a circular trajectory of radius 𝑅, until it strikes the photographic plate, leaving a mark.
-
 
 OAF 2014 - 88
  
@@ -13246,7 +12585,6 @@ Las masas de los niños son: Sabrina: 25kg, Raúl: 36kg y Juan: 50kg
 respectivamente 
 Nota: Considerar   g = 10 m / s2
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p88_f1.png]]
 <!--fig:end-->
@@ -13279,7 +12617,6 @@ Juan
 
 Raúl
 Sabrina
-
 
 OAF 2014 - 89
 a) Per l'effetto dei loro stessi pesi, verso quale lato si inclinerà l'altalena? Giustificare.
@@ -13318,7 +12655,6 @@ Juan
 
 Raúl
 Sabrina
-
 
 OAF 2014 - 89
 a) Due to the effect of their own weights, toward which side will the seesaw tilt? Justify.
@@ -13381,8 +12717,6 @@ Nota: Se desprecia la masa de la cuerda. Considerar g = 10 m/s²
 
  
 OAF 2014 - 90
-
-
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -13638,8 +12972,6 @@ m1 en el choque.
 d. La altura h al que asciende la 
 masa m1 después del choque.
 
-
-
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -13865,7 +13197,6 @@ acerca a su posición inicial?
  
 OAF 2014 - 92
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p92_f1.png]]
 <!--fig:end-->
@@ -13897,7 +13228,6 @@ Si avvicina alla sua posizione iniziale?
  
 OAF 2014 - 92
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p92_f1.png]]
 <!--fig:end-->
@@ -13927,7 +13257,6 @@ Approach its initial position?
 
  
 OAF 2014 - 92
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p92_f1.png]]
@@ -13963,8 +13292,6 @@ quede a mitad de distancia entre las ruedas delanteras, A, y traseras, B.
 ¿Qué valor debe tener b? 
 b) Si el automóvil se estaciona sobre una pendiente de subida de 15º ¿qué 
 valor tiene la fuerza de apoyo sobre las ruedas?
-
-
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -14056,7 +13383,6 @@ b) Luego se colocan en otro calorímetro un kilo de sólido X a 300°C y un kilo
 sólido Y a la temperatura de fusión (250°C). Al llegar al equilibrio se fundió la 
 mitad del material Y. Determinar el calor latente de fusión de Y.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p93_f1.png]]
 <!--fig:end-->
@@ -14081,7 +13407,6 @@ a) Qual è il calore specifico del materiale Y?
 b) Successivamente, in un altro calorimetro si collocano un chilogrammo di solido X a 300°C e un chilogrammo di
 Corpo solido Y alla temperatura di fusione (250°C). Al raggiungimento dell'equilibrio, si è fusa la metà del materiale Y. Determinare il calore latente di fusione di Y.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p93_f1.png]]
 <!--fig:end-->
@@ -14104,7 +13429,6 @@ The graph shows how the temperature of a one-kilogram sample of material X in th
 a) What is the specific heat of material Y?
 b) Then, in another calorimeter, one kilogram of solid X at 300°C and one kilogram of  are placed
 Solid Y at the melting temperature (250°C). Upon reaching equilibrium, half of material Y melted. Determine the latent heat of fusion of Y.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p93_f1.png]]
@@ -14139,8 +13463,6 @@ b) Graficarla
  
 OAF 2014 - 93
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -14164,8 +13486,6 @@ b) Grafica
 
  
 OAF 2014 - 93
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -14569,7 +13889,6 @@ R3 = 10Ω
 R4 = 10Ω 
 ρCu=1,7 x 10 -8   mm2/m
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p89_f1.png]]
 <!--fig:end-->
@@ -14628,7 +13947,6 @@ c) If another copper wire of  is added to this set of resistors
 0.50 cm in length and 1 mm in diameter, in series with R1 and R2: Does the total current through the circuit increase, decrease, or remain the same?
 d) R3 is an immersion heater. What power does it dissipate?
 Data: R1 = 40 Ω, R2 = 20 Ω, R3 = 10 Ω, R4 = 10 Ω, ρCu = 1.7 × 10⁻⁸ mm²/m
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p89_f1.png]]
@@ -15920,8 +15238,6 @@ pelota para que no se lesione?
 e) ¿En qué instante/s el ángulo entre el vector velocidad y la horizontal es 
 2°?
 
-
-
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -16053,7 +15369,6 @@ A
  
 OAF 2014 - 102
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p101_f1.png]]
 <!--fig:end-->
@@ -16089,7 +15404,6 @@ C B A
  
 OAF 2014 - 102
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p101_f1.png]]
 <!--fig:end-->
@@ -16117,14 +15431,9 @@ b) The currents in R1 and R2.
 c) The value of R2 so that, keeping R1 constant, it allows the current ix to be nulled.
 d) The value of R1 so that, keeping R2 constant, it allows the current ix to be nulled.
 
-
-
-
 C
 B
 A
-
-
 
 OAF 2014 - 102
 
@@ -16304,7 +15613,6 @@ Masa atómica relativa del Nitrógeno 𝐴𝑟𝑁= 14
 Se puede considerar el aire como una mezcla gaseosa compuesta por un 80%  
 de nitrógeno gaseoso  𝑁2  y un 20% de oxígeno gaseoso  𝑂2
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p102_f1.png]]
 <!--fig:end-->
@@ -16337,7 +15645,6 @@ Per effettuare lo scarico del combustibile, si apre una valvola nella parte supe
 d) Quale massa d'aria fuoriesce dal serbatoio nell'ambiente?
 Dati utili Massa atomica relativa dell'ossigeno 𝐴𝑟𝑂= 16 Massa atomica relativa dell'azoto 𝐴𝑟𝑁= 14 Si può considerare l'aria come una miscela gassosa composta per l'80% da azoto gassoso 𝑁2 e per il 20% da ossigeno gassoso 𝑂2
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p102_f1.png]]
 <!--fig:end-->
@@ -16362,7 +15669,6 @@ In what follows, assume that at all times the truck moves along a horizontal str
 The truck is stopped at a traffic light when the light turns green and the truck starts. If during a time 𝜏 the free surface of the fuel forms an angle
 𝜃with the horizontal (see figure 1),
 a) Determine the acceleration with which the truck moves during said time interval
-
 
 OAF 2014 - 103
 After time 𝑇 the driver stops accelerating and maintains constant speed 𝑣. If in this condition the angle formed by the free surface of the fuel with the horizontal is 𝛿= 𝑘∙𝜃,
@@ -16457,7 +15763,6 @@ Teniendo en cuenta esta nueva información y utilizando nuevamente la figura 1,
 d) Realice una ulterior estimación del incremento ∆𝑕 que se espera para el 
 nivel del agua de los océanos
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p104_f1.png]]
 <!--fig:end-->
@@ -16489,7 +15794,6 @@ c) Effettui una stima migliore
 dell'incremento ∆𝑕 atteso per il livello dell'acqua degli oceani. L'energia radiante emessa da un oggetto la cui superficie esterna si trova alla temperatura assoluta 𝑇 obbedisce alla legge di Stefan-Boltzmann, secondo la quale la potenza per unità di area irradiata dall'oggetto è: 𝑝= 𝜀∙𝜎∙𝑇4, dove 𝜎= 5,67 × 10−8𝑊/𝑚2𝐾4 è la costante di Boltzmann e 𝜀 è una costante propria dell'oggetto chiamata emissività. Quest'ultima costante rappresenta in qualche modo quanto l'oggetto sia efficiente come radiatore ed è compresa nell'intervallo 0 ; 1, con il valore 𝜀= 1 che corrisponde al radiatore perfetto o corpo nero. Tenendo conto di queste nuove informazioni e utilizzando di nuovo la figura 1,
 d) Effettui una ulteriore stima dell'incremento ∆𝑕 atteso per il
 livello dell'acqua degli oceani
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p104_f1.png]]
@@ -16580,7 +15884,6 @@ e) Determine el incremento porcentual 𝛿𝑃% en la potencia que desarrolla el
 motor si la rapidez se debe mantener constante en 1,5𝑚/𝑠 durante el 
 ascenso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p105_f1.png]]
 <!--fig:end-->
@@ -16614,7 +15917,6 @@ OAF 2014 - 105 Supponiamo ora che, trasportando un carico totale di 200 kg, il v
 e) Determina l'incremento percentuale 𝛿𝑃% nella potenza sviluppata dal
 Motore: se la velocità deve essere mantenuta costante a 1,5 m/s durante la salita.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p105_f1.png]]
 <!--fig:end-->
@@ -16646,7 +15948,6 @@ from 250 kg
 OAF 2014 - 105 Now suppose that, while carrying a total load of 200 kg, the vehicle moves horizontally at a speed of 1.5 m/s. At a given instant, it begins to ascend a slope with an inclination of 30°.
 e) Determine the percentage increase 𝛿𝑃% in the power developed by the
 Motor: if the speed is to be kept constant at 1.5 m/s during the ascent.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p105_f1.png]]
@@ -16775,8 +16076,6 @@ cuando la definición i) se aplica en la
 construcción de una escala termométrica cualquiera.  
 b) Utilizando la siguiente tabla, encontrar las expresiones que permitan 
 convertir los grados Celsius a cada una de las otras escalas:
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Graph Linearization (metodo)|Graph Linearization]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -17231,7 +16530,6 @@ llevarlo al valor de ρ obtenido en el inciso anterior. ¿Se derramara algo
 del fluido dentro de la pecera?(considerar ρo mayor que 2−√(3)/6 ) 
 e) ¿A qué temperatura el fluido ocupara toda la pecera?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p108_f2.png]]
 ![[cuadernillo_2014_p109_f3.png]]
@@ -17368,7 +16666,6 @@ Required for the occurrence of what is specified in the preceding clause?
 d) Find the amount of energy transferred to the system required for
 Bring it to the value of ρ obtained in the preceding subparagraph. Would any of the fluid spill inside the fish tank? (Consider ρo greater than 2−√(3)/6)
 e) At what temperature will the fluid occupy the entire fish tank?
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p108_f2.png]]
@@ -17527,7 +16824,6 @@ la ayuda:
 Escriba finalmente, la ecuación de v(t). Haga un grafico indicativo de la 
 función.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p110_f1.png]]
 <!--fig:end-->
@@ -17581,7 +16877,6 @@ Si ottenga che: v(n*dt) = -g * dt – (u*dt + 1) * v((n-1)*dt)
 e) Ora, utilizzi il punto 4a). Identifichi chi ricopre il ruolo di alfa e
 gamma per calcolare v(n*dt) come funzione V o f) Sostituisca ora, in e), dt = T/n e prenda n molto grande! Usi l'aiuto: (1-uT/n)^n ---> exp(-uT) per n molto grande. Scriva infine l'equazione di v(t). Tracci un grafico indicativo della funzione.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p110_f1.png]]
 <!--fig:end-->
@@ -17633,7 +16928,6 @@ d) Based on the equation obtained in (c), substitute specifically for t=(n-1)*dt
 Obtain that: v(n*dt) = -g * dt – (u*dt + 1) * v((n-1)*dt)
 e) Now, use subparagraph 4a). Identify who play the alpha role and
 Gamma to calculate v(n*dt) as a function V or f) Now substitute dt = T/n in item e) and take n to be very large! Use the hint: (1-uT/n)^n ---> exp(-uT) for very large n. Finally, write the equation for v(t). Draw an illustrative graph of the function.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p110_f1.png]]
@@ -18128,7 +17422,6 @@ Relaciones útiles:
 sen2(α)+cos2(α)=1 
 sen(90º-α)=cos(α)
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p113_f1.png]]
 <!--fig:end-->
@@ -18166,7 +17459,6 @@ OAF 2014 - 114 accettazione se la luce proviene dall'aria (n=1)? E se proviene d
 c) Quale intervallo di valori dovrebbe avere l'indice di rifrazione del
 rivestimento di un nucleo il cui indice è 1,66, affinché ogni raggio che incida dall'aria rimanga intrappolato all'interno della fibra? Relazioni utili: sen²(α)+cos²(α)=1 sen(90º-α)=cos(α)
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p113_f1.png]]
 <!--fig:end-->
@@ -18187,15 +17479,12 @@ PT113.  Instituto Industrial Luis A. Huergo
 
 The optical fiber is a very thin strand of a special glass (or of a suitable plastic material) with a high refractive index (core), whose diameter cannot exceed 125 μm, which is coated with a material with a lower refractive index than that of the core itself (cladding) in order to retain the light inside it, and which, in turn, is protected with an outer sheath of very flexible plastic material (see figure 2). Thus, the operation of these fibers is based on the phenomenon of total reflection on the rays that, entering at one end, are reflected on the separating walls between the core and the cladding, thus remaining encapsulated until they exit at the other end, regardless of whether or not the fiber follows a straight line.
 
-
-
 a) Show that the angle of the acceptance cone αm formed by all the rays that, entering the fiber, as indicated in fig. 2, are totally reflected at the separating surface between the core and its cladding is:
  
 Let n0, n1, and n2 be the refractive indices corresponding to the external medium, the core of the optical fiber, and its cladding, respectively.
 b) Since the acceptance cone depends on the index surrounding the fiber at the input end, a quantity called numerical aperture is usually used, defined as:
 N.A.= n0. sinαm
 Calculate the numerical aperture corresponding to a fiber whose core has a refractive index of 1.66 and whose cladding has a refractive index of 1.4. For these values, what is the angle of
-
 
 OAF 2014 - 114 acceptance if the light comes from air (n=1)? And if it comes from water (n=4/3)?
 c) What range of values should the refractive index of the cladding of a core whose index is 1.66 have so that every ray incident from air remains trapped inside the fiber?
@@ -18587,8 +17876,6 @@ de su error.
  
 OAF 2014 - 118
 
-
-
 **Topic:** [[Elasticity & Materials]], [[Oscillations & Waves]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -18774,7 +18061,6 @@ información:
  Conclusiones 
 Y cualquier información que considere relevante
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p119_f1.png]]
 <!--fig:end-->
@@ -18870,7 +18156,6 @@ OAF 2014 - 119 Part 1: Hair 1) Place a hair strand between your fingers and twis
 Part 2: The laser 1) Illuminate the graph paper with the laser pointer and place the hair in the beam exit aperture, interrupting the beam's path. You will know you have succeeded if you see a pattern like that in Figure 1. Secure it with adhesive tape. 2) For at least 8 different distances between the laser and the screen, with a minimum distance of 80 cm, measure the separation between minima of the pattern or between dark regions. Decide up to what distance you will measure in order to improve the measurement accuracy. 3) Plot i versus D on graph paper. Perform an appropriate fit to your experimental data and calculate the wavelength λ of the red laser.
  
 Part 3: Preparation of a Report. Write a report on the experiment carried out that includes the following information:  Description of the experimental setup (text and drawing)  Details on how the measurements were taken (text and drawing)  Measurements / Tables  Graphs (on graph paper)  Calculations  Error calculations  Results obtained  Conclusions And any information you consider relevant
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p119_f1.png]]
@@ -19463,7 +18748,6 @@ tomando una longitud L de la mitad a la empleada en la experiencia?
  
 ¿Cómo modificaría la experiencia para disminuir el error?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p121_f1.png]]
 <!--fig:end-->
@@ -19545,7 +18829,6 @@ f) Calcoli il valore di k g) Nel caso di una sfera uniforme e massiccia, k vale 
  
 Come modificherebbe l'esperienza per ridurre l'errore?
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p121_f1.png]]
 <!--fig:end-->
@@ -19625,7 +18908,6 @@ e) From the graph, calculate the slope and the y-intercept, along with their unc
 f) Calculate the value of k. g) For a uniform, solid sphere, k equals 2/5; indicate whether your results allow you to be certain that the sphere used is solid. Justify. h) What would happen to the value of k and its error if you repeated the measurement using a length L that is half the length used in the experiment?
  
 How would you modify the experience to reduce the error?
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p121_f1.png]]
@@ -19782,7 +19064,6 @@ D – Comparar las tres presiones
  
 OAF 2014 - 125
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p122_f1.png]]
 ![[cuadernillo_2014_p123_f2.png]]
@@ -19837,7 +19118,6 @@ A – Ottenere la pressione mediante la compressione nella siringa (PA) B – Ot
  
 OAF 2014 - 125
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p122_f1.png]]
 ![[cuadernillo_2014_p123_f2.png]]
@@ -19863,13 +19143,8 @@ To verify the effects of Pascal's Principle and Archimedes' Principle by means o
 Theoretical Framework
 The devil or ludion is a test tube of length L, weight w and diameter d that is partially filled with water up to a height L-l0. Then, it is inverted in a graduated cylinder, which is closed and connected on one side to a manometer to measure the pressure of the air enclosed inside it and on the other, to a syringe that allows us to vary the pressure P of the air in the container.
 
-
 OAF 2014 - 123
 When the tube is partially submerged
-
-
-
-
 
 To vary the pressure of the air contained in the container a syringe is used.
 If the total volume of air in the container and the syringe is V0. When the volume of the syringe is decreased by x, the pressure increases from P0 to P. If we assume an isothermal transformation, by Boyle's law, we will have:
@@ -19941,16 +19216,6 @@ A – Obtain the pressure by means of the compression in the syringe (PA)
 B – Obtain the pressure by means of the bubble in the test tube (PB)
 C – Obtain the pressure by means of the manometer (PC)
 D – Compare the three pressures
-
-
-
-
-
-
-
-
-
-
 
 OAF 2014 - 125
 
@@ -20116,7 +19381,6 @@ ii. Prepare de antemano la disposición del soldador de tal forma que al
 conectarlo no se le mueva todo el montaje experimental y por ende se 
 puedan arruinar las mediciones.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p125_f1.png]]
 ![[cuadernillo_2014_p126_f2.png]]
@@ -20193,7 +19457,6 @@ Procedimento 1. Progetti e monti un esperimento in cui sia possibile osservare i
  
 OAF 2014 - 128 Suggerimenti per il montaggio dell'esperienza: i. Al momento di forare la lamiera, fate attenzione a che dietro ci sia un oggetto su cui appoggiarsi, in modo che il foro non risulti troppo grande. ii. Preparate in anticipo la disposizione del saldatore in modo che, al momento di collegarlo, l'intero montaggio sperimentale non si sposti e, di conseguenza, le misurazioni non vadano perdute.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p125_f1.png]]
 ![[cuadernillo_2014_p126_f2.png]]
@@ -20268,7 +19531,6 @@ Procedure 1. Design and set up an experiment in which you can observe the diffra
 
  
 OAF 2014 - 128 Suggestions for setting up the experiment: i. When drilling the plate, be careful to have an object behind it to rest against, so that the hole is not too large. ii. Prepare the arrangement of the welder in advance so that, when it is connected, the entire experimental setup does not shift and the measurements are therefore not ruined.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p125_f1.png]]
@@ -21467,7 +20729,6 @@ e) Conclusiones.
 f) Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p134_f2.png]]
 <!--fig:end-->
@@ -21583,7 +20844,6 @@ d) Risultato sperimentale di quanto richiesto.
 e) Conclusioni.
 f) Commenti che si desidera formulare in merito alle difficoltà relative allo svolgimento dell'esperienza.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p134_f2.png]]
 <!--fig:end-->
@@ -21656,14 +20916,11 @@ Calculator
 8.
 Water
 
-
 Experimental procedure:
 
 1. Measure the diameter and height of the beaker and the height of the maximum measurement line.
 
 2. Draw the normal, the separation line between the media (up to the height of approximately 250 ml) and the point of incidence on the plastic sheet.
-
-
 
 OAF 2014 - 135
 
@@ -21675,39 +20932,17 @@ Ray
 sin  sin  sin/ sin n2/n1
 Normal
 
-
 -
 -
 -
 
 Ray 1
 
-
-
-
-
-
 Ray 2
-
-
-
-
-
 
 Ray 3
 
-
-
-
-
-
 Ray 4
-
-
-
-
-
-
 
 Verify compliance with the Laws of Refraction.
 To estimate the errors in the determinations of the angles, slightly vary the position of the pins, so that, to the naked eye, the
@@ -21724,9 +20959,6 @@ by drawing a line that joins the points of the pins with the point of incidence
 9. Remove the plastic, mark and name the rays and angles, both incident and refracted.
 
 10. Measure all the angles.
-
-
-
 
 OAF 2014 - 136 appear to remain aligned. The angle intervals for which this alignment condition continues to hold give an estimate of the errors made in determining them
 Plot   vs.  on a graph. Analyze the different dependencies and discuss your conclusions.
@@ -21876,7 +21108,6 @@ emitir distintos sonidos. En la misma se puede obtener distintas notas las cuale
 varían en su frecuencia. Para modificar dicha frecuencia la misma cuenta con los 
 componentes necesarios que permiten obtener los tonos adecuados.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p136_f2.png]]
 <!--fig:end-->
@@ -21951,7 +21182,6 @@ i seguenti componenti di una chitarra
  
 OAF 2014 - 138  Tasti  Spessore delle corde  Tasto Nota: La chitarra è uno degli strumenti che dispongono di una corda per produrre suoni diversi. Su di essa si possono ottenere note diverse, le quali variano per frequenza. Per modificare tale frequenza, la chitarra dispone dei componenti necessari che consentono di ottenere le tonalità adeguate.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p136_f2.png]]
 <!--fig:end-->
@@ -22024,7 +21254,6 @@ the following components of a guitar
 
  
 OAF 2014 - 138  Tuning pegs  String thickness  Fret Note: The guitar is one of the instruments that has a string for producing different sounds. On it, different notes can be produced, and these notes vary in frequency. To modify this frequency, the guitar has the necessary components that make it possible to produce the appropriate tones.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p136_f2.png]]
@@ -22101,8 +21330,6 @@ capacitor.
 intensidad en función del tiempo y voltaje en función del tiempo.  
 6. Determine la carga y la capacitancia del capacitor.  
 7. Calcule el tiempo característico del sistema.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Differential Equations (metodo)|Differential Equations]]
@@ -22366,7 +21593,6 @@ puede sugerir el uso de otros aparatos o procedimientos diferentes.
 3. .................................................................................................................... 
 4. ....................................................................................................................
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p141_f2.png]]
 ![[cuadernillo_2014_p141_f3.png]]
@@ -22433,7 +21659,6 @@ OAF 2014 - 142 oggetto: la distanza dal perno T / s k disco d 1 =
  
 (Ii) Giustifichi il numero di cifre significative fornite per i suoi valori di k. (Iii) Spieghi se i risultati in (g)(i) supportano la relazione suggerita. (H)(i) Descriva quattro fonti di incertezza o limitazioni della procedura di questo esperimento. 1. ................................................................................................................... 2. ................................................................................................................... 3. ................................................................................................................... 4. ................................................................................................................... (Ii) Descriva quattro miglioramenti che potrebbero essere introdotti in questo esperimento. Può suggerire l'uso di altri apparecchi o di procedure diverse. 1. .................................................................................................................... 2. .................................................................................................................... 3. .................................................................................................................... 4. ....................................................................................................................
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p141_f2.png]]
 ![[cuadernillo_2014_p141_f3.png]]
@@ -22498,7 +21723,6 @@ OAF 2014 - 142 object, the distance from the T pivot / s k disc d 1 =
  
  
 (II) Justify the number of significant figures given for your k values. (III) Explain whether the results in (g)(i) support the suggested relationship. (H)(i) Describe four sources of uncertainty or limitations of the procedure in this experiment. 1. ................................................................................................................... 2. ................................................................................................................... 3. ................................................................................................................... 4. ................................................................................................................... (II) Describe four improvements that could be introduced in this experiment. You may suggest the use of other apparatus or different procedures. 1. .................................................................................................................... 2. .................................................................................................................... 3. .................................................................................................................... 4. ....................................................................................................................
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p141_f2.png]]
@@ -22581,7 +21805,6 @@ M = ............................................ kg
  
 OAF 2014 - 144
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p143_f1.png]]
 <!--fig:end-->
@@ -22626,7 +21849,6 @@ k = 4 π 2 / GM, dove la costante gravitazionale universale G = 6,67 × 10 -11 N
  
 OAF 2014 - 144
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p143_f1.png]]
 <!--fig:end-->
@@ -22656,8 +21878,6 @@ y-intercept = ..................................
 
 (B) the values of R and T are given in figure. P2.2.
 
-
-
 Calculate and record values of lg (r / m) and lg (T / s) in figure. 2.2. Include the absolute uncertainties in lg (T / s).
 (C) (i) Plot the curve of lg (T / s) against lg (r / m). Include error bars for lg (T / s).
 (ii) Draw the line of best fit and a worst acceptable straight line on the graph.
@@ -22675,8 +21895,6 @@ y-intercept = .............................................
 (I) Using your answer to (c) (iv), determine the value of k. Include the uncertainty in your answer.
 k = ................................................ ....... kg N -1 m -2 (Ii) Determine the value of M.
 M = ............................................ kg
-
-
 
 OAF 2014 - 144
 
@@ -22766,7 +21984,6 @@ función 1/G, manteniendo constante  la longitud de 200mm. Concluir.
 función del cociente entre la longitud y el grosor L/G,  Concluir. 
 5) Encontrar el valor de la resistividad del grafito.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p144_f1.png]]
 <!--fig:end-->
@@ -22821,7 +22038,6 @@ Figura 1. "Aree" di grafite utilizzate in questo esperimento e definizione delle
 
 Si chiede:
 1) Costruire una tabella di valori e graficare la resistenza del conduttore in funzione della lunghezza dello stesso. Elaborare conclusioni sulla relazione di dipendenza delle due grandezze.
-
 
 OAF 2014 - 145
 2) Costruire una tabella di valori e graficare la resistenza del conduttore in funzione della larghezza dello stesso, mantenendo costante la lunghezza di
@@ -22881,7 +22097,6 @@ Figure 1. Graphite "areas" used in this experiment and definition of the dimensi
 
 The following is requested:
 1) Construct a table of values and plot the resistance of the conductor as a function of its length. Draw conclusions about the relationship of dependence between both quantities.
-
 
 OAF 2014 - 145
 2) Construct a table of values and plot the resistance of the conductor as a function of its width, keeping the length constant at
@@ -23028,7 +22243,6 @@ xii. Conclusiones
 xiii. 
 Y cualquier información que considere relevante
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p146_f1.png]]
 <!--fig:end-->
@@ -23068,7 +22282,6 @@ Parte 3: Redazione di una relazione. Scriva una relazione sull'esperienza svolta
 
  
 OAF 2014 - 147 v. Dettagli su come sono state effettuate le misurazioni (testo e disegno) vi. Misure / Tabelle vii. Grafici (su carta millimetrata) viii. Calcoli ix. Calcoli degli errori x. Risultati ottenuti xi. Commenti finali xii. Conclusioni xiii. E qualsiasi informazione che ritenga rilevante
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p146_f1.png]]
@@ -23146,7 +22359,6 @@ i. Title ii. Introduction (brief)
 iii. Hypothesis iv. Description of the experimental setup (text and drawing)
 Figure 1. Force diagram between two molecules of a liquid
 Figure 2. Surface tension forces balance the weight of an object.
-
 
 OAF 2014 - 147 v. Details about how the measurements were made (text and drawing)
 vi. Measurements / Tables vii. Graphs (on graph paper)
@@ -23277,7 +22489,6 @@ logra la mayor intensidad luminosa. Justifica.
  
 OAF 2014 - 149
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p147_f1.png]]
 ![[cuadernillo_2014_p148_f2.png]]
@@ -23315,23 +22526,14 @@ Le resistenze possono essere associate in modo tale che nel loro insieme equival
 Associazione di Resistenze in Serie
 Due o più resistenze si dicono in serie quando ciascuna di esse è situata di seguito alla precedente lungo il filo conduttore. Quando due o più resistenze si trovano in serie l'intensità di corrente che attraversa ciascuna di esse è la stessa.
 
-
 Pertanto, le tre resistenze in serie precedenti sono equivalenti a un'unica resistenza il cui valore è la somma delle tre precedenti.
 RE = R1 + R2 + R3 
  
 Associazione di Resistenze in Parallelo
 Quando due o più resistenze si trovano in parallelo, condividono i loro estremi così come mostrato nella seguente figura:
 
-
-
-
-
-
-
-
 OAF 2014 - 148
 Tutte le resistenze possiedono la stessa differenza di potenziale ai loro estremi e l'intensità di ingresso I si divide tra ciascuno dei rami in modo tale che se disponiamo di n resistenze in parallelo, si verifica che:
-
 
 Procedimento:
 Per verificare l'associazione di resistenze, si procede in forma indiretta, cioè non si misura il valore della resistenza equivalente ma lo si calcola a partire dalla misurazione di altre grandezze.
@@ -23357,8 +22559,6 @@ b) Analizza e dettaglia le fonti di errore che hanno maggiore incidenza sul risu
 c) Effettua le 3 tabelle di misurazioni per ciascun tipo di connessione in forma chiara.
 d) In base ai dati ottenuti determina se si verificano le equazioni di associazione delle resistenze. Giustifica.
 e) In base alle prove effettuate, determina il tipo di collegamento che raggiunge la maggiore intensità luminosa. Giustifica.
-
-
 
 OAF 2014 - 149
 
@@ -23396,23 +22596,14 @@ Resistors can be associated in such a way that together they are equivalent to t
 Series Resistor Association
 Two or more resistors are said to be in series when each one of them is placed after the previous one along the conducting wire. When two or more resistors are in series, the current intensity that passes through each one of them is the same.
 
-
 Therefore, the three resistors in series above are equivalent to a single resistor whose value is the sum of the three previous ones.
 RE = R1 + R2 + R3 
  
 Parallel Resistor Association
 When two or more resistors are in parallel, they share their terminals as shown in the following figure:
 
-
-
-
-
-
-
-
 OAF 2014 - 148
 All resistors have the same potential difference across their terminals and the input current I is divided among each of the branches such that if we have n resistors in parallel, it holds that:
-
 
 Procedure:
 To verify the resistor association, the procedure is carried out indirectly, that is, the value of the equivalent resistance is not measured but rather calculated from the measurement of other quantities.
@@ -23438,8 +22629,6 @@ b) Analyze and detail the sources of error that have the greatest impact on the 
 c) Make the 3 measurement tables for each type of connection clearly.
 d) According to the data obtained, determine whether the resistor association equations are verified. Justify.
 e) Based on the tests carried out, determine the type of connection that achieves the greatest luminous intensity. Justify.
-
-
 
 OAF 2014 - 149
 
@@ -23544,7 +22733,6 @@ Recomendaciones:
 Si cambia de líquido en la jeringa o en el tubo de ensayo, séquelos bien antes de 
 los cambios.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p149_f1.png]]
 <!--fig:end-->
@@ -23589,7 +22777,6 @@ Figura 1
  
 OAF 2014 - 150 Ora con alcol: g) Immerga il tubo da prova vuoto nell'acqua e vi aggiunga la quantità minima di alcol tale che il tubo rimanga in posizione verticale (vedere la figura 1). h) A partire da questo livello, aggiunga una piccola quantità di alcol con la siringa e misuri le distanze L1 e L2. Ripeta misurazioni simili per diverse quantità di alcol nel tubo da prova. i) Tracci il grafico dei valori misurati di L1 in funzione di L2 e tracci la retta che, a suo giudizio, si adatti meglio a tali valori. j) Determini il valore della pendenza della retta tracciata e fornisca una stima del suo errore. k) Deduca l'espressione della pendenza della retta in termini delle variabili fisiche e geometriche dell'esperimento. Specifichi chiaramente le variabili e/o i parametri che utilizza nei suoi calcoli. Ad esempio, indichi con g l'accelerazione di gravità, con ρa la densità dell'acqua e con ρ la densità dell'alcol. Determinazione della densità dell'alcol rispetto a quella dell'acqua: l) Utilizzando le pendenze determinate sopra, trovi la densità dell'alcol rispetto a quella dell'acqua, con la corrispondente stima del suo errore. Raccomandazioni: se cambia il liquido nella siringa o nel tubo da prova, asciughi bene entrambi prima dei cambiamenti.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p149_f1.png]]
 <!--fig:end-->
@@ -23632,14 +22819,6 @@ c) From this level, add a small amount of water with the syringe and measure the
 d) Plot the measured values of L1 as a function of L2 and draw the straight line that, in your judgment, best fits them.
 e) Determine the value of the slope of the drawn line and give an estimate of its error.
 f) Deduce the expression for the slope of the line in terms of the physical and geometric variables of the experiment. Clearly specify the variables and/or parameters you use in your calculations. For example, denote the acceleration of gravity by g and the density of water by ρa.
-
-
-
-
-
-
-
-
 
 Figure 1 
 
@@ -24756,7 +23935,6 @@ Observará un conjunto de picos. Posicione el cursor sobre el más alto. Podrá
 observar el valor del pico donde se encuentra la zona resaltada con rojo. Esa 
 frecuencia corresponde a la que suena con mayor amplitud. Regístrela
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p158_f1.png]]
 ![[cuadernillo_2014_p159_f2.png]]
@@ -24820,7 +23998,6 @@ Per registrare un suono, premi il cerchio rosso. Con il quadrato marrone, interr
 
  
 OAF 2014 - 160 Osserverà un insieme di picchi. Posizioni il cursore sul picco più alto. Potrà osservare il valore del picco in corrispondenza dell'area evidenziata in rosso. Quella frequenza corrisponde a quella che risuona con ampiezza maggiore. La registri.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p158_f1.png]]
@@ -24922,7 +24099,6 @@ the coil.
 Place the pickup under the string with the help of a
 Figure 4
 
-
 OAF 2014 - 159
 little modeling clay, approximately at its midpoint.
 Connect the plug attached to the pickup to the microphone input of the
@@ -24951,12 +24127,6 @@ figure
 Attention: Remember that you must determine the tension to which the
 string is subjected without the suspended weight.
 
-
-
-
-
-
-
 6) With the tension obtained and the linear mass, determine again the
 propagation velocity of the wave and compare it with the values
 found in point 4.
@@ -24966,11 +24136,6 @@ Appendix Audacity
 It is a free-use audio editing software. The upper portion of its
 interface has a toolbar and a button panel that simulates that of a
 recorder.
-
-
-
-
-
 
 To record a sound press the red circle.   With the brown square, stop
 the recording.
@@ -24982,12 +24147,10 @@ Analyze  Spectrum analysis
 Select logarithmic frequency.
 Figure 5
 
-
 OAF 2014 - 160
 You will observe a set of peaks. Position the cursor over the highest one. You will
 be able to observe the value of the peak where the area highlighted in red is located. That
 frequency corresponds to the one that sounds with the greatest amplitude. Record it
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p158_f1.png]]
@@ -25102,7 +24265,6 @@ lec + 2  dgt
  
 OAF 2014 - 161
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p161_f1.png]]
 <!--fig:end-->
@@ -25131,7 +24293,6 @@ Codice dei colori per le resistenze (da considerare solo a titolo di riferimento
  
 OAF 2014 - 161
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p161_f1.png]]
 <!--fig:end-->
@@ -25158,7 +24319,6 @@ Resistor color code (for reference only) COLOR VALUE Black 0 Brown 1 Red 2 Orang
 
  
 OAF 2014 - 161
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p161_f1.png]]
@@ -25238,7 +24398,6 @@ Determinar la temperatura ambiente con el
 termómetro construido y compararla con el valor 
 que indica el termómetro áulico.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p162_f1.png]]
 <!--fig:end-->
@@ -25268,7 +24427,6 @@ Istruzione 1: realizzare la costruzione di un dispositivo simile a quello della 
  
 OAF 2014 - 162 Istruzione 2: eseguire la calibrazione del dispositivo affinché funzioni come termometro tra 0°C e 40°C. Questa calibrazione può essere effettuata con un punto fisso oppure con due valori di temperatura noti. Istruzione 3: determinare la temperatura ambiente con il termometro costruito e confrontarla con il valore indicato dal termometro d'aula.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p162_f1.png]]
 <!--fig:end-->
@@ -25296,7 +24454,6 @@ Task 1: Construct a device similar to the one in the figure. It is important to 
 
  
 OAF 2014 - 162 Task 2: Calibrate the device so that it functions as a thermometer between 0°C and 40°C. This calibration can be performed using a fixed point or two known temperature values. Task 3: Determine the ambient temperature using the constructed thermometer and compare it with the value indicated by the classroom thermometer.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p162_f1.png]]
@@ -25385,7 +24542,6 @@ Ud. dispone de:
  Regla 
  Una balanza electrónica
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p163_f1.png]]
 <!--fig:end-->
@@ -25445,7 +24601,6 @@ a) Il valore della gravità
 b) Il momento d'inerzia ICM
 Si richiede inoltre di effettuare l'analisi degli errori corrispondenti delle misurazioni che si effettuano e dei risultati ottenuti. Materiale a disposizione:  Una barra filettata e un dado  Cronometro  Righello  Una bilancia elettronica
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p163_f1.png]]
 <!--fig:end-->
@@ -25503,7 +24658,6 @@ Activities: 1- Find the position of the center of mass of the cylinder with the 
 a) The value of gravity
 b) The moment of inertia ICM
 Furthermore, you are requested to carry out the corresponding error analyses of the measurements you perform and of the results obtained. The materials available to you are:  One threaded rod and one nut  Stopwatch  Ruler  One electronic scale
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p163_f1.png]]
@@ -25625,7 +24779,6 @@ b. Con estas calcular 𝑔.
 4. Dar una medida representativa de 𝑔 (puede ser un promedio) y explicar 
 porque se elije.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p164_f1.png]]
 ![[cuadernillo_2014_p164_f2.png]]
@@ -25700,7 +24853,6 @@ b. Con queste calcolare 𝑔.
 4. Fornire una misura rappresentativa di 𝑔 (può essere una media) e spiegare
 Perché si sceglie.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p164_f1.png]]
 ![[cuadernillo_2014_p164_f2.png]]
@@ -25740,7 +24892,6 @@ In this experiment we will attempt to measure the acceleration of gravity from a
 An appropriate model for this motion can be easily derived from the equations corresponding to the free fall of a body of mass 𝑚 .
 Below, the experimental setup will be presented:
 
-
 OAF 2014 - 164
 
 If we assume that as the washer falls, one end remains fixed pivoting on the screw and the other is allowed to fall freely in a time τ during one step P  The equations that describe the motion of the washer are:
@@ -25758,9 +24909,6 @@ Considering 𝑣0 = 0 , and substituting 𝜏 into the equation for 𝑃. And ta
 2
 𝑃
 
-
-
-
 Foot
 Screw
 Washer
@@ -25772,24 +24920,7 @@ Washer
 𝑣𝑚á𝑥
 𝑣𝑚𝑒𝑑𝑖𝑎
 
-
 OAF 2014 - 165
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Exercises
 1. Obtain the relation 𝑔= 𝑔(𝑣𝑚𝑒𝑑𝑖𝑎, 𝑃) based on the equations of motion
@@ -26049,7 +25180,6 @@ capacidades caloríficas:
 Cp – Cv = R 
 Calcular el valor de Cp y Cv del aire con sus respectivos errores.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p167_f1.png]]
 <!--fig:end-->
@@ -26080,7 +25210,6 @@ L'esperimento consiste nel aumentare lentamente la frequenza, registrando i valo
 
  
 OAF 2014 - 168 Infine, se si graficano i valori delle frequenze di risonanza in funzione di z, la velocità del suono si ottiene dalla pendenza della retta. Per generare le onde acustiche, l'altoparlante viene collegato a una sorgente di tensione che oscilla sinusoidalmente a una data frequenza variabile nota. L'eccitazione avviene nell'intervallo delle frequenze udibili, tra 100 e 2000 Hz. Questo segnale (segnale di eccitazione) viene collegato a un canale dell'oscilloscopio (consultare il docente sull'uso dello stesso). Il segnale proveniente dal microfono (segnale stazionario) viene collegato all'altro canale dell'oscilloscopio. Si regola il guadagno di entrambi i canali dell'oscilloscopio finché sullo schermo non si riescono a vedere le onde di eccitazione e stazionaria. Se il segnale proveniente dal microfono fosse molto debole, si può aumentare l'ampiezza dell'onda di eccitazione. Istruzioni: 1) Elaborare una tabella che metta in relazione i valori di frequenza di risonanza ottenuti con il numero di antinodo corrispondente. 2) Rappresentare tali risultati in un grafico di f in funzione di Z. 3) Ottenere la velocità del suono a partire dalla pendenza di tale grafico, con il relativo errore. 4) Ottenere il valore del coefficiente dell'aria con il corrispondente errore. 5) Sapendo che in un gas ideale vale la seguente relazione tra le capacità termiche: Cp – Cv = R, calcolare il valore di Cp e Cv dell'aria con i rispettivi errori.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p167_f1.png]]
@@ -26123,8 +25252,6 @@ The speed of propagation of sound may seem essentially a kinematic property of t
 In a gaseous medium, sound propagates as longitudinal waves, and imparts an oscillatory motion to the gas molecules in the direction of propagation of the wave (forward and backward). This produces a periodic change in pressure in the medium, generating zones with higher pressure (crest of the acoustic wave) and zones with lower pressure (troughs of the acoustic wave).
 If the mechanical properties of the gas are considered to behave as established by the ideal gas model, the following expression can be obtained for the speed of sound:
 
-
-
 OAF 2014 - 167
 The objective of the practical work consists of determining the speed of sound u in a gas of molar mass M (air, molar mass = 29 g/mol) at temperature T (ambient) and, from these quantities, obtaining the value of .
 The speed of sound is not measured directly, but is obtained from frequency measurements. To do this, it is necessary to use the following equation, which links the speed of a wave with its frequency f and wavelength , according to:
@@ -26143,7 +25270,6 @@ As z increases, the resonant modes exhibit an increasing number of nodes (and an
 The magnitude of the displacement of the molecules along the tube can also be represented by curves (see figure 1)
 It being observed that the distance between nodes (or between antinodes) corresponds to /2.
 Using equation (1) we can relate the resonant mode number z to the frequency fz, which is the experimental measurement:
-
 
 The experiment consists of slowly increasing the frequency, recording the values of f corresponding to the resonant modes.
 As the frequency increases, the amplitude of the sinusoidal signal picked up by the microphone changes: i) it increases until reaching a maximum value (the microphone position coincides with an antinode of a standing wave), ii)
@@ -26251,7 +25377,6 @@ Procedimiento
 5. Realizar un gráfico de L2 vs T 
 6. Obtener, en base al gradiente, el valor de la densidad lineal
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p169_f1.png]]
 <!--fig:end-->
@@ -26286,7 +25411,6 @@ OAF 2014 - 169 Le equazioni (1) e (3) possono essere uguagliate, e sostituendo �
 3. Posizionare un peso di 50 g, accendere l'oscillatore e cercare la lunghezza
 (muovendo l'oscillatore) dove si ottiene il modo fondamentale. 4. Ripetere la procedura con pesi diversi. 5. Realizzare un grafico di L2 vs T. 6. Ottenere, in base al gradiente, il valore della densità lineare.
 
-
 <!--fig:start-->
 ![[cuadernillo_2014_p169_f1.png]]
 <!--fig:end-->
@@ -26319,7 +25443,6 @@ OAF 2014 - 169 Equations (1) and (3) can be equated, and λ can be replaced by e
 2. Set the oscillator to a frequency of 50 Hz.
 3. Place a 50 g weight, turn on the oscillator, and find the length
 (moving the oscillator) where the fundamental mode is obtained. 4. Repeat the procedure with different weights. 5. Plot L2 vs. T. 6. Using the gradient, obtain the value of the linear density.
-
 
 <!--fig:start-->
 ![[cuadernillo_2014_p169_f1.png]]

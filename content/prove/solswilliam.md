@@ -1,5 +1,5 @@
 ---
-title: Russia 2022 · Soluzioni · F=ma Mock
+title: Russia · Soluzioni · F=ma Mock
 tipo: prova
 tags:
   - kg/prova
@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Russia · Soluzioni · F=ma Mock — Quesito 1" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -46,7 +46,7 @@ Problema 1 Inizialmente, c'è un solo insieme di molle con costante $k$, il che 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Russia · Soluzioni · F=ma Mock — Quesito 2" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,topic/newtonian-mechanics,topic/conservation-of-energy"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -78,7 +78,7 @@ Problema 2 Si noti che la corda non ha alcun modo di dissipare energia, quindi l
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Russia · Soluzioni · F=ma Mock — Quesito 3" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -110,7 +110,7 @@ Problema 3 L'altezza massima si raggiunge nel foro in cui l'acqua fuoriesce spar
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Russia · Soluzioni · F=ma Mock — Quesito 4" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/pipe-tube,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -143,7 +143,7 @@ Problema 4 Consideriamo il sistema di riferimento rotante del tubo a quattro vie
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Russia · Soluzioni · F=ma Mock — Quesito 5" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -174,7 +174,7 @@ Problema 5 La quantità di energia necessaria per creare un cratere cubico di la
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,topic/newtonian-mechanics,topic/rotational-dynamics,topic/thermodynamics"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Russia · Soluzioni · F=ma Mock — Quesito 6" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/cylinder,topic/newtonian-mechanics,topic/rotational-dynamics,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -209,7 +209,7 @@ Problema 6 Il peso del cilindro è trascurabile, quindi la forza normale totale 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/block,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Russia · Soluzioni · F=ma Mock — Quesito 7" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/block,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -244,7 +244,7 @@ Problema 7 La torre sarà stabile se il suo centro di massa si trova all'interno
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Russia · Soluzioni · F=ma Mock — Quesito 8" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -281,7 +281,7 @@ Problema 8 Supponiamo che la sbarra formasse un angolo $\phi$ con l'orizzontale.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 9" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Russia · Soluzioni · F=ma Mock — Quesito 9" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -313,7 +313,7 @@ Problema 9 Supponiamo che il foro piccolo abbia area $A$. Subito prima della rot
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 10" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Russia · Soluzioni · F=ma Mock — Quesito 10" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -346,7 +346,7 @@ Problema 10 Per la conservazione del momento angolare, $$I_\text{cm}\omega_0 = I
 
 
 
-<span class="atom-split" id="q11" data-atom="q11" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 11" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/gas,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q11" data-atom="q11" data-title="Russia · Soluzioni · F=ma Mock — Quesito 11" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/gas,topic/fluid-mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -378,7 +378,7 @@ Problema 11 Supponiamo che il solido a bassa densità che stiamo cercando di mis
 
 
 
-<span class="atom-split" id="q12" data-atom="q12" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 12" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q12" data-atom="q12" data-title="Russia · Soluzioni · F=ma Mock — Quesito 12" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rod,topic/rigid-body-statics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -420,7 +420,7 @@ Problema 12 La scala è soggetta a 5 forze: due forze normali, due forze di attr
 
 
 
-<span class="atom-split" id="q13" data-atom="q13" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 13" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
+<span class="atom-split" id="q13" data-atom="q13" data-title="Russia · Soluzioni · F=ma Mock — Quesito 13" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/tank-container,topic/fluid-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -453,7 +453,7 @@ $$F = PA = \frac{1}{2}\rho g H^2 L \implies \boxed{C}$$
 
 
 
-<span class="atom-split" id="q14" data-atom="q14" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 14" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q14" data-atom="q14" data-title="Russia · Soluzioni · F=ma Mock — Quesito 14" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/block,topic/oscillations-e-waves,topic/conservation-of-energy,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -489,7 +489,7 @@ Problema 14 Durante la caduta, entrambe le masse cadono con la stessa accelerazi
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 15" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q15" data-atom="q15" data-title="Russia · Soluzioni · F=ma Mock — Quesito 15" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -522,7 +522,7 @@ $$\frac{d\omega}{dt} = -\frac{dI}{dt}\frac{\omega}{I} = -\frac{1}{2}(0.2 \cdot \
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 16" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q16" data-atom="q16" data-title="Russia · Soluzioni · F=ma Mock — Quesito 16" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -557,7 +557,7 @@ Problema 16 La quantità di moto totale, che è conservata, è 0. Pertanto, il c
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 17" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q17" data-atom="q17" data-title="Russia · Soluzioni · F=ma Mock — Quesito 17" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/projectile,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -590,7 +590,7 @@ Problema 17 Nel sistema di riferimento in accelerazione del centro di massa del 
 
 
 
-<span class="atom-split" id="q18" data-atom="q18" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 18" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q18" data-atom="q18" data-title="Russia · Soluzioni · F=ma Mock — Quesito 18" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -628,7 +628,7 @@ Problema 18: sommare le molle dall'alto verso il basso è fastidioso da calcolar
 
 
 
-<span class="atom-split" id="q19" data-atom="q19" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 19" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/rod,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
+<span class="atom-split" id="q19" data-atom="q19" data-title="Russia · Soluzioni · F=ma Mock — Quesito 19" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/spring,object/rod,topic/oscillations-e-waves,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -670,7 +670,7 @@ Problema 19: Si noti che, poiché il centro di massa del tavolo è fermo, tutte 
 
 
 
-<span class="atom-split" id="q20" data-atom="q20" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 20" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
+<span class="atom-split" id="q20" data-atom="q20" data-title="Russia · Soluzioni · F=ma Mock — Quesito 20" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/disk,topic/rotational-dynamics,topic/newtonian-mechanics,topic/conservation-of-momentum"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -718,7 +718,7 @@ Problema 20 Se non c'è interazione per attrito tra gli anelli, le rotazioni di 
 
 
 
-<span class="atom-split" id="q21" data-atom="q21" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 21" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q21" data-atom="q21" data-title="Russia · Soluzioni · F=ma Mock — Quesito 21" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -752,7 +752,7 @@ Problema 21 Poiché la nube è uniforme, la quantità di polvere raccolta è pro
 
 
 
-<span class="atom-split" id="q22" data-atom="q22" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 22" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q22" data-atom="q22" data-title="Russia · Soluzioni · F=ma Mock — Quesito 22" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,topic/conservation-of-momentum,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -786,7 +786,7 @@ Problema 22 Si noti che il calcolo è necessario solo per la soluzione esatta. P
 
 
 
-<span class="atom-split" id="q23" data-atom="q23" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 23" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q23" data-atom="q23" data-title="Russia · Soluzioni · F=ma Mock — Quesito 23" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/satellite,object/planet,topic/gravitation,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -817,7 +817,7 @@ Problema 23 La spinta necessaria per mantenere la nave spaziale in quella posizi
 
 
 
-<span class="atom-split" id="q24" data-atom="q24" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 24" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/order-of-magnitude-estimation"></span>
+<span class="atom-split" id="q24" data-atom="q24" data-title="Russia · Soluzioni · F=ma Mock — Quesito 24" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/planet,object/star,topic/gravitation,topic/order-of-magnitude-estimation"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 
@@ -850,7 +850,7 @@ $$\frac{2\pi a}{T} = \frac{2\pi \times 1.5 \times 10^{11}\ \text{m}}{365 \times 
 
 
 
-<span class="atom-split" id="q25" data-atom="q25" data-title="Russia 2022 · Soluzioni · F=ma Mock — Quesito 25" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q25" data-atom="q25" data-title="Russia · Soluzioni · F=ma Mock — Quesito 25" data-tags="kg/prova,paese/Russia,comp/Russia,cluster/Meccanica,object/rope-string,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>
 

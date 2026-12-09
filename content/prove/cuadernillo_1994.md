@@ -33,7 +33,6 @@ b) Calcule la cantidad m\'inima de agua que deber\'a contener el botell\'on a qu
 
 Datos: Presi\'on de vapor de agua saturado a 10 $^\circ$C es igual a 9,16 mmHg; \'idem, a 25 $^\circ$C es igual a 23,55 mmHg. La presi\'on atmosf\'erica es equivalente a 760 mmHg \'o a 10,33 m de una columna de agua.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p02_f1.png]]
 <!--fig:end-->
@@ -61,7 +60,6 @@ b) Calcolare la quantità minima di acqua che deve contenere la bottiglia a chi 
 
 Dati: pressure di vapore d'acqua saturo a 10 $^\circ$C è uguale a 9,16 mmHg; quindi, a 25 $^\circ$C è uguale a 23,55 mmHg. La pressione atmosferica è equivalente a 760 mmHg o a 10,33 m di una colonna d'acqua.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p02_f1.png]]
 <!--fig:end-->
@@ -87,7 +85,6 @@ Suppose that the orifice at the end of the thin tube inside the ampoule has been
 b) Calculate the minimum amount of water that the large bottle should contain to ensure watering for thirty days.
 
 Data: The saturated water vapor pressure at 10 $^\circ$C is equal to 9.16 mmHg; likewise, at 25 $^\circ$C it is equal to 23.55 mmHg. Atmospheric pressure is equivalent to 760 mmHg or to 10.33 m of a water column.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p02_f1.png]]
@@ -188,7 +185,6 @@ g) Ubique el o los lugares sobre la Tierra donde el peso indicado por la balanza
 
 Datos: Radio de la tierra= 6.400 km; $g=9.79$m/s$^2$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p04_f1.png]]
 <!--fig:end-->
@@ -218,7 +214,6 @@ f) Se la stessa bilancia venisse collocata al Polo, in quale delle due prove ($M
 
 Dati: raggio della Terra = 6.400 km; $g=9.79$m/s$^2$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p04_f1.png]]
 <!--fig:end-->
@@ -246,7 +241,6 @@ e) What is the value of the spring extension in the second test?
 f) If that same scale were placed at the Pole, in which of the two tests ($M$ or $M'$) would the spring stretch be greater than in Córdoba? g) Locate the place or places on Earth where the weight indicated by the scale would be minimum (justify your answer). g) Locate the place or places on Earth where the weight indicated by the scale coincides with the direction defined by the Earth's radius at that location (justify your answer).
 
 Data: Earth's radius = 6,400 km; $g=9.79$m/s$^2$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p04_f1.png]]
@@ -372,7 +366,6 @@ a) \u00bfCu\'al de los dos cuerpos llegar\'a primero a la base del plano cuya in
 b) \u00bfCu\'al es el m\'aximo valor del coeficiente de rozamiento $\mu$, para que ambos puedan rodar sin deslizar?
 Esfera: $I_{cm}=\frac{2}{5}MR^2$ Cilindro: $I_{cm}=\frac{MR^2}{2}$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p06_f1.png]]
 <!--fig:end-->
@@ -393,7 +386,6 @@ a) Quale dei due corpi arriva prima alla base del piano la cui inclinazione è $
 b) \u00bf\Qual è il massimo valore del coefficiente di rottura $\mu$, in modo che entrambi possano ruotare senza scivolare?
 Spalla: $I_{cm}=\frac{2}{5}MR^2$ Cilindro: $I_{cm}=\frac{MR^2}{2}$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p06_f1.png]]
 <!--fig:end-->
@@ -412,7 +404,6 @@ A sphere and a cylinder, having the same mass M and the same radius R, roll down
 (a) Which of the two bodies first reaches the base of the plane whose slope is $\alpha$ and its length L?
 (b) \u00bf\What is the maximum value of the friction coefficient $\mu$, so that both can roll without slipping?
 Esfera: $I_{cm}=\frac{2}{5}MR^2$ Cilindro: $I_{cm}=\frac{MR^2}{2}$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p06_f1.png]]
@@ -440,7 +431,6 @@ b) el m\'odulo de la aceleraci\'on de la carretilla.
 c) la velocidad de la carretilla en $t=15$s
 d) la distancia que la carretilla ha viajado en ese tiempo.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p07_f1.png]]
 <!--fig:end-->
@@ -462,7 +452,6 @@ b) il modulo dell'accelerazione del carrello.
 c) la velocità del carrello in $t=15$s
 d) la distanza percorsa dal carrello in quel lasso di tempo.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p07_f1.png]]
 <!--fig:end-->
@@ -482,7 +471,6 @@ a) the magnitude of the $F$ exerted by the surface on the trolley.
 b) the magnitude of the trolley's acceleration.
 c) the speed of the trolley in $t=15$s
 d) the distance the trolley has traveled in that time.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p07_f1.png]]
@@ -509,7 +497,6 @@ Determinar:
 a) Si se mueve A respecto de B o B respecto del bloque
 b) Calcular la aceleraci\'on de dicho movimiento
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p06_f1.png]]
 <!--fig:end-->
@@ -529,7 +516,6 @@ Due corpi prismatici A e B sono in quiete, appoggiati su un piano orizzontale. L
 a) Se A si muove rispetto a B oppure B rispetto al blocco
 b) Calcolare l'accelerazione di detto moto
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p06_f1.png]]
 <!--fig:end-->
@@ -547,7 +533,6 @@ b) Calcolare l'accelerazione di detto moto
 Two prismatic bodies A and B are at rest, resting on a horizontal plane. Their masses are: $m_a=50$ kg; $m_b=100$ kg, and the coefficients of friction are: between A and B, $\mu_s=0,5$; and between B and the plane, $\mu_b=0,2$. A force of $=400$ N acts on A, as shown in the figure. (figure) Determine:
 a) If A moves relative to B or B moves relative to the block
 b) Calculate the acceleration of said motion
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p06_f1.png]]
@@ -614,7 +599,6 @@ A car departs from Azul toward Rawson at 4 a.m. At 7 a.m., another car departs f
 
 Una soga AB est\'a atada en B a un peque\~no bloque de peso insignificante, y pasa por una polea C de dimensiones tambi\'en insignificantes, de manera que su extremo libre A est\'a a 1,5m. del suelo (ver figura). Si el extremo libre es movido horizontalmente en l\'inea recta por un hombre que camina con velocidad constante de 3 m/seg. Al cabo de cuantos seg. el bloque alcanzar\'a a la polea, si $h=6$m.? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p07_f1.png]]
 <!--fig:end-->
@@ -632,7 +616,6 @@ Una soga AB est\'a atada en B a un peque\~no bloque de peso insignificante, y pa
 
 Una corda AB è legata in B a un piccolo blocco di peso insignificante, e passa attraverso una polea C di dimensioni anche insignificanti, così che la sua estremità libera A è a 1,5 m. La produzione di prodotti di base è stata ridotta. Se l'estremità libera è spostata orizzontalmente in linea retta da un uomo che cammina a velocità costante di 3 m/sec. Dopo qualche secondo. Il blocco raggiunge la polea, se $h=6$ m? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p07_f1.png]]
 <!--fig:end-->
@@ -648,7 +631,6 @@ Una corda AB è legata in B a un piccolo blocco di peso insignificante, e passa 
 **9. Córdoba, Green**
 
 A rope AB is tied at B to a small block of negligible weight and passes over a pulley C whose dimensions are also negligible, so that its free end A is 1.5 m above the ground (see figure). If the free end is moved horizontally in a straight line by a man walking at a constant speed of 3 m/s, after how many seconds will the block reach the pulley, if $h=6$m.? (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p07_f1.png]]
@@ -717,7 +699,6 @@ Un bloque de 1 kg choca contra un resorte horizontal sin peso cuya constante es 
 a) Hallar la velocidad del bloque en el instante del choque.
 b) Luego de comprimir el resorte, indicar si el bloque puede llegar hasta la posici\'on 1 donde hay una pared, y de hacerlo con qu\'e velocidad impactar\'ia. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p09_f1.png]]
 <!--fig:end-->
@@ -737,7 +718,6 @@ Un blocco di 1 kg si schianta contro una molla orizzontale senza peso la cui cos
 a) Calcolare la velocità del blocco all'istante dello scontro.
 b) Dopo aver compresso la molla, indicare se il blocco può raggiungere la posizione 1 dove c'è un muro, e farlo a che velocità colpirà. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p09_f1.png]]
 <!--fig:end-->
@@ -755,7 +735,6 @@ b) Dopo aver compresso la molla, indicare se il blocco può raggiungere la posiz
 A 1 kg block collides with a massless horizontal spring having a spring constant of 2 N/m. The block compresses the spring, deforming it by 4 m from its equilibrium position. The coefficient of kinetic friction between the block and the horizontal surface is $=0,25$.
 a) Find the velocity of the block at the instant of impact.
 b) After compressing the spring, indicate whether the block can reach position 1, where there is a wall, and, if it does, at what speed it would impact. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p09_f1.png]]
@@ -831,7 +810,6 @@ a) Calcula el tiempo de ca\'ida de cada una de las bolitas.
 b) Suponiendo que pudi\'eramos cambiar el valor de la altura h, \u00bfpara qu\'e valor de h el tiempo de ca\'ida de la bolita ser\'ia m\'aximo? \u00bfcu\'anto ser\'ia ese tiempo?
 c) Halla la energ\'ia cin\'etica de cada bolita un instante antes de llegar al piso. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p09_f1.png]]
 <!--fig:end-->
@@ -851,7 +829,6 @@ Due palle si muovono da un'altezza H=10 m. Una di queste si svanisce colpendo un
 a) Calcola il tempo di caduta di ciascuna pallina.
 b) Supponendo che potessimo cambiare il valore dell'altezza h, per quale valore h il tempo di caduta della pallina sarà il massimo? Che cosa sarebbe quel tempo?
 c) Scopri l'energia cinetica di ogni pallotto un istante prima di arrivare al pavimento. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p09_f1.png]]
@@ -1259,7 +1236,6 @@ Two people set off simultaneously in their vehicles at 60 km/h (A) and 80 km/h (
 
 Un avi\'on vuela a 500m de altura a una $v=600$km/h. En un instante dado estando en el punto A deja caer una bolsa con v\'iveres. Averiguar cu\'antos metros mas adelante cae y cu\'al es la velocidad que alcanza la bolsa a los 6s. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
 <!--fig:end-->
@@ -1277,7 +1253,6 @@ Un avi\'on vuela a 500m de altura a una $v=600$km/h. En un instante dado estando
 
 Un avi\'on vuela a 500m de altura a una $v=600$km/h. In un istante dato, al punto A, lascia cadere un sacchetto di cibo. Scoprire quanti metri più avanti cade e quale velocità raggiunge la borsa a 6s. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
 <!--fig:end-->
@@ -1293,7 +1268,6 @@ Un avi\'on vuela a 500m de altura a una $v=600$km/h. In un istante dato, al punt
 **21. Las Heras, Mendoza, Verde**
 
 An airplane flies at an altitude of 500 m at a speed of $v=600$ km/h. At a given instant, while at point A, it drops a bag of provisions. Determine how many meters further on the bag lands and what speed the bag attains after 6 s. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
@@ -1318,7 +1292,6 @@ An airplane flies at an altitude of 500 m at a speed of $v=600$ km/h. At a given
 El bloque apoyado en la pendiente pesa 80 N, mientras que la masa del bloque colgado es 3 Kg.
 Si no existen fuerzas de rozamiento en la pendiente y en la polea, \u00bfel sistema est\'a inicialmente en reposo, permanecer\'a en reposo o comenzar\'a a moverse?. Si se mueve, \u00bfhacia d\'onde lo har\'a y con qu\'e aceleraci\'on? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
 <!--fig:end-->
@@ -1336,7 +1309,6 @@ Si no existen fuerzas de rozamiento en la pendiente y en la polea, \u00bfel sist
 
 Il blocco appoggiato sulla pendenza pesa 80 N, mentre il blocco appeso pesa 3 Kg.
 Se non ci sono forze di ruggine nella pendenza e nella polea, il sistema è inizialmente a riposo, rimarrà a riposo o inizierà a muoversi? Se si muove, dove lo farà e con quale acceleratore? (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
@@ -1380,7 +1352,6 @@ c) \u00bfQu\'e velocidad debe tener en la base de la rampa para subir 2o m de al
 d) Si se quiere que el cuerpo salga en "A", pase por "B", "C", "D", "E", "D" y se detenga en el punto "A", \u00bfqu\'e velocidad inicial deber\'ia tener en el punto "A"?
 e) Si se le aplica una fuerza, en el punto "D" y a 6 m de altura por un nuevo movimiento. Si tarda 3 segundos en ir de "D" a "F" \u00bfcu\'al es el coeficiente de rozamiento cin\'etico?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
 <!--fig:end-->
@@ -1403,7 +1374,6 @@ c) Quale velocità deve avere alla base della rampa per salire di 2° m di altez
 d) Se si vuole che il corpo esca in "A", passi per "B", "C", "D", "E", "D" e si fermi nel punto "A", quale velocità iniziale dovrebbe avere nel punto "A"?
 e) Se gli si applica una forza, nel punto "D" e a 6 m di altezza, per un nuovo movimento. Se impiega 3 secondi per andare da "D" a "F", qual è il coefficiente di attrito cinetico?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
 <!--fig:end-->
@@ -1424,7 +1394,6 @@ b) What is the speed at point E? Does the body travel along said river?
 c) What speed must it have at the base of the ramp in order to ascend 2° m in height relative to the reference plane?
 d) If you want the body to start at point "A", pass through "B", "C", "D", "E", "D", and come to a stop at point "A", what initial velocity should it have at point "A"?
 e) If a force is applied to it at point "D" and at a height of 6 m due to a new motion. If it takes 3 seconds to go from "D" to "F", what is the coefficient of kinetic friction?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p12_f1.png]]
@@ -1835,7 +1804,6 @@ d) How much is the CD path?
 Calcular el valor de la Sumatoria de Momento con Respecto al Punto "O".
 Realice todo los tipos de aplicaciones que considere necesario para la realizaci\'on del ejercicio. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p15_f1.png]]
 <!--fig:end-->
@@ -1854,7 +1822,6 @@ Realice todo los tipos de aplicaciones que considere necesario para la realizaci
 Calcolare il valore della sommatoria di momento rispetto al punto "O".
 Realizza tutte le applicazioni che ritiene necessarie per realizzare l'esercizio. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p15_f1.png]]
 <!--fig:end-->
@@ -1871,7 +1838,6 @@ Realizza tutte le applicazioni che ritiene necessarie per realizzare l'esercizio
 
 Calculate the value of the Summary of Moment with respect to the Point "O".
 Perform all types of applications which you consider necessary for the exercise. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p15_f1.png]]
@@ -1894,7 +1860,6 @@ Perform all types of applications which you consider necessary for the exercise.
 **32. El Palomar, Buenos Aires, Azul**
 
 \u00bfA qu\'e distancia del apoyo debe ubicarse $F_2$ para que el sistema siguiente est\'e en equilibrio? $F_1=28$N $F_2=15$N $F_3=28$N $F_4=50$N $F_5=32$N (figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p15_f1.png]]
@@ -2044,8 +2009,6 @@ Dos cuerpos unidos por una cuerda, como muestra la figura, descansan sobre plano
 a) \u00bfEn qu\'e sentido se deslizar\'a el sistema?
 b) \u00bfCu\'al es la aceleraci\'on de cada bloque?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2060,8 +2023,6 @@ b) \u00bfCu\'al es la aceleraci\'on de cada bloque?
 Due corpi uniti da una corda, come mostra la figura, riposano su piani senza rughe. (Figura)
 a) In che senso il sistema si scivola?
 b) Qual è l'accelerazione di ogni blocco?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -2185,8 +2146,6 @@ b) La aceleraci\'on recibida
 c) La velocidad inicial si se mueve, si alcanz\'o 50 m/s
 d) El espacio recorrido en el lapso indicado
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2248,8 +2207,6 @@ g) Calcular la velocidad m\'inima que debe tener en la parte m\'as baja de su tr
 h) \u00bfQu\'e velocidad debe tener el bloque 2 en el punto A para que, si choca en forma totalmente el\'astica con la masa suspendida al alcanzar su altura m\'axima, recorra lo descripto en el punto anterior?
 i) Indique las coordenadas x e y del punto al que se fija el hilo.
 
-
-
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2273,8 +2230,6 @@ g) Calcolare la velocità minima che deve avere nella parte inferiore del suo pe
 h) Quale velocità deve avere il blocco 2 al punto A in modo che, se colpisce totalmente l'astica con la massa sospesa raggiungendo la sua altezza massima, percorra ciò che è descritto nel punto precedente?
 (i) Indicare le coordinate x e y del punto di fissamento del filo.
 
-
-
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2296,8 +2251,6 @@ Calculation: (Figure)
 (g) Calculate the minimum speed at which a 0.5 kg mass shall be carried on the lower part of its path by a thread of 0.5 m length, so that it reaches the top of the circumference with the thread fully stretched.
 h) \u00bf What velocity must block 2 have at point A so that, if it totally collides with the suspended mass at its maximum height, it goes through the described point above?
 (i) Indicate the x and y coordinates of the point at which the thread is fixed.
-
-
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -2363,7 +2316,6 @@ a) \u00bfCu\'al es la energ\'ia total del sistema?
 b) \u00bfCu\'al es la $E_C$ que tiene en B?
 c) que rapidez tiene al pasar por B (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p18_f2.png]]
 <!--fig:end-->
@@ -2384,7 +2336,6 @@ a) Quale è la totale energia del sistema?
 b) \u00bf\Qual è la $E_C$ che ha in B?
 c) la velocità di passaggio di B (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p18_f2.png]]
 <!--fig:end-->
@@ -2403,7 +2354,6 @@ The following figure shows the profile of a surface along which a 100-gram spher
 a) What is the total energy of the system?
 b) What is the $E_C$ that B has?
 c) What speed does it have when passing through B (figure)?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p18_f2.png]]
@@ -2482,7 +2432,6 @@ $m_1=300$kg=m$_2$
 Coeficiente de rozamiento$_1=0,2$
 Coeficiente de rozamiento$_2=0,3$ (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p18_f1.png]]
 <!--fig:end-->
@@ -2500,7 +2449,6 @@ Coeficiente de rozamiento$_2=0,3$ (figura)
 
 Calcolare l'accelerazione (a) e la tensione (T). $m_1=300$kg=m$_2$ Coefficiente di attrito$_1=0,2$ Coefficiente di attrito$_2=0,3$ (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p18_f1.png]]
 <!--fig:end-->
@@ -2516,7 +2464,6 @@ Calcolare l'accelerazione (a) e la tensione (T). $m_1=300$kg=m$_2$ Coefficiente 
 **43. Cinco Salto, Rio Negro, Verde**
 
 Calculate acceleration (a) and tension (T). $m_1=300$kg=m$_2$ Coefficient of friction$_1=0,2$ Coefficient of friction$_2=0,3$ (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p18_f1.png]]
@@ -2626,7 +2573,6 @@ I throw a stone into a water well; 5 seconds later, I hear the splash. How deep 
 
 Un cuerpo se mueve sobre una l\'inea recta con la aceleraci\'on indicada en el gr\'afico. Determinar los gr\'aficos de la velocidad y del desplazamiento en funci\'on del tiempo, considerando la velocidad inicial igual a cero. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p19_f1.png]]
 <!--fig:end-->
@@ -2644,7 +2590,6 @@ Un cuerpo se mueve sobre una l\'inea recta con la aceleraci\'on indicada en el g
 
 Un corpo si muove su una linea retta con l'accelerazione indicata sul grafico. Determinare i grafici della velocità e del spostamento in funzione del tempo, considerando la velocità iniziale pari a zero. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p19_f1.png]]
 <!--fig:end-->
@@ -2660,7 +2605,6 @@ Un corpo si muove su una linea retta con l'accelerazione indicata sul grafico. D
 **46. Province of Tierra del Fuego, Azul**
 
 A body moves along a straight line with the acceleration shown in the graph. Determine the graphs of velocity and displacement as functions of time, assuming the initial velocity is zero. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p19_f1.png]]
@@ -2794,7 +2738,6 @@ c) Qu\'e coche est\'a adelantando y cu\'anto al final de 0,010 hs.?
 d) En qu\'e instante alcanza A a B?
 e) \u00bfQu\'e distancia habr\'an recorrido desde el sem\'aforo al producirse el alcance?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p20_f1.png]]
 <!--fig:end-->
@@ -2816,7 +2759,6 @@ b) In quel momento, che vantaggio porta B a A?
 c) Quale macchina è in anticipo e quanto alla fine di 0,010 h?
 d) In che istante raggiunge A a B?
 e) Quale distanza hanno percorso dal semaporto quando si è verificato il raggiungimento?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p20_f1.png]]
@@ -3056,8 +2998,6 @@ e) \u00bfCu\'al es el valor de la velocidad al llegar a C?
 f) \u00bfQu\'e fuerzas act\'uan al caer de O hasta C?
 g) Haga una gr\'afica de la velocidad y de la fuerza en funci\'on para todo el viaje.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3078,8 +3018,6 @@ e) \u00bf\'Qual è il valore della velocità quando si arriva a C?
 f) Quale forza agisce quando si scende da O a C?
 g) Raccontare la velocità e la forza in funzione per tutto il viaggio.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3098,8 +3036,6 @@ A 70-kg motorcyclist is training for a motocross race with a 130kg Kawasaki. It 
 e) \u00bf\What is the value of the velocity when you get to C?
 f) What forces act on falling from O to C?
 (g) Make a record of the speed and force in operation for the entire journey.
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -3181,7 +3117,6 @@ What percentage of the bullet's energy would have been lost as heat?
 Si una pelotita de Acero de masa 10kg est\'a en reposo y al efectuarle una fuerza de 12 Nw se pone en movimiento calcular:
 Aceleraci\'on, Tiempo Total del Recorrido, Espacio total Recorrido, Energ\'ia Cin\'etica, Trabajo Realizado, Potencia. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
 <!--fig:end-->
@@ -3200,7 +3135,6 @@ Aceleraci\'on, Tiempo Total del Recorrido, Espacio total Recorrido, Energ\'ia Ci
 Se una palla di acciaio di massa 10 kg è in riposo e quando si esercita una forza di 12 NW si mette in movimento si calcola:
 Accelerazione, Tempo totale del viaggio, Spazio totale del viaggio, Energia Cinetica, Lavoro realizzato, Potenza. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
 <!--fig:end-->
@@ -3217,7 +3151,6 @@ Accelerazione, Tempo totale del viaggio, Spazio totale del viaggio, Energia Cine
 
 If a 10 kg steel ball is at rest and a force of 12 NW is applied to it, it is moved to calculate:
 Acceleration, Total travel time, total travel space, kinetic energy, work performed, power. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
@@ -3241,7 +3174,6 @@ Acceleration, Total travel time, total travel space, kinetic energy, work perfor
 
 \u00bfA qu\'e distancia del punto de apoyo de la barra debo colocar un peso de 150 Kg para que el sistema se encuentre en equilibrio? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
 <!--fig:end-->
@@ -3259,7 +3191,6 @@ Acceleration, Total travel time, total travel space, kinetic energy, work perfor
 
 Qual è la distanza dal supporto della barra devo mettere un peso di 150 kg per rendere il sistema in equilibrio? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
 <!--fig:end-->
@@ -3275,7 +3206,6 @@ Qual è la distanza dal supporto della barra devo mettere un peso di 150 kg per 
 **57. Province of Tierra del Fuego, Azul**
 
 At what distance from the bar's fulcrum should I place a 150 kg weight so that the system is in equilibrium? (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
@@ -3348,7 +3278,6 @@ A body weighing 10 kgf is connected to a rotor by a rod that forms $90^\circ$ wi
 
 Calcular las tensiones de las cuerdas y la aceleraci\'on del sistema, si se le aplica una $F=20$N. Despreciar el rozamiento con el plano y las masas de las cuerdas, considerar $m_1=4$kg ; $m_2=2$Kg y $m_3=$8Kg. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
 <!--fig:end-->
@@ -3365,7 +3294,6 @@ Calcular las tensiones de las cuerdas y la aceleraci\'on del sistema, si se le a
 **59. Rauch, Buenos Aires, Azul**
 
 Calcolare le tensioni delle corde e l'accelerazione del sistema, se viene applicata una N $F=20$. Per disprezzare il raggio con il piano e le masse delle corde, considerare $m_1=4$kg; $m_2=2$Kg e $m_3=$8Kg. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p22_f1.png]]
@@ -3403,7 +3331,6 @@ Calculate the tensions of the ropes and the acceleration of the system, if a $F=
 
 \u00bfQu\'e distancia debe haber en el eje horizontal entre el ca\~n\'on y el tanque en el instante de disparo para que el proyectil impacte en el tanque? (usar $g=10$m/s$^2$ ) (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p23_f1.png]]
 <!--fig:end-->
@@ -3421,7 +3348,6 @@ Calculate the tensions of the ropes and the acceleration of the system, if a $F=
 
 Qual è la distanza che deve essere nell'asse orizzontale tra il ca~n\'on e il tanco all'istante di lancio per il proiettile a colpire il tanco? (utilizzare $g=10$m/s$^2$) (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p23_f1.png]]
 <!--fig:end-->
@@ -3437,7 +3363,6 @@ Qual è la distanza che deve essere nell'asse orizzontale tra il ca~n\'on e il t
 **60. Capital Federal, Green**
 
 What distance must there be along the horizontal axis between the cannon and the tank at the instant of firing for the projectile to hit the tank? (use $g=10$m/s$^2$) (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p23_f1.png]]
@@ -3516,7 +3441,6 @@ d) Pedro and Juan each travel on different trains on the Retiro–Pilar line, an
 
 Mediante dos dinam\'ometros, se suspende un peso de 20 kg, tal como indica la figura. Uno de ellos marca 12 kg, y est\'a inclinado $60^\circ$ respecto de la horizontal. Hallar la lectura del otro dinam\'ometro y el \'angulo que forma con la vertical. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p23_f1.png]]
 <!--fig:end-->
@@ -3534,7 +3458,6 @@ Mediante dos dinam\'ometros, se suspende un peso de 20 kg, tal como indica la fi
 
 Per mezzo di due dinamometri, si sospende un peso di 20 kg, come indicato nella figura. Uno de ellos marca 12 kg, y est\'a inclinado $60^\circ$ respecto de la horizontal. Trovare la lettura dell'altro dinamometro e l'angolo che forma con la verticale. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p23_f1.png]]
 <!--fig:end-->
@@ -3550,7 +3473,6 @@ Per mezzo di due dinamometri, si sospende un peso di 20 kg, come indicato nella 
 **62. R\'io Cuarto, C\'ordoba, Azul**
 
 Two dynamometers suspend a weight of 20 kg, as shown in the figure. Uno de ellos marca 12 kg, y est\'a inclinado $60^\circ$ respecto de la horizontal. Find the reading of the other dynamometer and the angle it forms with the vertical. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p23_f1.png]]
@@ -3574,7 +3496,6 @@ Two dynamometers suspend a weight of 20 kg, as shown in the figure. Uno de ellos
 
 Considere tres bloques de igual peso sobre una superficie plana sin fricci\'on, en los dos casos que muestra la figura. Calcular la relaci\'on entre las fuerzas necesaria para poner los cuerpos en movimiento. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p24_f1.png]]
 <!--fig:end-->
@@ -3591,7 +3512,6 @@ Considere tres bloques de igual peso sobre una superficie plana sin fricci\'on, 
 **63. Mar del Plata, Buenos Aires, Azul e Verde**
 
 Considerate tre blocchi di uguale peso su una superficie piana senza attrito, nei due casi che la figura mostra. Calcolare il rapporto tra le forze necessarie per mettere i corpi in movimento. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p24_f1.png]]
@@ -3692,7 +3612,6 @@ El esquema representa una pista sin rozamiento en forma de un cuarto de circunfe
 a) \u00bfCu\'al es la velocidad del objeto inmediatamente antes de chocar contra el resorte?; \u00bfCu\'anto se habr\'a comprimido el resorte al detener el objeto?,
 b) Calcular la energ\'ia potencial inmediatamente antes que el objeto tropiece con el resorte; \u00bfcu\'al ser\'ia la energ\'ia mec\'anica total del sistema si se sabe que el cuerpo ha comprimido el resorte 3cm? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p24_f1.png]]
 <!--fig:end-->
@@ -3712,7 +3631,6 @@ Lo schema rappresenta una pista priva di attrito a forma di quarto di circonfere
 a) Qual è la velocità dell'oggetto immediatamente prima di urtare contro la molla? Quanto si sarà compressa la molla quando l'oggetto si sarà fermato?
 b) Calcolare l'energia potenziale immediatamente prima che l'oggetto urti la molla; quale sarebbe l'energia meccanica totale del sistema se si sa che il corpo ha compresso la molla di 3 cm? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p24_f1.png]]
 <!--fig:end-->
@@ -3730,7 +3648,6 @@ b) Calcolare l'energia potenziale immediatamente prima che l'oggetto urti la mol
 The diagram shows a frictionless track shaped like a quarter-circle with a radius of 1.20 m; the track ends in a horizontal section on which a spring is placed, with its free end coinciding with the end of the circular curve. A force of 6000 kg compresses this spring by 22.5 cm. An object weighing 6.25 kg is released without friction and with zero initial velocity from the upper end of the track, and is brought to a stop by the action of the spring.
 a) What is the object's speed immediately before it hits the spring? How much will the spring have been compressed when the object comes to a stop?
 b) Calculate the potential energy immediately before the object hits the spring; what would the total mechanical energy of the system be if it is known that the body has compressed the spring by 3 cm? (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p24_f1.png]]
@@ -3962,7 +3879,6 @@ a) Si est\'a horizontal, que iluminaci\'on le corresponde el 21 de Junio : I$_h$
 b) Si estuviera vertical, que iluminaci\'on tendr\'ia el 21 de Diciembre : I$_v$.
 Se supone: que todas las determinaciones se realizan al mediod\'ia, que todo otro efecto de disminuci\'on de la iluminaci\'on es despreciable: distancia al sol, espesor de la atm\'osfera atravesada, etc. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p26_f1.png]]
 <!--fig:end-->
@@ -3984,7 +3900,6 @@ a) Si est\'a horizontal, que iluminaci\'on le corresponde el 21 de Junio : I$_h$
 b) Si estuviera vertical, que iluminaci\'on tendr\'ia el 21 de Diciembre : I$_v$.
 Si suppone che tutte le determinazioni siano fatte nel medio, che ogni altro effetto di diminuzione dell'illuminazione sia sconsiderato: distanza dal sole, spessore dell'atmosfera attraversata, ecc. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p26_f1.png]]
 <!--fig:end-->
@@ -4004,7 +3919,6 @@ A display of a solar collector in Cordoba, positioned horizontally on December 2
 a) Si est\'a horizontal, que iluminaci\'on le corresponde el 21 de Junio : I$_h$.
 b) Si estuviera vertical, que iluminaci\'on tendr\'ia el 21 de Diciembre : I$_v$.
 It is assumed that all determinations are made at the medium, that any other effect of dimming light is negligible: distance to the sun, thickness of the atmosphere traversed, etc. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p26_f1.png]]
@@ -4071,7 +3985,6 @@ An insect walks along the principal axis of a converging lens; when it is 30 cm 
 
 La figura muestra una pecera r\'ustica de paredes de vidrio grueso, en cuyo interior se ha colocado un pez. La pared de vidrio, cuya base es un tri\'angulo equil\'atero, el espacio restante ha sido llenado con agua. Sumergido en el agua hay un emisor de rayos laser. Todo el conjunto cuelga del techo, por lo que la pecera est\'a rodeada de aire. Calcule el \'angulo $\theta$ con que debe incidir el rayo sobre el prisma para que el rayo emergente salga rozando la base de la pecera. El \'indice de refracci\'on del agua es de 1,33, el del vidrio 1,52 y el del aire 1. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p26_f1.png]]
 <!--fig:end-->
@@ -4089,7 +4002,6 @@ La figura muestra una pecera r\'ustica de paredes de vidrio grueso, en cuyo inte
 
 La figura mostra un pesce russo di pareti di vetro spessi, dentro del quale è stato messo un pesce. Il muro di vetro, la cui base è un triangolo equile, il resto dello spazio è stato riempito di acqua. Immerso nell'acqua c'è un'emittente laser. L'intero insieme è appeso al tetto, quindi il pesce è circondato da aria. Calcule el \'angulo $\theta$ con que debe incidir el rayo sobre el prisma para que el rayo emergente salga rozando la base de la pecera. L'indice di refraczione dell'acqua è di 1,33, quello del vetro 1,52 e quello dell'aria 1. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p26_f1.png]]
 <!--fig:end-->
@@ -4105,7 +4017,6 @@ La figura mostra un pesce russo di pareti di vetro spessi, dentro del quale è s
 **72. Provincia de Tucum\'an, Azul**
 
 The figure shows a rustic fish tank of thick glass walls, inside which a fish has been placed. The glass wall, the base of which is an equilateral triangle, the remaining space has been filled with water. Submerged in the water is a laser beam emitter. The whole set hangs from the roof, so the fish tank is surrounded by air. Calcule el \'angulo $\theta$ con que debe incidir el rayo sobre el prisma para que el rayo emergente salga rozando la base de la pecera. The refractive index of water is 1.33, that of glass 1.52, and that of air 1. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p26_f1.png]]
@@ -4221,8 +4132,6 @@ A telescope is made up of a lens with a focal length of $+3,5$cm and another of 
 
 Se tiene un sistema \'optico convergente y est\'a indicado en la figura, donde los ejes principales son coincidentes. Entre ambas, perpendicularmente al eje principal, y apoyado en el, se coloca un alfiler de 10 cm de altura. Tanto la lente como el espejo tiene una distancia focal igual a 30 cm. La primera da una imagen situada a 25 cm de ella y el segundo, una imagen a 20 cm de \'el. \u00bfCu\'al es la distancia entre la lente y el espejo? \u00bfCu\'al es la relaci\'on entre los tama\~nos de las im\'agenes dadas por la lente y la espejo? Verificar los resultados gr\'aficamente. (figura)
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4236,8 +4145,6 @@ Se tiene un sistema \'optico convergente y est\'a indicado en la figura, donde l
 
 Si ha un sistema optico convergente e viene indicato nella figura, dove gli assi principali sono coincidenze. Tra le due, perpendicolare all'asse principale, e appoggiata su di esso, si colloca una stiffa di 10 cm di altezza. Sia la lente che lo specchio hanno una distanza focale pari a 30 cm. La prima mostra un'immagine a 25 cm di distanza da essa e la seconda, un'immagine a 20 cm di distanza. Qual è la distanza tra l'obiettivo e lo specchio? Qual è la relazione tra le dimensioni degli agenti di immagini dati dalla lente e dallo specchio? Verificare i risultati in modo approfondito. (Figura)
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4249,8 +4156,6 @@ Si ha un sistema optico convergente e viene indicato nella figura, dove gli assi
 **75. The amount of the loan is EUR 10 million.**
 
 You have a convergent optical system and it's shown in the figure where the main axes are matched. Between the two, perpendicular to the main axis, and supported on it, a 10 cm high pin is placed. Both the lens and the mirror have a focal length of 30 cm. The first gives an image located 25 cm from it and the second, an image 20 cm from it. What's the distance between the lens and the mirror? What is the relationship between the dimensions of the images given by the lens and the mirror? Verify the results effectively. (Figure)
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -4270,8 +4175,6 @@ You have a convergent optical system and it's shown in the figure where the main
 
 Determinar en forma gr\'afica y anal\'itica la posici\'on de la imagen correspondiente a la flecha de 1,5 cm de altura que se encuentra ubicada a 3 cm del v\'ertice de un espejo c\'oncavo cuyo radio de curvatura es de 8 cm. (figura)
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4284,8 +4187,6 @@ Determinar en forma gr\'afica y anal\'itica la posici\'on de la imagen correspon
 **76. Il Palomar, Buenos Aires, Azul**
 
 Determinare in modo grafico e analitico la posizione dell'immagine corrispondente alla freccia di 1,5 cm di altezza che si trova a 3 cm dall'orizzonte di uno specchio con un raggio di curvatura di 8 cm. (Figura)
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -4365,7 +4266,6 @@ Two parallel laser beams strike a diamond body at an angle of $30^\circ$; total 
 
 Una luz se refleja totalmente por el prisma de la figura. Determinar el correspondiente \'indice de refracci\'on m\'inimo del prisma, siendo embebido en aire. \u00bfA qu\'e distancia de la diapositiva se debe colocar una lente de 15 dioptr\'ias para obtener una imagen aumentada cinco veces? \u00bfd\'onde se proyecta la imagen? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p28_f1.png]]
 <!--fig:end-->
@@ -4383,7 +4283,6 @@ Una luz se refleja totalmente por el prisma de la figura. Determinar el correspo
 
 Una luce si riflette completamente attraverso il prisma della figura. Determinare il corrispondente indice di rifraczione del prisma, essendo immerso in aria. Qual è la distanza da quel diapositivo? Si deve posizionare un obiettivo di 15 dioptri per ottenere un'immagine aumentata di cinque volte? Dove viene proiettata l'immagine? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p28_f1.png]]
 <!--fig:end-->
@@ -4399,7 +4298,6 @@ Una luce si riflette completamente attraverso il prisma della figura. Determinar
 **78. Electrical power, Blue**
 
 A light is fully reflected through the prism of the figure. Determine the corresponding refractive index of the prism, being soaked in air. What distance from the slide should a lens of 15 diopters be placed to get a five-fold magnified image? Where is the image projected? (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p28_f1.png]]
@@ -4425,7 +4323,6 @@ El dispositivo que se muestra en la figura est\'a formado por un prisma de crist
 a) El tiempo transcurrido entre el momento en que el rayo incide y emerge del prisma, si el \'angulo de incidencia es de $45^\circ$.
 b) El valor del \'angulo $\beta$. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p28_f1.png]]
 <!--fig:end-->
@@ -4445,7 +4342,6 @@ Il dispositivo mostrato nella figura è costituito da un prisma di cristallo, A,
 a) Il tempo trascorso tra il momento in cui il raggio incide e emerge dal prisma, se l'angolo di incidenza è $45^\circ$.
 b) Il valore dell'angolo $\beta$. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p28_f1.png]]
 <!--fig:end-->
@@ -4463,7 +4359,6 @@ b) Il valore dell'angolo $\beta$. (Figura)
 The device shown in the figure consists of a crystal prism, A, with a square base, whose refractive index is $n_c=1,47$; B and C are two mirrors whose reflecting faces are attached to two opposite faces of the prism. The width of the prism is 3 cm and its length is 3 m. The entire device is immersed in air whose refractive index is approximately equal to 1 ($n_a=1$). A light pulse is emitted and strikes the prism at an angle $\theta$; after successive reflections from the mirrors, it emerges from the prism at an angle $\beta$. Calculate:
 a) The time elapsed between the moment the ray enters the prism and the moment it emerges from it, if the angle of incidence is $45^\circ$.
 b) The value of the angle $\beta$. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p28_f1.png]]
@@ -4488,7 +4383,6 @@ b) The value of the angle $\beta$. (figure)
 En la siguiente figura, la cara C es un espejo, el medio B es vidrio y A es aire.
 Calcula gr\'afica y anal\'iticamente la trayectoria del rayo. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p29_f1.png]]
 <!--fig:end-->
@@ -4506,7 +4400,6 @@ Calcula gr\'afica y anal\'iticamente la trayectoria del rayo. (figura)
 
 Nella figura seguente, la faccia C è uno specchio, il mezzo B è vetro e A è aria.
 Calcola in modo efficace e analitico il percorso del raggio. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p29_f1.png]]
@@ -4698,7 +4591,6 @@ d) What is its density?
 Un cilindro de peso (P), de radio (r) y de altura (h), est\'a suspendido de un resorte (k), cuyo extremo superior B est\'a fijado; el cilindro est\'a sumergido en el agua. En la posici\'on de equilibrio, suponiendo que la constante el\'astica del resorte es igual a "C" y que la acci\'on del agua se reduce a una fuerza de Arqu\'imedes adicional. Determinar la ecuaci\'on del movimiento del cilindro alrededor de su posici\'on de equilibrio, suponiendo que la constante el\'astica del resorte es igual a "C" y la acci\'on del agua se reduce a una fuerza de Arqu\'imedes adicional. (figura)
 Considerar que el peso espec\'ifico del agua es $p$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p30_f1.png]]
 <!--fig:end-->
@@ -4717,7 +4609,6 @@ Considerar que el peso espec\'ifico del agua es $p$.
 Un cilindro di peso (P), di raggio (r) e di altezza (h), è sospeso da una molla (k), la cui estremità superiore B è fissata; il cilindro è immerso nell'acqua. Nella posizione di equilibrio, supponendo che la costante esttica della molla sia uguale a "C" e che l'accio dell'acqua si riduca a un'ulteriore forza di Archimedes. Determinare l'equazione del movimento del cilindro attorno alla sua posizione di equilibrio, supponendo che la costante esttica della molla sia uguale a "C" e l'accio dell'acqua si riduca a un'ulteriore forza di Archimedes. (Figura)
 Considerare che il peso specifico dell'acqua è $p$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p30_f1.png]]
 <!--fig:end-->
@@ -4733,7 +4624,6 @@ Considerare che il peso specifico dell'acqua è $p$.
 **84. Capital Federal, Green**
 
 A cylinder of weight (P), radius (r), and height (h) is suspended from a spring (k) whose upper end B is fixed; the cylinder is submerged in water. In the equilibrium position, assuming that the spring constant is equal to "C" and that the action of the water reduces to an additional Archimedes force, determine the equation of motion of the cylinder about its equilibrium position, assuming that the spring constant is equal to "C" and that the action of the water reduces to an additional Archimedes force. (figure) Consider that the specific weight of water is $p$.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p30_f1.png]]
@@ -4843,7 +4733,6 @@ A piece of cast iron weighs 267 N in air and 178 N in water. What is the volume 
 
 Esperando en el muelle de un puerto muy importante, usted observa que se acercan dos barcos. En un momento determinado, ambos escoran levemente, mostr\'andose en la figura de abajo, la situaci\'on de cada uno en ese momento. Observe detenidamente los gr\'aficos, en uno de ellos navegar resultar\'ia MUY PELIGROSO. \u00bfEn qu\'e barco se subir\'ia usted?. Explique las razones f\'isicas por las cuales tomar\'ia esa decisi\'on. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p30_f1.png]]
 <!--fig:end-->
@@ -4860,7 +4749,6 @@ Esperando en el muelle de un puerto muy importante, usted observa que se acercan
 **87. Mendoza, Azul**
 
 Aspettando sul molo di un porto molto importante, si vedono due navi avvicinarsi. In un certo momento, entrambi scorrono leggermente, mostrandosi nella figura di seguito, la situazione di ciascuno in quel momento. Guardate attentamente i grafici, in uno di questi navigare sarebbe molto pericoloso. In quale nave saresti salito? Spiegate le ragioni fisiche per cui avete preso questa decisione. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p30_f1.png]]
@@ -4941,8 +4829,6 @@ A body hangs, by means of a spring, in the equilibrium position A while submerge
 A una bater\'ia de linterna de 1.5 Volt se le pueden extraer 0.5 Amp. durante 10 Horas. Si toda esa energ\'ia se transforma en energ\'ia potencial gravitatoria para un autom\'ovil de 1000Kg de masa, calcular a qu\'e altura lo podemos elevar.
 Resuelva el siguiente circuito. (figura)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4957,8 +4843,6 @@ Resuelva el siguiente circuito. (figura)
 Una batteria a lanterna da 1,5 volt può estrarre 0,5 Amp. per 10 ore. Se tutta questa energia si trasforma in energia potenziale gravitazionale per un'auto di 1000 kg di massa, calcoliamo a che altezza possiamo elevarla.
 Risolvi il circuito successivo. (Figura)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4971,8 +4855,6 @@ Risolvi il circuito successivo. (Figura)
 
 A 1.5 volt flashlight battery can extract 0.5 Amps. for 10 hours. If all that energy is converted into potential gravitational energy for a 1,000-kilogram car, calculate how high we can raise it.
 Solve the next circuit. (Figure)
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -4997,8 +4879,6 @@ b) \u00bfcu\'al es la tensi\'on en cada hilo?
 c) \u00bfcu\'al es la diferencia de potencial en los bornes del receptor?
 d) calcular la potencia suministrada a la factor\'ia? (figura)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5017,8 +4897,6 @@ b) Qual è la tensione su ogni filo?
 c) Qual è la differenza di potenziale nei bordi del ricevitore?
 d) calcolare la potenza fornita al fattore? (Figura)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5035,8 +4913,6 @@ a) What is the potential of point b?
 b) What is the tension on each thread?
 (c) What is the potential difference at the receiver terminals?
 (d) calculate the power supplied to the plant? (Figure)
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -5062,7 +4938,6 @@ d) La distribuci\'on de intensidades cuando LL$_1$ y LL$_2$ est\'an cerradas.
 e) El valor de R, que anula la intensidad en el galv.
 Datos: V=30V ; $V_x$=10V ; R=1000$\Omega$ ; R$_1$=5100$\Omega$ ; R$_2$=2500$\Omega$ ; R$_3$=R$_4$=11100$\Omega$ (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p32_f1.png]]
 <!--fig:end-->
@@ -5086,7 +4961,6 @@ d) La distribuzione delle intensità quando LL$_1$ e LL$_2$ sono chiusi.
 e) Il valore di R che annulla l'intensità nel galvanometro.
 Dati: V=30V ; $V_x$=10V ; R=1000$\Omega$ ; R$_1$=5100$\Omega$ ; R$_2$=2500$\Omega$ ; R$_3$=R$_4$=11100$\Omega$ (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p32_f1.png]]
 <!--fig:end-->
@@ -5108,7 +4982,6 @@ c) The direction of the current intensity in the galvanometer when LL$_2$ is clo
 d) The distribution of intensities when LL$_1$ and LL$_2$ are closed.
 e) The value of R that nullifies the intensity in galv.
 Data: V=30V ; $V_x$=10V ; R=1000$\Omega$ ; R$_1$=5100$\Omega$ ; R$_2$=2500$\Omega$ ; R$_3$=R$_4$=11100$\Omega$ (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p32_f1.png]]
@@ -5226,7 +5099,6 @@ La figura representa un circuito que tiene uno de sus tramos oculto dentro de un
 a) Determina cu\'al de las 5 configuraciones de fuente y/o resistencia que se proponen est\'an contenidas en la caja.
 b) Calcula el valor de la fem y/o la resistencia correspondiente.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p33_f1.png]]
 ![[Cuadernillo_1994_p33_f2.png]]
@@ -5248,7 +5120,6 @@ La figura rappresenta un circuito che ha uno dei suoi tratti nascosto all'intern
 a) Determina quale delle 5 configurazioni di sorgente e/o resistenza proposte è contenuta nella scatola.
 b) Calcola il valore della fem e/o della resistenza corrispondente.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p33_f1.png]]
 ![[Cuadernillo_1994_p33_f2.png]]
@@ -5268,7 +5139,6 @@ b) Calcola il valore della fem e/o della resistenza corrispondente.
 The figure shows a circuit in which one of its sections is hidden inside a box (section ab). To determine what that section contains, the current flowing through the resistor $R=10$K$\Omega$ was measured for different values of the electromotive force $\varepsilon$, yielding the graph shown. (figure)
 a) Determine which of the 5 proposed source and/or resistance configurations are contained in the box.
 b) Calculate the value of the EMF and/or the corresponding resistance.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p33_f1.png]]
@@ -5349,7 +5219,6 @@ a) El valor que indica el amper\'imetro.
 b) La potencia consumida por la resistencia de 7 ohms.
 c) Los Kw.h consumidos por el total de las resistencias en 1 h. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p34_f1.png]]
 <!--fig:end-->
@@ -5370,7 +5239,6 @@ Calcolo:
 a) Il valore indicato dall'ampereimetro.
 b) Potenza consumata dalla resistenza di 7 ohms.
 c) Kw.h consumati per il totale delle resistenze in 1 ora. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p34_f1.png]]
@@ -5418,7 +5286,6 @@ a) Hacer un circuito con resistencias (con sus valores correspondientes) que cum
 b) Si entre A y B se aplica una diferencia de potencial de 10 V. : \u00bfQu\'e potencia se disipa en cada rama?
 c) \u00bfIdem (b) si esa diferencia de potencial se hubiese aplicado entre B y C? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p34_f1.png]]
 <!--fig:end-->
@@ -5441,7 +5308,6 @@ La figura seguente rappresenta una cassa nera con quattro terminali ABCD. Sono s
 a) realizzare un circuito resistente (con i suoi valori corrispondenti) che soddisfi queste condizioni.
 b) Se si applica una differenza di potenziale di 10 V tra A e B. Che potenza si dissipa in ogni ramo?
 c) se tale differenza di potenziale fosse stata applicata tra B e C? (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p34_f1.png]]
@@ -5485,7 +5351,6 @@ c) Same as (b) if that potential difference had been applied between B and C? (f
 
 Sea un condensador de placas paralelas de capacidad C. Se introduce en el espacio entre las placas una plancha conductora como se muestra en la figura. Calcular en cada caso la capacidad resultante y decir se \'esta es mayor o menor que C. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p35_f1.png]]
 <!--fig:end-->
@@ -5502,7 +5367,6 @@ Sea un condensador de placas paralelas de capacidad C. Se introduce en el espaci
 **98. Mar del Plata, Buenos Aires, Azul e Verde**
 
 Essere un condensatore di piastre parallele di capacità C. Nel spazio tra le targhe viene inserita una lavagna di conduttore come mostrato nella figura. Calcolare in ogni caso la capacità risultante e dire se questa è maggiore o minore di C. (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p35_f1.png]]
@@ -5588,7 +5452,6 @@ b) La diferencia de potencial entre el interruptor S$_4$
 c) Si los interruptores A, C, E se encuentran cerrados, indicar que cantidad de corriente circula ahora por el circuito.
 d) \u00bfQu\'e sucede si el interruptor E, se encuentra abierto y los dem\'as cerrados?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p35_f1.png]]
 <!--fig:end-->
@@ -5610,7 +5473,6 @@ b) La differenza di potenziale tra l'interruttore S$_4$
 c) Se gli interruttori A, C, E sono chiusi, indicare quanta corrente circola ora nel circuito.
 d) Cosa succede se l'interruttore E è aperto e gli altri sono chiusi?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p35_f1.png]]
 <!--fig:end-->
@@ -5630,7 +5492,6 @@ a) The value of R8 when the circuit is operating at full load.
 b) The potential difference between switch S$_4$
 c) If switches A, C, and E are closed, indicate how much current is now flowing through the circuit.
 d) What happens if switch E is open and the others are closed?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p35_f1.png]]
@@ -5820,7 +5681,6 @@ f) What is the energy absorbed by the motor in 20 minutes, and what is the energ
 
 La figura 1 muestra la curva de la tensi\'on en funci\'on de la intensidad de la corriente el\'ectrica, en dos resistencias. La curva (1) corresponde a $R_1$ y la recta (2) corresponde a $R_2$. Calcular el tiempo que tendr\'an que estar encendidas estas resistencias, conectadas como se muestra en la figura 2, para fundir 500 gr de hielo que se encuentra a una temperatura de 0$^\circ$C. El calor de fusi\'on del hielo es de 80 cal/gr. La tensi\'on V aplicada al circuito es de 220 v. Considere que no existe perdida de calor. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p36_f1.png]]
 <!--fig:end-->
@@ -5838,7 +5698,6 @@ La figura 1 muestra la curva de la tensi\'on en funci\'on de la intensidad de la
 
 La figura 1 mostra la curva della tensione a seconda dell'intensità del corrente elettrica, in due resistenze. La curva (1) corrisponde a $R_1$ e la retta (2) corrisponde a $R_2$. Calcolare il tempo necessario per accendere queste resistenze, collegate come mostrato in figura 2, per fondere 500 g di g di ghiaccio a una temperatura di 0$^\circ$C. Il calore di fusione del ghiaccio è di 80 cal/g. La tensione V applicata al circuito è di 220 v. Considera che non vi è perdita di calore. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p36_f1.png]]
 <!--fig:end-->
@@ -5854,7 +5713,6 @@ La figura 1 mostra la curva della tensione a seconda dell'intensità del corrent
 **104. Province of Tucumán, Azul**
 
 Figure 1 shows the voltage curve in relation to the electric current intensity, in two resistors. The curve (1) is $R_1$ and the straight (2) is $R_2$. Calculate how long these resistors, connected as shown in Figure 2, will have to be on to melt 500 grams of ice at a temperature of 0$^\circ$C. The heat of ice melting is 80 cal/g. The voltage applied to the circuit is 220 V. Consider that there is no heat loss. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p36_f1.png]]
@@ -5882,7 +5740,6 @@ b) Ca\'ida de tensi\'on que produce cada elemento (R.L.C.)
 c) Factor de Potencia.
 d) Potencia. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p37_f1.png]]
 <!--fig:end-->
@@ -5904,7 +5761,6 @@ b) Caduta di tensione prodotta da ciascun elemento (R.L.C.)
 c) Fattore di potenza.
 d) Potenza. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p37_f1.png]]
 <!--fig:end-->
@@ -5924,7 +5780,6 @@ a) The current flowing.
 b) Voltage drop produced by each element (R.L.C.)
 c) Power Factor.
 d) Power. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p37_f1.png]]
@@ -5956,7 +5811,6 @@ d) Escribir la ecuaci\'on que describe el aumento de la temperatura en funci\'on
 e) Escribir la ecuaci\'on que describe la altura que sube el pist\'on en funci\'on del incremento de temperatura.
 f) Si para obtener la misma cantidad de calor es necesario quemar una masa de carb\'on que pone a un interruptor, que pone a la caldera fuera de servicio, ubicado 2 m por encima de su posici\'on inicial. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p38_f1.png]]
 <!--fig:end-->
@@ -5982,7 +5836,6 @@ d) Scrivere l'equazione che descrive l'aumento della temperatura in funzione del
 e) Scrivere l'equazione che descrive l'altezza che il pistone sale a causa dell'aumento di temperatura.
 f) Se per ottenere la stessa quantità di calore è necessario bruciare una massa di carbone che mette un interruttore, che mette la caldaia fuori servizio, situata 2 m sopra la sua posizione iniziale. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p38_f1.png]]
 <!--fig:end-->
@@ -6004,7 +5857,6 @@ c) Mass of the gas contained in the boiler.
 d) Write the equation that describes the increase in temperature as a function of the mass of coal burned.
 e) Write the equation that describes the height to which the piston rises as a function of the temperature increase.
 f) If, to obtain the same amount of heat, it is necessary to burn a mass of coal that actuates a switch that takes the boiler out of service, located 2 m above its initial position. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p38_f1.png]]
@@ -6030,7 +5882,6 @@ Un gas se encuentra dentro de un recipiente de volumen V=10 litros, a una presi\
 La v\'alvula A permite al gas pasar s\'olo del recipiente al \'embolo.
 La v\'alvula B permite al gas pasar s\'olo del \'embolo al medio ambiente.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p38_f1.png]]
 <!--fig:end-->
@@ -6050,7 +5901,6 @@ Un gas si trova all'interno di un recipiente di volume V=10 litri, a una pressio
 La valvola A consente al gas di passare da solo dal contenitore all'imbolo.
 La vena B consente al gas di passare da solo dall'embolio nell'ambiente.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p38_f1.png]]
 <!--fig:end-->
@@ -6066,7 +5916,6 @@ La vena B consente al gas di passare da solo dall'embolio nell'ambiente.
 **107. Rosario, Santa Fe, Verde**
 
 A gas is contained within a vessel of volume V = 10 liters at a pressure p = 4 atm. The gas is pumped out of the vessel using a pump whose chamber has a volume v = 3 liters (see figure). a) Find the minimum number of piston strokes required for the pressure of the gas in the vessel to be less than two atmospheres. b) Find a formula expressing the pressure in the vessel when the piston has completed any number n of strokes. (figure) Valve A allows gas to pass only from the vessel into the piston chamber. Valve B allows gas to pass only from the piston chamber to the surroundings.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p38_f1.png]]
@@ -6188,7 +6037,6 @@ Masa del agua : 50 litros
 $C_e$(aire)$=0,3\frac{Kcal}{Kg \cdot C}$
 Si la presi\'on inicial del aire era de 1014Hpa y la temperatura interior de 20 $^\circ$C \u00bfcu\'ales ser\'an los valores de la temperatura del equilibrio interior y la presi\'on del aire al cabo de 1 hora? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p39_f1.png]]
 <!--fig:end-->
@@ -6206,7 +6054,6 @@ Si la presi\'on inicial del aire era de 1014Hpa y la temperatura interior de 20 
 
 Se si dispone del seguente dispositivo: Dati: Potenza del motore: 1 HP Tempo di funzionamento: 1 ora $\eta=0,9$ $\pi=1,5$kg Massa dell'aria: 1 kg. Massa dell'acqua: 50 litri $C_e$(aria)$=0,3\frac{Kcal}{Kg \cdot C}$ Se la pressione iniziale dell'aria era di 1014 Hpa e la temperatura interna di 20 $^\circ$C, quali saranno i valori della temperatura di equilibrio interna e della pressione dell'aria dopo 1 ora? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p39_f1.png]]
 <!--fig:end-->
@@ -6222,7 +6069,6 @@ Se si dispone del seguente dispositivo: Dati: Potenza del motore: 1 HP Tempo di 
 **110. Santa Teresita, Buenos Aires, Green**
 
 The following device is available: Data: Motor power: 1 HP Operating time: 1 hour $\eta=0,9$ $\pi=1,5$kg Air mass: 1 kg. Water mass: 50 liters $C_e$(air)$=0,3\frac{Kcal}{Kg \cdot C}$ If the initial air pressure was 1014 hPa and the indoor temperature was 20 $^\circ$C, what will the values of the indoor equilibrium temperature and the air pressure be after 1 hour? (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p39_f1.png]]
@@ -6293,7 +6139,6 @@ The following steps are carried out to prepare a bottle feed: the powdered milk 
 
 En un tubo de vidrio de 1 cm$^2$ de secci\'on se deja una burbuja de aire de 10 cm$^3$ y se colocan 10 cm de mercurio. Luego se lo pone cuidadosamente en posici\'on vertical con el extremo abierto hacia arriba. \u00bfCu\'al es el volumen de la burbuja en esta posici\'on? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p40_f1.png]]
 <!--fig:end-->
@@ -6311,7 +6156,6 @@ En un tubo de vidrio de 1 cm$^2$ de secci\'on se deja una burbuja de aire de 10 
 
 In un tubo di vetro di 1 cm $^2$ di seccione viene lasciata una bolla d'aria di 10 cm $^3$ e viene inserito 10 cm di mercurio. Poi lo metti con cura in posizione verticale con l'estremità aperta verso l'alto. Qual è il volume della bolla in questa posizione? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p40_f1.png]]
 <!--fig:end-->
@@ -6327,7 +6171,6 @@ In un tubo di vetro di 1 cm $^2$ di seccione viene lasciata una bolla d'aria di 
 **112. Capital Federal, Verde**
 
 En un tubo de vidrio de 1 cm$^2$ de secci\'on se deja una burbuja de aire de 10 cm$^3$ y se colocan 10 cm de mercurio. Then carefully position it vertically with the end open upwards. What's the volume of the bubble at this position? (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p40_f1.png]]
@@ -6352,8 +6195,6 @@ En un tubo de vidrio de 1 cm$^2$ de secci\'on se deja una burbuja de aire de 10 
 El coeficiente de dilataci\'on de una varilla de cobre es de 17x10 exp (-6) 1/$^\circ$C. Sumergimos la varilla en un medio cuya temperatura tiene la distribuci\'on que se indica en el gr\'afico. Si la varilla inicialmente tiene 75 cm. de longitud y un extremo coincide con el origen de coordenadas; calcular: (figura)
 La longitud total y el volumen de la varilla luego de dilatarse, despreciando la curva en el origen de temperatura y el transporte de calor por la varilla.
 
-
-
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6368,8 +6209,6 @@ La longitud total y el volumen de la varilla luego de dilatarse, despreciando la
 Il coefficiente di dilatazione di una canna di rame è di 17x10 exp (-6) 1/$^\circ$C. La vernice viene immersa in un mezzo la cui temperatura ha la distribuzione indicata sul grafico. Se la bacchetta iniziale ha 75 cm. di lunghezza e un'estremità corrisponde all'origine delle coordinate; calcolare: (figura)
 L'insieme della lunghezza e del volume del bastone dopo l'allungamento, disprezzando la curva di origine della temperatura e il trasporto del calore attraverso il bastone.
 
-
-
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6382,8 +6221,6 @@ L'insieme della lunghezza e del volume del bastone dopo l'allungamento, disprezz
 
 The coefficient of dilatation of a copper rod is 17x10 exp (-6) 1/$^\circ$C. We submerge the rod in a medium whose temperature has the distribution indicated on the chart. If the rod is initially 75 cm. of length and one end corresponds to the origin of the coordinates; calculate: (figure)
 The total length and volume of the rod after dilating, neglecting the curve at the origin of temperature and heat transport by the rod.
-
-
 
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -6656,8 +6493,6 @@ a) Determinar la distancia x a la que debe estar el peso W para que la barra est
 b) \u00bfCu\'al debe ser el valor de h para que la barra no ejerza fuerza vertical alguna sobre el cojinete al estar en equilibrio?
 Ignorar la interacci\'on de las cargas de los extremos opuestos a la barra.
 
-
-
 **Topic:** [[Electrostatics]], [[Rigid Body Statics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6911,7 +6746,6 @@ a) La longitud del alambre con que est\'a construida R$_c$, para alcanzar, en 20
 b) El valor de la resistencia R$_i$
 c) La intensidad de la corriente que circula por el circuito.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p43_f1.png]]
 <!--fig:end-->
@@ -6932,7 +6766,6 @@ a) La lunghezza del filo con cui è costruita R$_c$, affinché, in 20 minuti, ra
 b) Il valore della resistenza R$_i$
 c) L'intensità della corrente che circola nel circuito.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p43_f1.png]]
 <!--fig:end-->
@@ -6951,7 +6784,6 @@ The diagram in the figure shows an electric espresso coffee machine. Here, A is 
 a) The length of the wire with which R$_c$ is constructed, so that, in 20 minutes, the wire reaches the boiling temperature of the water contained in tank A, given that the initial temperature of the water is 25$^\circ$C. The heat loss is 20% ($C_{agua}=1\frac{cal}{gr{}^\circ C}$).
 b) The value of the resistance R$_i$
 c) The current intensity flowing through the circuit.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p43_f1.png]]
@@ -7875,7 +7707,6 @@ Para medir el \'indice de refracci\'on de n$_r$:
 I) \u00bfC\'omo debe ser su \'indice con respecto del n\'ucleo?
 II) Describir y justificar el m\'etodo para determinar n$_r$. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p48_f1.png]]
 <!--fig:end-->
@@ -7897,7 +7728,6 @@ b) un "recubrimiento" del material cuyo \'indice de refracci\'on se desea medir 
 c) un rivestimento che svolge la funzione di protezione.
 Per misurare l'indice di rifrazione di n$_r$: I) Quale deve essere il suo indice rispetto al nucleo? II) Descrivere e giustificare il metodo per determinare n$_r$. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p48_f1.png]]
 <!--fig:end-->
@@ -7917,7 +7747,6 @@ a) a cylindrical glass rod with known refractive index n$_v$, serving as the cor
 b) a "coating" of the material whose refractive index n$_r$ is to be measured;
 c) a coating that serves a protective function.
 To measure the refractive index of n$_r$: I) How should its index be relative to the core? II) Describe and justify the method for determining n$_r$. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p48_f1.png]]
@@ -8229,7 +8058,6 @@ Elementos:
 - 1 term\'ometro
 Estimar los errores cometidos al medir y cual es la fuente mayor de error. Detallar otro m\'etodo pr\'actico de resoluci\'on del problema y estimar si tendr\'ia mayor o menor fuentes de error.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1994_p50_f1.png]]
 <!--fig:end-->
@@ -8252,7 +8080,6 @@ Elementi:
 - 1 bicchiere di acqua graduata
 - 1 termometro
 Valutare gli errori commessi nel misurare e quale sia la principale fonte di errore. Dettagliare un'altra pratica di risoluzione del problema e stimare se ci saranno maggiori o minori fonti di errore.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1994_p50_f1.png]]

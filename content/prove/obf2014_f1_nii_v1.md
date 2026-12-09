@@ -13,43 +13,6 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OBF 2014 — Quesito 1" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,topic/newtonian-mechanics"></span>
-
-<div class="qlang-switch" data-default="pt"></div>
-
-
-
-P1
-
-**Topic:** [[Newtonian Mechanics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13OcdB3pdLoasAD2tlsihi6X5LJRUdcAp/view)
-
-
-<div class="qlang-split" data-lang="it"></div>
-
-P1
-
-**Topic:** [[Newtonian Mechanics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13OcdB3pdLoasAD2tlsihi6X5LJRUdcAp/view)
-
-<div class="qlang-split" data-lang="en"></div>
-
-P1
-
-**Topic:** [[Newtonian Mechanics]]
-**Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13OcdB3pdLoasAD2tlsihi6X5LJRUdcAp/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="OBF 2014 — Quesito 2" data-tags="kg/prova,paese/Brasile,comp/OBF,cluster/Meccanica,object/gear,object/disk,object/gas,topic/rotational-dynamics,topic/thermodynamics,topic/wave-optics"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

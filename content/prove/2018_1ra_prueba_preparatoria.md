@@ -39,7 +39,6 @@ realizar el viaje como lo desea?
 
 d) ¿Cuánto tarda en realizar el viaje entre ambas ciudades?
 
-
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p12_f4.png]]
 *Diagramma vettori velocità A e B*
@@ -76,7 +75,6 @@ Effettuare il viaggio come desidera?
 
 d) Quanto tempo ci vuole per compiere il viaggio tra le due città?
 
-
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p12_f4.png]]
 *Diagramma dei vettori velocità A e B*
@@ -111,7 +109,6 @@ c) What is the direction in which the pilot must point the aircraft so that it c
 Carry out the trip as you wish?
 
 d) How long does the journey between the two cities take?
-
 
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p12_f4.png]]
@@ -162,7 +159,6 @@ e) Respecto del punto A, ¿dónde se detiene el bloque?
 
 Considere $g = 10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p3_f1.png]]
 *Due molle e blocco su piano con attrito*
@@ -195,7 +191,6 @@ e) Riguardo al punto A, dove si ferma il blocco?
 
 Considera $g = 10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p3_f1.png]]
 *Due molle e blocco su piano con attrito*
@@ -226,7 +221,6 @@ For the third time?
 e) With regard to point A, where does the block come to a stop?
 
 Consider $g = 10\ \text{m/s}^2$
-
 
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p3_f1.png]]
@@ -754,7 +748,6 @@ Combinando estas ecuaciones, resulta que la ecuación de movimiento es:
 
 c)Para resolver este punto planteamos conservación de la en
 
-
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p4_f2.png]]
 *Blocchi A e B su piano inclinato con carrucola*
@@ -1038,7 +1031,6 @@ Combinando queste equazioni, si ottiene che l'equazione del moto è:
 
 c) Per risolvere questo punto, proponiamo la conservazione della en
 
-
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p4_f2.png]]
 *Blocchi A e B su piano inclinato con carrucola*
@@ -1320,7 +1312,6 @@ Body B: N TA PA and x PB R TB x x)
 By combining these equations, it follows that the equation of motion is:
 
 c) To resolve this point, we propose the conservation of the in
-
 
 <!--fig:start-->
 ![[_attachments/2018_1ra_prueba_preparatoria/2018_1ra_prueba_preparatoria_p4_f2.png]]

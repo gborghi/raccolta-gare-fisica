@@ -46,7 +46,6 @@ t (s)
 20
 30
 
-
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f1.png]]
 *consumo carburante in funzione del tempo*
@@ -64,7 +63,6 @@ t (s)
 
 1. CONSUMO DI CARBURANTE (5 punti) — Jaan
 Kalda. Il grafico fornito (una copia più grande si trova su un foglio aggiuntivo) mostra il consumo di carburante di un'auto in funzione del tempo. Si sa che l'auto ha iniziato a muoversi da un tratto di strada orizzontale con un'accelerazione iniziale $a_0 = 5\ \text{m/s}^2$. Al tempo $t_1 = 11$ s, la strada era orizzontale e l'autista ha attivato il cruise control per mantenere una velocità costante di $v_0 = 90$ km/h. Poco dopo, l'auto ha iniziato a salire su una collina. A che altezza si trovava il punto più alto della strada sopra quella collina, rispetto all'altezza al tempo $t_1$? Si assuma che l'efficienza dell'auto sia rimasta costante in ogni momento. Nota: tra il 2° e il 10° secondo, sulla strada potrebbero esserci stati tratti in salita e/o in discesa. consumo di carburante (L/100 km) t (s) 25 20 15 10 5 0 10 20 30
-
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f1.png]]
@@ -269,7 +267,6 @@ times the average power of the lamp is lower than
 the one of a lamp without a dimmer, assuming
 that the resistance of the lamp is unchanged.
 
-
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f2.png]]
 *circuito dimmer con diac e curva I-V*
@@ -295,7 +292,6 @@ that the resistance of the lamp is unchanged.
 
 4. DIMMER (9 punti) — Siim Ainsaar.
 Un dimmer per controllare la luminosità dell'illuminazione è costituito da un reostato, un condensatore, un diac e un triac, collegati come negli schemi. $\sim U, f$ R C I U $U_d$ $U_b$ $-U_d$ $-U_b$ $I_b$ : Un diac è un componente il cui comportamento è determinato dal diagramma tensione-corrente mostrato sopra. Un triac, d'altra parte, può essere considerato un interruttore comandato dalla corrente: si osservino i seguenti schemi equivalenti. gate anodo 1 anodo 2 $\approx$ gate anodo 1 anodo 2 $K_t$ $R_t$ L'interruttore $K_t$ è aperto finché la corrente che passa attraverso il gate del triac rimane al di sotto della corrente di soglia $I_t$; si chiude quando viene applicata la corrente di soglia (in entrambe le direzioni) e rimane chiuso finché una corrente scorre attraverso l'interruttore $K_t$ (la corrente di gate è irrilevante finché l'interruttore non si riapre). i) (3 punti) Si supponga che la resistenza $R_t$ sia sufficientemente grande da poter trascurare la carica che passa attraverso il diac. Si assuma che la tensione di alimentazione sinusoidale abbia un valore massimo di $U$ e una frequenza di $f$; che il reostato sia impostato sulla resistenza $R$ e che la capacità del condensatore sia $C$. Si determini il valore massimo della tensione $U_C$ ai capi del condensatore e il suo sfasamento $\phi$ rispetto alla tensione di alimentazione. ii) (2 punti) Quale disuguaglianza devono soddisfare le tensioni caratteristiche del diac $U_b$ e $U_d$, la corrente di soglia del triac $I_t$ e la resistenza di gate $R_t$ per garantire che, quando il diac inizia a condurre (mentre la tensione ai capi del condensatore aumenta), anche il triac inizi immediatamente a condurre? Si può assumere che $I_b < I_t$ e che la tensione del diac alla corrente $I_t$ sia $U_d$. $t_0$ t $U_l$ iii) (2 punti) La tensione $U_l$ ai capi della lampada segue il grafico sopra riportato. Si supponga che valgano l'ipotesi della parte i) e la disuguaglianza della parte ii). Si determini il tempo $t_0$ durante il quale la tensione ai capi della lampada è nulla. iv) (2 punti) Esprimere, in funzione di $t_0$ e $f$, di quante volte la potenza media della lampada è inferiore a quella di una lampada senza dimmer, supponendo che la resistenza della lampada rimanga invariata.
-
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p1_f2.png]]
@@ -383,7 +379,6 @@ magnitude proportional to the speed, i.e. $|F_f| = m\gamma v$, where $\gamma$ is
 this kind of frictional force acts on the particle on
 the ring. Given an initial $v_0$, determine the position where the particle comes to rest.
 
-
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p2_f5.png]]
 *anello circolare con cariche q e Q*
@@ -401,7 +396,6 @@ the ring. Given an initial $v_0$, determine the position where the particle come
 
 1. CARICA SU UN ANELLO (7 punti) — Andreas
 Isacsson. Una particella puntiforme di massa $m$ e carica $q$ può scorrere liberamente, senza attrito, lungo un anello circolare orizzontale fisso di raggio $r$. Nel piano dell'anello, un'altra carica $Q$ è posta in una posizione fissa, a una distanza $d$ dal centro dell'anello, con $d < r$ (vedi figura). i) (3 punti) Alla particella sull'anello viene impressa una velocità iniziale $v_0$. Calcolare la sua velocità $v$ in funzione dell'angolo $\phi$, $v(\phi)$. ii) (2 punti) Quanto vale la forza esercitata dall'anello sulla particella, in funzione dell'angolo $\phi$? iii) (2 punti) L'attrito viscoso può essere modellato mediante una forza diretta in opposizione alla velocità, di intensità proporzionale alla velocità, cioè $|F_f| = m\gamma v$, dove $\gamma$ è una costante positiva. Si supponga che questo tipo di forza d'attrito agisca sulla particella sull'anello. Dato un iniziale $v_0$, determinare la posizione in cui la particella si ferma.
-
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p2_f5.png]]
@@ -454,7 +448,6 @@ helium has to vaporize to cool the remaining liquid from $T_0 = 4.1$ K to $T_1 =
 $c/\text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$
 T/K
 
-
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p2_f6.png]]
 *calore specifico elio liquido c(T)*
@@ -472,7 +465,6 @@ T/K
 
 2. ELIO (6 punti) — Jaan Toots. L'elio liquido viene raffreddato a bassa pressione mediante vaporizzazione.
 e pompando via il gas. Il calore latente di vaporizzazione dell'elio è $\lambda = 22$ kJ $\text{kg}^{-1}$, che si può considerare costante. Il calore specifico del liquido $c(T)$ è mostrato nel grafico (una copia più grande è su un foglio aggiuntivo). Che frazione dell'elio liquido deve vaporizzare per raffreddare il resto del liquido da $T_0 = 4.1$ K a $T_1 = 2.3$ K? 0 1 2 3 4 5 6 7 8 2.2 2.4 2.6 2.8 3 3.2 3.4 3.6 3.8 4 4.2 4.4 4.6 $c/\text{kJ}\,\text{kg}^{-1}\,\text{K}^{-1}$ T/K
-
 
 <!--fig:start-->
 ![[_attachments/2016 NBPhO16-eng/2016 NBPhO16-eng_p2_f6.png]]

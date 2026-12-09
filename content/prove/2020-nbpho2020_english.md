@@ -52,7 +52,6 @@ iii) (3 points) Use reasonable approximations
 and calculate $V_l - V_s$, the difference in specific volume between liquid water and ice, at
 atmospheric pressure.
 
-
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p3_f3.png]]
 *Diagramma di fase dell'acqua (vicino triplo punto)*
@@ -78,7 +77,6 @@ atmospheric pressure.
 $$\frac{dp}{dT} = \frac{1}{T}\frac{H_\beta - H_\alpha}{V_\beta - V_\alpha},$$
 
 dove $H_\alpha$ è l'entalpia specifica (entalpia per unità di massa) della fase $\alpha$, e $V_\alpha$ è il volume specifico (volume per unità di massa). i) (1,5 punti) Utilizzando $V_g \gg V_l$, trovare un'espressione per la curva di transizione liquido-gas $p(T)$ in termini del calore latente di evaporazione $\Delta H_{lg} \equiv H_l - H_g$, della pressione $p_0$ in un qualsiasi punto di riferimento lungo la curva, della costante dei gas $R$ e della massa molare $\mu$. ii) (1,5 punti) Approssimare la Terra come un sistema costituito da un'atmosfera omogenea, formata da aria e vapore acqueo, in equilibrio con un mare di acqua liquida. Se la temperatura atmosferica aumenta di $3\ ^\circ\text{C}$, di quale percentuale aumenta la pressione del vapore acqueo? (L'attuale temperatura della Terra è $15\ ^\circ\text{C}$.) Potrebbero essere necessari i valori $R = 8.314\ \text{J mol}^{-1}\text{K}^{-1}$ e $\mu = 18.015\ \text{g mol}^{-1}$. iii) (3 punti) Utilizzare approssimazioni ragionevoli e calcolare $V_l - V_s$, la differenza di volume specifico tra acqua liquida e ghiaccio, a pressione atmosferica.
-
 
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p3_f3.png]]
@@ -199,7 +197,6 @@ if the small current perturbations $\delta I(t)$ will
 grow exponentially in time or not, is equivalent to the problem of stability for the circuit (d) (the battery is removed, and the diode is substituted with its differential resistance found by the previous task). What is the
 largest inductance of wires $L$ for which the
 system is stable?
-
 
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p1_f1.png]]
@@ -362,7 +359,6 @@ if it is known that the power is just enough
 for the drone to lift a load equal to 50% of its
 mass off the ground. You may neglect the effect of turbulence on droneʼs thrust.
 
-
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p5_f5.png]]
 *Drone che trascina cuboide con fune*
@@ -380,7 +376,6 @@ mass off the ground. You may neglect the effect of turbulence on droneʼs thrust
 
 4. DRONE (9 punti) — Lasse Franti e Jaan
 Kalda. Un drone sta tirando un parallelepipedo rettangolo con una corda, come mostrato nello schizzo; il parallelepipedo scivola lentamente, a velocità costante, sul pavimento orizzontale. Il parallelepipedo è fatto di un materiale omogeneo. È possibile effettuare misurazioni a partire dallo schizzo (su una pagina separata), supponendo che le dimensioni e le distanze riportate su di esso siano corrette entro un fattore di scala sconosciuto. Per aiutarti nel caso in cui non abbia accesso a una stampante e debba leggere i testi del problema direttamente dallo schermo del computer, nel diagramma sono mostrate alcune linee tratteggiate ausiliarie (che potrebbero essere utili oppure no). i) (2 punti) Determina il coefficiente di attrito tra il parallelepipedo e il pavimento. ii) (2 punti) Determina la massa del parallelepipedo sapendo che la massa del drone è $m = 1\ \text{kg}$. iii) (2 punti) In seguito studieremo il volo di un drone in un'atmosfera adiabatica. In un'atmosfera adiabatica, i pacchetti d'aria si muovono continuamente verso l'alto o verso il basso e, nel farlo, si espandono o si contraggono adiabaticamente. Si può dimostrare che, in un'atmosfera adiabatica, la temperatura è una funzione lineare dell'altezza $z$: $T = T_0 - zg/c_p$, dove $T_0 = 293\ \text{K}$ è la temperatura al suolo, $c_p = 1.00\ \text{J g}^{-1}\text{K}^{-1}$ è il calore specifico dell'aria a pressione costante e $g = 9.81\ \text{m/s}^2$. Determina la dipendenza della densità dell'aria $\rho$ in funzione dell'altezza, in termini della densità $\rho_0$ al livello del suolo ($z = 0$), del calore specifico dell'aria a volume costante $c_v = 0.718\ \text{J g}^{-1}\text{K}^{-1}$ e delle altre grandezze definite in precedenza. iv) (3 punti) Supponendo che l'altezza massima di volo $z_\text{max}$ di un drone senza carico sia limitata dalla potenza del suo motore, determina $z_\text{max}$ sapendo che la potenza è appena sufficiente perché il drone sollevi da terra un carico pari al 50% della sua massa. Si può trascurare l'effetto della turbolenza sulla spinta del drone.
-
 
 <!--fig:start-->
 ![[_attachments/2020 NBPhO2020_english/2020 NBPhO2020_english_p5_f5.png]]

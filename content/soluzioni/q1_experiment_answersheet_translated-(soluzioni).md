@@ -11,7 +11,7 @@ title: IPhO 2011 · Problema 1 · Sperimentale · Foglio risposte · Soluzioni
 
 ## Prove collegate (stessa cartella)
 
-- [[q1_experiment_question_translated|IPhO 2011 — Sperimentale — Q1]]
-- [[q2_experiment_question_translated|IPhO 2011 — Sperimentale — Q2]]
+- [[Q1_Experiment_Question_translated|IPhO 2011 — Sperimentale — Q1]]
+- [[Q2_Experiment_Question_translated|IPhO 2011 — Sperimentale — Q2]]
 
 #kg/soluzione

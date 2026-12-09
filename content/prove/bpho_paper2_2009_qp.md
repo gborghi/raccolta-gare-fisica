@@ -39,7 +39,6 @@ Domanda compulsoria, con brevi quesiti indipendenti:
 - p) Spiegare qualitativamente usando onde sonore come esempio, cosa si intende per: (i) effetto Doppler; (ii) fenomeno dei battimenti; (iii) onde stazionarie.
 - q) Cos'è una linea di campo magnetico? Disegnare le linee di campo magnetico in un piano perpendicolare a: (i) una corrente $I$ in un filo rettilineo infinito; (ii) l'asse di un magnete a barra a un'estremità.
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2009_QP/BPhO_Paper2_2009_QP_p3_f1.png]]
 *Tracce oscilloscopio con segnale radar*

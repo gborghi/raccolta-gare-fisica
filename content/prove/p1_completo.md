@@ -153,7 +153,7 @@ donde $\rho_a$ es la densidad del aire y $R$ el radio del perdigón.
 
 **P1.- Torre di perditori  paragrafo (b)**
 
-In seguito ammetteremo che le gocce sferiche di piombo fonduto si formano praticamente all'uscita del deposito dalla parte superiore della torre e iniziano a cadere a velocità zero. Il movimento di queste gocce non è un caduto libero, poiché oltre al loro peso, su di loro agiscono la spinta idrostatica $E$ e la forza di resistenza (frizione) $F_r$ esercitata dal fluido in cui si muovono (aria). La forza $F_r$ è proporzionale al quadrato della velocità del perditore $v$:
+In seguito ammetteremo che le gocce sferiche di piombo fonduto si formano praticamente all'uscita del deposito dalla parte superiore della torre e iniziano a cadere a velocità zero. Il movimento di queste gocce non è un caduto libero, poiché oltre al loro peso, su di loro agiscono la spinta idrostatica $E$ e la forza di resistenza (attrito) $F_r$ esercitata dal fluido in cui si muovono (aria). La forza $F_r$ è proporzionale al quadrato della velocità del perditore $v$:
 
 $$F_r = \frac{1}{4}\pi R^2 \rho_a v^2$$
 

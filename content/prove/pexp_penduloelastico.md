@@ -1,5 +1,5 @@
 ---
-title: Spagna 2024 · Prova sperimentale · Pendolo elastico
+title: Spagna · Prova sperimentale · Pendolo elastico
 tipo: prova
 tags:
   - kg/prova
@@ -12,7 +12,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -52,7 +52,7 @@ $\Delta l$, from which the value of g can be obtained. (one point)
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pipe-tube,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pipe-tube,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -96,7 +96,7 @@ Tip, as shown in Figure 4a. Use the clamp to secure the end of the tip that has 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -182,7 +182,7 @@ Insert 3 washers into it (Figure 4c). Measure the new length of the spring, $l$;
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -225,7 +225,7 @@ When the spring is displaced vertically, after a few elastic oscillations, it de
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -265,7 +265,7 @@ It's better suited. (three points)
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -302,7 +302,7 @@ It's better suited. (three points)
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -342,7 +342,7 @@ It's better suited. (three points)
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -385,7 +385,7 @@ The following is the list of the following: (a) the number of days
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -428,7 +428,7 @@ and of the mass, $m_\text{res}$, which is suspended from the spring when this co
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna 2024 · Prova sperimentale · Pendolo elastico — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
+<span class="atom-split" id="q10" data-atom="q10" data-title="Spagna · Prova sperimentale · Pendolo elastico — Quesito 10" data-tags="kg/prova,paese/Spagna,comp/Spagna,object/spring,object/pendulum,topic/oscillations-e-waves,topic/newtonian-mechanics,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

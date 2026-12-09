@@ -62,7 +62,6 @@ Para terminar, añadamos un poco de fantasía e imaginación. Un jugador de la N
 | Aceleración de la gravedad en la superficie de la Tierra | $g_T = 9{,}81\ \text{m/s}^2$ |
 | Constante de Gravitación Universal | $G = 6{,}674 \times 10^{-11}\ \text{N\,m}^2\,\text{kg}^{-2}$ |
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
@@ -121,7 +120,6 @@ Per concludere, aggiungiamo un po' di fantasia e immaginazione. Un giocatore NBA
 | Aceleración de la gravedad en la superficie de la Tierra | $g_T = 9{,}81\ \text{m/s}^2$ |
 | Constante de Gravitación Universal | $G = 6{,}674 \times 10^{-11}\ \text{N\,m}^2\,\text{kg}^{-2}$ |
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
@@ -178,7 +176,6 @@ To conclude, let's add a bit of fantasy and imagination. An NBA player can jump 
 | Acceleration due to gravity at Earth's surface | $g_T = 9{,}81\ \text{m/s}^2$ |
 | Universal gravitational constant | $G = 6{,}674 \times 10^{-11}\ \text{N\,m}^2\,\text{kg}^{-2}$ |
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
@@ -225,7 +222,6 @@ Determina:
 
 $$\vec{g}(\vec{r}) = \begin{cases} -G\,\dfrac{m_c}{r^2}\,\hat{r} & \text{si } r > r_c \\[6pt] \vec{0} & \text{si } r < r_c \end{cases}$$
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Oscillations & Waves]]
@@ -267,7 +263,6 @@ Determina:
 
 $$\vec{g}(\vec{r}) = \begin{cases} -G\,\dfrac{m_c}{r^2}\,\hat{r} & \text{si } r > r_c \\[6pt] \vec{0} & \text{si } r < r_c \end{cases}$$
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Oscillations & Waves]]
@@ -307,7 +302,6 @@ The following table shows the results of the evaluation:
 **Help:** It can be shown that the gravitational field created by a thin spherical shell (hollow sphere) of mass $m_c$ and radius $r_c$ at a point $P$ located at a distance $r$ from its centre $O$ is:
 
 $$\vec{g}(\vec{r}) = \begin{cases} -G\,\dfrac{m_c}{r^2}\,\hat{r} & \text{si } r > r_c \\[6pt] \vec{0} & \text{si } r < r_c \end{cases}$$
-
 
 ---
 

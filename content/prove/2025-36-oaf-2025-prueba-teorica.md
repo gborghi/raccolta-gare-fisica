@@ -167,7 +167,6 @@ $$m'_{\text{combustible}} = \frac{(E_{cf} - E_{c0})/\eta}{E_{\text{combustible}}
 36 OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
 
-
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p2_f1.png]]
 *Manovra slingshot gravitazionale attorno a Venere*
@@ -258,7 +257,6 @@ La quantità di combustibile necessaria per ottenere l'incremento di velocità f
 $$m'_{\text{combustible}} = \frac{(E_{cf} - E_{c0})/\eta}{E_{\text{combustible}}} = \frac{1{,}58\times10^{13}\ /\ 0{,}85}{25\times10^6} \quad\Rightarrow\quad m'_{\text{combustible}} = 7{,}41\times10^5\ \text{kg} = 741\ \text{t} \quad (13)$$
 
 36ª Olimpiade Spagnola di Fisica - Fase di Aragona
-
 
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p2_f1.png]]
@@ -555,7 +553,6 @@ $$f = \frac{v}{2\left[\sqrt{d_{AF}^2 + (d_{FF'} + d_{Aa'})^2} - \sqrt{d_{AF}^2 +
 
 36 OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
-
 
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p6_f2.png]]
@@ -931,7 +928,6 @@ f)
 Las líneas de fuerza creadas por estas dos cargas puntuales son las de la figura 1 del enunciado.
 
 Figura 5
-
 
 <!--fig:start-->
 ![[_attachments/2025 36 OAF 2025 PRUEBA TEORICA/2025 36 OAF 2025 PRUEBA TEORICA_p9_f4.png]]

@@ -118,7 +118,7 @@ $$U = -\frac{3GM^2}{5R}.$$
 
 Calcoli il valore dell'autoenergia gravitazionale del Sole, $U_\odot$.
 
-*(Aiuto: si prenda una guscio sferico di raggio $r$ e spessore $dr$, si calcoli l'energia potenziale $dU$ di tale guscio nel campo gravitazionale della massa sferica interna, e si integri da $r=0$ a $r=R$.)*
+*(Aiuto: si prenda un guscio sferico di raggio $r$ e spessore $dr$, si calcoli l'energia potenziale $dU$ di tale guscio nel campo gravitazionale della massa sferica interna, e si integri da $r=0$ a $r=R$.)*
 
 Secondo il meccanismo di Kelvin-Helmholtz, il Sole si è contratto fino al suo stato attuale partendo da una nube iniziale le cui parti erano infinitamente distanti e in quiete. In una contrazione gravitazionale, metà dell'energia potenziale gravitazionale persa si trasforma in radiazione e l'altra metà in calore.
 

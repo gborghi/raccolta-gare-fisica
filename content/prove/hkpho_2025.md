@@ -1392,10 +1392,10 @@ Suppose a straight narrow tunnel is dug through the Earth to connect Hong Kong a
 
 **Problema 3 — Tunnel gravitazionale e teorema delle gusce**
 
-La legge di gravitazione universale di Newton vale solo per due oggetti puntiformi. Tuttavia, per oggetti di dimensioni finite con distribuzioni di massa simmetriche sfericamente, le forze gravitazionali restano semplici grazie al seguente *teorema della guscio*. La forza gravitazionale esercitata da un guscio sferico sottile (di spessore trascurabile) a densità di massa uniforme su una piccola massa di prova
+La legge di gravitazione universale di Newton vale solo per due oggetti puntiformi. Tuttavia, per oggetti di dimensioni finite con distribuzioni di massa simmetriche sfericamente, le forze gravitazionali restano semplici grazie al seguente *teorema del guscio*. La forza gravitazionale esercitata da un guscio sferico sottile (di spessore trascurabile) a densità di massa uniforme su una piccola massa di prova
 
-- (i) è uguale a quanto accadrebbe se tutta la sua massa fosse concentrata nel suo centro, se la massa di prova si trova all'esterno della guscio, e
-- (ii) è zero (nessuna forza gravitazionale netta) se la massa di prova si trova all'interno della guscio.
+- (i) è uguale a quanto accadrebbe se tutta la sua massa fosse concentrata nel suo centro, se la massa di prova si trova all'esterno del guscio, e
+- (ii) è zero (nessuna forza gravitazionale netta) se la massa di prova si trova all'interno del guscio.
 
 ![[HKPhO_2025_Q23_fig1.png]]
 

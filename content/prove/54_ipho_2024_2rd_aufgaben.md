@@ -61,7 +61,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p2_f1.png]]
 *Abb. 1: serbatoio cilindrico con getto*
@@ -160,7 +159,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p4_f3.png]]
 *Abb. 2: bottiglie con linea di messa a fuoco*
@@ -176,7 +174,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2 Due immagini (problema MC) Si scatta una foto di una bella bottiglia per bevande con la fotocamera di un telefono cellulare; la bottiglia si trova a una distanza di circa 35 cm dalla fotocamera. Nella foto, lo sfondo, situato a circa 5,8 m di distanza, appare sfocato. Se ora si colloca una lente direttamente davanti alla fotocamera, allora nello scatto lo sfondo appare nitido attraverso la lente. Fig. 2. Foto della bottiglia per bevande senza lente (a sinistra) e con lente (a destra). La lente si riconosce dal bordo ed è situata nella parte sinistra della foto a destra. Qual è la lunghezza focale della lente? Nota: le lunghezze focali positive indicano lenti convergenti, quelle negative lenti divergenti. A circa $-35$ cm B circa $-18$ cm C circa 35 cm D circa 58 cm Sezione risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p4_f3.png]]
@@ -226,7 +223,6 @@ $6{,}6 \cdot 10^7\ \text{A V}^{-1}\,\text{m}^{-1}$
 Answer section
 Calculations and explanations
 Correct answer:
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p5_f4.png]]
@@ -308,7 +304,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p6_f5.png]]
 *fotografia impianto eolico*
@@ -324,7 +319,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 4 Potenza delle turbine eoliche (problema MC) (5 punti) Le turbine eoliche generano energia elettrica sfruttando l'energia del vento per azionare i generatori. A una velocità del vento moderata, la potenza resa disponibile dal vento per una turbina, e quindi la potenza teoricamente massima utilizzabile, è $P$. Quale potenza resa disponibile dal vento per la turbina si ottiene quando la velocità del vento viene raddoppiata? A $2P$ B $3P$ C $4P$ D $8P$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p6_f5.png]]
@@ -384,7 +378,6 @@ Calculations and explanations
 Calculations and explanations (continued)
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p7_f6.png]]
 *Abb. 3: temperatura θ vs tempo t*
@@ -400,7 +393,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 5 Bollitore con cubetto di ghiaccio (problema MC) (5 punti). L'acqua viene riscaldata in un bollitore. Durante il riscaldamento, un cubetto di ghiaccio alla temperatura $\vartheta_0 = 0\ ^\circ\text{C}$ viene gettato nell'acqua. La Figura 3 mostra la temperatura dell'acqua in funzione del tempo. Inizialmente, la temperatura dell'acqua è uguale alla temperatura ambiente e, in ogni istante, si può supporre che sia la stessa in tutto il bollitore. 50 100 150 200 250 30 40 50 60 70 80 90 0 20 $t$ / s $\vartheta$ / $^\circ$C Fig. 3. Temperatura $\vartheta$ nel bollitore in funzione del tempo di riscaldamento $t$. La potenza termica del bollitore è di 900 W. Per il calore specifico dell'acqua si può usare il valore $c = 4{,}2\ \text{kJ kg}^{-1}\,\text{K}^{-1}$, e per il calore specifico di fusione (o entalpia di fusione) del ghiaccio $h = 335\ \text{kJ kg}^{-1}$. Qual era la massa del cubetto di ghiaccio quando è stato gettato nell'acqua? A 16 g B 26 g C 56 g D 145 g Sezione risposta Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p7_f6.png]]
@@ -448,7 +440,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p9_f7.png]]
 *circuiti LC separati con frequenze f1 e f2*
@@ -468,7 +459,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 6 Circuiti oscillanti (problema a scelta multipla) (5 punti) Un circuito costituito da un induttore ideale e da un condensatore ideale è chiamato circuito oscillante (circuito LC). I due circuiti oscillanti elettrici mostrati sopra, con la stessa induttanza $L$ ma capacità diverse $C_i$, oscillano completamente senza resistenza alle frequenze indicate. $C_1$ $L$ $f_1 = f$ $L$ $C_2$ $f_2 = \tfrac{4}{3}f$ Qual è la frequenza di oscillazione $f_{12}$ (frequenza naturale) del seguente sistema accoppiato? $L$ $C_2$ $C_1$ $f_{12}$ = ??? A $\tfrac{2}{3}f$ B $\tfrac{3}{4}f$ C $\tfrac{4}{5}f$ D $\tfrac{5}{4}f$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p9_f7.png]]
@@ -526,7 +516,6 @@ Long-answer problems
 Work on the following three problems likewise in the boxes provided for them. Unlike the
 multiple-choice problems, no answer options are given. Describe your solution method in such a way
 that it is easy to follow but not unnecessarily long. So if, for example, you use the law of conservation of energy, write this down briefly.
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p10_f9.png]]
@@ -634,7 +623,6 @@ Result for the number of cylinders:
 Calculations and explanations
 Calculations and explanations
 
-
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p11_f10.png]]
 *Abb. 5: cilindro in acqua schema*
@@ -654,7 +642,6 @@ Calculations and explanations
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 8 Cilindri nell'acqua (18 punti) Un tubo cilindrico, chiuso sul fondo, è parzialmente riempito d'acqua di densità $1000\ \text{kg m}^{-3}$. Il diametro interno del tubo è $(5{,}6 \pm 0{,}1)$ cm. Nell'acqua, come mostrato schematicamente nella Figura 5, si trovano diversi cilindri collegati rigidamente tra loro da aste sottili. I cilindri sono tutti realizzati con lo stesso materiale e hanno le stesse dimensioni. Il cilindro più basso inizialmente poggia sul fondo del tubo. Tirando il filo, i cilindri vengono sollevati. Il grafico della Figura 6 mostra la forza $F$ necessaria per il sollevamento in funzione dell'altezza di sollevamento $h$. Al valore massimo di $h$, tutti i cilindri sono al di sopra della superficie dell'acqua. In tutti i problemi, si trascuri l'estensione delle aste sottili che collegano i cilindri. 8.a) Spiegare fisicamente la forma della curva della forza e determinare il numero di cilindri nel tubo. (5,0 punti) 8.b) Determinare le seguenti grandezze (13,0 punti) • il volume d'acqua $V_W$ nel tubo • la densità $\rho$ del materiale dei cilindri • il raggio $r$ dei cilindri • la lunghezza $l$ dei cilindri $F$ $r$ $l$ Fig. 5. Disegno schematico dei cilindri nel tubo. 10 20 30 40 1,0 2,0 3,0 4,0 5,0 6,0 $h$ / cm $F$ / N Fig. 6. Forza $F$ necessaria per il sollevamento in funzione dell'altezza di sollevamento $h$. Risposta sezione 8.a) Calcoli e spiegazioni Risultato per il numero di cilindri: 8.b) Calcoli e spiegazioni Calcoli e spiegazioni
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p11_f10.png]]
@@ -783,7 +770,6 @@ Additional worksheet
 Additional worksheet
 Additional worksheet
 Graph paper
-
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben/54_IPhO_2024_2Rd_Aufgaben_p19_f12.png]]

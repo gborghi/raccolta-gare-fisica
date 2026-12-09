@@ -139,7 +139,7 @@ Qual è la configurazione di cui sopra con la rigidità equivalente $k_{eq}$ pi�
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2025_en/2nd_round_2025_en_p3_f1.png]]
-*Quattro configurazioni di primavera A B C D*
+*Quattro configurazioni di molla A B C D*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]

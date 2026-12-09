@@ -198,7 +198,6 @@ Carry out the numerical calculations using the following values: mirror diameter
 
 Un prototipo molto elementare di motore elettrico può essere costituito da una ruota conduttrice posta in un campo magnetico. La ruota mostrata in figura è formata da un cerchione con 4 raggi uguali di lunghezza $\ell$, ciascuno di resistenza $R$, mentre la resistenza del resto del circuito è trascurabile. Due contatti striscianti collegano l'asse e il cerchione ad una batteria di f.e.m. $V$. Il campo magnetico $\vec B$ è uniforme e perpendicolare al piano della ruota, come mostrato in figura.
 
-
 1. Si determini la polarità della batteria e il valore $V_0$ della f.e.m. della batteria affinché il motore tenga sollevato l'oggetto di massa $M$ come indicato in figura.
 2. Si dimostri che quando la ruota si muove a velocità angolare $\omega$, ai capi di ciascun raggio si determina una f.e.m. indotta $\mathcal{E} = \tfrac12\,\ell^2 B\omega$, indicandone il verso, a seconda che la rotazione faccia salire o scendere l'oggetto appeso al filo.
 3. Messo in moto il motore, con $V > V_0$, dopo una brevissima fase transitoria l'oggetto viene sollevato a velocità costante; si calcoli tale velocità.
@@ -228,7 +227,6 @@ Weightlifting (electric motor with wheel in a magnetic field)
 **PROBLEM No. 3 — Weightlifting** *(100 Points)*
 
 A very elementary prototype of an electric motor can consist of a conducting wheel placed in a magnetic field. The wheel shown in the figure is made up of a rim with 4 equal spokes of length $\ell$, each having a resistance of $R$, while the resistance of the rest of the circuit is negligible. Two slip contacts connect the axle and the rim to a battery with an e.m.f. of $V$. The magnetic field $\vec B$ is uniform and perpendicular to the plane of the wheel, as shown in the figure.
-
 
 1. Determine the polarity of the battery and the value $V_0$ of the battery's emf so that the motor keeps the object of mass $M$ lifted as shown in the figure.
 2. Prove that when the wheel moves with angular velocity $\omega$, an induced emf $\mathcal{E} = \tfrac12\,\ell^2 B\omega$ is generated across the ends of each spoke, indicating its direction depending on whether the rotation causes the object suspended from the string to rise or fall.

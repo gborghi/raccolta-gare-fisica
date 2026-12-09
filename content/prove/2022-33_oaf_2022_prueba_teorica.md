@@ -560,7 +560,6 @@ se ensayan técnicas de desviación, como es el caso del proyecto DART de la NAS
 33 OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
 
-
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p2_f1.png]]
 *Meteorite in caduta verso la Terra*
@@ -639,7 +638,6 @@ $'$ $'$ + +
 (8) Riorganizzando e semplificando l'espressione (8), otteniamo un'equazione di secondo grado per m', ( ) ( ) 2 2 2 4 2 0 T T T T R r m mR R r m rR m $'$ $'$ $-$ + $-$ $-$ = (9) Da cui ( ) 2 2 4 2 T T T T R R rR m m r R $\pm$ + $'$ = $-$ (10) Poiché r > RT, la soluzione con il segno “-” non ha significato fisico, poiché darebbe un valore negativo di m'; pertanto, ( ) 2 2 4 2 0,06 T T T T R R rR m m m r R + + $'$ = = $-$ (11)
 e)
 Il raggio del meteorite Dibiasky è 3 5 km 5 10 m D R = = $\cdot$ e la sua densità è 3 3 3 2,5 g/cm 2,5 10 kg/m $\rho$ = = $\cdot$ . Il suo volume sarà dato da 3 4 3 D V R $\pi$ = (12) Pertanto la sua massa sarà 3 4 3 D m V R $\rho$ $\pi\rho$ = = $\Rightarrow$ 15 1,3 10 kg m = $\cdot$ (13) f) Sostituendo m nell'espressione (11) otteniamo 13 7,8 10 kg $m'$ = $\cdot$ La tecnologia attuale non consente di mettere in orbita una massa così grande. Una possibile soluzione alternativa, suggerita nel film “Don't Look Up”, sarebbe inviare cariche nucleari che esplodano sulla superficie del meteorite, in modo che il materiale espulso dall'esplosione produca un impulso tale da provocare una deviazione sufficiente. In ogni caso, ci muoviamo entro i limiti della fantascienza, sebbene attualmente si stiano sperimentando tecniche di deviazione, come nel caso del progetto DART della NASA. 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA
-
 
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p2_f1.png]]
@@ -1328,7 +1326,6 @@ T =
 33 OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
 
-
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p5_f3.png]]
 *Tre sfere cariche su asta non conduttrice*
@@ -1370,7 +1367,6 @@ d)
 Nell'espressione (2) si osserva che la forza F è proporzionale alla distanza x di separazione dalla posizione di equilibrio, e ha verso opposto, in modo simile a una forza elastica F Kx = $-$; da ciò possiamo determinare la “costante elastica” K del sistema, 2 3 1 4 4 o q x Kx d $\pi\epsilon$ = $\Rightarrow$ 2 3 1 4 4 o q K d $\pi\epsilon$ = (4) La frequenza angolare di oscillazione attorno alla posizione di equilibrio sarà data da K m $\omega$ = $\Rightarrow$ 2 3 1 4 4 o q md $\omega$ $\pi\epsilon$ = (5)
 e)
 Il tempo che la particella C impiegherà per andare da A a O sarà un quarto del periodo T, il tempo che impiega per compiere un'oscillazione completa e tornare ad A. Partendo dall'espressione (5) si ottiene 3 2 (1/ 4 ) o md T q $\pi$ $\pi$ $\omega$ $\pi\epsilon$ = = (6) Pertanto il tempo per andare da A a O sarà 4 T t = $\Rightarrow$ 3 4 (1/ 4 ) o md t q $\pi$ $\pi\epsilon$ = (7) f) Esprimendo q, m e d in unità del Sistema Internazionale e sostituendo nell'espressione (6) si ottiene 3,31s T = 33 OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA
-
 
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p5_f3.png]]
@@ -2134,7 +2130,6 @@ figura 1). La interferencia de estas ondas sólo sería constructiva cuando se c
 tipo onda estacionaria para la luz en las dimensiones transversales del núcleo. Esta condición conduce a
 una cuantización de los posibles ángulos de propagación de la luz respecto al eje de la f
 
-
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p7_f4.png]]
 *Sezione trasversale fibra ottica con angoli*
@@ -2186,7 +2181,6 @@ d)
 La separazione temporale minima tra due impulsi consecutivi, affinché non si sovrappongano nel rilevatore, è esattamente T. Ciò corrisponde a una frequenza massima di trasmissione degli impulsi T f 1 max = $\Rightarrow$ MHz 47 max $\approx$ f Per aumentare max f è necessario ridurre T, cioè t $\Delta$. ( ) rev nuc rev nuc rev nuc 0 0 max 1 n n n c n L n n t t t t $-$ =
 
 $-$ = $-$ = $\Delta$ Pertanto, per una L data, un aumento della frequenza max f richiede: ridurre la differenza di indici tra nucleo e rivestimento, rev nuc n n $-$ . Nel nostro problema, 005 , 0 rev nuc = $-n$ n . Se, per esempio, la differenza fosse 001 0 rev nuc , n n = $-$ , t $\Delta$ si ridurrebbe di un fattore 5 e max f aumenterebbe a circa 120 MHz. 33 OLIMPIADE SPAGNOLA DI FISICA FASE DI ARAGONA Nota: nelle fibre reali la luce non può propagarsi confinata per qualsiasi angolo max $\theta$ $\theta$ < , ma solo per alcuni angoli specifici, corrispondenti ai cosiddetti modi di propagazione della fibra. Per comprendere qualitativamente questo fenomeno, basta affrontare il problema dal punto di vista di un osservatore che viaggiasse parallelamente all'asse della fibra e con la stessa velocità di avanzamento della luce lungo tale asse. Questo osservatore vedrebbe la luce propagarsi lungo una traiettoria rettilinea perpendicolare all'asse e subire riflessioni ripetute ai confini nucleo-rivestimento (verso l'alto e verso il basso nella figura 1). L'interferenza di queste onde sarebbe costruttiva solo quando fosse soddisfatta una condizione di tipo onda stazionaria per la luce nelle dimensioni trasversali del nucleo. Questa condizione porta a una quantizzazione degli angoli possibili di propagazione della luce rispetto all'asse di f
-
 
 <!--fig:start-->
 ![[_attachments/2022 33_oaf_2022_prueba_teorica/2022 33_oaf_2022_prueba_teorica_p7_f4.png]]

@@ -27,7 +27,6 @@ Use os parâmetros do enunciado ($d$, $q$) e $K$ como constante de Coulomb.
 
 > *Referência geométrica:* os átomos 1–8 estão nos vértices do cubo de aresta $d$. Distâncias relevantes: átomo 6 ao átomo 2 (aresta) $= d$; átomo 6 ao átomo 4 (diagonal de face) $= d\sqrt{2}$; átomo 6 ao átomo 3 (diagonal espacial) $= d\sqrt{3}$.
 
-
 ---
 
 **Topic:** [[Electrostatics]]
@@ -51,7 +50,6 @@ Utilizzare i parametri dell'enunciato ($d$, $q$) e $K$ come costante di Coulomb.
 
 > *Riferimento geometrico:* gli atomi da 1 a 8 si trovano ai vertici del cubo di spigolo $d$. Distanze rilevanti: atomo 6-atomo 2 (spigolo) $= d$; atomo 6-atomo 4 (diagonale della faccia) $= d\sqrt{2}$; atomo 6-atomo 3 (diagonale spaziale) $= d\sqrt{3}$.
 
-
 ---
 
 **Topic:** [[Electrostatics]]
@@ -73,7 +71,6 @@ Whereas the only forces acting on the crystal are of an electrostatic nature and
 Use the parameters of the statement ($d$, $q$) and $K$ as Coulomb constant.
 
 > *Geometric reference: * the atoms 18 are at the vertices of the $d$ edge cube. The following distances are relevant: atom 6 to atom 2 (arest) $= d$; atom 6 to atom 4 (face diagonal) $= d\sqrt{2}$; atom 6 to atom 3 (spatial diagonal) $= d\sqrt{3}$.
-
 
 ---
 
@@ -97,7 +94,6 @@ b) Determine o ângulo (em graus) entre o eixo $y$ e a força que atua na carga 
 
 (Usar a mesma geometria do cristal cúbico das Questões 1–3.)
 
-
 ---
 
 **Topic:** [[Electrostatics]]
@@ -115,7 +111,6 @@ b) Determina l'angolo (in gradi) tra l'asse $y$ e la forza che agisce sulla cari
 
 (Utilizzare la stessa geometria del cristallo cubo delle domande 13.)
 
-
 ---
 
 **Topic:** [[Electrostatics]]
@@ -131,7 +126,6 @@ b) Determina l'angolo (in gradi) tra l'asse $y$ e la forza che agisce sulla cari
 (b) Determine the angle (in degrees) between the $y$ axis and the force acting on load 1 due to load 7.
 
 (Using the same cubic crystal geometry as Question 13.)
-
 
 ---
 
@@ -159,7 +153,6 @@ Para cada arranjo, calcule a **densidade de empacotamento** $\eta$, definida com
 > *Dica:* No caso hexagonal, a célula primitiva é um losango com lado $2R$ e ângulo interno $60°$; contém o equivalente a 1 disco. No caso quadrado, a célula primitiva é um quadrado de lado $2R$; contém também o equivalente a 1 disco.
 
 $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} = \frac{\pi}{4} \approx 0{,}79$$
-
 
 ---
 
@@ -189,7 +182,6 @@ Per ogni sistema calcola **densità di imballaggio** $\eta$, definita come frazi
 
 $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} = \frac{\pi}{4} \approx 0{,}79$$
 
-
 ---
 
 > **Context  Diffrazione di Bragg**
@@ -216,7 +208,6 @@ For each arrangement, calculate the **packing density** $\eta$, defined as the f
 *Tip:* In the hexagonal case, the primitive cell is a rhombus with side $2R$ and interior angle $60°$; it contains the equivalent of 1 disk. In the square case, the primitive cell is a square with side $2R$; it also contains the equivalent of 1 disk.
 
 $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} = \frac{\pi}{4} \approx 0{,}79$$
-
 
 ---
 
@@ -246,7 +237,6 @@ Note que essa família de planos não é a única possível.
 
 **Calcule $d$ em função de $r$.**
 
-
 ---
 
 **Topic:** [[Wave Optics]]
@@ -266,7 +256,6 @@ Si noti che questa famiglia di piani non è l'unica possibile.
 
 **Calcola $d$ in funzione di $r$.**
 
-
 ---
 
 **Topic:** [[Wave Optics]]
@@ -284,7 +273,6 @@ The figure shows an arrangement of ions in a cubic crystal of NaCl. The dotted l
 Note that this family of plans is not the only possible one.
 
 **Calculate $d$ as a function of $r$.**
-
 
 ---
 
@@ -311,7 +299,6 @@ b) Para que valores de $\theta$ os raios refletidos produzirão **interferência
 > *Condição de Bragg:* interferência construtiva ocorre quando
 > $$2d\sin\theta = n\lambda, \qquad n = 1, 2, 3, \ldots$$
 > onde $\lambda$ é o comprimento de onda dos raios-x.
-
 
 ---
 
@@ -340,7 +327,6 @@ b) Per quali valori $\theta$ i raggi riflessi producono **interferenza costrutti
 > $$2d\sin\theta = n\lambda, \qquad n = 1, 2, 3, \ldots$$
 > dove $\lambda$ è la lunghezza d'onda dei raggi x.
 
-
 ---
 
 > **Context  Calcio (Questioni 68)**
@@ -366,7 +352,6 @@ The figure shows incident x-rays and reflected by the electrons in the atoms con
 > * Bragg condition:* constructive interference occurs when
 > $$2d\sin\theta = n\lambda, \qquad n = 1, 2, 3, \ldots$$
 > where $\lambda$ is the wavelength of the x-rays.
-
 
 ---
 
@@ -401,7 +386,6 @@ A largura da baliza é $7{,}32\,\text{m}$ (postes a $3{,}66\,\text{m}$ de cada l
 
 **Calcule em que ponto cada bola cruza a linha do gol e qual a velocidade de cada uma.**
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -424,7 +408,6 @@ La larghezza della puntata è $7{,}32\,\text{m}$ (postate $3{,}66\,\text{m}$ su 
 
 **Calcule em que ponto cada bola cruza a linha do gol e qual a velocidade de cada uma.**
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -445,7 +428,6 @@ Training is done with wet grass. Consider:
 The width of the bearing shall be $7{,}32\,\text{m}$ (post at $3{,}66\,\text{m}$ on either side of the centre).
 
 **Calculate at what point each ball crosses the goal line and what the speed of each one is.**
-
 
 ---
 
@@ -472,7 +454,6 @@ Da análise do vídeo (<http://www.youtube.com/watch?v=nNc-YiUzi2g>) estima-se q
 > *Lembrete:* no lançamento oblíquo sem resistência do ar,
 > $$x = v_0 \cos\alpha \cdot t, \qquad t_\text{voo} = \frac{2\,v_0\sin\alpha}{g}.$$
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -493,7 +474,6 @@ Da análise do vídeo (<http://www.youtube.com/watch?v=nNc-YiUzi2g>) estima-se q
 > *Ricorda:* nel lancio oblique senza resistenza all'aria,
 > $$x = v_0 \cos\alpha \cdot t, \qquad t_\text{voo} = \frac{2\,v_0\sin\alpha}{g}.$$
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -512,7 +492,6 @@ From the video analysis (http://www.youtube.com/watch?v=nNc-YiUzi2g>) it is esti
 
 > *Remember: * in the oblique launch without air resistance,
 > $$x = v_0 \cos\alpha \cdot t, \qquad t_\text{voo} = \frac{2\,v_0\sin\alpha}{g}.$$
-
 
 ---
 

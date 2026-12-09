@@ -110,7 +110,6 @@ d) Determine si el hombre se moja
 haciendo todos los cálculos que sean
 necesarios.
 
-
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p3_f1.png]]
 *persona che salta in un fiume*
@@ -134,7 +133,6 @@ c) Calcoli la massima estensione del
 molla.
 d) Determina se l'uomo si bagna
 Effettuando tutti i calcoli necessari.
-
 
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p3_f1.png]]
@@ -320,7 +318,6 @@ d)
 $v_x = \dfrac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$
 3
 
-
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p4_f2.png]]
 *pendolo e massa su molla orizzontale*
@@ -415,7 +412,6 @@ c)
 $a_x(t) = 0\ \text{m/s}^2$, $\quad a_y(t) = -g$ $v_x(t) = v_0 \cos(\alpha) + v_x$, $\quad v_y(t) = -g\,t + v_0 \sin(\alpha)$ $x(t) = [v_0 \cos(\alpha) + v_x]\,t$, $\quad y(t) = -\dfrac{g}{2}t^2 + v_0 \sin(\alpha)\,t$ Dove i valori delle costanti sono gli stessi di quelli specificati nel punto a). 3
 d)
 $v_x = \dfrac{5000\ \text{m}}{t_{f2}} - v_0 \cos(\alpha) = 76{,}795\ \text{m/s}$ 3
-
 
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p4_f2.png]]
@@ -644,7 +640,6 @@ Sí se moja
 
 2
 
-
 <!--fig:start-->
 *sistema di riferimento e muraglia città*
 <!--fig:end-->
@@ -716,7 +711,6 @@ Sì se si bagna
 
 2
 
-
 <!--fig:start-->
 *sistema di riferimento e muraglia città*
 <!--fig:end-->
@@ -786,7 +780,6 @@ d)
 Yes, if it gets wet
 
 2
-
 
 <!--fig:start-->
 *reference system and city wall*
@@ -1324,7 +1317,6 @@ incertidumbre $\sigma_{\bar{t}}$ [s] se tomó como la incertidumbre de las medic
 estándar del promedio es menor que dicha incertidumbre, salvo para las mediciones de $t_1$
 correspondiente a una altura de 220 cm.
 
-
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p20_f5.png]]
 *pendolo e massa su molla orizzontale*
@@ -1816,7 +1808,6 @@ Table 1.I: Measurements of times $t_0$ and $t_1$ for different heights $h_0$. $h
 $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s $t_0$ [s] $\pm 0{,}05$ s $t_1$ [s] $\pm 0{,}05$ s 1 0,70 1,59 0,61 1,45 0,51 1,43 0,50 1,30 0,50 1,18 2 0,67 1,61 0,63 1,56 0,64 1,49 0,59 1,32 0,52 1,28 3 0,67 1,60 0,59 1,47 0,55 1,51 0,57 1,42 0,54 1,21 4 0,61 1,66 0,63 1,55 0,63 1,55 0,59 1,38 0,42 1,21 5 0,68 1,43 0,63 1,45 0,63 1,42 0,58 1,32 0,50 1,25 6 0,71 1,44 0,57 1,51 0,64 1,39 0,53 1,30 0,50 1,23 7 0,61 1,70 0,59 1,50 0,60 1,50 0,55 1,33 0,41 1,22 8 0,65 1,48 0,67 1,46 0,62 1,44 0,48 1,38 0,43 1,25 9 0,61 1,51 0,63 1,41 0,55 1,47 0,56 1,36 0,42 1,19 10 0,65 1,52 0,65 1,53 0,57 1,44 0,56 1,33 0,43 1,24 $\bar{t}$ [s] 0,66 1,55 0,62 1,49 0,59 1,46 0,55 1,34 0,47 1,23 $\sigma_{\bar{t}}$ [s] 0,05 0,09 0,05 0,05 0,05 0,05 0,05 0,05 0,05 0,05
 
 The uncertainty of $h_0$ was taken as the radius of the ball used in the measurements. $\bar{t}$ [s] and $\sigma_{\bar{t}}$ [s] are the mean time and its uncertainty, respectively, of the times $t_0$ and $t_1$. The uncertainty $\sigma_{\bar{t}}$ [s] was taken as the uncertainty of the measurements, since the standard deviation of the mean is smaller than this uncertainty, except for the measurements of $t_1$ corresponding to a height of 220 cm.
-
 
 <!--fig:start-->
 ![[_attachments/2020_1ra_prueba_preparatoria/2020_1ra_prueba_preparatoria_p20_f5.png]]

@@ -282,7 +282,6 @@ Unit of measurement: m. Required precision: 0.5%.
 
 Un cilindro cavo, di raggio $r=10\,\text{cm}$, rotola senza strisciare su una superficie fissa a forma di semicilindro, di raggio $R=1.0\,\text{m}$, sotto l'effetto della gravità. Sia $\theta$ l'angolo formato dalla verticale con la congiungente i centri dei due oggetti, come illustrato in figura. Supponendo che il coefficiente di attrito statico tra cilindro e superficie valga $\mu=0.5$ e che il cilindro parta da $\theta=0$ con velocità pressoché nulla, quanto vale $\theta$ nell'istante in cui il cilindro inizia a strisciare?
 
-
 Unità di misura: °. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -303,7 +302,6 @@ Unità di misura: °. Precisione richiesta: 0.5%.
 **Discharge from the cylinder with friction**
 
 A cable cylinder, with a radius $r=10\,\text{cm}$, rolls without slipping on a fixed semicylinder-shaped surface, with a radius $R=1.0\,\text{m}$, under the influence of gravity. The angle formed by the vertical with the connecting centers of the two objects, as shown in Figure 1, shall be $\theta$. Assuming that the static friction coefficient between cylinder and surface is $\mu=0.5$ and that the cylinder starts at $\theta=0$ at almost no speed, what is the value of $\theta$ in the instant the cylinder starts to crawl?
-
 
 The unit of measurement: °. Precision required: 0.5%.
 

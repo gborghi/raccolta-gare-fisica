@@ -122,7 +122,6 @@ electron a large distance $x$ away from the centre of the ring, find an expressi
 stationary electron. Is the force the same if the electron moves? Explain your answer.
 Why will a charged particle moving in a circular track in a very good vacuum lose energy?
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2008_QP/BPhO_Paper3_2008_QP_p2_f1.png]]
 *lastra di vetro in acqua, tensione superficiale*
@@ -207,7 +206,6 @@ Elettrone
 
 Un protone è vincolato a muoversi lungo una circonferenza di raggio $r$ con velocità angolare $\omega$, all'interno di un anello non conduttore, nel piano $x,y$, Figura 1c1. Si noti che $r\omega \ll c$ è la velocità della luce. Si consideri un elettrone situato a una grande distanza $x$ dal centro dell'anello; si determini un'espressione per la forza agente sull'elettrone fermo. La forza è la stessa se l'elettrone si muove? Spiega la tua risposta. Perché una particella carica che si muove lungo una traiettoria circolare in un vuoto molto buono perderà energia?
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2008_QP/BPhO_Paper3_2008_QP_p2_f1.png]]
 *lastra di vetro in acqua, tensione superficiale*
@@ -289,7 +287,6 @@ $$\frac{I_o}{I_1} = \frac{I_1}{I_2}.$$
 By analysing the diagram Figure 2.1a find evidence to support, or reject, this assertion.
 Explain why your conclusion should be expected on theoretical grounds.
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2008_QP/BPhO_Paper3_2008_QP_p5_f7.png]]
 *intensità sonora in funzione del tempo*
@@ -332,7 +329,6 @@ Si suggerisce che l'intensità massima del suono alla prima riflessione $(I_1)$ 
 $$\frac{I_o}{I_1} = \frac{I_1}{I_2}.$$
 
 Analizzando il diagramma della Figura 2.1a, individua prove a sostegno o a confutazione di questa affermazione. Spiega perché la tua conclusione dovrebbe essere attesa sulla base di considerazioni teoriche.
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2008_QP/BPhO_Paper3_2008_QP_p5_f7.png]]
@@ -437,7 +433,6 @@ Pulse length $0.15\ \text{ms}$
 B
 Pulse inputs
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2008_QP/BPhO_Paper3_2008_QP_p6_f9.png]]
 *circuito con condensatore e sorgente AC*
@@ -498,7 +493,6 @@ Circuito
 Carica $300\ \Omega$ Figura 3.4 Ingresso $2\ \text{V}$ Lunghezza dell'impulso $0.15\ \text{ms}$
 
 Ingressi di impulsi B
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2008_QP/BPhO_Paper3_2008_QP_p6_f9.png]]

@@ -36,7 +36,6 @@ Calcola, con quattro cifre significative:
 
 **b)** La differenza di fase necessaria, prodotta dal regolatore di fase.
 
-
 ---
 
 <!--fig:start-->
@@ -72,7 +71,6 @@ Calculate, with four significant digits:
 
 **b)** The required phase difference produced by the phase regulator.
 
-
 ---
 
 <!--fig:start-->
@@ -105,7 +103,6 @@ Le quantità $d_L$ e $d_V$ rappresentano le distanze medie fra le molecole di ac
 - Costante dei gas: $R = 8{,}3\ \text{J/(mol·K)}$
 - Numero di Avogadro: $N_A = 6{,}0 \times 10^{23}\ \text{mol}^{-1}$
 
-
 ---
 
 **Topic:** [[Kinetic Theory]], [[Thermodynamics]]
@@ -127,7 +124,6 @@ Le quantità $d_L$ e $d_V$ rappresentano le distanze medie fra le molecole di ac
 - Atmospheric pressure: $P_a = 1{,}0 \times 10^5\ \text{N/m}^2$
 - Gas constant: $R = 8{,}3\ \text{J/(mol·K)}$
 - Avogadro's number: $N_A = 6{,}0 \times 10^{23}\ \text{mol}^{-1}$
-
 
 ---
 
@@ -160,7 +156,6 @@ Si può ottenere una tensione a dente di sega $V_0$ ai capi del condensatore $C$
 **e)** Cosa dovresti variare ($R$ e/o SG) per cambiare soltanto l'ampiezza?
 
 **f)** Ti viene fornita un'ulteriore sorgente variabile di tensione continua. Progetta e disegna un nuovo circuito indicando i terminali dove ottenere una tensione che abbia la forma d'onda a dente di sega traslata verticalmente (come indicato in figura 2).
-
 
 ---
 
@@ -196,7 +191,6 @@ Si può ottenere una tensione a dente di sega $V_0$ ai capi del condensatore $C$
 **e)** What should you vary ($R$ and/or SG) to change only the amplitude?
 
 **f)** An additional variable DC voltage source is provided to you. Design and draw a new circuit, indicating the terminals at which a voltage with a vertically shifted sawtooth waveform can be obtained (as shown in Figure 2).
-
 
 ---
 

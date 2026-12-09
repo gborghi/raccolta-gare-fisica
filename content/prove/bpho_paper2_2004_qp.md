@@ -63,7 +63,6 @@ Domanda compulsoria, con brevi quesiti indipendenti:
 
 > *Nota:* alcune cifre/passaggi del PDF sono di difficile lettura per la qualità della scansione; consultare il PDF sorgente per i valori esatti.
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2004_QP/BPhO_Paper2_2004_QP_p5_f5.png]]
 *barca a vela vista laterale*
@@ -120,7 +119,6 @@ Figure 1.3 shows the Moon orbiting the Earth. Why do many of the particle trajec
 Figure 1.4 shows the Moon against the dark night sky on a clear winter night. A narrow section of the Moon shines brightly; the rest of the Moon can be seen. (i) Why is the crescent Moon visible? (ii) How is it that the brightest part of the Moon is the crescent? (iii) What factors determine the ratio of the brightnesses of the crescent and the rest of the Moon? - g) According to the van der Waals equation of state for a real gas: $$\left(P + \frac{a}{V^2}\right)(V - b) = RT,$$, where $a$ and $b$ are constants. (i) What are the dimensions, or units, of $a$ and $b$? (ii) Calculate the pressure of $2{,}00\times 10^{-2}$ kmol of gas at $200\ \text{K}$ contained in $4{,}00\times 10^{-3}\ \text{m}^3$, with $b = 3{,}50\times 10^{-2}$ in SI units and $a = 0{,}50$ in SI units. (iii) What happens if the gas is ideal? - l) A square sail on a solar boat, with side $b$, is set so that it makes an angle $\alpha$ with the wind direction: (i) Show that the force on the sail is $bv^2$, where $k$ is a constant. (ii) What are the dimensions of $k$? (iii) How does the force depend on the density $\rho$ of the air? (iv) Explain why doubling the wind speed does not double the boat's speed. - n) During a thunderstorm, a student times the delay between lightning and thunder. The results are given in the table (interval $\Delta t/\text{s}$): at $52{,}5$ and $18{,}0$. (i) Why does the interval between lightning and thunder decrease as the thunderstorm approaches? (ii) Determine the speed at which the thunderstorm is approaching (speed of sound $334\ \text{m/s}$).
 
 > *Note:* Some numbers/passages in the PDF are difficult to read due to the scan quality; consult the source PDF for the exact values.
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2004_QP/BPhO_Paper2_2004_QP_p5_f5.png]]
@@ -275,7 +273,6 @@ La Figura 4.2 è uno schema di un motore brushless DC, usato per pilotare l'auto
 
 d) Perché le celle solari surriscaldano l'auto quando essa è stazionaria e le batterie non si stanno caricando?
 
-
 **Topic:** [[Circuits]], [[Electromagnetic Induction]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -341,7 +338,6 @@ Notò una serie di osservazioni, assumendo il periodo di Io costante, che il tem
 
 c) Fizeau, nel 1849, ideò un metodo più accurato per misurare $c$ usando uno specchio rotante (ruota dentata). La luce attraversava i denti di una ruota a $8633\ \text{m}$ di distanza, ed era riflessa indietro. La ruota gira con periodo variabile fino a una velocità di $12{,}6$ giri al secondo. Determinare il valore di $c$ ottenuto e la possibile accuratezza del risultato. Se il tasso di rotazione era accurato al $4\%$, dedurre l'accuratezza del risultato.
 
-
 **Topic:** [[Geometric Optics]], [[Astrophysics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Kepler's Laws (metodo)|Kepler's Laws]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -405,7 +401,6 @@ $$y = \frac{qEL^2}{2mv^2}.$$
 - (i) Se $\vec B = 0$, mostrare che la carica positiva viene deflessa verticalmente di una distanza $y$ data da quanto sopra.
 - (ii) Se $\vec B = 0$ e $\vec B$ è la stessa, ma la carica positiva $q$ si muove con una velocità verticale, mostrare che $y_b = \dfrac{m\omega}{Bq}$ dove $B = \dfrac{m\omega}{Bq}$.
 - (iii) Mostrare che, durante il moto in cui i piani, i campi sono regolati in modo che la forza sia equilibrata, allora $\dfrac{q}{m} = \dfrac{2y_a E}{B^2 L^2}$.
-
 
 **Topic:** [[Electrostatics]], [[Magnetism]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -476,7 +471,6 @@ L'angolo $A\hat{O}B$ fra specchi adiacenti $AD$ e $OB$ è $135^\circ$, Figura 7.
 - (iv) Cosa significa "effettivo $L$" per questo sistema?
 - (v) Cosa significa "effettivo $D$" per questo sistema?
 - (vi) Se $A\hat{O}B$ cresce gradualmente da $135^\circ$ a $180^\circ$, come cambia la separazione delle frange?
-
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Ray Tracing (metodo)|Ray Tracing]], [[Superposition Principle (metodo)|Superposition Principle]]

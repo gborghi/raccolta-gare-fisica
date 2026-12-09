@@ -189,7 +189,6 @@ effects in the two incidents.
 Total 40
 4
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p2_f1.png]]
 *sezione Terra con linea di campo e protone*
@@ -268,7 +267,6 @@ In un articolo di giornale si affermava che un fulmine aveva colpito un campo in
 [3]
 Totale 40 4
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p2_f1.png]]
 *sezione Terra con linea di campo e protone*
@@ -333,7 +331,6 @@ i1
 [20]
 5
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p4_f4.png]]
 *rete resistori con batteria Figure 2.1*
@@ -366,7 +363,6 @@ c)
 Nel circuito mostrato nella Figura 2.2, tutte le resistenze hanno un valore R. Figura 2.2 i4 i1 i3 i5 i1
 [20]
 5
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p4_f4.png]]
@@ -469,7 +465,6 @@ Surface of the Earth
 Observer
 6
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p5_f6.png]]
 *traccia satellite angolo theta osservatore*
@@ -505,7 +500,6 @@ $-$ $\Delta\Xi$ = $\Delta\Xi$ c v osservato, dove $\Xi$ è la variabile temporal
 [20]
 
 $\theta$ Traiettoria del satellite. Figura 3.1 Superficie della Terra Osservatore 6
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p5_f6.png]]
@@ -569,7 +563,6 @@ made of this model and its ability to predict the behaviour of non-attracting pa
 
 $\theta$
 h
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2004_QP/BPhO_Paper3_2004_QP_p6_f7.png]]

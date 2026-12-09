@@ -60,7 +60,6 @@ plane of the rails is, strictly speaking, not correct. Investigate at which poin
 the rails actually touch the double cone in the case described in the previous part
 and find out what actually happens upon release at point A. (5* pts.)
 
-
 <!--fig:start-->
 ![[_attachments/46_IPhO_2015_2Rd_Aufgaben/46_IPhO_2015_2Rd_Aufgaben_p2_f1.png]]
 *double cone on rails, top view*

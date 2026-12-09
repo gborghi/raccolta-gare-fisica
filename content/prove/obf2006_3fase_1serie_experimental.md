@@ -39,7 +39,6 @@ $$\sum \tau = 0 \quad \Longleftrightarrow \quad F_1\, d_1 = F_2\, d_2$$
 
 é satisfeita experimentalmente, onde $F_i$ é a força total (peso das arruelas mais peso do gancho) aplicada no lado $i$.
 
-
 ---
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
@@ -75,7 +74,6 @@ $$\sum \tau = 0 \quad \Longleftrightarrow \quad F_1\, d_1 = F_2\, d_2$$
 
 è soddisfatto sperimentalmente, dove $F_i$ è la forza totale (peso delle ruole più peso del gancio) applicata sul lato $i$.
 
-
 ---
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
@@ -109,7 +107,6 @@ Consider $P_\text{arruela} = 0{,}11\ \text{N}$ and $P_\text{gancho} = 0{,}04\ \t
 $$\sum \tau = 0 \quad \Longleftrightarrow \quad F_1\, d_1 = F_2\, d_2$$
 
 is satisfied experimentally, where $F_i$ is the total force (weight of the hook's weighted rows) applied to the side $i$.
-
 
 ---
 
@@ -147,7 +144,6 @@ is satisfied experimentally, where $F_i$ is the total force (weight of the hook'
 
 $$F_2\, d_2 = \text{constante} \quad \Rightarrow \quad d_2 \propto \frac{1}{F_2}.$$
 
-
 ---
 
 **Topic:** [[Rigid Body Statics]]
@@ -179,7 +175,6 @@ $$F_2\, d_2 = \text{constante} \quad \Rightarrow \quad d_2 \propto \frac{1}{F_2}
 
 $$F_2\, d_2 = \text{constante} \quad \Rightarrow \quad d_2 \propto \frac{1}{F_2}.$$
 
-
 ---
 
 **Topic:** [[Rigid Body Statics]]
@@ -209,7 +204,6 @@ $$F_2\, d_2 = \text{constante} \quad \Rightarrow \quad d_2 \propto \frac{1}{F_2}
 **Question 2:** Based on the data in Table 2, analyse the relationship between $d_2$ and the number of rows on side 2 (keeping $F_1 d_1 = \text{constante}$). Check that the results are consistent with the
 
 $$F_2\, d_2 = \text{constante} \quad \Rightarrow \quad d_2 \propto \frac{1}{F_2}.$$
-
 
 ---
 
@@ -249,7 +243,6 @@ $$\bigl(n_\text{arr}\,P_\text{arr} + P_\text{gancho}\bigr)\,d_1 = \bigl(P_\text{
 
 onde $n_\text{arr}$ é o número de arruelas, $P_\text{arr} = 0{,}11\ \text{N}$ e $P_\text{gancho} = 0{,}04\ \text{N}$.
 
-
 ---
 
 **Topic:** [[Rigid Body Statics]]
@@ -283,7 +276,6 @@ $$\bigl(n_\text{arr}\,P_\text{arr} + P_\text{gancho}\bigr)\,d_1 = \bigl(P_\text{
 
 dove $n_\text{arr}$ è il numero di rubriche, $P_\text{arr} = 0{,}11\ \text{N}$ e $P_\text{gancho} = 0{,}04\ \text{N}$.
 
-
 ---
 
 **Topic:** [[Rigid Body Statics]]
@@ -315,7 +307,6 @@ dove $n_\text{arr}$ è il numero di rubriche, $P_\text{arr} = 0{,}11\ \text{N}$ 
 $$\bigl(n_\text{arr}\,P_\text{arr} + P_\text{gancho}\bigr)\,d_1 = \bigl(P_\text{chumbada} + P_\text{gancho}\bigr)\,d_2,$$
 
 where $n_\text{arr}$ is the number of rows, $P_\text{arr} = 0{,}11\ \text{N}$ and $P_\text{gancho} = 0{,}04\ \text{N}$.
-
 
 ---
 

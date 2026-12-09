@@ -789,7 +789,7 @@ Un altro fattore importante nella dinamica rotazionale di uno stadio di razzo de
 
 ##### Coppia dovuta alle correnti parassite
 
-Collociamo una conchiglia sferica a pareti sottili e non magnetica, con spessore della parete $D$ e raggio $R$, in un campo magnetico uniforme $\vec{B}$ che varia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un vettore costante che forma un angolo $\alpha$ con la direzione di $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale del guscio è $\rho$.
+Collociamo un guscio sferica a pareti sottili e non magnetica, con spessore della parete $D$ e raggio $R$, in un campo magnetico uniforme $\vec{B}$ che varia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un vettore costante che forma un angolo $\alpha$ con la direzione di $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale del guscio è $\rho$.
 
 ![[APhO_2017_theory_Q3_p4_f4.png]]
 *Fig. 4: Guscio sferico in un campo magnetico*

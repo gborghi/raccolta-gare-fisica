@@ -137,7 +137,6 @@ a) (1 pt) Current flows through an infinite, straight, thin wire. There is an ex
 
 b) (5 pts) Now consider two infinite, straight, thin wires (wires $X$ and $Y$), each carrying a current $I$ as shown in the figure. The $x$-axis coincides with wire $X$, while wire $Y$ is parallel to the $y$-axis and passes through the point $(0, 0, -a)$. Let P be the point $(3a, 0, r)$. Assuming $r \ll a$, calculate $d$, the distance of closest approach of the magnetic field line that passes through P to the wire $X$.
 
-
 <!--fig:start-->
 ![[_attachments/EuPhO_2025_theory/EuPhO_2025_theory_p1_f4.png]]
 *Two crossed current-carrying wires X and Y with point P*

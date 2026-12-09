@@ -167,7 +167,6 @@ La parete di un neurone è fatta di una membrana elastica che resiste alla compr
 
 Si assuma in ogni caso che lo spessore della membrana $d$ non possa diventare negativo.
 
-
 <!--fig:start-->
 ![[_attachments/2019_USAPhO/2019_USAPhO_p8_f1.png]]
 *Membrana neuronale bilayer con cariche*
@@ -218,7 +217,6 @@ Gli scienziati hanno recentemente rilevato una nuova stella, MAR-Kappa. La stell
 ![[_attachments/2019_USAPhO/2019_USAPhO_p9_f2.png]]
 *Spettro intensità vs lunghezza d'onda MAR-Kappa*
 <!--fig:end-->
-
 
 - a. Lo spettro di lunghezze d'onda $\lambda$ emesso da un corpo nero dipende solo da $h$, $c$, $k_B$, $\lambda$ e $T$. Dato che il Sole ha temperatura di superficie $5778\ \text{K}$ e picco di emissione a $500\ \text{nm}$, qual è la temperatura di superficie approssimata di MAR-Kappa?
 - b. Le "righe" nello spettro provengono da atomi nella stella che assorbono lunghezze d'onda specifiche della luce emessa. Un contributo all'ampiezza delle righe assorbite è l'allargamento Doppler associato al moto degli atomi nella stella. L'ampiezza spettrale a $\lambda = 389\ \text{nm}$ è $\Delta\lambda$ di questa riga. Quanta massa di elio è in moto in orbita circolare con raggio $1{,}5\times 10^{10}\ \text{m}$? La massa di un atomo di elio è $6{,}65\times 10^{-27}\ \text{kg}$.
@@ -279,7 +277,6 @@ Una pallina di massa $m$ è posta su una guida orizzontale, lungo la quale può 
 *Due stati successivi theta=pi/2 e theta=pi*
 <!--fig:end-->
 
-
 Si assuma che l'asta e la pallina siano progettate in modo che possano attraversare la guida senza urtarla. In altre parole, la guida vincola solo il moto della pallina $m$ (di massa minore). Due stati successivi del sistema sono mostrati: $\theta = \tfrac{\pi}{2}$ (asta orizzontale, a sinistra) e $\theta = \pi$ (asta verticale con la pallina direttamente sotto, a destra).
 
 - a. Ricavare un'espressione per la forza nell'asta quando essa è orizzontale (caso a sinistra), indicando se è di trazione o compressione.
@@ -306,7 +303,6 @@ Bead on a guide with a rod and a ball (initial state)
 ![[_attachments/2019_USAPhO/2019_USAPhO_p10_f4.png]]
 *Two successive states: theta=pi/2 and theta=pi*
 <!--fig:end-->
-
 
 Assume that the rod and the ball are designed so that they can pass through the guide without striking it. In other words, the guide constrains only the motion of the ball $m$ (which has the smaller mass). Two successive states of the system are shown: $\theta = \tfrac{\pi}{2}$ (horizontal rod, on the left) and $\theta = \pi$ (vertical rod with the ball directly below, on the right).
 

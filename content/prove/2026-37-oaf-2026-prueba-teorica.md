@@ -449,7 +449,6 @@ propuesto la instalación de telescopios en la Luna, sincronizados con los de la
 supondría un reto científico y tecnológico de gran envergadura, del que quizá formen parte en el
 futuro los participantes en esta Olimpiada.
 
-
 <!--fig:start-->
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p5_f1.png]]
 *Immagine M87* dal telescopio EHT*
@@ -927,7 +926,6 @@ $$\frac{A e^2}{24 l_D Z} \le 1$$
 
 Como indicaba la ayuda, se obtiene una condición de estabilidad independiente de la distancia $r$.
 
-
 <!--fig:start-->
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p10_f4.png]]
 *Apparato placche parallele verticali*
@@ -1068,7 +1066,6 @@ Infine, se si sostituisce nell'ineguaglianza per ottenere la condizione di stabi
 $$\frac{A e^2}{24 l_D Z} \le 1$$
 
 Come indicava la guida, si ottiene una condizione di stabilità indipendente dalla distanza $r$.
-
 
 <!--fig:start-->
 ![[_attachments/2026 37 OAF 2026 PRUEBA TEORICA/2026 37 OAF 2026 PRUEBA TEORICA_p10_f4.png]]

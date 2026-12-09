@@ -40,7 +40,6 @@ Copyright c⃝2009 American Association of Physics Teachers
 2009 Quarter-final Exam
 4
 
-
 <!--fig:start-->
 ![[_attachments/2009_QtrFinal/2009_QtrFinal_p3_f1.png]]
 *Immagine astronomica di Fomalhaut b*
@@ -61,7 +60,6 @@ Luce ottenuta dal Telescopio Spaziale Hubble. Immagine Astronomica del Giorno de
 Massa di una stella in funzione di R, T e della costante gravitazionale G. Si può supporre che la massa del pianeta sia di gran lunga inferiore alla massa della stella.
 (b) A partire dall'immagine, stima la massa della stella Fomalhaut in masse solari. Puoi
 Si assuma che l'orbita di Fomalhaut b sia circolare e si trascurino gli eventuali errori legati al fatto che il piano dell'immagine non coincide con il piano dell'orbita. Si ricordi che il raggio dell'orbita terrestre attorno al Sole è di 1 UA. Non è necessario effettuare un'analisi degli errori, ma il numero di cifre significative nella risposta dovrebbe riflettere l'accuratezza della risposta stessa. Copyright c⃝2009 American Association of Physics Teachers 2009 Esame dei quarti di finale 4
-
 
 <!--fig:start-->
 ![[_attachments/2009_QtrFinal/2009_QtrFinal_p3_f1.png]]
@@ -179,7 +177,6 @@ N = 5 than it does for any other value of N. In terms of R, what range of values
 possible for r?
 Copyright c⃝2009 American Association of Physics Teachers
 
-
 <!--fig:start-->
 ![[_attachments/2009_QtrFinal/2009_QtrFinal_p4_f2.png]]
 *Circuito batteria con N lampadine parallelo*
@@ -200,7 +197,6 @@ Tensione di uscita V0 collegata in serie a una resistenza r, ma non c'è modo di
 V0.
 (b) Si osserva che la configurazione dissipa una potenza totale maggiore attraverso le lampadine quando
 N = 5 più di quanto avvenga per qualsiasi altro valore di N. In termini di R, qual è l'intervallo di valori possibili per r? Copyright c⃝2009 American Association of Physics Teachers
-
 
 <!--fig:start-->
 ![[_attachments/2009_QtrFinal/2009_QtrFinal_p4_f2.png]]

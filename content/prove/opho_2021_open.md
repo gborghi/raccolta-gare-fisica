@@ -167,7 +167,7 @@ In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positiv
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cabello coaxiale.** Un cavo coaxiale è cilindricamente simmetrico e consiste in un cilindro interno solido di raggio $a = 2\,\text{cm}$ e in una conchiglia cilindrica esterna di raggio interno $b = 5\,\text{cm}$ e raggio esterno $c = 7\,\text{cm}$. Nel cilindro interno scorre una corrente uniformemente distribuita di magnitudo totale $I = 5\,\text{A}$ e nella conchiglia esterna scorre una corrente uniformemente distribuita di stessa magnitudo ma in direzione opposta. Trova la magnitudine $B(r)$ del campo magnetico $\mathbf{B}$ in funzione della distanza $r$ dall'asse del cavo. Come risultato finale, presentare $\int_0^\infty B(r)\,dr$. Nel caso in cui questo numero sia infinito, inviare $42$.
+**Cabello coaxiale.** Un cavo coaxiale è cilindricamente simmetrico e consiste in un cilindro interno solido di raggio $a = 2\,\text{cm}$ e in un guscio cilindrica esterna di raggio interno $b = 5\,\text{cm}$ e raggio esterno $c = 7\,\text{cm}$. Nel cilindro interno scorre una corrente uniformemente distribuita di magnitudo totale $I = 5\,\text{A}$ e nella guscio esterna scorre una corrente uniformemente distribuita di stessa magnitudo ma in direzione opposta. Trova la magnitudine $B(r)$ del campo magnetico $\mathbf{B}$ in funzione della distanza $r$ dall'asse del cavo. Come risultato finale, presentare $\int_0^\infty B(r)\,dr$. Nel caso in cui questo numero sia infinito, inviare $42$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
 **Risposta:** **1.6×10^{-8}**

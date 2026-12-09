@@ -71,7 +71,6 @@ Le domande da 2 a 4 si riferiscono ai tre grafici che mostrano la velocità di t
 - **D.** I > II = III
 - **E.** I = II = III
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p2_f1.png]]
 *Tre grafici velocita-tempo oggetti I II III*
@@ -93,7 +92,6 @@ Le domande da 2 a 4 si riferiscono ai tre grafici che mostrano la velocità di t
 - **C.** III > II > I
 - **D.** I > II = III
 - **E.** I = II = III
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p2_f1.png]]
@@ -452,7 +450,6 @@ Which of the following five graphs could represent the water level in the sink a
 (D)
 (E)
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p4_f2.png]]
 *Cinque grafici livello acqua nel tempo*
@@ -474,7 +471,6 @@ Which of the following five graphs could represent the water level in the sink a
 (C)
 (D)
 (E)
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p4_f2.png]]
@@ -505,7 +501,6 @@ force in the rod is $F$. Next, three balls and three rods are placed at the vert
 - **D.** $\sqrt{3}F$
 - **E.** $2F$
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p5_f3.png]]
 *Barre con sfere: asta e triangolo equilatero*
@@ -528,7 +523,6 @@ di una sbarra e interagiscono tramite la loro mutua attrazione gravitazionale (c
 - **C.** $F$
 - **D.** $\sqrt{3}F$
 - **E.** $2F$
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p5_f3.png]]
@@ -561,7 +555,6 @@ $\theta$
 - **D.** $\theta = 60^\circ$
 - **E.** None, the apparatus will always roll to the right
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p5_f4.png]]
 *Cilindro con dischi su superficie, filo angolo theta*
@@ -584,7 +577,6 @@ Raggio 2 cm. Viene collocato su una superficie sulla quale può rotolare, ma non
 - **C.** $\theta = 45^\circ$
 - **D.** $\theta = 60^\circ$
 - **E.** Nessuno: l'apparecchio rotolerà sempre verso destra
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p5_f4.png]]
@@ -615,7 +607,6 @@ beating sound as the weights hit the floor?
 (D)
 (E)
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p6_f5.png]]
 *Cinque fili con pesi a distanze diverse*
@@ -637,7 +628,6 @@ Il pavimento. La corda viene rilasciata in alto, permettendo ai pesi di cadere. 
 (C)
 (D)
 (E)
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p6_f5.png]]
@@ -976,7 +966,6 @@ At what engine RPM (revolutions per minute) does the engine produce maximum powe
 - **D.** At some point between II and III
 - **E.** III
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p9_f6.png]]
 *Grafico coppia motore vs giri al minuto*
@@ -999,7 +988,6 @@ Il motore non è in grado di funzionare al di fuori dell'intervallo rappresentat
 - **C.** II
 - **D.** In un momento compreso tra il II e il III
 - **E.** III
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p9_f6.png]]
@@ -1078,7 +1066,6 @@ the coefficient of friction of the Teflon surface. Engineers propose two solutio
 - **D.** Increasing $\delta$ decreases the required power; increasing $R$ has no significant effect on the required power.
 - **E.** Neither change has a significant effect on the required power.
 
-
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p10_f7.png]]
 *Sezione giradischi su anello in Teflon*
@@ -1101,7 +1088,6 @@ Per far ruotare il piatto girevole a velocità angolare costante, è necessario 
 - **C.** Aumentare $\delta$ aumenta la potenza richiesta; aumentare $R$ non ha alcun effetto significativo sulla potenza richiesta.
 - **D.** Aumentare $\delta$ riduce la potenza richiesta; aumentare $R$ non ha alcun effetto significativo sulla potenza richiesta.
 - **E.** Nessuna delle due modifiche ha un effetto significativo sulla potenza richiesta.
-
 
 <!--fig:start-->
 ![[_attachments/2011 WebAssign-exam1-2011-1-4/2011 WebAssign-exam1-2011-1-4_p10_f7.png]]

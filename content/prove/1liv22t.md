@@ -845,7 +845,6 @@ Due cariche puntiformi $q$ e $q'$, ciascuna di $4\ \mu\mathrm{C}$, stanno alla d
 | **D** | 8 | 4 | 2.4 |
 | **E** | 16 | 4 | 2.0 |
 
-
 <!--fig:start-->
 ![[_attachments/1liv22T/1liv22T_p7_f14.png]]
 ![[_attachments/1liv22T/1liv22T_p7_f15.png]]
@@ -872,7 +871,6 @@ Two point charges $q$ and $q'$, each of magnitude $4\ \mu\mathrm{C}$, are separa
 | **C** | 8 | 2 | 1.6 |
 | **D** | 8 | 4 | 2.4 |
 | **E** | 16 | 4 | 2.0 |
-
 
 <!--fig:start-->
 ![[_attachments/1liv22T/1liv22T_p7_f14.png]]

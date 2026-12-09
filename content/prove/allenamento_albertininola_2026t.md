@@ -19,7 +19,6 @@ tags:
 
 Secondo la teoria VSEPR, che associa alle molecole una determinata geometria, l'anidride solforosa (biossido di zolfo) $\mathrm{SO_2}$ è costituita da molecole a forma di V, con l'atomo di zolfo nel vertice. L'angolo di legame, ossia l'angolo formato dagli assi congiungenti i nuclei degli atomi legati, vale $119^\circ$, come mostrato in figura. La distanza di legame tra l'atomo di zolfo e ciascun atomo di ossigeno è $143.1\times10^{-12}\ \mathrm{m}$. La massa atomica dello zolfo è $32.065\ \mathrm{u}$, mentre quella dell'ossigeno è $15.999\ \mathrm{u}$. Calcolare la distanza tra il centro di massa della molecola e l'atomo di zolfo.
 
-
 **Unità di misura:** m. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -40,7 +39,6 @@ Secondo la teoria VSEPR, che associa alle molecole una determinata geometria, l'
 Molecular centroid
 
 According to VSEPR theory, which assigns a specific geometry to molecules, sulfurous anhydride (sulfur dioxide) $\mathrm{SO_2}$ consists of V-shaped molecules with the sulfur atom at the vertex. The bond angle, that is, the angle formed by the axes connecting the nuclei of the bonded atoms, is $119^\circ$, as shown in the figure. The bond distance between the sulfur atom and each oxygen atom is $143.1\times10^{-12}\ \mathrm{m}$. The atomic mass of sulfur is $32.065\ \mathrm{u}$, while that of oxygen is $15.999\ \mathrm{u}$. Calculate the distance between the center of mass of the molecule and the sulfur atom.
-
 
 **Unit of measurement:** m. **Required precision:** 0.5%.
 
@@ -179,7 +177,6 @@ The unit of measurement:  Hz. The following information is provided:
 
 Per proteggersi dal freddo invernale, Francesco fa realizzare le pareti della propria abitazione in modo composito: all'interno di una parete di mattoni, di conducibilità termica $\lambda_M = 0.36\ \mathrm{W/(m\,K)}$, è inserito uno strato di lana di vetro di conducibilità termica $\lambda_L = 0.039\ \mathrm{W/(m\,K)}$, come mostrato in figura. Nella stessa figura, l'interno dell'abitazione rimane alla sinistra della parete, mentre l'esterno a destra. La parete è costituita da tre strati in serie, ciascuno di spessore $d/3$, con $d = 24\ \mathrm{cm}$. Le quattro pareti laterali dell'abitazione hanno dimensioni $3\ \mathrm{m}\times7\ \mathrm{m}$. In condizioni stazionarie, la temperatura esterna è $T_e = 7\ ^\circ\mathrm{C}$ e la temperatura interna è $T_i = 25\ ^\circ\mathrm{C}$. Determinare la temperatura della parete a una distanza di $8\ \mathrm{cm}$ dalla superficie di sinistra, cioè all'interfaccia tra il primo strato di mattoni e lo strato di lana di vetro.
 
-
 **Unità di misura:** $^\circ\mathrm{C}$. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -200,7 +197,6 @@ Per proteggersi dal freddo invernale, Francesco fa realizzare le pareti della pr
 **Freddo non ti temo**
 
 To protect himself from the cold of winter, Francis makes the walls of his home be made composite: inside a brick wall, of thermal conductivity $\lambda_M = 0.36\ \mathrm{W/(m\,K)}$, a layer of glass wool of thermal conductivity $\lambda_L = 0.039\ \mathrm{W/(m\,K)}$ is inserted, as shown in the figure. In the same figure, the interior of the house remains to the left of the wall, while the exterior to the right. The wall consists of three layers in series, each $d/3$ thick, with $d = 24\ \mathrm{cm}$. The four side walls of the house are $3\ \mathrm{m}\times7\ \mathrm{m}$. In stationary conditions, the outside temperature is $T_e = 7\ ^\circ\mathrm{C}$ and the inside temperature is $T_i = 25\ ^\circ\mathrm{C}$. Determine the temperature of the wall at a distance of $8\ \mathrm{cm}$ from the left surface, that is, at the interface between the first layer of bricks and the glass wool layer.
-
 
 **Unità di misura:** $^\circ\mathrm{C}$. **Precisione richiesta:** 0.5%.
 
@@ -265,7 +261,6 @@ The unit of measurement:  kg. The following information is provided:
 
 Due sfere di masse $M_1 = 4\ \mathrm{kg}$ e $M_2 = 3\ \mathrm{kg}$ e raggi $R_1 = 5\ \mathrm{cm}$ e $R_2 = 2\ \mathrm{cm}$ sono collegate da una fune ideale inestensibile e di massa trascurabile, che passa su una carrucola posta al vertice di un doppio piano inclinato. Partendo da ferme, le sfere rotolano senza strisciare sui rispettivi piani, come mostrato in figura, in cui gli angoli valgono $\alpha = 30^\circ$ e $\beta = 60^\circ$. Quanto vale la tensione della fune?
 
-
 **Unità di misura:** N. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -312,7 +307,6 @@ Two spheres of masses $M_1 = 4\ \mathrm{kg}$ and $M_2 = 3\ \mathrm{kg}$ and radi
 
 Marco sta giocando con delle biglie magnetiche di masse diverse che, quando vengono a contatto, rimangono unite tra loro. Egli prende due biglie, una di massa $m_1 = 5\ \mathrm{g}$ e l'altra di massa $m_2 = 10\ \mathrm{g}$, e le lancia una contro l'altra con velocità di modulo rispettivamente $v_1 = 10\ \mathrm{m/s}$ e $v_2 = 5\ \mathrm{m/s}$, in modo tale che le direzioni delle velocità formino un angolo $\alpha = 60^\circ$, come mostrato in figura. Assumendo che le biglie siano approssimabili a punti materiali, quanto vale il modulo della velocità comune delle due biglie immediatamente dopo l'urto?
 
-
 **Unità di misura:** m/s. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -333,7 +327,6 @@ Marco sta giocando con delle biglie magnetiche di masse diverse che, quando veng
 **Collision between Balls**
 
 Marco is playing with magnetic marbles of different masses that, when they come into contact, remain stuck together. He takes two marbles, one of mass $m_1 = 5\ \mathrm{g}$ and the other of mass $m_2 = 10\ \mathrm{g}$, and throws them at each other with speeds of magnitude $v_1 = 10\ \mathrm{m/s}$ and $v_2 = 5\ \mathrm{m/s}$, respectively, in such a way that the directions of the velocities form an angle $\alpha = 60^\circ$, as shown in the figure. Assuming the marbles can be approximated as point masses, what is the magnitude of the common velocity of the two marbles immediately after the collision?
-
 
 **Unit of measurement:** m/s. **Required precision:** 0.5%.
 
@@ -398,7 +391,6 @@ The following shall be added to the list of the units: The following information
 
 Uno strato di alcool etilico, a contatto con l'aria (indice di rifrazione $n_\mathrm{aria} = 1$), ha indice di rifrazione $n_\mathrm{al} = 1.36$ e spessore $s_\mathrm{al} = 2\ \mathrm{cm}$. Esso galleggia su uno strato di olio di indice di rifrazione $n_o = 1.5$ e spessore $s_o = 3\ \mathrm{cm}$, che a sua volta galleggia su uno strato d'acqua (indice di rifrazione $n_a = 1.33$) di spessore $s_a = 10\ \mathrm{cm}$, come mostrato in figura. Un raggio di luce proveniente dall'aria incide sulla superficie dell'alcool con un angolo di $60^\circ$ rispetto alla verticale. Quanto vale la distanza orizzontale $D$ tra il punto di incidenza del raggio sullo strato di alcool e il punto in cui il raggio raggiunge il fondo del contenitore?
 
-
 **Unità di misura:** cm. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -419,7 +411,6 @@ Uno strato di alcool etilico, a contatto con l'aria (indice di rifrazione $n_\ma
 The following table shows the results of the calculation of the total number of samples:
 
 A layer of air-contact ethyl alcohol (refraction index $n_\mathrm{aria} = 1$) has a refraction index $n_\mathrm{al} = 1.36$ and a thickness $s_\mathrm{al} = 2\ \mathrm{cm}$. It floats on a layer of oil of refractive index $n_o = 1.5$ and thickness $s_o = 3\ \mathrm{cm}$, which in turn floats on a layer of water (refractive index $n_a = 1.33$) of thickness $s_a = 10\ \mathrm{cm}$, as shown in Figure 1. A ray of light from the air hits the surface of the alcohol at an angle of $60^\circ$ to the vertical. What is the horizontal distance $D$ between the point of impact of the beam on the alcohol layer and the point where the beam reaches the bottom of the container?
-
 
 The unit of measurement:  cm. The following information is provided:
 

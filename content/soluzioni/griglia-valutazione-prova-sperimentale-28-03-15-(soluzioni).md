@@ -3,7 +3,7 @@ tipo: soluzione
 pdf: >-
   Gara individuale/nazionale/sperim/naz15spe/griglia valutazione prova
   sperimentale
-title: OII 2015 Nazionale Sperimentale · Griglia di valutazione · Soluzioni
+title: OII Nazionale Sperimentale · Griglia di valutazione · Soluzioni
 ---
 
 

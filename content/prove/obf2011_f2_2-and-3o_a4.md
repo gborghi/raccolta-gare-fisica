@@ -54,7 +54,6 @@ tags:
 
 *(Exclusiva para alunos do 2º ano)* — Um microondas de $3000\,\text{W}$ de potência é utilizado para aquecer a xícara de chá. Qual o tempo (em minutos) necessário para que a água ferva a $100\,^\circ\text{C}$? (Capacidade térmica da água: $c_{\text{água}} = 4{,}2\,\text{J}\,\text{g}^{-1}\,(^\circ\text{C})^{-1}$.)
 
-
 ---
 
 *Contexto para as Questões 3 e 4:* O gráfico a seguir descreve o movimento harmônico (amplitude $x$ em função do tempo $t$) realizado por um conjunto massa-mola. O gráfico mostra $x$ variando entre $-10\,\text{cm}$ e $+10\,\text{cm}$; o eixo do tempo vai de $0$ a $20\,\text{s}$ e o período de oscilação é $T = 8\,\text{s}$.
@@ -70,10 +69,9 @@ tags:
 
 *(Esclusiva per studenti del secondo anno) *  Un microonde di $3000\,\text{W}$ potenza viene utilizzato per riscaldare la tazza di tè. Qual è il tempo (in minuti) necessario per far bollire l'acqua a $100\,^\circ\text{C}$? (Capacità termico dell'acqua: $c_{\text{água}} = 4{,}2\,\text{J}\,\text{g}^{-1}\,(^\circ\text{C})^{-1}$.)
 
-
 ---
 
-*Context for Questions 3 and 4: * Il grafico seguente descrive il movimento armonico (amplitude $x$ in funzione del tempo $t$) effettuato da un gruppo di massa mola. Il grafico mostra $x$ che varia da $-10\,\text{cm}$ a $+10\,\text{cm}$; l'asse del tempo va da $0$ a $20\,\text{s}$ e il periodo di oscillazione è $T = 8\,\text{s}$.
+*Context for Questions 3 and 4: * Il grafico seguente descrive il movimento armonico (ampiezza $x$ in funzione del tempo $t$) effettuato da un gruppo di massa mola. Il grafico mostra $x$ che varia da $-10\,\text{cm}$ a $+10\,\text{cm}$; l'asse del tempo va da $0$ a $20\,\text{s}$ e il periodo di oscillazione è $T = 8\,\text{s}$.
 
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -84,7 +82,6 @@ tags:
 <div class="qlang-split" data-lang="en"></div>
 
 *(Exclusive for 2nd year students) *  A power $3000\,\text{W}$ microwave is used to heat the cup of tea. How long (in minutes) does it take for water to boil to $100\,^\circ\text{C}$? (Water heat capacity: $c_{\text{água}} = 4{,}2\,\text{J}\,\text{g}^{-1}\,(^\circ\text{C})^{-1}$.)
-
 
 ---
 
@@ -143,7 +140,6 @@ What is the frequency of oscillation of the system? The result shall be expresse
 
 Qual a equação horária para $x(t)$?
 
-
 ---
 
 *Contexto para as Questões 5 e 6:* Dois corredores disputam uma prova de atletismo numa pista horizontal retilínea. A figura representa os dois corredores fotografados em intervalos sucessivos de tempo de $\Delta t = 0{,}2\,\text{s}$. A pista tem uma indicação de distância a cada $1\,\text{m}$.
@@ -159,7 +155,6 @@ Qual a equação horária para $x(t)$?
 
 Qual è l'equazione oraria per $x(t)$?
 
-
 ---
 
 *Contesto per le domande 5 e 6: * Due corridori si presentano in una prova di atletica su un circuito orizzontale reticolo. La figura rappresenta i due corridori fotografati in intervalli successivi di tempo di $\Delta t = 0{,}2\,\text{s}$. La pista ha un'indicazione di distanza per ogni $1\,\text{m}$.
@@ -173,7 +168,6 @@ Qual è l'equazione oraria per $x(t)$?
 <div class="qlang-split" data-lang="en"></div>
 
 What is the time equation for $x(t)$?
-
 
 ---
 
@@ -306,7 +300,6 @@ What is the relative variation in the acceleration of gravity between the Earth'
 
 Duas esferas dielétricas de raio $R$, uma carregada positivamente com carga $+Q$ e outra negativamente com carga $-Q$, são colocadas a uma distância $d$ (medida com relação ao centro de ambas, com $d > R$) e liberadas. Qual a velocidade das cargas imediatamente antes do choque entre ambas? (Use $K$ como constante eletrostática.)
 
-
 ---
 
 ## PARTE II — QUESTÕES DE RESPOSTA ABERTA
@@ -322,7 +315,6 @@ Duas esferas dielétricas de raio $R$, uma carregada positivamente com carga $+Q
 
 Due sfere dielettriche di raggio $R$, una positivamente caricata con carico $+Q$ e un'altra negativamente caricata con carico $-Q$, sono messe a distanza $d$ (misurata rispetto al centro di entrambe, con $d > R$) e rilasciate. Qual è la velocità delle cariche immediatamente prima dell'impatto tra le due? (Utilizzare $K$ come costante elettrostatica.)
 
-
 ---
 
 ## PARTE II  QUESTIONI A Risposta APPARTA
@@ -336,7 +328,6 @@ Due sfere dielettriche di raggio $R$, una positivamente caricata con carico $+Q$
 <div class="qlang-split" data-lang="en"></div>
 
 Two dielectric spheres of radius $R$, one positively charged with charge $+Q$ and one negatively charged with charge $-Q$, are placed at a distance $d$ (measured with respect to the centre of both, with $d > R$) and released. What was the speed of the charges immediately before the collision between the two? (Use $K$ as an electrostatic constant.)
-
 
 ---
 

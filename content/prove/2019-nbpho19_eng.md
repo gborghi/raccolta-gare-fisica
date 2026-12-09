@@ -99,7 +99,6 @@ of $\varepsilon_r$ and $a$ as functions of time; here $\varepsilon$ and
 $a$ denote the angular acceleration and linear
 acceleration of the roller, respectively.
 
-
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p1_f1.png]]
 *cilindro su piano con molla*
@@ -116,7 +115,6 @@ acceleration of the roller, respectively.
 <div class="qlang-split" data-lang="it"></div>
 
 2. RULLO (8 punti) — Lasse Frantti (iv,v: Jaan Kalda). Un rullo è costituito da un cilindro solido omogeneo di massa $M$ e raggio $r$; poggia su un tavolo orizzontale ed è collegato a una parete tramite una molla elicoidale di costante elastica $k$ (vedi figura). Si può supporre che la molla abbia massa trascurabile e sia ideale, cioè che la legge di Hooke rimanga valida per deformazioni arbitrariamente grandi. i) (1 punto) Inizialmente, si supponga che non vi sia attrito tra il cilindro e il tavolo. Il rullo viene spinto di lato e rilasciato; determinare il periodo delle oscillazioni $T_0$. ii) (1 punto) D'ora in poi, il coefficiente di attrito tra il rullo e il tavolo $\mu$ non viene più trascurato. Il rullo viene spinto di lato e inizia a rotolare avanti e indietro. Per piccole ampiezze di oscillazione, non vi è slittamento tra il rullo e la superficie. Determinare il nuovo periodo delle oscillazioni $T_r$. iii) (2 punti) Se l'ampiezza iniziale dell'oscillazione (misurata come deformazione $x$ della molla) è maggiore di un certo valore critico $A_\star$, l'ampiezza delle oscillazioni inizia a diminuire nel tempo. Esprimere $A_\star$ in funzione di $k$, $M$, $r$, dell'accelerazione di gravità $g$ e. iv) (2 punti) Supponendo che l'ampiezza iniziale $A_0$ sia molto maggiore di $A_\star$, qual è la velocità angolare massima del cilindro durante $0 \leq t \leq T/2$, dove $t$ è il tempo trascorso dal rilascio del rullo? v) (2 punti) Supponendo che $A_0 \gg A_\star$, tracciare un grafico qualitativo che mostri la dipendenza di $\varepsilon_r$ e $a$ in funzione del tempo; qui $\varepsilon$ e $a$ denotano rispettivamente l'accelerazione angolare e l'accelerazione lineare del rullo.
-
 
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p1_f1.png]]
@@ -287,7 +285,6 @@ the same small value from your previously
 obtained anglesʼ values.
 v) (3 points) Determine the refraction coefficient of the filmʼs material.
 
-
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p1_f2.png]]
 *sezione prismi retroriflettente esagonale*
@@ -308,7 +305,6 @@ v) (3 points) Determine the refraction coefficient of the filmʼs material.
 <div class="qlang-split" data-lang="it"></div>
 
 4. FILM RETRORIFLETTENTE (12 punti) — Eero Uustalu e Jaan Kalda. Vi vengono forniti i seguenti strumenti: un film retroriflettente, la cui vista dal basso ingrandita è mostrata nella prima figura; un supporto, un righello, un puntatore laser, uno schermo, carta millimetrata, un goniometro. Mentre la superficie superiore del film è piana, la superficie inferiore è una disposizione periodica di facce triangolari inclinate. Sei di tali facce sono mostrate ingrandite nella seconda figura; le facce 1, 3 e 5 sono perpendicolari tra loro e formano un angolo solido di un cubo, e anche le facce 2, 4 e 6 sono perpendicolari tra loro. A destra della seconda figura è mostrato un taglio trasversale del film. Il materiale del film compreso tra le facce inclinate e la superficie piana forma microprismi. Gli angoli di rifrazione di questi microprismi sono indicati con $\alpha_i$, $i = 1,2,...6$ (i numeri di indice corrispondono a quelli delle facce). Tra gli angoli $\alpha_i$, alcuni possono essere uguali tra loro. linea di taglio trasversale 1 2 3 4 5 $a_4$ 6 $a_1$ taglio trasversale Quando la luce incide sulla superficie piana con incidenza quasi perpendicolare, subisce riflessioni interne totali sulle facce inclinate e, di conseguenza, la sua direzione di propagazione viene ruotata di $180^\circ$. Tuttavia, i microprismi possono anche fungere da prismi che deviano un fascio luminoso di un angolo $\beta$. L'angolo $\beta$ dipende dall'angolo di incidenza e dall'angolo del prisma $\alpha = \alpha_i$. Sia $\beta_i$ l'angolo di deviazione minimo per un angolo del prisma fissato $\alpha_i$. i) (2 punti) Eseguite un esperimento per mettere in relazione gli angoli del prisma $\alpha_i$ (con $i = 1,2,...6$ relativo al numero della faccia come mostrato nella figura) mediante uguaglianze e disuguaglianze. Potete utilizzare le uguaglianze dedotte in tutto il problema (riducendo così il numero di angoli incogniti). Si noti che la faccia corrispondente all'indice "1" può essere scelta arbitrariamente. ii) (2 punti) Determinare gli angoli di deviazione minimi $\beta_i$, $i = 1,2,...6$. iii) (4 punti) Determinare gli angoli del prisma $\alpha_i$, $i = 1,2,...6$. iv) (1 punto) Poiché le facce 1, 3 e 5 sono perpendicolari tra loro, vale la seguente uguaglianza: $\cos^2\alpha_1 + \cos^2\alpha_3 + \cos^2\alpha_5 = 1$. Analogamente, $\cos^2\alpha_2 + \cos^2\alpha_4 + \cos^2\alpha_6 = 1$. Utilizzate queste uguaglianze per correggere il risultato relativo agli angoli del prisma sommando e/o sottraendo lo stesso piccolo valore dai valori degli angoli ottenuti in precedenza. v) (3 punti) Determinare il coefficiente di rifrazione del materiale del film.
-
 
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p1_f2.png]]
@@ -372,7 +368,6 @@ it rolls along a straight line without slipping.
 For the special case $\frac{L}{H} = \frac{\pi}{2}$ find the minimum
 travel time $t_\text{min}$ between A and B.
 
-
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p2_f4.png]]
 *grafico brachistocrona velocità massima percorso breve*
@@ -390,7 +385,6 @@ travel time $t_\text{min}$ between A and B.
 
 5. BRACHISTOCRONA (10 punti) — Rūdolf
 Treilis. Si considerino i punti A e B separati da un'altezza $H$ in direzione verticale e da una distanza $L$ in direzione orizzontale, collocati in un campo gravitazionale $g$ come mostrato nella figura sottostante. Una massa puntiforme può scorrere senza attrito lungo una guida di forma fissa (incluso il compiere delle svolte $90^\circ$) da A a B. La curva brachistocrona è la curva che minimizza il tempo di percorrenza totale. i) (2 punti) Calcolare il tempo di percorrenza totale per le traiettorie della "velocità massima" e del "percorso più breve". Trovare il rapporto $\frac{L}{H}$ per cui i due tempi sono uguali. ii) (2 punti) Secondo il principio di Fermat, un raggio di luce si propaga da un punto a un altro lungo il percorso di tempo di percorrenza minimo. Si supponga che, in un certo mezzo, un raggio di luce possa propagarsi da A a B lungo la curva brachistocrona mostrata nella figura precedente. Trovare l'indice di rifrazione $n = n(x,y)$ in funzione delle coordinate $x$ e $y$ per questo mezzo, se $n(L,H) = 1$. iii) (2 punti) Mostrare che il percorso di un raggio di luce che si propaga in un mezzo con indice di rifrazione variabile $n(x,y) \equiv n(y)$ soddisfa l'equazione differenziale $\frac{dy}{dx} = \sqrt{C \cdot n(y)^2 - 1}$, dove $C$ è una costante determinata dalle condizioni al contorno. iv) (2 punti) L'equazione ottenuta può spiegare i miraggi, che si verificano quando l'indice di rifrazione aumenta con l'altezza. Si consideri un raggio di luce proveniente dal cielo che rasenta la superficie della Terra ($y = 0$) e colpisce l'occhio di un osservatore a un'altezza $h$ (per questo compito, scegliere l'asse $y$ in direzione opposta, dal fondo della pagina verso l'alto). Se l'indice di rifrazione varia come $n(y) = n_0(1 + \alpha y)$, con $n_0$ e $\alpha$ costanti, trovare un'espressione per la distanza apparente da cui il raggio di luce sembra provenire, $d$. v) (2 punti) Risolvendo le equazioni ricavate nelle parti ii) e iii), si può mostrare che la curva brachistocrona è in realtà un tratto di cicloide. Una cicloide è la curva descritta da un punto fisso sul bordo di una ruota circolare mentre questa rotola lungo una linea retta senza strisciare. Per il caso particolare $\frac{L}{H} = \frac{\pi}{2}$, trovare il tempo di percorrenza minimo $t_\text{min}$ tra A e B.
-
 
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p2_f4.png]]
@@ -494,7 +488,6 @@ and there is no friction between two dominoes. David notices that after a while,
 dominoes have equal initial angular velocity
 $\omega$. Find $\omega$.
 
-
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p2_f5.png]]
 *domino inclinato su piano con h e d*
@@ -516,7 +509,6 @@ $\omega$. Find $\omega$.
 
 7. DOMINO (6 punti) — Kaarel Hänni.
 David si trova alla base di una scala infinita in cui sia la larghezza che l'altezza di ogni gradino sono uguali a $d$. L'angolo di ogni gradino è leggermente arrotondato. Al centro di ogni gradino, inizialmente, c'è un domino eretto di lunghezza $\sqrt{5}\,d$ e spessore trascurabile. Dietro la base di ogni domino c'è una piccola cresta che impedisce al domino di scivolare all'indietro. David imprime al primo domino una certa velocità angolare iniziale, e i domino iniziano a cadere l'uno addosso all'altro. Tutte le collisioni sono perfettamente anelastiche e non c'è attrito tra due domino. David nota che, dopo un po', tutti i domino hanno la stessa velocità angolare iniziale $\omega$. Determina $\omega$.
-
 
 <!--fig:start-->
 ![[_attachments/2019 NBPhO19_eng/2019 NBPhO19_eng_p2_f5.png]]

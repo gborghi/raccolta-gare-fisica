@@ -74,7 +74,6 @@ a) Determina con la massima precisione possibile la separazione del magnete $d$ 
 
 b) Studia la dipendenza del periodo del pendolo dalla sua ampiezza quando è regolato sul migliore azzeramento che si è riusciti a ottenere. Suggerisci una dipendenza funzionale e confrontala con i tuoi dati. Discuti l'origine delle possibili discrepanze.
 
-
 <!--fig:start-->
 ![[_attachments/EuPhO_2023_experiment_translation_ITA_EXP/EuPhO_2023_experiment_translation_ITA_EXP_p3_f1.png]]
 ![[_attachments/EuPhO_2023_experiment_translation_ITA_EXP/EuPhO_2023_experiment_translation_ITA_EXP_p3_f2.png]]
@@ -135,7 +134,6 @@ Restore the assembly to the configuration used in Question E1.2, with the black 
 a) Determine, with the greatest possible precision, the separation of the magnet $d$ required for this complete nullification.
 
 b) Study the dependence of the pendulum's period on its amplitude when the pendulum is set to the best zeroing that could be achieved. Propose a functional dependence and compare it with your data. Discuss the origin of any possible discrepancies.
-
 
 <!--fig:start-->
 ![[_attachments/EuPhO_2023_experiment_translation_ITA_EXP/EuPhO_2023_experiment_translation_ITA_EXP_p3_f1.png]]

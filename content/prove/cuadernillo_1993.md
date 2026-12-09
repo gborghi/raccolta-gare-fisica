@@ -139,7 +139,6 @@ c) $\xi$Cual es la maxima fuerza de razonamiento que puede actuar sobre el tejo,
 
 Datos: $\alpha_c = 30^\circ$; $m = 0,2 kg$; $R = 1 m$; $d = 0,5 m$; $g = 9,8 m/s^2$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p03_f1.png]]
 <!--fig:end-->
@@ -165,7 +164,6 @@ c) $\xi$Qual è la massima forza di ragionamento che può agire sul telaio, tra 
 
 I dati: $\alpha_c = 30^\circ$; $m = 0,2 kg$; $R = 1 m$; $d = 0,5 m$; $g = 9,8 m/s^2$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p03_f1.png]]
 <!--fig:end-->
@@ -189,7 +187,6 @@ One place in the "Cordoba Shopping Center" had a consistent game on a track, wit
 (Figure)
 
 Datos: $\alpha_c = 30^\circ$; $m = 0,2 kg$; $R = 1 m$; $d = 0,5 m$; $g = 9,8 m/s^2$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p03_f1.png]]
@@ -221,7 +218,6 @@ Para las preguntas siguientes, suponga la resistencia de cada lampara igual a su
 5) Nuevamente, con por lo menos una lampara encendida, $\xi$cual es el tiempo minimo de duracion de la bateria?, $\xi$y el maximo?.
 6) Suponga ahora que se desea iluminar muchos ambientes utilizando la misma bateria antes mencionada y lamparas de $40W$ ($12V$) de las que se dispone tantas como sean necesarias. $\xi$Cuantos ambientes se podrian iluminar sin sobrecargar el circuito?, (es decir sin que la diferencia de potencial de la linea sea menos de $10V$).
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p03_f1.png]]
 <!--fig:end-->
@@ -246,7 +242,6 @@ Per le domande seguenti, supponga che la resistenza di ciascuna lampada sia pari
 4) Supponiamo che ci sia almeno una lampada accesa. Quindi calcola le resistenze massime e minime del circuito.
 5) Ancora una volta, con almeno una lampada accesa, $\xi$ qual è il minimo tempo di durata della batteria? $\xi$ e il massimo?
 6) Supponiamo che si desidera illuminare molti ambienti utilizzando la stessa batteria e lampadine $40W$ ($12V$) di cui si dispone per quanto necessario. $\xi$Quanti ambienti possono essere illuminati senza sovraccaricare il circuito? (cioè senza che la differenza di potenziale della linea sia inferiore a $10V$).
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p03_f1.png]]
@@ -478,7 +473,6 @@ b) $\xi$Cual sera su valor cuando aquel forme un angulo de $45^\circ$ con la hor
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p05_f1.png]]
 <!--fig:end-->
@@ -499,7 +493,6 @@ a) $\xi$Qual è il valore della tensione del cavo?
 b) $\xi$Qual è il suo valore quando esso forma un angolo di $45^\circ$ con la orizzontale?
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p05_f1.png]]
@@ -650,7 +643,6 @@ c) (figura: cilindro de aluminio sumergido en agua colgado de un dinamometro)
 
 Datos: $\delta_{alum} = 2,7 g/cm^3$; $\delta_{agua} = 1 g/cm^3$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p06_f1.png]]
 <!--fig:end-->
@@ -674,7 +666,6 @@ c) (figura: cilindro di alluminio immerso in acqua, sospeso a un dinamometro)
 
 Dati: $\delta_{alum} = 2,7 g/cm^3$; $\delta_{agua} = 1 g/cm^3$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p06_f1.png]]
 <!--fig:end-->
@@ -696,7 +687,6 @@ b) (figure: horizontal dynamometer with 30 kg and a hanging mass of 60 kg)
 c) (figure: an aluminum cylinder submerged in water and suspended from a dynamometer)
 
 Data: $\delta_{alum} = 2,7 g/cm^3$; $\delta_{agua} = 1 g/cm^3$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p06_f1.png]]
@@ -724,7 +714,6 @@ b) Calcular donde cae cada pedazo.
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p06_f1.png]]
 <!--fig:end-->
@@ -745,7 +734,6 @@ a) Se $v_1 = 10 \frac{m}{seg}$ e $v_2 = 50 \frac{m}{seg}$ calcolano la velocità
 b) Calcolare dove cade ogni pezzo.
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p06_f1.png]]
@@ -791,7 +779,6 @@ Datos: El momento de inercia de la polea es: $I = \frac{m_2 r^2}{2}$
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p07_f1.png]]
 <!--fig:end-->
@@ -812,7 +799,6 @@ Due masse $m_1 = 3Kg$ e $m_3$ non conosciute sono legate da una corda inestensib
 Dati: Il momento di inerzia del polo è: $I = \frac{m_2 r^2}{2}$
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p07_f1.png]]
@@ -860,7 +846,6 @@ Determinar:
 a) la fuerza resultante que actua sobre el riel en la posicion 1.
 b) Desde que altura respecto del punto mas bajo, debera dejarse caer para que la fuerza sobre el riel en la parte superior del rizo sea igual al peso del bloque?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p07_f1.png]]
 <!--fig:end-->
@@ -883,7 +868,6 @@ Un piccolo blocco di massa m = 20 gr. scivola in una via senza rughe in forma di
 Determinare:
 a) la forza risultante che agisce sul binario in posizione 1.
 b) Da che altezza rispetto al punto più basso, deve essere abbassato per far sì che la forza sul binario nella parte superiore del riso sia uguale al peso del blocco?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p07_f1.png]]
@@ -974,7 +958,6 @@ Para el sistema de cuerpos de la figura, calcular su aceleracion y la tension en
 
 Datos: $m_1 = 150 Kg$; $m_2 = 200 Kg$; $m_3 = 800 Kg$; $m_4 = 100 Kg$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p08_f1.png]]
 <!--fig:end-->
@@ -996,7 +979,6 @@ Per il sistema dei corpi della figura, calcolare la sua accelerazione e la tensi
 
 I dati: $m_1 = 150 Kg$; $m_2 = 200 Kg$; $m_3 = 800 Kg$; $m_4 = 100 Kg$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p08_f1.png]]
 <!--fig:end-->
@@ -1016,7 +998,6 @@ For the body system in the figure, calculate its acceleration and tension on eac
 (Figure)
 
 Datos: $m_1 = 150 Kg$; $m_2 = 200 Kg$; $m_3 = 800 Kg$; $m_4 = 100 Kg$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p08_f1.png]]
@@ -1095,7 +1076,6 @@ c3) $\xi$Cual es la presion absoluta en la cara inferior del bloque en Pa?
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p08_f1.png]]
 <!--fig:end-->
@@ -1121,7 +1101,6 @@ c3) $\xi$Qual è la pressione assoluta sul lato inferiore del blocco in Pa?
 
 (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p08_f1.png]]
 <!--fig:end-->
@@ -1145,7 +1124,6 @@ c2) $\xi$What is the hydrostatic pressure on the lower side of the block in Pa?
 c3) $\xi$What is the absolute pressure on the lower side of the block in Pa?
 
 (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p08_f1.png]]
@@ -1230,8 +1208,6 @@ Determinara entre que valores puede variar P para que el bloque de 80 kg no se d
 
 (figura)
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1246,8 +1222,6 @@ Determinara entre que valores puede variar P para que el bloque de 80 kg no se d
 Determinare tra quali valori P può variare in modo che il blocco di 80 kg non scenda verso l'alto o verso il basso. Il coefficiente di rottura statica tra il blocco e il piano inclinato è $\mu = 0,3$.
 
 (Figura)
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1284,8 +1258,6 @@ Datos: M: 8 Kg. V: 6 m/s. $\alpha = 20^\circ$. $\beta = 30^\circ$. L: 2,66 m Ce 
 
 (figura)
 
-
-
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1302,8 +1274,6 @@ Dati: M: 8 kg. V: 6 m/s. $\alpha = 20^\circ$. $\beta = 30^\circ$. L: 2,66 m Ce P
 
 (Figura)
 
-
-
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1318,8 +1288,6 @@ A ball of mass M moves at constant V velocity in a horizontal plane, until it re
 The data is available for the following purposes: V: 6 m/s. $\alpha = 20^\circ$. $\beta = 30^\circ$. L: 2,66 m Ce Pb: 0,030 cal/g $^\circ$c.
 
 (Figure)
-
-
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -1341,7 +1309,6 @@ En los vertices del cuadrado se colocan sucesivamente masa de 1 - 3 - 5 y 7 Kg d
 
 (figura: cuadrado con 1 Kg y 3 Kg en vertices superiores, 7 Kg y 5 Kg en vertices inferiores, lado $l = 3 cm$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p10_f1.png]]
 <!--fig:end-->
@@ -1360,7 +1327,6 @@ En los vertices del cuadrado se colocan sucesivamente masa de 1 - 3 - 5 y 7 Kg d
 Le cime del quadrato sono successivamente messe in massa da 1 - 3 - 5 kg e 7 kg di peso. Trovare le coordinate del centro di gravità.
 
 (Figura: quadrato con 1 Kg e 3 Kg in cima, 7 Kg e 5 Kg in cima, lato $l = 3 cm$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p10_f1.png]]
@@ -1634,8 +1600,6 @@ b) El tiempo que empleara en alcanzar dicha altura.
 c) la velocidad instantanea al final de los 40 y 60 segundos.
 d) $\xi$En que instantes pasara la granada por un punto situado a 10 Km de altura? Se desprecia la resistencia del aire.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1652,8 +1616,6 @@ Calcolare a) La massima altezza raggiunta dalla granata.
 b) Il tempo necessario per raggiungere tale altezza.
 c) velocità istantanea alla fine dei 40 e 60 secondi.
 d) $\xi$Qual è il momento in cui la granata è passata da un punto situato ad un'altezza di 10 km? Si disprezza la resistenza dell'aria.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1688,8 +1650,6 @@ d) $\xi$ At what instants will the grenade pass through a point located 10 km ab
 
 Una bala de 15g se dispara con una velocidad de 300 m/s sobre un bloque de madera. Si la bala penetra en la madera 5 cm antes de detenerse. Calcular la fuerza de resistencia que ha ofrecido la madera.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1703,8 +1663,6 @@ Una bala de 15g se dispara con una velocidad de 300 m/s sobre un bloque de mader
 **Fase locale - 22. Cordoba Blu**
 
 Una pallottola da 15g viene sparata a velocità di 300 m/s su un blocco di legno. Se la pallottola penetra nel legno 5 cm prima di fermarsi. Calcolare la forza di resistenza offerta dal legno.
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1739,8 +1697,6 @@ A 15 g bullet is fired at a speed of 300 m/s at a wooden block. If the bullet pe
 De las estaciones A y B, distantes 160 Km, parten a la misma hora dos trenes: Uno de A hacia B y el otro de B hacia A, ambos a 40 Km/h. Un pajarito que esta sobre la locomotora en A, vuela en el instante de la partida hacia la que sale de B a razon de 60 Km/h, manteniendo esa direccion y sentido.
 Que distancia recorre el pajarito hasta el instante en que los trenes se cruzan?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1754,8 +1710,6 @@ Que distancia recorre el pajarito hasta el instante en que los trenes se cruzan?
 
 Dalle stazioni A e B, distanti 160 Km, partono contemporaneamente due treni: uno da A a B e l'altro da B a A, entrambi a 40 Km/h. Un uccellino che è sulla locomotiva in A vola all'istante della partenza verso la quale esce da B a velocità di 60 Km/h, mantenendo quella direzione e direzione.
 Quanto lontano percorre l'uccello fino al momento in cui i treni si incrociano?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1889,7 +1843,6 @@ Un autito (despreciar el rozamiento y la masa de las ruedas) se suelta desde un 
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p15_f1.png]]
 <!--fig:end-->
@@ -1908,7 +1861,6 @@ Un autito (despreciar el rozamiento y la masa de las ruedas) se suelta desde un 
 Un autito (sottopreparando il ruggine e la massa delle ruote) si solleva da un'altezza H e poi salta per un ramp a $45^\circ$ di altezza h $\xi$ H. $\xi$Cual es la altura maxima que alcanza el autito durante el vuelo?
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p15_f1.png]]
@@ -2052,7 +2004,6 @@ Considerando que solo se opone a su movimiento el empuje del agua, calcular:
 a) La profundidad que se hunde el cuerpo en el agua.
 b) El tiempo que tarda en llegar a esa profundidad y volver a la superficie.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p14_f1.png]]
 <!--fig:end-->
@@ -2072,7 +2023,6 @@ Un oggetto di cork $Pe = 0,2 \bar{g}/cm^3$ viene abbassato da un'altezza di 5 m,
 Considerando che il suo movimento è opposto solo alla spinta dell'acqua, calcolare:
 a) La profondità in cui il corpo si immerge nell'acqua.
 b) Il tempo necessario per raggiungere tale profondità e tornare in superficie.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p14_f1.png]]
@@ -2375,7 +2325,6 @@ Suponga que el proyectil y el misil se mueven en un mismo plano.
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p15_f1.png]]
 <!--fig:end-->
@@ -2401,7 +2350,6 @@ Supponiamo che il proiettile e il missile si muovano nello stesso piano.
 
 (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p15_f1.png]]
 <!--fig:end-->
@@ -2425,7 +2373,6 @@ $\xi$Se lograra salvar el edificio?.
 Suppose the projectile and the missile move in the same plane.
 
 (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p15_f1.png]]
@@ -2513,7 +2460,6 @@ Para el caso de la figura, calcular que es lo que indicaria el dinamometro en es
 
 (figura: bloque de 2 Kg sobre plano inclinado a $37^\circ$, dinamometro de masa nula, fuerza F = 2,5 N, masa colgante de 2 Kg)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p16_f1.png]]
 <!--fig:end-->
@@ -2532,7 +2478,6 @@ Para el caso de la figura, calcular que es lo que indicaria el dinamometro en es
 Per il caso della figura, calcolare ciò che il dinamometro indicherebbe in quella situazione.
 
 (Figura: blocco di 2 Kg su piano inclinato a $37^\circ$, dinamometro di massa zero, forza F = 2,5 N, massa pendente di 2 Kg)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p16_f1.png]]
@@ -2621,7 +2566,6 @@ b) Cuanto vale la fuerza normal que el riel ejerce sobre el carro cuando pasa po
 
 (figura: $V_0 = 0$, altura $H = 10 m$, radio $Q = 5 m$ en A, $h_B = 8 m$, $h_2 = 12 m$ en C)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p16_f1.png]]
 <!--fig:end-->
@@ -2642,7 +2586,6 @@ a) Calcolare la velocità del carro quando passa attraverso i punti A, B e C.
 b) Qual è la forza normale che il binario esercita sul carro quando passa attraverso il punto A?
 
 (Figura: $V_0 = 0$, altezza $H = 10 m$, radio $Q = 5 m$ in A, $h_B = 8 m$, $h_2 = 12 m$ in C)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p16_f1.png]]
@@ -2686,8 +2629,6 @@ Una palangana llena de agua esta apoyada en equilibrio sobre un soporte. Si colo
 
 (figura)
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2702,8 +2643,6 @@ Una palangana llena de agua esta apoyada en equilibrio sobre un soporte. Si colo
 Una vasca piena di acqua è appoggiata in equilibrio su un supporto. Se mettiamo un blocco di legno, come indica la figura, la pianta cade? - Giustificare la risposta.
 
 (Figura)
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -2738,8 +2677,6 @@ A basin full of water is resting in equilibrium on a support. If we place a wood
 El bote de la figura pesa 50 Kgf, y por razones de seguridad no es conveniente que su borde este a menos de 35 cm de la superficie del agua. Cuantas personas de 80 Kgf de peso pueden ocupar el bote.
 
 (figura: bote de dimensiones 2,5 m x 1 m x 0,5 m, base 2 m)
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -2793,8 +2730,6 @@ Mida la distancia $\Delta x$ correspondiente a cada intervalo en la figura.
 
 (figura: regla numerada de 1 a 16 con puntos a intervalos crecientes. El intervalo de tiempo entre cada "medicion" de la posicion es de $1/5$ s.)
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -2812,8 +2747,6 @@ Misura la distanza $\Delta x$ corrispondente a ciascun intervallo nella figura.
 (c) Qual è l'accelerazione $\Delta v/\Delta t$ in ogni intervallo?
 
 (Figura: regola numerata da 1 a 16 con punti a crescenti intervalli. L'intervallo di tempo tra ogni "misura" della posizione è di $1/5$ s.)
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -2958,7 +2891,6 @@ r = 0,01 ohm
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p18_f1.png]]
 <!--fig:end-->
@@ -2983,7 +2915,6 @@ R = 0,01 ohm
 
 (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p18_f1.png]]
 <!--fig:end-->
@@ -3006,7 +2937,6 @@ F.E.M. The value of the underlying load
 The following is the list of the following:
 
 (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p18_f1.png]]
@@ -3102,7 +3032,6 @@ b) Se desea encender solo 4 lamparas.
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p20_f1.png]]
 <!--fig:end-->
@@ -3124,7 +3053,6 @@ a) Si desidera accendere solo una lampada.
 b) Si desiderano accendere solo 4 lampade.
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p20_f1.png]]
@@ -3172,7 +3100,6 @@ En el circuito de la figura, determinar:
 
 (figura: fuente de 20V, resistencias de $2\Omega$, $3\Omega$, $7\Omega$ y $0,9\Omega$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p21_f1.png]]
 <!--fig:end-->
@@ -3194,7 +3121,6 @@ Nel circuito della figura, determinare:
 3.1. Quale di queste dissipa più energia? Quanto vale in 10 secondi?
 
 (Figura: sorgente di 20V, resistenze di $2\Omega$, $3\Omega$, $7\Omega$ e $0,9\Omega$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p21_f1.png]]
@@ -3243,8 +3169,6 @@ Ignorar la interaccion de las cargas de los extremos opuestos de la barra.
 
 (figura)
 
-
-
 **Topic:** [[Electrostatics]], [[Rigid Body Statics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3263,8 +3187,6 @@ b) $\xi$Qual è il valore di h per evitare che la barra eserciti alcuna forza ve
 Ignorare l'interazione delle cariche delle estremità opposte della barra.
 
 (Figura)
-
-
 
 **Topic:** [[Electrostatics]], [[Rigid Body Statics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -3306,7 +3228,6 @@ c) Sola las $L_1$ y $L_2$ estan cerradas.
 
 (figura: fuente de 120V, lamparas $L_1$ 60W, $L_2$ 100W, $L_3$ 75W en paralelo)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p20_f1.png]]
 <!--fig:end-->
@@ -3329,7 +3250,6 @@ c) Solo le $L_1$ e le $L_2$ sono chiuse.
 
 (figura: fonte da 120 V, lampade $L_1$ da 60 W, $L_2$ da 100 W, $L_3$ da 75 W in parallelo)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p20_f1.png]]
 <!--fig:end-->
@@ -3350,7 +3270,6 @@ b) Only the $L_1$ is closed
 c) Only $L_1$ and $L_2$ are closed.
 
 (figure: 120V source, lamps $L_1$ 60W, $L_2$ 100W, $L_3$ 75W in parallel)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p20_f1.png]]
@@ -3385,7 +3304,6 @@ a) Indique la lectura de cada amperimetro conectado.
 b) Determine la energia suministrada por la fuente durante 10 s.
 c) Si ahora agregamos un capacitor C, de 10 uF, en paralelo con la resistencia R3, determine su carga (luego de un tiempo suficientemente grande).
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p22_f1.png]]
 <!--fig:end-->
@@ -3409,7 +3327,6 @@ a) Indichi la lettura di ciascun amperometro collegato.
 b) Determina l'energia fornita dalla sorgente per 10 s.
 c) Se ora aggiungiamo un condensatore C da 10 µF in parallelo con la resistenza R3, determini la sua carica (dopo un tempo sufficientemente lungo).
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p22_f1.png]]
 <!--fig:end-->
@@ -3431,7 +3348,6 @@ In the circuit shown in the figure: $R1 = 6 \Omega$ $R2 = 6 \Omega$ $R3 = 6 \Ome
 a) Indicate the reading of each connected ammeter.
 b) Determine the energy supplied by the source over 10 s.
 c) If we now add a capacitor C of 10 μF in parallel with resistor R3, determine its charge (after a sufficiently long time).
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p22_f1.png]]
@@ -3459,7 +3375,6 @@ ii) Si cada una de las resistencias representa una lamparita, $\xi$Cual de ellas
 
 Datos (de la figura): $\varepsilon_1 = 6V$, $\sigma_1 = 2\Omega$; $\varepsilon_2 = 2V$, $\sigma_2 = 2\Omega$; $\varepsilon_3 = 4V$, $\sigma_3 = 1\Omega$; $R_1 = 8\Omega$; $R_2 = 3\Omega$; $R_3 = 4\Omega$; $R_4 = 4\Omega$; $R_5 = 8\Omega$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p22_f1.png]]
 <!--fig:end-->
@@ -3481,7 +3396,6 @@ ii) Si cada una de las resistencias representa una lamparita, $\xi$Cual de ellas
 
 Dati (della figura): $\varepsilon_1 = 6V$, $\sigma_1 = 2\Omega$; $\varepsilon_2 = 2V$, $\sigma_2 = 2\Omega$; $\varepsilon_3 = 4V$, $\sigma_3 = 1\Omega$; $R_1 = 8\Omega$; $R_2 = 3\Omega$; $R_3 = 4\Omega$; $R_4 = 4\Omega$; $R_5 = 8\Omega$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p22_f1.png]]
 <!--fig:end-->
@@ -3501,7 +3415,6 @@ In the circuit of the figure calculate:
 (ii) If each of the resistors represents a lamp, $\xi$Which of the resistors has the highest light intensity?
 
 Datos (de la figura): $\varepsilon_1 = 6V$, $\sigma_1 = 2\Omega$; $\varepsilon_2 = 2V$, $\sigma_2 = 2\Omega$; $\varepsilon_3 = 4V$, $\sigma_3 = 1\Omega$; $R_1 = 8\Omega$; $R_2 = 3\Omega$; $R_3 = 4\Omega$; $R_4 = 4\Omega$; $R_5 = 8\Omega$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p22_f1.png]]
@@ -3771,8 +3684,6 @@ In an insulated calorimeter, 100 g of ice at $-10^\circ C$, 100 g of water at $2
 
 Un cuerpo homogeneo de material, cuya densidad es de 1,33 $g/cm^3$ a $0^\circ C$, flota a dos agua en un liquido cuya temperatura es de $60^\circ C$ y cuyo Peso especifico es de $12.740 N/m^3$ a dicha temperatura. Si se considera que el cuerpo esta en equilibrio termico con el liquido, calcule el coeficiente de dilatacion lineal del material.
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3786,8 +3697,6 @@ Un cuerpo homogeneo de material, cuya densidad es de 1,33 $g/cm^3$ a $0^\circ C$
 **Fase locale - 58. Mendoza Blu**
 
 Un corpo omogeneo di materiale, la cui densità è di 1,33 $g/cm^3$ a $0^\circ C$, galleggia su due acque in un liquido la cui temperatura è di $60^\circ C$ e il cui Peso specifico è di $12.740 N/m^3$ a tale temperatura. Se il corpo è considerato in equilibrio termico con il liquido, calcola il coefficiente di dilatazione lineare del materiale.
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Thermodynamics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -3867,7 +3776,6 @@ $C_{agua} = 1 cal/g^\circ C$
 $C_{hielo} = 0,5 cal/g^\circ C$
 $C_{l fus hielo} = 80 cal/g$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p25_f1.png]]
 <!--fig:end-->
@@ -3885,7 +3793,6 @@ $C_{l fus hielo} = 80 cal/g$
 
 Un cubetto di ghiaccio da 50 g viene estratto dal frigorifero a $-10^\circ C$ e lasciato cadere all'interno di un bicchiere contenente acqua a $0^\circ C$. Se non c'è scambio di calore con l'esterno, qual è la massa di acqua che si solidifica sopra il cubetto? $C_{agua} = 1 cal/g^\circ C$ $C_{hielo} = 0,5 cal/g^\circ C$ $C_{l fus hielo} = 80 cal/g$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p25_f1.png]]
 <!--fig:end-->
@@ -3901,7 +3808,6 @@ Un cubetto di ghiaccio da 50 g viene estratto dal frigorifero a $-10^\circ C$ e 
 Local Instance - 60. Green Federal Capital
 
 A 50 g ice cube is taken out of the refrigerator at $-10^\circ C$ and dropped into a glass of water at $0^\circ C$. If there is no heat exchange with the surroundings, what is the mass of water that freezes onto the cube? $C_{agua} = 1 cal/g^\circ C$ $C_{hielo} = 0,5 cal/g^\circ C$ $C_{l fus hielo} = 80 cal/g$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p25_f1.png]]
@@ -4187,7 +4093,6 @@ La luz incide normalmente sobre la cara menor de un prisma cuyos angulos son $30
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p25_f1.png]]
 <!--fig:end-->
@@ -4207,7 +4112,6 @@ La luz incide normalmente sobre la cara menor de un prisma cuyos angulos son $30
 La luce incide normalmente sul lato minore di un prisma i cui angoli sono $30^\circ$, $60^\circ$ e $90^\circ$. Sopra l'ipotenuza del prisma si colloca una goccia di liquido. L'indice di refraczione del prisma è di 1,5. Determinare l'indice massimo che il liquido può avere per far riflettere completamente il raggio luminoso.
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p25_f1.png]]
@@ -4251,7 +4155,6 @@ Hallar el minimo indice de refraccion que debe tener el prisma triangular para q
 
 (figura: fuente de luz coherente, prisma triangular con angulos de $45^\circ$, celula fotosensible, dimensiones 4m, 1,4m, $\sqrt{3}/2$, 2,5 m, $2\sqrt{2}$, 3 m)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p26_f1.png]]
 <!--fig:end-->
@@ -4270,7 +4173,6 @@ Hallar el minimo indice de refraccion que debe tener el prisma triangular para q
 Trovare il minimo indice di refraczione che il prisma triangolare deve avere per far raggiungere la cellula fotosensibile il raggio di luce emesso dalla fonte della figura B. Calcolare il tempo che ci vuole per raggiungere il raggio. $c = 3 \cdot 10^8 m/s$.
 
 (figura: fonte di luce coerente, prisma triangolare con angoli $45^\circ$, cellula fotosensibile, dimensioni 4m, 1,4m, $\sqrt{3}/2$, 2,5m, $2\sqrt{2}$, 3m)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p26_f1.png]]
@@ -4319,7 +4221,6 @@ La figura no esta realizada a escala.
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p26_f1.png]]
 <!--fig:end-->
@@ -4346,7 +4247,6 @@ La figura non è realizzata su scala.
 
 (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p26_f1.png]]
 <!--fig:end-->
@@ -4371,7 +4271,6 @@ With the distance selected, find the size and location of the image observed. Co
 The figure is not made on a scale.
 
 (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p26_f1.png]]
@@ -4402,7 +4301,6 @@ Resuelve analiticamente y verifica graficamente.
 
 (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p27_f1.png]]
 <!--fig:end-->
@@ -4426,7 +4324,6 @@ ii) Se aggiungi continuamente alla lente divergente un'altra lente convergente (
 Risolve analiticamente e verifica graficamente.
 
 (Figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p27_f1.png]]
@@ -4529,7 +4426,6 @@ Se sugiere para la solucion de esta practica utilizar la teoria del puente de Wh
 Advertencia: No superar los 3 Volt en la tension de la fuente.
 Se admite para el ajuste del cero del puente un error de 40 mV.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1993_p28_f1.png]]
 <!--fig:end-->
@@ -4561,7 +4457,6 @@ Nota: La resistenza variabile nota sarà misurata dal docente quando lo richiede
 Si suggerisce per la soluzione di questa pratica di utilizzare la teoria del ponte di Wheatstone e unire uno degli estremità della linea come in figura 1.
 Attenzione: non superare i 3 volt nella tensione della fonte.
 Per il regolamento del zero del ponte è ammesso un errore di 40 mV.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1993_p28_f1.png]]
@@ -4976,7 +4871,7 @@ Filo
 10 pesci
 Cintura metrica, regola millimetrica
 cronometro
-primavera
+molla
 supporto
 Sbalzo
 carta di millimetro

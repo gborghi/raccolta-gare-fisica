@@ -50,7 +50,6 @@ the circuit, i.e. are neither short-circuited nor have open terminals.
 arrangement of the individual branches in a parallel combination may be regarded as equivalent.
 44th IPhO 2013 - Problems of the 2nd Round
 
-
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p2_f1.png]]
 *circuit diagrams for the three black boxes*
@@ -151,7 +150,6 @@ keeps rotating for a while at approximately the angular velocity $\tilde{\omega}
 slowed down.
 Determine the maximum rise height of the lower liquid occurring during this process and compare the shape of the lower liquid surface with that from part
 a). (1.5 points)
-
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p3_f2.png]]
@@ -287,7 +285,6 @@ The values may be assumed constant. Should you need further data, please
 state the sources used.
 44th IPhO 2013 - Problems of the 2nd Round
 
-
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p5_f3.png]]
 *graph of v/vf as a function of time*
@@ -309,7 +306,6 @@ b) Stimare l'altezza di caduta minima necessaria per la torre di colata descritt
 Dopo quale distanza di caduta approssimativa i granuli si solidificano. Non si tratta di un calcolo esatto, ma di approssimare il risultato in modo ragionevole e nel miglior modo possibile. Indica le approssimazioni che hai effettuato. (12 punti) Per ridurre l'altezza della torre di caduta, si può soffiare aria nella torre dal basso.
 c) Stimare quale velocità del vento dovrebbe esserci nella torre di caduta per ridurre la
 Ridurre di metà la distanza minima di caduta necessaria. A tal fine, si supponga che tutto l'aria nella torre si muova verso l'alto con velocità costante. (7 punti) Per il problema, si possono utilizzare i seguenti dati: accelerazione di gravità sulla Terra $g = 9{,}81\ \text{m s}^{-2}$ densità del piombo $\rho_\text{Pb} = 11\,340\ \text{kg m}^{-3}$ temperatura di fusione del piombo $T_\text{Pb} = 601\ \text{K}$ capacità termica specifica del piombo $c_\text{Pb} = 131\ \text{J kg}^{-1}\,\text{K}^{-1}$ calore specifico di fusione del piombo $\kappa_\text{Pb} = 23{,}4\ \text{kJ kg}^{-1}$ densità dell'aria $\rho_\text{Luft} = 1{,}29\ \text{kg m}^{-3}$ conducibilità termica dell'aria $\lambda_\text{Luft} = 2{,}6 \cdot 10^{-2}\ \text{W m}^{-1}\,\text{K}^{-1}$ viscosità dinamica dell'aria $\eta_\text{Luft} = 1{,}7 \cdot 10^{-5}\ \text{Pa s}$ I valori si possono considerare costanti. Qualora fossero necessari ulteriori dati, si prega di indicare le fonti utilizzate. 44ª IPhO 2013 - Problemi del 2º Turno
-
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p5_f3.png]]
@@ -367,7 +363,6 @@ cylinder.
 Describe your theoretical considerations, the experimental setups, the experimental procedure and the evaluation in such a way that they are easy to follow.
 - Good luck ! -
 4You should pour any vanilla sauce that may be included only after the experiment.
-
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p6_f4.png]]

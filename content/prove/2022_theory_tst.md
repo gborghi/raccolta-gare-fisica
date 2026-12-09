@@ -65,7 +65,6 @@ When this component is placed in series with a voltage $V_1 = 50$ V, its tempera
 $T_1 = 350$ K. When it is instead placed in series with a voltage $V_2 = 70$ V, its temperature does not
 stabilize, and the current through it instead oscillates. Find the period of these oscillations.
 
-
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p2_f1.png]]
 *grafico R vs T con isteresi*
@@ -82,7 +81,6 @@ stabilize, and the current through it instead oscillates. Find the period of the
 
 2. Secondo la legge di raffreddamento di Newton, un oggetto caldo cede calore all'ambiente a una velocità
 $$P = k(T_o - T_l),$$, dove $T_o$ è la temperatura dell'oggetto, $T_l$ è la temperatura dell'ambiente e $k$ è una costante. Si consideri un elemento di circuito la cui resistenza $R$ dipende dalla sua temperatura $T$ come mostrato di seguito (non in scala), con capacità termica $C = 2$ J/K in un laboratorio a temperatura $T_l = 270$ K. Si noti che la curva è multivaluta, il che indica isteresi: la resistenza assume il valore più basso quando si sale da temperature basse, e il valore più alto quando si scende da temperature alte. Quando questo componente viene collegato in serie con una tensione $V_1 = 50$ V, la sua temperatura si stabilizza a $T_1 = 350$ K. Quando invece viene collegato in serie con una tensione $V_2 = 70$ V, la sua temperatura non si stabilizza e la corrente che lo attraversa oscilla invece. Determinare il periodo di queste oscillazioni.
-
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p2_f1.png]]
@@ -109,7 +107,6 @@ They both emit perfect sinusoids, whose frequencies differ by
 run at 3.46 m/s to avoid hearing beats. The speed of sound in air is 343 m/s. Approximately what
 frequency are the speakers emitting?
 
-
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p2_f2.png]]
 *schema due altoparlanti e Fred*
@@ -126,7 +123,6 @@ frequency are the speakers emitting?
 
 3. Due altoparlanti sono distanti 3,00 m.
 Entrambi emettono sinusoidi perfette, le cui frequenze differiscono di 0,250 Hz. L'astronauta Fred, che si trova a 40,0 m di distanza nella direzione indicata nel diagramma, deve correre a 3,46 m/s per evitare di sentire le battimenti. La velocità del suono nell'aria è di 343 m/s. A circa quale frequenza stanno emettendo gli altoparlanti?
-
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p2_f2.png]]
@@ -151,7 +147,6 @@ Entrambi emettono sinusoidi perfette, le cui frequenze differiscono di 0,250 Hz.
 between the points a and b in the circuit below as a function of time?
 You should assume $R_1 C_1 = R_2 C_2$, and simplify your answer as much as possible.
 
-
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p3_f3.png]]
 *circuito RC con sorgente V_in*
@@ -168,7 +163,6 @@ You should assume $R_1 C_1 = R_2 C_2$, and simplify your answer as much as possi
 
 4. La tensione di ingresso è la differenza di tensione tra i punti I e II. Qual è la differenza di tensione?
 tra i punti a e b nel circuito sottostante in funzione del tempo? Dovresti assumere $R_1 C_1 = R_2 C_2$ e semplificare la tua risposta il più possibile.
-
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p3_f3.png]]
@@ -197,7 +191,6 @@ a function of time, until the glass overflows. Assume the water does not splash 
 pressure is $P_0$. Furthermore, assume the glass is wide, so that the rate at which the water level rises is
 negligible compared to the speed at which water enters the glass.
 
-
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p3_f4.png]]
 *brocca versa acqua in bicchiere*
@@ -214,7 +207,6 @@ negligible compared to the speed at which water enters the glass.
 
 5. Un bicchiere cilindrico vuoto con area della sezione trasversale $A$ è appoggiato su un tavolo. L'acqua con densità $\rho$ viene lentamente
 Versato nel bicchiere da un becher, a un volume costante per unità di tempo $Q$. La bocca del becher si trova all'altezza $H$, e l'acqua esce dal becher con una velocità trascurabile. Sia $t = 0$ nel momento in cui l'acqua colpisce per la prima volta il fondo del bicchiere. Determina la forza esercitata dall'acqua sul bicchiere in funzione del tempo, fino a quando il bicchiere non trabocca. Si assuma che l'acqua non schizzi e che la pressione atmosferica sia $P_0$. Inoltre, si assuma che il bicchiere sia largo, cosicché la velocità con cui il livello dell'acqua sale sia trascurabile rispetto alla velocità con cui l'acqua entra nel bicchiere.
-
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p3_f4.png]]
@@ -479,7 +471,6 @@ i. Estimate the maximum gravitational wave frequency, and thereby estimate the t
 giving your answer as a multiple of the solar mass $M_\odot$.
 ii. Estimate the chirp mass $M_c$, giving your answer as a multiple of the solar mass $M_\odot$.
 
-
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p6_f5.png]]
 *segnali LIGO H1 e L1 GW150914*
@@ -501,7 +492,6 @@ $f$, $M_1$ e $M_2$. Dovresti scoprire che la tua risposta si esprime semplicemen
 - **B.** Qual è la frequenza $f_g$ delle onde gravitazionali emesse quando la frequenza orbitale è $f$?
 - **C.** I rilevatori LIGO di Hanford, Washington, e di Livingston, Louisiana, hanno osservato un sistema binario di buchi neri
 Evento di fusione il 14 settembre 2015. I loro dati sono mostrati nei grafici contrassegnati con H1 e L1. Utilizzare i dati H1 smussati (ombreggiati) per rispondere alle domande seguenti. Non è richiesta un'analisi dettagliata dei dati. Grafico scaricato dal LIGO Open Science Center, gestito dal California Institute of Technology e dal Massachusetts Institute of Technology e sostenuto dalla U.S. National Science Foundation: losc.ligo.org i. Stimare la frequenza massima delle onde gravitazionali e, di conseguenza, stimare la massa totale $M$, fornendo la risposta come multiplo della massa solare $M_\odot$. ii. Stimare la massa chirp $M_c$, fornendo la risposta come multiplo della massa solare $M_\odot$.
-
 
 <!--fig:start-->
 ![[_attachments/2022_Theory_TST/2022_Theory_TST_p6_f5.png]]

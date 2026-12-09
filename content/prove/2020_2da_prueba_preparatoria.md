@@ -41,7 +41,6 @@ f) El trabajo total realizado por la fuerza peso sobre la pelotita.
 
 Nota: suponga que la aceleración de la gravedad es igual a $10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 *Pallina su filo tra placche parallele*
 <!--fig:end-->
@@ -70,7 +69,6 @@ f) Il lavoro totale compiuto dalla forza peso sulla pallina.
 
 Nota: si supponga che l'accelerazione di gravità sia pari a $10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 *Sfera su filo tra piastre parallele*
 <!--fig:end-->
@@ -97,7 +95,6 @@ e) The total work done by the electric field on the small ball.
 f) The total work done by the weight force on the small ball.
 
 Note: assume that the acceleration due to gravity is equal to $10\ \text{m/s}^2$
-
 
 <!--fig:start-->
 *Ball on a thread between parallel plates*
@@ -148,7 +145,6 @@ términos de $\Delta H_A(t_0)$ y de $\Delta t= t_1 – t_0 = 1\,\text{s}$ (recue
 
 f) Usando el resultado del ítem anterior y haciendo un esquema iterativo determine el $H(t)$
 para los diez primeros segundos. Escriba los resultados de $t$ y $H(t)$ en una tabla.
-
 
 <!--fig:start-->
 ![[_attachments/2020_2da_prueba_preparatoria/2020_2da_prueba_preparatoria_p3_f2.png]]
@@ -213,7 +209,6 @@ In termini di $\Delta H_A(t_0)$ e di $\Delta t= t_1 – t_0 = 1\,\text{s}$ (rico
 
 f) Utilizzando il risultato del punto precedente e realizzando uno schema iterativo, determini il $H(t)$ per i primi dieci secondi. Scriva i risultati di $t$ e $H(t)$ in una tabella.
 
-
 <!--fig:start-->
 ![[_attachments/2020_2da_prueba_preparatoria/2020_2da_prueba_preparatoria_p3_f2.png]]
 *Apparato di Torricelli: serbatoio con tubo e rubinetto*
@@ -275,7 +270,6 @@ e) Using the expressions from item c) and item d), write an expression for $\Del
 in terms of $\Delta H_A(t_0)$ and $\Delta t= t_1 – t_0 = 1\,\text{s}$ (remember that the level decreases).
 
 f) Using the result from the previous item and creating an iterative diagram, determine the $H(t)$ for the first ten seconds. Write the results of $t$ and $H(t)$ in a table.
-
 
 <!--fig:start-->
 ![[_attachments/2020_2da_prueba_preparatoria/2020_2da_prueba_preparatoria_p3_f2.png]]
@@ -361,7 +355,6 @@ Calor latente de fusión $\lambda_f = 80\ \text{cal g}^{-1}$
 
 Equivalencia Joule-Calorías $1\ \text{cal} = 4.184\ \text{J}$
 
-
 <!--fig:start-->
 ![[_attachments/2020_2da_prueba_preparatoria/2020_2da_prueba_preparatoria_p4_f3.png]]
 *Schema calorimetro con resistenza e agitatore*
@@ -389,7 +382,6 @@ Calore latente di fusione $\lambda_f = 80\ \text{cal g}^{-1}$
 
 Equivalenza Joule-Calorie $1\ \text{cal} = 4.184\ \text{J}$
 
-
 <!--fig:start-->
 ![[_attachments/2020_2da_prueba_preparatoria/2020_2da_prueba_preparatoria_p4_f3.png]]
 *Schema del calorimetro con resistenza e agitatore*
@@ -415,7 +407,6 @@ Specific heat of ice $c_h = 0{,}5\ \text{cal g}^{-1}\,^\circ\text{C}^{-1}$
 Latent heat of fusion $\lambda_f = 80\ \text{cal g}^{-1}$
 
 Joule-Calories Equivalence $1\ \text{cal} = 4.184\ \text{J}$
-
 
 <!--fig:start-->
 ![[_attachments/2020_2da_prueba_preparatoria/2020_2da_prueba_preparatoria_p4_f3.png]]

@@ -156,7 +156,6 @@ h = 5 m
  
 OAF 2011 - 5
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p03_f1.png]]
 <!--fig:end-->
@@ -227,7 +226,6 @@ I valori delle costanti per i calcoli sono: k = 2 W/m²K, LF = 0,33 x 10⁶ J/kg
  
 OAF 2011 - 5
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p03_f1.png]]
 <!--fig:end-->
@@ -255,8 +253,6 @@ Mv the mass of water vapor that evaporates from this water per unit time and
 MF the mass of water that finally flows per unit time to the drain (drainage),
 "the ice house equation", that is, the mass of ice that melts per unit time is:
 
-
-
           (1)
 where Lv and LF are the heats of evaporation of water and of fusion of ice, respectively.
  
@@ -272,15 +268,8 @@ b4) Which of the two situations is less favorable for the conservation of ice?
 Assuming that a fraction f of the mass of melted ice evaporates, which is equivalent to saying that the relationship between the mass of ice that melts per unit time (M) and the mass of water that evaporates per unit time (Mv) are related in the form:
                 (2)
 
-
-
-
 OAF 2011 - 4
 c) Show that equation (1) becomes:
-
-
-
-
 
 where
 
@@ -296,7 +285,6 @@ where k is a constant that represents the heat exchange with the outside (extern
 
 d) Using equation (3) and the considerations expressed in the previous paragraph, show that:
 
-
                (5)
 where m is the mass of ice present in the “ice house” at time t and
  the density of the ice.
@@ -305,7 +293,6 @@ From equation (5) one can obtain the way in which the total mass of ice inside t
 This function has the form:
                        (5)
 where m0 is the initial mass of ice (the one deposited in the “ice house” at the beginning) and b is a constant given by:
-
 
                (6) 
  
@@ -321,10 +308,6 @@ LF = 0.33 x 106 J / kg
 LV = 2.26 x 106 J / kg
  = 800 kg / m3
 ΔT = 20 K h = 5 m
-
-
-
-
 
 OAF 2011 - 5
 
@@ -501,7 +484,6 @@ es
 Exprese todos sus resultados en unidades correspondientes al sistema 
 internacional.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p05_f1.png]]
 ![[cuadernillo_2011_p06_f2.png]]
@@ -532,7 +514,6 @@ L'altezza della base di una nube temporalesca, rispetto al suolo, è di circa 10
 
 1- Determinare il campo elettrico, E, che queste cariche (Q e -Q) producono sul segmento che le unisce e a un'altezza h=4500M (Punto A) (Vedi figura 1).
 2- Qual è il valore che dovrà avere Q
-
 
 OAF 2011 - 6 affinché nel punto A il campo elettrico raggiunga il valore di rottura?
 
@@ -586,21 +567,16 @@ In buona approssimazione, si può supporre che i segnali rilevati dalle antenne 
 Supponete che il campo di rottura dell'aria sia di 3000 V/mm.
 Supponete che la permettività dell'aria sia uguale alla permettività del vuoto,
 
-
     .
 La costante universale dei gas è
 
        .
 Supponete che la velocità di propagazione del segnale luminoso sia
 
-
   e che la velocità del suono sia
 
    .
 Per un gas ideale biatomico la capacità termica molare a volume costante è
-
-
-
 
 Esprimete tutti i vostri risultati in unità corrispondenti al sistema internazionale.
 
@@ -679,7 +655,6 @@ and that the speed of sound is
                        
  
 Express all your results in units corresponding to the International System.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p05_f1.png]]
@@ -1079,7 +1054,6 @@ Problemas Teóricos
  
 OAF 2011 - 14
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p08_f1.png]]
 <!--fig:end-->
@@ -1247,7 +1221,6 @@ Istanze Locali Problemi Teorici
  
 OAF 2011 - 14
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p08_f1.png]]
 <!--fig:end-->
@@ -1268,7 +1241,6 @@ On Wednesday, August 24 of this year, the Russian spacecraft Progress M-
 13M/Soyuz U, is scheduled to fly only on October 30. Therefore, the crew 29 of the ISS in flight, composed of Sergey Volkov,
 Michael E. Fossum and Satoshi Furukawa, having no way to carry out the planned experiments, has more free time.
 To amuse themselves in their now long leisure hours, the crew set about designing a pendulum that would work under the weightless conditions in which they find themselves inside the ISS. To this end, they retrieved a sphere of non-conductive material with radius R = 20 cm. By rubbing it with a synthetic cloth, the sphere acquired a positive electric charge Q = 2 C, which can be assumed to be uniformly distributed over the entire surface of the sphere. Then, they welded a tiny sphere, made of a heavy metal, whose mass m = 50 g was known beforehand, to a very fine, inextensible, non-conductive wire of length l = 2.30 m. This thread, for all practical purposes, can be considered to have negligible mass.
-
 
 OAF 2011 - 8. To assemble the pendulum, they glued the charged sphere to one of the walls of the Columbus module, so that it remained motionless, and they fixed the free end of the thread at point o, on the opposite wall, in such a way that the small metal sphere is "almost" touching the charged sphere (but without contact)
 when the thread is completely stretched, as shown in diagram (A) of the figure. In this way, the distance between the attachment point of the thread, o, and the center of the sphere, c, remains constant and equal to R + l.
@@ -1330,43 +1302,14 @@ of the figure, we obtain:
 (7) The equation of motion of a pendulum for small oscillations, that is, to first order (or linear) in the angle α, is
        .
 
-
-
-
-
 OAF 2011 - 10
-
-
-
-
-
-
-
-
 
 National Instance
 Experimental Test
 
-
-
-
 OAF 2011 - 11
 Introduction: Let us consider the pendulum shown in Fig. 1, formed by a ring of mass M, inner diameter D and thickness e, and a wire needle of mass m and length LF. The pendulum is suspended from a knife edge (C)
 as shown in Fig. 1.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Figure 1. Diagram of the pendulum to be used to measure the local acceleration due to gravity. The quantities are defined in the text.
  
@@ -1460,13 +1403,10 @@ T
 2
 4 (3)
 
-
-
 D e
 LF
 L
 C
-
 
 OAF 2011 - 12
 Objective: To experimentally determine the local acceleration of gravity and the average thickness of the rings.
@@ -1474,13 +1414,8 @@ Objective: To experimentally determine the local acceleration of gravity and the
 Available elements
 - Stand with graduated mirror and knife edge
 
-
-
 - 10 wooden rings of different diameters and approximately the same thickness
 - Stopwatch
-
-
-
 
 - Millimeter graph paper
 - Ruler 
@@ -1547,8 +1482,6 @@ Tomar g=10 m/s2
                                                 2                    3 
                  1      T12                       T23                        
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1614,7 +1547,6 @@ ohms , R5 = 5 ohms , R6 =15 ohms .
  
                       24V                R6
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p14_f1.png]]
 <!--fig:end-->
@@ -1645,7 +1577,6 @@ R1 R3 R4 R5
  
 24V R6
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p14_f1.png]]
 <!--fig:end-->
@@ -1674,7 +1605,6 @@ R1 R3 R4 R5
  
  
 24V R6
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p14_f1.png]]
@@ -1712,8 +1642,6 @@ Determinar el peso específico del cilindro.
 
  
 OAF 2011 - 15
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -1891,7 +1819,6 @@ e) Calcular Vabcd con los interruptores cerrado
  
 OAF 2011 - 16
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p15_f1.png]]
 <!--fig:end-->
@@ -1924,7 +1851,6 @@ e) Calcolare Vabcd con gli interruttori chiusi
  
 OAF 2011 - 16
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p15_f1.png]]
 <!--fig:end-->
@@ -1955,7 +1881,6 @@ e) Calculate Vabcd with the switches closed
 
  
 OAF 2011 - 16
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p15_f1.png]]
@@ -2276,7 +2201,6 @@ ciclotrón, mostrado en la figura, si realiza 4 semicircunferencias?
  
 OAF 2011 - 19
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p18_f1.png]]
 ![[cuadernillo_2011_p18_f2.png]]
@@ -2306,8 +2230,6 @@ Nella regione in cui si muovono le particelle deve essere stato fatto il vuoto a
 Per accelerare le particelle si stabilisce un campo elettrico nella regione tra le D, come mostrato nella figura precedente. Affinché possa accelerare lo ione, il campo elettrico E deve oscillare in modo tale da accelerare sempre da D1 a D2 e da
 D2 a D1
 
-
-
 OAF 2011 - 18
  
  
@@ -2333,9 +2255,6 @@ c) Quale tempo, t, impiega la particella a percorrere la semicirconferenza prece
 d) Calcola la velocità v2 quando raggiunge D1.
 e) Determina il raggio r1 della seconda traiettoria semicircolare che descrive la particella.
 f) Quanto vale l'energia cinetica finale della particella quando esce dal ciclotrone, mostrato nella figura, se compie 4 semicirconferenze?
-
-
-
 
 OAF 2011 - 19
 
@@ -2365,8 +2284,6 @@ In the region in which the particles move, a vacuum must have been created so th
 To accelerate the particles, an electric field is established in the region between the Dees, as shown in the previous figure. In order for it to accelerate the ion, the electric field E must oscillate in such a way that it always accelerates from D1 to D2 and from
 D2 to D1
 
-
-
 OAF 2011 - 18
  
  
@@ -2392,9 +2309,6 @@ c) What time, t, does the particle take to travel the previous semicircle?
 d) Calculate the velocity v2 when it reaches D1.
 e) Determine the radius r1 of the second semicircular trajectory described by the particle.
 f) What is the final kinetic energy of the particle when it leaves the cyclotron, shown in the figure, if it completes 4 semicircles?
-
-
-
 
 OAF 2011 - 19
 
@@ -2465,7 +2379,6 @@ calor específico del agua liquida es de 4200 J/Kg.K.
 f) Determinar el calor especifico del hielo 
 g) Determinar el calor latente de fusión del hielo
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p19_f2.png]]
 <!--fig:end-->
@@ -2497,7 +2410,6 @@ se ha fatto sciogliere proprio tutto il ghiaccio.
 e) Calcolare la potenza della teiera collegata a bassa tensione sapendo che il
 Il calore specifico dell'acqua liquida è di 4200 J/kg·K. f) Determinare il calore specifico del ghiaccio g) Determinare il calore latente di fusione del ghiaccio
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p19_f2.png]]
 <!--fig:end-->
@@ -2527,7 +2439,6 @@ d) In the preceding graph, mark with an X the point on the graph at which
 All the ice has just melted.
 e) Calculate the power of the kettle connected at low voltage, knowing that the
 The specific heat of liquid water is 4200 J/kg·K. f) Determine the specific heat of ice. g) Determine the latent heat of fusion of ice.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p19_f2.png]]
@@ -2571,8 +2482,6 @@ R? Explica tu conjetura.
 d) Entonces utilizando el montaje (b) el valor que 
 obtenemos para R será mayor, menor o igual 
 a su valor real? Explica tu conjetura.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -2715,7 +2624,6 @@ e) La velocidad de la bola en D es de 8m/s-
  
 OAF 2011 - 21
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p20_f1.png]]
 <!--fig:end-->
@@ -2746,7 +2654,6 @@ e) La velocità della palla in D è di 8 m/s-
  
 OAF 2011 - 21
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p20_f1.png]]
 <!--fig:end-->
@@ -2775,7 +2682,6 @@ e) The speed of the ball at D is 8 m/s-
 
  
 OAF 2011 - 21
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p20_f1.png]]
@@ -2812,8 +2718,6 @@ desde el centro O de la lente. (distancia OD).
 d) El tiempo que tarda el rayo desde que ingresa en la lente hasta llegar al 
 punto D. 
 Dato: velocidad de propagación de la luz en el aire: 300000 km/seg
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -3078,7 +2982,6 @@ máxima).
  
 Nota: Usar g = 9,8 m/s2. En todo momento despreciar la fricción con el aire.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p22_f1.png]]
 <!--fig:end-->
@@ -3122,7 +3025,6 @@ Gli stessi nel momento in cui il pendolo si trova nella posizione più alta. f) 
  
 Nota: Usare g = 9,8 m/s². In ogni momento trascurare l'attrito con l'aria.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p22_f1.png]]
 <!--fig:end-->
@@ -3164,7 +3066,6 @@ e) If the length of the pendulum threads is 30 cm, calculate the tension of
 the same at the instant when the pendulum is in its highest position. f) While the pendulum oscillates, calculate the tangential acceleration and the centripetal acceleration of the block at the highest position (when its speed is zero) and when it passes through the vertical position (when its speed is maximum).
  
 Note: Use g = 9.8 m/s². At all times, neglect air friction.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p22_f1.png]]
@@ -3210,8 +3111,6 @@ c) En el caso que algún barril se hunda determinar qué tensión mínima
 habría que ejercer con una cuerda para subir el barril del fondo del río. 
 d) Si se pudiera mezclar el petróleo ¿cuántos litros de cada uno colocarías 
 en un barril para que flote totalmente sumergido?
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -3296,8 +3195,6 @@ c) ¿A qué altura está la repisa sobre el punto de partida de la moneda?
 d) ¿Qué componente vertical tiene la velocidad de la moneda justo antes 
 de caer en el plato?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3367,7 +3264,6 @@ articulación O en la barra OB?
  
 OAF 2011 - 24
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p23_f1.png]]
 <!--fig:end-->
@@ -3395,7 +3291,6 @@ Articolazione O nella barra OB?
  
 OAF 2011 - 24
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p23_f1.png]]
 <!--fig:end-->
@@ -3414,10 +3309,6 @@ PT19. Colegio Nro. 1 Teodoro Sánchez de Bustamante
 In the figure of this problem, the bar OB is uniform and weighs 400 kgf. The system is in equilibrium.
 a) What is the value of the traction (tension) in the cable AB?;
 b) What is the value of the reaction exerted by the articulation O on the bar OB?
-
-
-
-
 
 OAF 2011 - 24
 
@@ -3446,8 +3337,6 @@ se hallan uno al lado del otro, a una distancia de 140 m de una señal que dice
 que “No hay paso”.  
 a) Describa el movimiento de cada auto,  
 b) Empleando el gráfico, verifique si alguno de ellos rebasó la señal.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -3578,8 +3467,6 @@ Calcula:
  d) el tiempo que tarda cada trozo en llegar al suelo  
  d) la posición en la que cae cada uno de los trozos
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3681,8 +3568,6 @@ transforman llave
 el 10% de la energía recibida en luz y el resto en calor; 
 c) ¿Cuánto calor se desarrolla en 1 hora con la llave cerrada?
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3778,8 +3663,6 @@ de 2 hilos de igual longitud y masa despreciable. Cuando se les entrega
 la misma carga a cada una quedan formando un ángulo de 30° entre 
 ellas. Calcula lo que marcaría un dinamómetro si se lo colocase en uno 
 de los hilos.
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -4003,7 +3886,6 @@ Estiramiento (inch)
  
 OAF 2011 - 28
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p26_f2.png]]
 ![[cuadernillo_2011_p27_f3.png]]
@@ -4029,13 +3911,6 @@ La più antica testimonianza del tiro con l'arco risale a 5000 anni fa. L'arco f
 1) Cominciamo con un modello molto semplificato del problema.
 Supponiamo che un arco possa essere pensato, a ordine zero, come indicato nella Fig.1. Se la tensione della corda è 20 N, costruire un grafico della forza, che deve esercitare l'arciere, in funzione dell'angolo di apertura α (con quattro punti è sufficiente).
 
-
-
-
-
-
-
-
 Fig.1.1: Rappresentazione semplice di un arco (a). Schematizzazione della situazione descritta nella situazione 1 (b). Potrebbe corrispondere al tipo longbow o shortbow.
 Considereremo la tensione della corda costante per tutti gli angoli di apertura. 
  
@@ -4044,7 +3919,6 @@ La gittata della freccia e la forza che l'arciere deve esercitare per ottenere l
 3) Supponiamo che, nella stessa situazione precedente, l'arciere inclini il braccio in modo che la freccia formi 40º con l'orizzontale; qual è la distanza alla quale bisognerebbe mettere il portafrecce se il bersaglio si trova a un'altezza di 1,2 m?
 (Altezza dalla quale parte la freccia: 1,7 m)
 Fig.1.2: Parti di un arco compound.
-
 
 OAF 2011 - 27
 Potremmo fare una semplice classificazione dei diversi tipi di archi in:
@@ -4102,10 +3976,8 @@ Forza (lbs)
 Allungamento (inch)
 (b)
 
-
 Forza (lbs)
 Allungamento (inch)
-
 
 OAF 2011 - 28
 
@@ -4131,13 +4003,6 @@ The earliest evidence of archery dates back 5000 years. The bow was probably inv
 1) Let us begin with a very simplified model of the problem.
 Suppose that a bow can be thought of, to zeroth order, as shown in Fig.1. If the tension of the string is 20 N, construct a graph of the force that the archer must exert, as a function of the opening angle α (four points are enough).
 
-
-
-
-
-
-
-
 Fig.1.1: Simple representation of a bow (a). Schematization of the situation described in situation 1 (b). It could correspond to the longbow or shortbow type.
 We will consider the tension of the string to be constant for all opening angles. 
  
@@ -4146,7 +4011,6 @@ The range of the arrow and the force the archer must exert to achieve the draw d
 3) Suppose that, in the same previous situation, the archer tilts his arm so that the arrow forms 40º with the horizontal; what is the distance at which the arrow stop should be placed if the target is at a height of 1.2 m?
 (Height from which the arrow is released: 1.7 m)
 Fig.1.2: Parts of a compound bow.
-
 
 OAF 2011 - 27
 We could make a simple classification of the different types of bows into:
@@ -4203,10 +4067,8 @@ Force (lbs)
 Stretch (inch)
 (b)
 
-
 Force (lbs)
 Stretch (inch)
-
 
 OAF 2011 - 28
 
@@ -4293,8 +4155,6 @@ h, d y R deben ser considerados datos. Considere H-2R<L<H
 
  
 OAF 2011 - 29
-
-
 
 **Topic:** [[Kinetic Theory]], [[Fluid Mechanics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -4497,8 +4357,6 @@ que se expresa la capacidad calorífica no necesita la masa del tejido
 (como si ya considerase la masa con la que está en contacto). 
  
 Datos: 0.1k = 20mV
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -4921,8 +4779,6 @@ cero °C cuando la temperatura exterior tiene dicho valor.
 cero de la escala que marca el laser en estas condiciones? 
 7) ¿Cuál es la separación entre dos °C en la nueva escala?
 
-
-
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -5046,8 +4902,6 @@ rozamiento con el aire.
 b) Velocidad mínima que debería tener el camión para que la pieza suelta 
 caiga en su caja, la cual mide 6 m de largo por 2,5 m de ancho. 
 c) Velocidad de impacto de la pieza contra el suelo.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -5177,8 +5031,6 @@ Datos: Ce (H2O) = 1 cal/g°C ; Ce (Hielo) = 0,5 cal/g°C ; Lf (H2O) = 80 cal/g
 
  
 OAF 2011 - 35
-
-
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -5387,8 +5239,6 @@ igual a una esfera que tiene un radio de 576cm.
 b) Calcular el empuje, (el aire desalojado es aire frío) 
 c) El peso del globo lleno de aire caliente.
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -5488,7 +5338,7 @@ e) La energía cinética a los 16m.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Cassa con frizione**
+**Cassa con attrito**
 
 PT34. Scuola Secondaria N. 1 Clara Amstrong1 Istituto Pía Didoménico1 Collegio del Carmen y San José1 Istituto Superiore FASTA Catamarca1 Collegio Padre Ramón de la Quintana1 Scuola Secondaria N. 7 General José María Paz1 Scuola Preuniversitaria Fray Mamerto Esquiú1 Scuola N. 4842 Scuola Secondaria N. 21 República de Venezuela3 1San Fernando del Valle de Catamarca - 2Las Pirquitas - 3Andalgalá Provincia di Catamarca.
  
@@ -5673,8 +5523,6 @@ la barra en la posición A
 
  
 OAF 2011 - 38
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -5883,8 +5731,6 @@ d)
 Datos: ρ agua = 1 gf / cm3 
 Nota: Considere  g = 10 m / s2
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -5978,7 +5824,6 @@ a.  Realiza el diagrama de cuerpo libre para cada cuerpo.
 b. Calcular la aceleración de los cuerpos y la tensión que soporta la soga, cuya 
 masa es despreciable y se supone inextensible.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p39_f1.png]]
 <!--fig:end-->
@@ -6004,7 +5849,6 @@ a. Realizza il diagramma di corpo libero per ogni corpo.
 b. Calcolare l'accelerazione dei corpi e la tensione che sopporta la corda, la cui
 La massa è disprezzabile e presumibilmente estensibile.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p39_f1.png]]
 <!--fig:end-->
@@ -6027,7 +5871,6 @@ Given the following scheme of linked bodies:
 a. Draw the free-body diagram for each body.
 b. Calculate the acceleration of the bodies and the tension supported by the rope, whose
 The mass is negligible and is assumed to be inextensible.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p39_f1.png]]
@@ -6132,8 +5975,6 @@ m2= 2kg
  
 OAF 2011 - 40
 b. Calcular el valor de la resistencia R.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -6395,7 +6236,6 @@ pendiente uniforme) y suponiendo que la velocidad con que emerge la bala al
 atravesar la madera es directamente proporcional al espesor, 
 g) ¿de qué espesor debe ser la madera?
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p41_f1.png]]
 ![[cuadernillo_2011_p41_f2.png]]
@@ -6436,7 +6276,6 @@ OAF 2011 - 42 Se il fucile ha una massa di 2 kg:
 e) Qual è la velocità di rinculo quando il proiettile viene sparato?
 Per quanto riguarda la questione principale del problema e supponendo che, al momento dello sparo, soffi un leggero vento a favore che contrasta gli effetti dell'attrito: f) il contadino riuscirà a far sì che il proiettile cada sul versante della montagna? Dimostri numericamente la propria risposta. Lei decide di suggerire qualcos'altro. Affinché il proiettile cada a metà del versante (a pendenza uniforme) e supponendo che la velocità con cui il proiettile emerge attraversando il legno sia direttamente proporzionale allo spessore, g) quale deve essere lo spessore del legno?
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p41_f1.png]]
 ![[cuadernillo_2011_p41_f2.png]]
@@ -6475,7 +6314,6 @@ d) How much heat is generated while interacting with the wood?
 OAF 2011 - 42 If the rifle has a mass of 2 kg:
 e) What is the recoil velocity when the bullet is fired?
 Regarding the main issue of the problem and assuming that, at the moment of discharge, a slight tailwind is blowing and counteracts the effects of friction: f) Will the farmer manage to make the bullet land on the mountainside? Demonstrate your answer numerically. You decide to suggest something more. For the bullet to land halfway down the slope (which has a uniform gradient), and assuming that the speed with which the bullet emerges when it passes through the wood is directly proportional to the thickness, g) what thickness must the wood have?
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p41_f1.png]]
@@ -6653,8 +6491,6 @@ deja de comportarse idealmente.
 f. ¿Qué carga producirá un estiramiento de 30mm? 
 g. ¿Qué longitud tendrá el resorte con una carga de 4,5 N?
 
-
-
 **Topic:** [[Elasticity & Materials]], [[Mathematics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -6747,8 +6583,6 @@ Un jabón de 100 gr cae deslizando sobre una bacha esférica (radio = 50 cm). En
 el punto más bajo de la trayectoria, su velocidad es de 2 m/seg. ¿Cuánto vale la 
 fuerza que en ese punto ejerce sobre él?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -6815,8 +6649,6 @@ valores de ángulo, respecto de la vertical, está observando el pez?
 
  
 OAF 2011 - 44
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
@@ -6914,8 +6746,6 @@ de la velocidad de entrada. ¿Qué valor mínimo debería tener la
 velocidad para que el yo-yo pueda girar un círculo vertical completo? 
 f)  Calcular el valor de la tensión de la cuerda en el punto más alto del 
 círculo, para que lo atraviese sin caer.
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -7130,8 +6960,6 @@ espira, provocando una torca.
 Calcular la magnitud  de la torca ejercida por el campo sobre la espira. 
 h) ¿Qué ocurre si el plano de la espira viaja perpendicular al campo 
 magnético? Y ¿Si ambos forman un ángulo de 25°?
-
-
 
 **Topic:** [[Gravitation]], [[Magnetism]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Ampère's Law (metodo)|Ampère's Law]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
@@ -7759,7 +7587,6 @@ ecuaciones:
  
 OAF 2011 - 51
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p49_f1.png]]
 ![[cuadernillo_2011_p50_f2.png]]
@@ -7784,26 +7611,7 @@ L'obiettivo di questo problema è analizzare alcune considerazioni fisiche che d
 a) Determinare il momento d'inerzia del pendolo invertito rispetto al punto di rotazione in funzione di    e
 b) Supponendo che il pendolo invertito venga rilasciato da un angolo iniziale    rispetto all'asse y positivo, determinare l'accelerazione angolare del corpo rigido in tale istante in funzione dei seguenti parametri:                   e
 
-
-
 OAF 2011 - 49
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Per progettare il pendolo invertito è necessario conoscere l'ordine di grandezza della forza che deve esercitare il vincolo per sostenere il sistema in rotazione pura. Nel nostro problema, il vincolo è il punto di rotazione.
 c) Determinare la forza che esercita il vincolo nell'istante in cui il pendolo invertito viene rilasciato da un angolo iniziale    rispetto all'asse y positivo. Il risultato deve essere in funzione dei seguenti parametri:                   e
@@ -7819,24 +7627,9 @@ OAF 2011 - 50 di      la resistenza del sensore è di       e quando lo spostame
 f) Fare un grafico della resistenza del sensore in funzione dell'angolo e determinare l'espressione matematica corrispondente. Lavorare gli angoli in radianti.
 Il microcontrollore lavora internamente con informazioni digitali. I segnali fisici sono analogici. Per questo motivo è necessario utilizzare il modulo convertitore analogico-digitale incluso nel microcontrollore. Per accedere al modulo convertitore analogico-digitale del microcontrollore è necessario convertire le variazioni di resistenza del sensore in variazioni di tensione. Per questo motivo si utilizza un ponte di Wheatstone collegato come indicato in figura (dove R2 è la resistenza variabile del sensore).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 g) Ottenere il valore di tensione     quando R2 vale       , e      . La tensione di alimentazione del circuito è 5V, le resistenze R1, R3 e R4 hanno un valore di       e la resistenza R ha un valore di
 Dati:
  Momento d'inerzia della barra omogenea rispetto al centro di massa:
-
-
 
  Per risolvere il punto (e) si può utilizzare l'aiuto dettagliato di seguito.
 L'equazione differenziale               (dove     è l'accelerazione,     è la posizione,   è il tempo,   e   sono costanti) ha come risultato:
@@ -7850,15 +7643,6 @@ L'equazione differenziale               (dove     è l'accelerazione,     è la 
  
  
 Dove    e    sono costanti che dipendono dalle condizioni iniziali del problema. Quando la velocità al tempo zero è nulla e la posizione al tempo zero è    , si possono calcolare le costanti utilizzando le seguenti equazioni:
-
-
-
-
-
-
-
-
-
 
 OAF 2011 - 51
 
@@ -7954,7 +7738,6 @@ Where y are constants that depend on the initial conditions of the problem. When
 
  
 OAF 2011 - 51
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p49_f1.png]]
@@ -8114,7 +7897,6 @@ Datos útiles
 electromagnética durante un intervalo de tiempo igual a un año juliano 
               equivale exactamente a        días, cada uno de
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p51_f1.png]]
 <!--fig:end-->
@@ -8137,11 +7919,9 @@ Lampadine cosmiche.
 La luce è un'onda elettromagnetica. Si tratta di radiazione che appartiene allo spettro elettromagnetico. Un corpo capace di assorbire tutta la radiazione elettromagnetica che lo raggiunge si chiama corpo nero e la sua capacità di assorbimento è totale così come la sua capacità di emissione.
 Un corpo nero che si trova a una temperatura assoluta  , irradia energia in modo che il massimo di intensità dell'onda elettromagnetica emessa dal corpo risponda alla legge di Wien:
 
-
 Dove     è la lunghezza d'onda della radiazione emessa quando si raggiunge il massimo di intensità.
 La luminosità di una stella dipende dal tasso al quale irradia energia verso lo spazio.
 Le stelle si comportano come corpi neri e l'energia irradiata per unità di area e per secondo risponde alla legge di Stefan-Boltzmann:
-
 
 Dove  è la temperatura assoluta superficiale della stella ed è la costante di Stefan-Boltzmann.
 La potenza totale irradiata da una stella prende il nome di luminosità assoluta  . Vista dalla Terra, una stella ha una luminosità apparente o brillantezza apparente  , che corrisponde all'energia ricevuta per unità di area e per secondo. Come è prevedibile, la brillantezza apparente di una stella diminuisce man mano che cresce la distanza dalla stella.
@@ -8154,7 +7934,6 @@ a) Dimostrare che, per una stella che si trovi a una distanza ,
 La Figura1 mostra un diagramma di Hertzsprung-Russell. Gli astronomi utilizzano questo diagramma per classificare le stelle in funzione della loro temperatura superficiale/colore e della loro luminosità. In detto diagramma, si rappresentano le luminosità assolute ( ) e le magnitudini apparenti ( ) delle stelle in funzione della loro temperatura superficiale. Le stelle fredde appaiono rosse mentre quelle più calde appaiono blu.
 La zona diagonale che si estende dal basso verso l'alto e da destra a sinistra si chiama sequenza principale.
 Corrisponde in qualche modo all'evoluzione delle stelle, le quali passano la maggior parte della loro esistenza in questa zona. Si potrebbe dire che il nostro Sole si trova in una fase intermedia della sua vita.
-
 
 OAF 2011 - 52
 Utilizzando il diagramma H-R (escludente) e tutte le informazioni del testo precedente che si ritengano necessarie:
@@ -8169,8 +7948,6 @@ Dove   è la cosiddetta magnitudine apparente di una stella. Così, la scala del
 Sebbene una stella possa sembrare più luminosa di un'altra ai nostri occhi, ciò non implica che la prima abbia una luminosità intrinseca maggiore, poiché la luminosità apparente dipende dalla distanza. Una stella molto luminosa può sembrare poco brillante se è molto lontana, mentre una stella meno luminosa può avere una luminosità apparente molto elevata se si trova molto vicina all'osservatore.
 Si definisce la magnitudine assoluta   di una stella come la magnitudine apparente che avrebbe se si trovasse a una distanza di     :
 
-
-
 Esiste un tipo di stelle la cui luminosità è variabile in modo periodico. A questo tipo di stelle appartengono le cosiddette Cefeidi che si trovano nella Piccola
 Nube di Magellano (galassia satellite della Via Lattea il cui nome deriva dal fatto che furono osservate e studiate da Ferdinando de Magellano e dal suo equipaggio nei loro viaggi nell'emisfero australe). Fu la brillante astronoma statunitense Henrietta Leavitt che nel 1912 studiò le stelle variabili
 Cefeidi e scoprì che la loro luminosità assoluta variava in modo periodico. 
@@ -8180,10 +7957,7 @@ La curva di variazione della luminosità delle cefeidi è caratterizzata dalla v
 La variazione della luminosità di una Cefeide si spiega con le pulsazioni periodiche della sua superficie, cioè con le variazioni periodiche delle dimensioni della stella, che sono accompagnate da una variazione della temperatura.
 Le cefeidi possiedono una proprietà notevole: la loro luminosità assoluta è legata alla durata del periodo di variazione della luminosità. Questa variazione si può osservare nella figura 2 per il caso della stella variabile          (la quale diede origine al nome che ricevono queste stelle variabili).
 
-
-
 OAF 2011 - 53
-
 
 Utilizzando le figure 2 e 3,
 d) Stimate la distanza alla quale si trova          dal nostro pianeta
@@ -8213,11 +7987,9 @@ Cosmic light bulbs.
 Light is an electromagnetic wave. It is radiation that belongs to the electromagnetic spectrum. A body capable of absorbing all the electromagnetic radiation that reaches it is called a black body and its absorption capacity is total, as is its emission capacity.
 A black body that is at an absolute temperature  , radiates energy in such a way that the maximum intensity of the electromagnetic wave emitted by the body follows Wien's law:
 
-
 Where     is the wavelength of the radiation emitted when the maximum intensity is reached.
 The brightness of a star depends on the rate at which it radiates energy into space.
 Stars behave as black bodies and the energy radiated per unit area and per second follows the Stefan-Boltzmann law:
-
 
 Where  is the absolute surface temperature of the star and is the Stefan-Boltzmann constant.
 The total power radiated by a star is called absolute luminosity  . Seen from Earth, a star has an apparent luminosity or apparent brightness  , which corresponds to the energy received per unit area and per second. As expected, the apparent brightness of a star decreases as the distance to the star increases.
@@ -8230,7 +8002,6 @@ a) Show that, for a star that is at a distance ,
 Figure 1 shows a Hertzsprung-Russell diagram. Astronomers use this diagram to classify stars according to their surface temperature/color and their luminosity. In this diagram, the absolute luminosities ( ) and apparent magnitudes ( ) of the stars are represented as a function of their surface temperature. Cool stars appear red while the hottest ones appear blue.
 The diagonal zone that extends from bottom to top and from right to left is called the main sequence.
 It corresponds in some way to the evolution of stars, which spend most of their existence in this zone. One could say that our Sun is in an intermediate phase of its life.
-
 
 OAF 2011 - 52
 Using the H-R diagram (exclusive) and all information from the previous text that you consider necessary:
@@ -8245,8 +8016,6 @@ Where   is the so-called apparent magnitude of a star. Thus, the scale of stella
 Although one star may appear brighter than another to our eyes, this does not imply that the former has a greater intrinsic luminosity, since apparent brightness depends on distance. A very luminous star may appear faint if it is very far away, while a less luminous star may have a very high apparent brightness if it is very close to the observer.
 The absolute magnitude   of a star is defined as the apparent magnitude it would have if it were at a distance of     :
 
-
-
 There is a type of star whose brightness varies periodically. To this type of star belong the so-called Cepheids found in the Small
 Magellanic Cloud (a satellite galaxy of the Milky Way whose name is due to the fact that they were observed and studied by Ferdinando de Magellan and his crew on their voyages through the Southern Hemisphere). It was the brilliant American astronomer Henrietta Leavitt who in 1912 studied the variable
 Cepheid stars and found that their absolute luminosity varied periodically. 
@@ -8256,10 +8025,7 @@ The brightness variation curve of Cepheids is characterized by the continuous va
 The variation in brightness of a Cepheid is explained by the periodic pulsations of its surface, that is, by the periodic variations in the dimensions of the star, which are accompanied by a variation in temperature.
 Cepheids possess a remarkable property: their absolute luminosity is related to the duration of the period of brightness variation. This variation can be seen in figure 2 for the case of the variable star          (which gave rise to the name by which these variable stars are known).
 
-
-
 OAF 2011 - 53
-
 
 Using figures 2 and 3,
 d) Estimate the distance at which          is located from our planet
@@ -8319,8 +8085,6 @@ d) La aceleración de las piedras mientras caen
 
  
 OAF 2011 - 54
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -8600,8 +8364,6 @@ PT58. EPES Nro. 56 San Miguel
  
 Determinar  el desplazamiento total del móvil cuyo movimiento se describe en el 
 gráfico
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -8923,8 +8685,6 @@ OAF 2011 - 57
 Tiempo (seg)
 Posición (m)
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9008,7 +8768,6 @@ de recorrido?
 e) ¿Haz la respectiva gráfica velocidad versus tiempo en base a los 
 datos aportados por la gráfica posición versus tiempo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p57_f1.png]]
 <!--fig:end-->
@@ -9036,7 +8795,6 @@ di percorso?
 e) Realizza il relativo grafico velocità in funzione del tempo sulla base dei
 Dati forniti dal grafico posizione in funzione del tempo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p57_f1.png]]
 <!--fig:end-->
@@ -9062,7 +8820,6 @@ d) What is the net displacement of this moving object over the 80 seconds?
 of travel?
 e) Draw the respective speed-versus-time graph based on the
 Data provided by the position-versus-time graph?
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p57_f1.png]]
@@ -9105,8 +8862,6 @@ encontrar un punto donde la fuerza Total sea nula.
 
  
 OAF 2011 - 58
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -9688,8 +9443,6 @@ abra por fuerza de Lorentz?
 lugar de R3, calcule el τ (Tau) del circuito y de la expresión de la tensión 
 en el capacitor respecto del tiempo.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9857,8 +9610,6 @@ determina la energía total disipada por rozamiento en función de M2, α,
 μd y H. Encuentre dichos valores para H = 3 m, M2 = 1 Kg, α = 45° y      
 μd = 0,1.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10012,7 +9763,6 @@ a) Impedancia del circuito.
 b) Corrientes en cada rama. 
 c) La potencia disipada.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p61_f1.png]]
 <!--fig:end-->
@@ -10051,7 +9801,6 @@ a) Impedanza del circuito.
 b) Correnti in ogni ramo. 
 c) Potenza dissipata.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p61_f1.png]]
 <!--fig:end-->
@@ -10071,17 +9820,11 @@ PT77. Instituto Privado Lucio V. Mansilla
 
 Given the following R.L.C. circuit
 
-
-
-
-
-
 R1: 2Ω
 R2: 3Ω
 R3:4Ω
 R4:2Ω
 XL 0.6Ω XC: 0.4Ω
-
 
 OAF 2011 - 62
 Calculate:
@@ -10208,7 +9951,6 @@ antes de impactar con éste.
  
 OAF 2011 - 63
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p62_f1.png]]
 <!--fig:end-->
@@ -10252,7 +9994,6 @@ Prima di impattare con questo.
  
 OAF 2011 - 63
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p62_f1.png]]
 <!--fig:end-->
@@ -10281,18 +10022,6 @@ II) If body 2 manages to go through the loop:
 Upon reaching point D it finds that the track has ended, and it falls.
 c.  Calculate the range of the projectile motion.
 d. Calculate the velocity with which the body reaches the ground, just an instant before impacting with it.
-
-
-
-
-
-
-
-
-
-
-
-
 
 OAF 2011 - 63
 
@@ -10328,8 +10057,6 @@ Cuando se retira el voltímetro, el amperímetro marca 1,2 A.
 c. ¿Cuál es la verdadera resistencia de la lámpara? 
 d. ¿Cuál es la resistencia del voltímetro? 
 e. ¿Qué cantidad de calor disipa la lámpara al cabo de una hora?
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -10420,8 +10147,6 @@ T fusión Al = 658 ºC                 L fusión Al = 94 cal/g                  
 
  
 OAF 2011 - 64
-
-
 
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -10645,7 +10370,6 @@ correctamente?
  
 OAF 2011 - 65
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p64_f1.png]]
 <!--fig:end-->
@@ -10672,7 +10396,6 @@ Calcolare il valore della resistenza mancante. Se nel laboratorio abbiamo questa
  
 OAF 2011 - 65
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p64_f1.png]]
 <!--fig:end-->
@@ -10697,7 +10420,6 @@ Calculate the value of the missing resistor. If in the workshop we have this qua
 
  
 OAF 2011 - 65
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p64_f1.png]]
@@ -11017,7 +10739,6 @@ flotilla.
 para mover a la Santa Marta Serralima a su velocidad máxima. (¿Sería 
 posible?)
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p66_f1.png]]
 ![[cuadernillo_2011_p67_f2.png]]
@@ -11046,7 +10767,6 @@ OAF 2011 - 67 idrodinamici nella Tabella 1. 6) Timone. 7) Ponte. 8) Vela di mezz
  
  
 • Dimostri, con uno schema delle forze, che questa azione dividerebbe la flottiglia. • Calcoli quale velocità i marinai della Nena devono imprimere all'aria per far muovere la Santa Marta Serralima alla sua velocità massima. (Sarebbe possibile?)
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p66_f1.png]]
@@ -11083,13 +10803,10 @@ Total sail area: 105 m2
 4) Waterline without commercial cargo or booty. Mass of the nao with crew and equipment: 2.25x105 kg. See submerged volumes in the graph of fig. 2.
 5) Wetted hull without commercial cargo or booty. Maximum speed approx. 10 knots (5 m/s) in water of density дagua = 1020 kg/m3 . See coefficients
 
-
 OAF 2011 - 67 hydrodynamic coefficients in Table 1.
 6) Rudder.
 7) Deck.
 8) Mizzen sail
-
-
 
 • Demonstrate with a force diagram that this action would divide the flotilla.
 • Calculate what speed the sailors of the Nena must impart to the air to move the Santa Marta Serralima at its maximum speed. (Would it be possible?)
@@ -11437,8 +11154,6 @@ R=8,31 J/K.mol;  agua = 0,001 N.s/m2
  
 OAF 2011 - 70
 
-
-
 **Topic:** [[Conservation of Energy]], [[Fluid Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -11574,8 +11289,6 @@ Datos:     g=9.8m/s2;  acero
  
 7850 
 kg/m3
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -11717,8 +11430,6 @@ Lhielo.agua=80cal/g
  
 OAF 2011 - 72
 
-
-
 **Topic:** [[Thermodynamics]], [[Electromagnetism]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -11851,8 +11562,6 @@ a.  Demuestre que el móvil tiende a alcanzar una velocidad uniforme
 (velocidad límite). Obtenga el valor vl de esta velocidad.              
 b.  Haga una gráfica en la que se muestre de forma cualitativa la 
 velocidad del móvil en función del tiempo.
-
-
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
@@ -12069,7 +11778,6 @@ longitudinal es igual a la resistencia radial de la membrana.
 longitud crítica? 
 Justifique.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p73_f1.png]]
 <!--fig:end-->
@@ -12106,7 +11814,6 @@ assone.
 b) la densità superficiale di carica.
 2. Qual è la capacità (capacitanza) per unità di superficie della
 membrana? 3. Calcola la conduttanza radiale (inversa della resistenza) della membrana per unità di superficie. 4. Calcola la costante di tempo del circuito RC equivalente. 5. Calcola la resistenza assiale (longitudinale) dell'assone per unità di lunghezza. 6. Calcola la lunghezza critica LC dell'assone per cui la sua resistenza longitudinale è uguale alla resistenza radiale della membrana. 7. Quali implicazioni avrebbe il fatto che la lunghezza dell'assone fosse maggiore della lunghezza critica? Motiva.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p73_f1.png]]
@@ -12439,7 +12146,6 @@ d) Halla la rapidez media del atleta en todo el recorrido.
 e)   ¿Llega el atleta a la otra orilla, justo enfrente de donde se tiró? .De no 
 ser así, explica y muestra qué debería hacer para lograrlo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p76_f1.png]]
 <!--fig:end-->
@@ -12467,7 +12173,6 @@ d) Trova la velocità media dell'atleta sull'intero percorso.
 e) L'atleta raggiunge l'altra riva, proprio di fronte al punto da cui si è tuffato? Se no
 Se è così, spiega e mostra cosa dovrei fare per riuscirci.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p76_f1.png]]
 <!--fig:end-->
@@ -12493,7 +12198,6 @@ Of the athlete, perpendicular to the river, is 2.4 m/s; represent it vectorially
 d) Find the athlete's average speed over the entire course.
 e) Does the athlete reach the other shore, directly opposite where they jumped in? If not
 If that is the case, explain and show what I should do to achieve it.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p76_f1.png]]
@@ -12556,8 +12260,6 @@ que se pega a sus esquíes y que está 0°, ¿cuántos metros deberá
 esquiar para derretir 2,0kg de esa nieve, si el coeficiente de fricción 
 entre los esquíes y la nieve es 0,15? Dato: calor de fusión del 
 hielo:80cal/g
-
-
 
 **Topic:** [[Thermodynamics]], [[Conservation of Energy]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -12656,8 +12358,6 @@ del aire?
 
  
 OAF 2011 - 77
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -12759,8 +12459,6 @@ de peso despreciable , se incrusta en él y lo hace subir 30cm. Si la fuerza de
 frenado del proyectil, dentro de la pared, es de 1500 N, determinar: 
 c- la masa del balde.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -12842,7 +12540,6 @@ suministraron 150 cal?
  
 OAF 2011 - 78
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p79_f1.png]]
 <!--fig:end-->
@@ -12869,25 +12566,6 @@ c- Qual è il calore specifico allo stato liquido?.
 d- Qual è il calore latente di vaporizzazione?
 e- Quale temperatura avrà la sostanza quando al corpo iniziale sono state fornite 150 cal?
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 OAF 2011 - 78
 
 <!--fig:start-->
@@ -12911,25 +12589,6 @@ a- The mass of the substance, b- How much heat must be supplied to the initial s
 c- What is the specific heat in the liquid state?.
 d- What is the latent heat of vaporization?
 e- What temperature will the substance have when 150 cal were supplied to the initial body?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 OAF 2011 - 78
 
@@ -12960,8 +12619,6 @@ separadas 5 cm.
 La esfera tiene una carga de 6.10-9 C. ¿Que voltaje debe tener la fuente que 
 carga el capacitor si quiero que el hilo del péndulo forme un ángulo de 30° con la 
 vertical?
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -13101,8 +12758,6 @@ Determinar
 mallas (I1, I2 y I3) para saber si el circuito esta en buenas condiciones  
 2. Y que ocurre con las intensidades cuando el se abre el interruptor (Int.) 
 3. calcular el VABCDE
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -13683,7 +13338,6 @@ R5 = Et2.
 Utilice los datos del gráfico en d para deducir que la energía liberada por la 
 combustión de 1,0  10–3 m3 de petróleo es de alrededor de 30 MJ.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p82_f2.png]]
 ![[cuadernillo_2011_p82_f3.png]]
@@ -13759,7 +13413,6 @@ OAF 2011 - 83 Le incertezze sono state incluse in R. L'incertezza sul volume di 
 e. L'analisi mostra che la relazione tra il raggio R, l'energia rilasciata E e il
 Il tempo t è in effetti dato da R5 = Et2. Utilizzare i dati del grafico in d per dedurre che l'energia rilasciata dalla combustione di 1,0 × 10⁻³ m³ di petrolio è di circa 30 MJ.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p82_f2.png]]
 ![[cuadernillo_2011_p82_f3.png]]
@@ -13818,22 +13471,6 @@ Use this graph to deduce that the radius R is proportional to t0.4. Explain your
 d. It is known that the energy released in the explosion is proportional to the initial volume of oil. A hypothesis put forward by the experimenters is that, at a given instant, the radius of the fireball is proportional to the energy E released by the explosion.
 In order to test this hypothesis, the radius R of the fireball 20 ms after the explosion was plotted against the initial volume V of oil that caused it.
 The resulting graph is shown below.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 OAF 2011 - 83
 The uncertainties in R have been included. The uncertainty in the volume of oil is negligible.
@@ -13917,8 +13554,6 @@ donde g es la aceleración de la caída libre.
 h. El helicóptero es impulsado por un motor cuya potencia de salida útil es de 9,0 
  102 W. El motor alcanza 300 revoluciones por segundo. Deduzca que el trabajo 
 efectuado en un ciclo es de 3,0 J.
-
-
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -14101,7 +13736,6 @@ pasa por X y R sea de 3,0 A.
  
 OAF 2011 - 86
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p84_f1.png]]
 ![[cuadernillo_2011_p85_f3.png]]
@@ -14183,7 +13817,6 @@ i Nel grafico della pagina precedente, tracci le caratteristiche I–V per il re
  
 OAF 2011 - 86
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p84_f1.png]]
 ![[cuadernillo_2011_p85_f3.png]]
@@ -14263,7 +13896,6 @@ i In the diagram on the previous page, draw characteristics I–V for resistor R
 
  
 OAF 2011 - 86
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p84_f1.png]]
@@ -14371,8 +14003,6 @@ b) Las cajas no se desplazan con respecto a la barra.
 la barra?   
 Importante: explicar las consideraciones que se hagan y detallar el 
 razonamiento lo más claro posible.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -14547,7 +14177,6 @@ sea igual a KR.
  
 OAF 2011 - 89
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p88_f1.png]]
 <!--fig:end-->
@@ -14599,7 +14228,6 @@ Affinché la risultante della somma delle resistenze in parallelo di r sia ugual
  
 OAF 2011 - 89
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p88_f1.png]]
 <!--fig:end-->
@@ -14632,7 +14260,6 @@ Saltadilla by activating a bomb buried under the city. His laboratory is located
 When calculating the trajectory of the beam, he finds that he cannot do it directly to the sensor, so he decides to work with a necessary optical correction system to achieve his goal.
 Map of the city
 
-
 OAF 2011 - 88
 This optical system is located on San Bernardo hill at a height H from the surface of the earth and is made up of two acrylics, with refractive indices n1 and n2 respectively, where n1>n2; a laser light beam strikes perpendicularly on one of the faces of length L and width A, at a height
 Y as shown in the following figure. 
@@ -14641,25 +14268,10 @@ a) Calculate the angle of refraction in medium 2.
 b) At what height Y must the beam strike so that, after refracting, it activates the photosensor located at point D in the city.
 When the photosensor detects the laser, it closes switch L1 of the pump circuit, which operates with a source with a potential difference V between its terminals and two resistors R and R1, which satisfy the relation R1=K*R, configured as follows:
 
-
-
-
-
-
-
  When he arrives at his laboratory, he realizes that he only has one resistor R and many others of value r > R. But since Mojojojo knows physics, he decides to connect the ones of value r in parallel and thus achieve what he is looking for. That is why he ends up working with the following circuit:
-
-
-
-
-
-
-
 
 To activate the pump, Mojojojo must achieve that: the potential difference across points cd is equal to v1 and that the current flowing through loop ab is greater than the value I1.
 a)_ find the value of K, b)_ Verify that the current flowing in ab is the necessary one, c)_ Help Mojojojo find the number of meshes he must make so that the result of the sum of the parallel resistances of r is equal to KR.
-
-
 
 OAF 2011 - 89
 
@@ -14778,7 +14390,6 @@ intrínseca de dicho producto, ser “ISOTERMICO”.
  
 Figura
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p90_f1.png]]
 <!--fig:end-->
@@ -14833,20 +14444,6 @@ Osservazione: Ricordi che per forze F(x) = k.x, il periodo si calcola ζ = 2π (
 - Se per considerare che il prodotto sia in condizioni per la sua vendita deve soddisfare la condizione che il periodo del pistone debba essere nell'intervallo fissato [1 s, 2 s]. Determini la velocità angolare massima e minima consentita per la produzione. Per quei casi, determini la pressione del gas ottenuto.
 d) Proponga una relazione della temperatura del caramello finito con i parametri proposti, tenendo conto della proprietà intrinseca di detto prodotto, essere "ISOTERMICO".
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figura
 
 <!--fig:start-->
@@ -14900,20 +14497,6 @@ Note: Remember that for forces F(x) = k.x, the period is calculated as ζ = 2π 
 - If, in order to consider that the product is in conditions for sale, it must satisfy the condition that the period of the piston must be in the fixed range [1 s, 2 s]. Determine the maximum and minimum angular velocity allowed for production. For those cases, determine the pressure of the gas obtained.
 d) Propose a relation of the temperature of the finished caramel with the proposed parameters, taking into account the intrinsic property of said product, being "ISOTHERMAL".
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figure
 
 <!--fig:start-->
@@ -14957,8 +14540,6 @@ el momento del impacto con
 OAF 2011 - 91
 el suelo. 
 c) Altura máxima alcanzada desde el punto de lanzamiento.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -15965,7 +15546,6 @@ V9
  
 V10
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p96_f1.png]]
 <!--fig:end-->
@@ -16077,7 +15657,6 @@ V9
  
 V10
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p96_f1.png]]
 <!--fig:end-->
@@ -16118,7 +15697,6 @@ Q and then the outflow velocity taking the outlet cross-section of the orifice.
 6. Take about 10 different heights in total, with their corresponding velocities, making a graph v=f(h)
 7. Observe the variation of the graph, determining its type of function
 8. What type of errors can you determine for these measurements.
-
 
 OAF 2011 - 97
 Measurement and data calculation table.
@@ -16162,7 +15740,6 @@ V3
 V4
 
 V5
-
 
 H6 cm
 
@@ -16267,7 +15844,6 @@ debiéndose incluir en el informe los siguientes ítems:
  
 OAF 2011 - 98
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p97_f1.png]]
 <!--fig:end-->
@@ -16308,7 +15884,6 @@ Lavoro sperimentale: si propone di determinare l'indice di rifrazione del pezzo 
  
 OAF 2011 - 98
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p97_f1.png]]
 <!--fig:end-->
@@ -16331,20 +15906,6 @@ This important law, named in honor of the Dutch mathematician Willebrord van Roi
 The product of the refractive index of the first medium and the sine of the angle of incidence of a ray is equal to the product of the refractive index of the second medium and the sine of the angle of refraction.
 The incident ray, the refracted ray and the normal to the surface separating the media at the point of incidence lie in the same plane.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 In general, the refractive index of a denser transparent substance is greater than that of a less dense material, that is, the speed of light is lower in the substance of greater density. Therefore, if a ray strikes obliquely on a medium with a greater refractive index, it will deviate toward the normal, whereas if it strikes a medium with a smaller refractive index, it will deviate away from it. Rays that strike in the direction of the normal are reflected and refracted in that same direction.
 
 Experimental Work
@@ -16353,7 +15914,6 @@ It is proposed to determine the refractive index of the supplied glass piece, an
 2. Table of the values of the measured quantities
 3. Value obtained for the index.
 4. Errors and their causes.
-
 
 OAF 2011 - 98
 
@@ -16468,7 +16028,6 @@ e) Acote el error cometido al calcular R.
 f) Explique que sucede con las lecturas realizas si la temperatura de la 
 caja sube 10 veces.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p98_f1.png]]
 <!--fig:end-->
@@ -16548,7 +16107,6 @@ d) Calcoli il valore di R per il circuito del punto 3.
 e) Riconosca l'errore commesso nel calcolare R.
 f) Spieghi cosa accade alle letture effettuate se la temperatura della cassa aumenta di 10 volte.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p98_f1.png]]
 <!--fig:end-->
@@ -16572,8 +16130,6 @@ Mar del Plata, Buenos Aires.
 Objective
 Analyze the resistors connected in a "black box" such as the one shown, when connecting the system to a variable power supply.
 
-
-
 Procedure
 
 It is known that inside the boxes there are some resistors connected between AB and between CDE
@@ -16587,32 +16143,7 @@ Verify that it is turned off and the potential (V) is at minimum.
 Table 1
 I (        )
 
-
-
-
-
-
-
-
-
-
-
-
-
 VAB (       )
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 It is asked:
 a) Plot I (current) as a function of VAB from table 1.
@@ -16630,13 +16161,6 @@ VCD (        )
 VDE (        )
 VCE (        )
 I (         )
-
-
-
-
-
-
-
 
 OAF 2011 - 99
 It is asked:
@@ -16751,7 +16275,6 @@ T2-T1
  
 OAF 2011 - 100
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p99_f1.png]]
 <!--fig:end-->
@@ -16811,7 +16334,6 @@ x2 x2 - x1 T2 T2-T1
  
 OAF 2011 - 100
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p99_f1.png]]
 <!--fig:end-->
@@ -16845,12 +16367,6 @@ Procedure:
 With the help of the pliers, heat the nail in the burner and make a hole in one of the sides of the bottle, near the base.  Cover the hole with your finger and fill the bottle with water (only up to where the cross-section of the bottle remains uniform). Then uncover the hole so that the water pours out.
 Build a table with several positions of the water surface and their corresponding times.
 
-
-
-
-
-
-
 Build the X-T graph with the previous data.
 Calculate the Δx in each ΔT as indicated in the table and then the average velocity of each time interval.
 Build the V-T graph
@@ -16858,7 +16374,6 @@ Measure the slopes of the V-T graph and find out what quantity it is that you ha
 Repeat the whole experiment changing the height of the water level.
 What errors do you make? Record them on the sheet.
 What conclusion do you draw? Regarding the type of motion, the speed at which the water level descends, the acceleration of the motion.  When you change the initial height, what quantities change? Which remain constant?
-
 
 X(position in cm)
 Δx
@@ -17165,7 +16680,6 @@ Método experimental utilizado
 Resultados obtenidos y evaluación del error asociado 
 Discusión y comentarios
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p101_f1.png]]
 <!--fig:end-->
@@ -17201,7 +16715,6 @@ Elementi disponibili: Per svolgere questa esperienza si dispone di: un'asta di f
  
 Requisiti: Al termine dell'esperienza, si dovrà consegnare una relazione in cui siano riportati: formulazione del problema, metodo sperimentale utilizzato, risultati ottenuti e valutazione dell'errore associato, discussione e commenti.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p101_f1.png]]
 <!--fig:end-->
@@ -17235,7 +16748,6 @@ OAF 2011 - 102 Objective of the experiment: To determine the moment of inertia o
 Available items: To carry out this experiment, the following are available: an iron rod with a hole at one end; a universal stand with a block and a small nail for suspending the rod; a digital scale; a measuring tape; a stopwatch.
  
 Requirements: At the end of the experience, a report must be submitted containing: statement of the problem; experimental method used; results obtained and evaluation of the associated error; discussion and comments.
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p101_f1.png]]
@@ -17546,8 +17058,6 @@ Los apéndices que se le entregan son: Descripción sucinta de cómo emplear el
 multímetro para la medición de resistencias y Data-sheet de un LDR. Este último 
 le servirá para comparar una vez que haya logrado alguna conclusión respecto 
 de la variación de la resistencia en función de la iluminación.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -18119,8 +17629,6 @@ obtenidos en la experiencia.
 k) Mencione fuentes de error que, según su opinión, influyeron en el 
 resultado de la determinación del coeficiente de roce estático.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -18373,8 +17881,6 @@ realización de  la experiencia.
 
  
 OAF 2011 - 110
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
@@ -18643,8 +18149,6 @@ conste de :
  Conclusiones 
  Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
-
-
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -18927,8 +18431,6 @@ conste de :
  Conclusiones 
  Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -19570,8 +19072,6 @@ a) Representar gráficamente la masa en función del cuadrado del período.
 b) A partir de la gráfica dibujada y teniendo en cuenta la expresión (1), 
 determina la constante del resorte.
 
-
-
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -19756,8 +19256,6 @@ Calcule las variables que se detallan como propósito. Concluya
 según los resultados obtenidos. 
 Datos: d  = 1,18 g/dm3 
             c  = 1 J/kg.
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -20080,8 +19578,6 @@ Para las lámparas provistas, d =
 Si no puede medir R0 (ver gráfico),  
 utilice el valor (1,15±0,05) Ω.
 
-
-
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -20337,8 +19833,6 @@ Posición
  
  
 ¿A que se pueden atribuir las diferencias si las hubiere?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -22089,8 +21583,6 @@ OAF 2011 - 131
  Conclusiones 
 Y cualquier otra información que considere relevante.
 
-
-
 **Topic:** [[Magnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Biot-Savart Law (metodo)|Biot-Savart Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -22899,7 +22391,6 @@ resultado final, indicando la forma de cálculo del intervalo o los
 fundamentos para la estimación del mismo. 
 Comentarios que desee hacer.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p135_f2.png]]
 <!--fig:end-->
@@ -22945,23 +22436,7 @@ Il verso delle linee di campo risponde alla cosiddetta regola della mano destra:
 OAF 2011 - 135 indica il verso della corrente di cariche positive, le punte delle dita rimanenti indicano il verso del campo.
 Se il conduttore ha forma di spira circolare, ciascuno dei segmenti elementari indurrà nel centro della spira un campo uguale a quello degli altri, poiché in tutti circola la stessa corrente e si trovano alla stessa distanza dal centro. Il campo risultante dell'intera lunghezza della spira sarà la somma di tutti essi, la sua direzione sarà normale al piano della spira e il suo verso in accordo con il verso della corrente (Fig. 2 e 3). L'intensità del campo magnetico può essere calcolata secondo l'equazione:
 
-
-
 dove 0 è una costante chiamata Permeabilità magnetica del vuoto, I è l'intensità di corrente che circola nella spira e R è il raggio della stessa.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Se il conduttore viene avvolto più volte con lo stesso raggio, cioè si realizza una bobina circolare, si avranno tante spire percorse da corrente quante sono le spire dell'avvolgimento. Se si hanno N spire, l'intensità del campo al centro della bobina sarà:
     
@@ -22970,16 +22445,9 @@ Se il conduttore viene avvolto più volte con lo stesso raggio, cioè si realizz
  
 Se a una bobina senza corrente la si dispone verticalmente e con il piano che la contiene orientato in direzione Nord-Sud, ponendo un ago magnetico al suo centro, entrambi risulteranno allineati. Il campo magnetico in quel punto sarà quello terrestre (   ) e sarà contenuto nel piano della bobina. Se si fa circolare corrente, comparirà il campo indotto dalla bobina (   ) che sarà perpendicolare a    (Fig. 5). L'ago si orienterà nella direzione del campo risultante che formerà con    un angolo   , tale che:
 
-
-
 per cui
 
-
 sostituendo B
-
-
-
-
 
 OAF 2011 - 136
 Procedimento:
@@ -23044,23 +22512,7 @@ The direction of the field lines follows the so-called right-hand rule: if with 
 OAF 2011 - 135 indicates the direction of the current of positive charges, the tips of the remaining fingers indicate the direction of the field.
 If the conductor has the shape of a circular loop, each of the elementary segments will induce at the center of the loop a field equal to those of the others, since the same current flows through all of them and they are at the same distance from the center. The resulting field from the entire length of the loop will be the sum of all of them, its direction will be normal to the plane of the loop and its sense according to the direction of the current (Fig. 2 and 3). The intensity of the magnetic field can be calculated according to the equation:
 
-
-
 where 0 is a constant called magnetic permeability of vacuum, I is the intensity of current flowing through the loop and R is its radius.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 If the conductor is wound several times with the same radius, that is, a circular coil is made, there will be as many current-carrying loops as the winding has turns. If there are N turns, the intensity of the field at the center of the coil will be:
     
@@ -23069,16 +22521,9 @@ If the conductor is wound several times with the same radius, that is, a circula
  
 If a coil with no current is arranged vertically and with the plane containing it oriented in the North-South direction, when a magnetic needle is placed at its center, both will be aligned. The magnetic field at that point will be the Earth's field (   ) and will be contained in the plane of the coil. If current is made to flow, the field induced by the coil (   ) will appear, which will be perpendicular to    (Fig. 5). The needle will orient itself in the direction of the resultant field that will form with    an angle   , such that:
 
-
-
 therefore
 
-
 replacing B
-
-
-
-
 
 OAF 2011 - 136
 Procedure:
@@ -23220,8 +22665,6 @@ j) Resultados obtenidos
 k) Comentarios finales 
 l) Conclusiones 
 Y cualquier información que considere relevante
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Curve Fitting (metodo)|Curve Fitting]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -23512,7 +22955,6 @@ h (cm)  e (cm)  eo (cm) R (cm)
 9. Aplicando la fórmula del constructor de lentes, determinar n, indicando 
 también su incertidumbre.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p138_f1.png]]
 ![[cuadernillo_2011_p139_f2.png]]
@@ -23615,7 +23057,6 @@ OAF 2011 - 141 calibro. Inserire i risultati nelle prime tre colonne della Tabel
 9. Applicando la formula del costruttore di lenti, determinare n, indicando
 anche la sua incertezza.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p138_f1.png]]
 ![[cuadernillo_2011_p139_f2.png]]
@@ -23638,7 +23079,6 @@ Determination of the focal length f of a lens and of the refractive index n of t
 
 Since lenses were invented five centuries ago, they have been used both to observe very distant objects (Astronomy) and to observe very small objects (Microscopy).
 
-
 OAF 2011 - 139
 In this experimental test it is proposed to verify the so-called law of lenses and to determine the fundamental characteristics of a magnifying glass (converging lens).
 
@@ -23658,16 +23098,6 @@ Very early on, physicists such as Galileo and Newton discovered a law that holds
 "When the image of an object is formed on a screen through a lens, the sum of the reciprocals of the object distance, s, and of the image distance, s', is a constant quantity, characteristic of that lens."
 Figure 1 shows the schematic of the experimental setup that we propose, as well as the distances s and s'.
 
-
-
-
-
-
-
-
-
-
-
 Figure 1: Schematic of the experimental setup. 
  
 Operations to perform:
@@ -23677,28 +23107,7 @@ Operations to perform:
 
 Table 1 s (cm)  s' (cm) 1/s (cm-1) 1/s' (cm-1)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 3. From the y-intercept, determine the value of the focal length f' of the magnifying glass.
-
 
 OAF 2011 - 140
 4. Estimate the uncertainties in both the slope of the line and the y-intercept and in the focal length, indicating the method followed for this.
@@ -23717,15 +23126,11 @@ L
 
 
 
-
 Operations to be performed:
 5. Choose the distance L between the candle and the screen. Determine the distance D between the two aforementioned positions of the lens with the greatest possible care. Determine with the help of the previous formula the value of f’.
 
 Table 2
 L (cm)  D  (cm)  f’ (cm)
-
-
-
 
 6. Calculate the uncertainty in f’.  
  
@@ -23749,14 +23154,9 @@ Operations to be performed:
 8. For the experimental determination of h, e and eo, disassemble the lens by carefully unscrewing the handle of the magnifying glass and use the
 Figure 2: Geometric scheme for the calculation of R.
 
-
 OAF 2011 - 141 caliper. Record the results in the first three columns of
 Table 3. From these values, determine the value of R, indicating its uncertainty.
 Table 3 h (cm)  e (cm)  eo (cm) R (cm)
-
-
-
-
 
 9. Applying the lens maker's formula, determine n, also indicating its uncertainty.
 
@@ -23866,8 +23266,6 @@ VIDRIO
  
 h) ¿Qué ocurre con la longitud de onda y la velocidad en distintos medios? 
 i) ¿Qué podrías hacer para obtener una mejor medida del índice?
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Snell's Law (metodo)|Snell's Law]], [[Error Propagation (metodo)|Error Propagation]]
@@ -24291,8 +23689,6 @@ S.S’/(S+S’)
 Calcula dicho valor, teniendo en cuenta el análisis de errores y su 
 propagación.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -24565,8 +23961,6 @@ incertezas y grafique los resultados para intentar obtener una conclusión como
 respuesta a la investigación. Puede trabajar con las net books si lo desea, 
 particularmente para la producción de los gráficos.
 
-
-
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Curve Fitting (metodo)|Curve Fitting]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -24729,8 +24123,6 @@ ii. Sugiera dos razones por las cuales la respuesta i. puede no ser válida.
 
  
 OAF 2011 - 148
-
-
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Curve Fitting (metodo)|Curve Fitting]]
@@ -24970,7 +24362,6 @@ Regla
 Una bolilla de acero  
 Trozos de alambres
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p148_f1.png]]
 <!--fig:end-->
@@ -25035,7 +24426,6 @@ Attività: 1-Determinare la posizione del centro di massa del cilindro con la ma
  
 Materiale a disposizione: un tubo cavo, un cronometro, un righello, una sfera d'acciaio, pezzi di filo metallico
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p148_f1.png]]
 <!--fig:end-->
@@ -25098,7 +24488,6 @@ Where
 Activities: 1-Find the position of the center of mass of the cylinder with the mass inside, as a function of the parameters characterizing the system. 2-Explain the proposed methodology for obtaining a- the value of gravity, b- the M/m ratio. It is also required to perform the corresponding error analysis of the measurements you carry out and of the results obtained.
  
 Materials at your disposal: A hollow tube, a stopwatch, a ruler, a steel ball, pieces of wire
-
 
 <!--fig:start-->
 ![[cuadernillo_2011_p148_f1.png]]
@@ -25437,7 +24826,6 @@ Elaborar una memoria sobre el desarrollo del trabajo
 práctico, identificando las mayores fuentes de error, y como 
 podría mejorarse; indicar hipótesis usadas.
 
-
 <!--fig:start-->
 ![[cuadernillo_2011_p150_f2.png]]
 ![[cuadernillo_2011_p152_f4.png]]
@@ -25479,7 +24867,6 @@ quindi xn=n λ
 
 (5)
 
-
 OAF 2011 - 151
 L
 L
@@ -25499,19 +24886,6 @@ quindi xn= (2n−1) λ
 (7)
 Di seguito è mostrato un grafico dell'ampiezza in funzione della posizione per diversi valori di t.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fig.1 Onda stazionaria di ampiezza 3cm e lunghezza d'onda 1m
 Nel caso dell'onda confinata in un mezzo, le onde viaggianti di senso opposto saranno prodotte dalla riflessione ai limiti. Se consideriamo la corda di una chitarra, entrambe le estremità sono totalmente rigide e non presentano spostamento, per cui saranno nodi delle onde stazionarie che si formano. Per una determinata lunghezza della corda, le frequenze delle onde stazionarie che si possono generare sono fisse e date dalle seguenti equazioni.
 v=f . λ⇒f= v
@@ -25522,7 +24896,6 @@ Primo Armonico
 2 L
 
 (9)
-
 
 Secondo Armonico
 λ2=L⇒f 2= v
@@ -25536,7 +24909,6 @@ Terzo Armonico
 2L
 
 (11)
-
 
 0
 0.25
@@ -25560,7 +24932,6 @@ Terzo Armonico
 3 x (m)
 A (cm)
 
-
 OAF 2011 - 152
 
 Fig.2 Prime 3 frequenze di risonanza in tubo aperto
@@ -25571,7 +24942,6 @@ Per le onde stazionarie nei tubi, come nella corda, l'aria può vibrare solo a d
 L'estremità chiusa di una colonna d'aria è un nodo di spostamento poiché la parete a questa estremità non permette il movimento molecolare. Questa estremità chiusa corrisponde anche a un antinodo di pressione, cioè una posizione in cui la variazione di pressione è massima.
 Invece un'estremità aperta è un antinodo di spostamento e un nodo di pressione, poiché la pressione è fissata dalla pressione atmosferica.
 Mentre le equazioni e i grafici delle onde del tubo aperto sono identici a quelli che si stabiliscono in una corda con entrambe le estremità rigide, quelli di un tubo chiuso a una sola estremità differiscono. Di seguito si osservano grafici e le formule della pressione, dove si osservano i diversi armonici per il tubo chiuso.
-
 
 Primo Armonico
 λ1= 4⇒f 1= v
@@ -25587,15 +24957,12 @@ L
 
 (14)
 
-
 Quinto Armonico
 λ5= 4L
 5 ⇒f 5= 5v
 4L
 
 (15)
-
-
 
 Fig.3 Prime 3 frequenze di risonanza in tubo chiuso.
 
@@ -25609,7 +24976,6 @@ b) Provetta da 1000ml±10ml
 L
 L
 L
-
 
 OAF 2011 - 153
 c) Acqua del rubinetto
@@ -25667,7 +25033,6 @@ then xn=n λ
 
 (5)
 
-
 OAF 2011 - 151
 L
 L
@@ -25687,19 +25052,6 @@ then xn= (2n−1) λ
 (7)
 Below is a graph of amplitude as a function of position for different values of t.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fig.1 Standing wave of amplitude 3cm and wavelength 1m
 In the case of a wave confined in a medium, the traveling waves in opposite directions will be produced by reflection at the boundaries. If we consider the string of a guitar, both ends are completely rigid and have no displacement, so they will be nodes of the standing waves that are formed. For a given length of the string, the frequencies of the standing waves that can be generated are fixed and given by the following equations.
 v=f . λ⇒f= v
@@ -25710,7 +25062,6 @@ First Harmonic
 2 L
 
 (9)
-
 
 Second Harmonic
 λ2=L⇒f 2= v
@@ -25724,7 +25075,6 @@ Third Harmonic
 2L
 
 (11)
-
 
 0
 0.25
@@ -25748,7 +25098,6 @@ Third Harmonic
 3 x (m)
 A (cm)
 
-
 OAF 2011 - 152
 
 Fig.2 First 3 resonance frequencies in an open tube
@@ -25759,7 +25108,6 @@ For standing waves in tubes, as with a string, the air can only vibrate at certa
 The closed end of a column of air is a displacement node because the wall at this end does not allow molecular movement. This closed end also corresponds to a pressure antinode, that is, a position where the pressure variation is maximum.
 In contrast, an open end is a displacement antinode and a pressure node, since the pressure is fixed by atmospheric pressure.
 While the equations and graphs of the waves of the open tube are identical to those established for a string with both ends rigid, those of a tube closed at a single end differ. Below are graphs and the formulas for pressure, where the different harmonics for the closed tube are observed.
-
 
 First Harmonic
 λ1= 4⇒f 1= v
@@ -25775,15 +25123,12 @@ L
 
 (14)
 
-
 Fifth Harmonic
 λ5= 4L
 5 ⇒f 5= 5v
 4L
 
 (15)
-
-
 
 Fig.3 First 3 resonance frequencies in a closed tube.
 
@@ -25797,7 +25142,6 @@ b) 1000ml±10ml graduated cylinder
 L
 L
 L
-
 
 OAF 2011 - 153
 c) Tap water

@@ -959,7 +959,7 @@ Nel film *Spider-Man 2*, Spider-Man usa le sue reti di ragno per salvare un tren
 
 **(a)** Trova l'estensione di ogni fascia web. L'estensione può essere considerata come la distanza percorsa dal treno durante la sua decelerazione dalle reti.
 
-**(b)** Trova la costante di primavera $k$ di ogni fascia web.
+**(b)** Trova la costante di molla $k$ di ogni fascia web.
 
 **(c)** Trova la tensione in ogni fascia web poco prima che il treno si ferma.
 

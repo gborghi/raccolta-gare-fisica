@@ -128,7 +128,6 @@ running so it can’t push back against the small car.
 e. neither the small car nor the bus exert any force on the other. The bus is pushed forward simply
 because it is in the way of the small car.
 
-
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p3_f1.png]]
 *autobus e auto in movimento*
@@ -154,7 +153,6 @@ d. Il motore della piccola auto è acceso, quindi la piccola auto spinge contro 
 In movimento, quindi non può spingere all'indietro contro l'auto piccola.
 e. né l'auto piccola né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto in avanti semplicemente
 Perché intralcia la piccola auto.
-
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p3_f1.png]]
@@ -192,7 +190,6 @@ Page 3 of 12
 2011 Physics National Qualifying Examination
 c⃝Australian Science Innovations 2011 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p3_f2.png]]
 *autobus e auto a velocità costante*
@@ -218,7 +215,6 @@ d. Il motore della piccola auto è acceso, quindi la piccola auto spinge contro 
 In movimento, quindi non può spingere all'indietro contro l'auto piccola.
 e. né l'auto piccola né l'autobus esercitano alcuna forza l'uno sull'altro. L'autobus viene spinto in avanti semplicemente
 perché intralcia la piccola auto. Pagina 3 di 12 Esame di qualificazione nazionale di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p3_f2.png]]
@@ -496,7 +492,6 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 SECTION B: WRITTEN ANSWER QUESTIONS
 USE THE ANSWER BOOKLET PROVIDED
 
-
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p6_f3.png]]
 *posizioni di due corridori nel tempo*
@@ -519,7 +514,6 @@ Domanda 10 Le posizioni di due jogger, Heloise e Abelard, sono mostrate di segui
 - **D.** Sì, negli istanti 2 e 5.
 - **E.** Sì, in qualche momento nell'intervallo da 3 a 4.
 Pagina 6 di 12 Esame nazionale di qualificazione di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309 SEZIONE B: DOMANDE CON RISPOSTA SCRITTA UTILIZZARE IL LIBRETTO DELLE RISPOSTE FORNITO
-
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p6_f3.png]]
@@ -626,7 +620,6 @@ Page 8 of 12
 2011 Physics National Qualifying Examination
 c⃝Australian Science Innovations 2011 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p8_f4.png]]
 *barattolo su piano inclinato con verricello*
@@ -648,7 +641,6 @@ b) Trovare combinazioni delle grandezze $\tau$ e t che possano essere rappresent
 La retta e le incognite I e $\theta$ possono essere determinate a partire dalla pendenza e dall'intercetta sull'asse y di una retta di miglior adattamento. Suggerimento: un grafico di y in funzione di x è lineare se y è la somma di un termine proporzionale a x e di una costante.
 c) Trova I e $\theta$ in funzione della pendenza e dell'intercetta con l'asse y del grafico che hai suggerito di tracciare in il
 Parte precedente. Pagina 8 di 12 Esame nazionale di qualificazione di fisica 2011 c⃝Australian Science Innovations 2011 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p8_f4.png]]
@@ -699,7 +691,6 @@ Page 9 of 12
 2011 Physics National Qualifying Examination
 c⃝Australian Science Innovations 2011 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p9_f5.png]]
 *cilindro contenente acqua con etichette*
@@ -723,7 +714,6 @@ a) Disegna un diagramma del corpo libero che mostri le forze agenti sul volume d
 Trova la pressione a una profondità h sotto la superficie dell'acqua.
 b)
 (i) Quali sono le forze esercitate da ciascuna delle basi piane dei due recipienti mostrati sopra sull'acqua contenuta in ciascun recipiente? Le basi circolari dei due recipienti hanno raggi uguali, e entrambi i recipienti sono riempiti fino alla stessa profondità. (ii) In ciascun caso, questa forza è uguale alla forza totale esercitata dal recipiente sull'acqua che contiene? Spiega se ti aspetti o meno che, in ciascun caso, la forza esercitata dalla base sia uguale alla forza totale, fornendo una motivazione fisica della tua risposta. Spiega inoltre eventuali differenze tra i due casi. Dati di riferimento: pressione atmosferica al livello del mare $p_0 = 1.02\times10^5$ Pa; densità dell'aria al livello del mare $\rho_a = 1.2\ \text{kg}\,\text{m}^{-3}$; densità dell'acqua $\rho_w = 1.0\times10^3\ \text{kg}\,\text{m}^{-3}$; accelerazione di gravità al livello del mare $g = 9.8\ \text{m s}^{-1}$. Pagina 9 di 12 Esame di qualificazione nazionale di fisica 2011 © Australian Science Innovations 2011 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2011-asoe-physics-exam/2011-asoe-physics-exam_p9_f5.png]]

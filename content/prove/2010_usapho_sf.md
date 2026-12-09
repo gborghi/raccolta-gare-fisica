@@ -67,7 +67,7 @@ A spherical shell of inner radius $a$ and outer radius $b$ is made of a material
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una conchiglia sferica con raggio interno $a$ e raggio esterno $b$ è costituita da un materiale avente resistività $\rho$ e un'attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è posta al centro della conchiglia. Al tempo $t = 0$, tutto il materiale della conchiglia è elettricamente neutro, comprese sia la superficie interna sia quella esterna. Qual è la carica totale sulla superficie esterna della conchiglia in funzione del tempo per $t > 0$? Si trascurino gli effetti dovuti al magnetismo o alla radiazione; non si assuma che $b - a$ sia piccolo.
+Un guscio sferica con raggio interno $a$ e raggio esterno $b$ è costituita da un materiale avente resistività $\rho$ e un'attività dielettrica trascurabile. Una singola carica puntiforme $q_0$ è posta al centro del guscio. Al tempo $t = 0$, tutto il materiale del guscio è elettricamente neutro, comprese sia la superficie interna sia quella esterna. Qual è la carica totale sulla superficie esterna del guscio in funzione del tempo per $t > 0$? Si trascurino gli effetti dovuti al magnetismo o alla radiazione; non si assuma che $b - a$ sia piccolo.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Differential Equations (metodo)|Differential Equations]], [[Electric Potential Method (metodo)|Electric Potential Method]]

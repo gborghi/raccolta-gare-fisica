@@ -159,7 +159,6 @@ Correct answer:
 55th IPhO 2025 - 2nd Round Exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p4_f1.png]]
 *schema Ringmagnet e Stabmagnet*
@@ -179,7 +178,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 Forza magnetica (problema a scelta multipla) (5,0 punti). In un esperimento si studia l'interazione di forza tra un magnete ad anello e un magnete a barra. I poli dei due magneti sono orientati, come mostrato nella figura, nella stessa direzione. Il magnete a barra può essere spostato lungo l'asse mostrato. Il grafico mostra la forza agente sul magnete a barra in funzione della sua posizione $x$ sull'asse. Magnete a barra $40\ \text{mm}$ Magnete ad anello 0 $x$ $-60$ $-40$ $-20$ 20 40 60 $-15$ $-10$ $-5$ 5 10 15 $x$ / mm $F$ / N Fig. 1. Grafico della forza agente sul magnete a barra in funzione della posizione $x$. Dal grafico si possono leggere le posizioni di equilibrio del magnete a barra lungo l'asse. Una posizione di equilibrio è detta stabile se, dopo uno spostamento piccolo, il magnete ritorna in questa posizione. Ora il magnete a barra viene capovolto, cosicché i poli dei magneti sono orientati in direzioni opposte. Quante posizioni di equilibrio stabile lungo l'asse ci sono per il magnete a barra in questa orientazione? A 1 B 2 C 3 D 5 Sezione delle risposte Calcoli e spiegazioni 55ª IPhO 2025 - 2ª Prova Codice dell'esame: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 55ª IPhO 2025 - 2ª Prova Codice dell'esame: Codice
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p4_f1.png]]
@@ -278,7 +276,6 @@ Calculations and explanations (continued)
 Correct answer:
 55th IPhO 2025 - 2nd Round Exam
 Code: Code
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p7_f3.png]]
@@ -440,7 +437,6 @@ multiple-choice problems, no answer options are given. Describe your solution
 so that it is easy to follow but not unnecessarily long. So if, for example, you use
 the law of conservation of energy, write this down briefly.
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p10_f4.png]]
 *filo piegato su cubo (primo schema)*
@@ -460,7 +456,6 @@ the law of conservation of energy, write this down briefly.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 7: Campo magnetico di un filo piegato (problema a scelta multipla) (5,0 punti). Un conduttore quadrato viene ottenuto piegando un pezzo di filo che, come mostrato accanto, può essere considerato come i spigoli di una faccia di un cubo di lato $a$. Una sorgente di tensione con tensione $U$ è collegata agli estremi del conduttore. Di conseguenza, attraverso il conduttore scorre una corrente di intensità $I$. $I$ $U$ $B$ $a$ La corrente genera un campo magnetico nell'intorno del conduttore. Al centro del cubo, tale campo ha una densità di flusso magnetico di intensità $B$. La densità di flusso magnetico è una misura dell'intensità del campo magnetico. Ora un altro pezzo del filo viene piegato in modo che segua i spigoli del cubo mostrato accanto. Analogamente, una sorgente di tensione con tensione $U$ è collegata agli estremi del filo. Di conseguenza, attraverso il conduttore scorre una corrente $I'$. Nelle due configurazioni, la resistenza dei conduttori di collegamento può essere trascurata. $I'$ $U$ $B'=$? $a$ Qual è ora l'intensità $B'$ della densità di flusso magnetico del campo magnetico generato dalla corrente al centro del cubo? A $0$ B $\dfrac{2}{\sqrt{3}}B$ C $\dfrac{3}{2}B$ D $\sqrt{3}\,B$ Sezione delle risposte Calcoli e spiegazioni 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 55ª IPhO 2025 - 2º Turno Codice dell'esame: Codice Problemi lunghi Lavora sugli altri tre problemi seguenti analogamente nelle caselle fornite. A differenza dei problemi a scelta multipla, non vengono fornite opzioni di risposta. Descrivi la tua soluzione in modo che sia facile da seguire ma non inutilmente lunga. Quindi, se per esempio usi la legge di conservazione dell'energia, scrivila brevemente.
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p10_f4.png]]
@@ -589,7 +584,6 @@ Calculations and explanations
 55th IPhO 2025 - 2nd Round Exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p12_f6.png]]
 *illustrazione ascensore con bilancia e persona*
@@ -609,7 +603,6 @@ Problema 8 Oscillazioni dell'ascensore (20,0 punti) Sophia e Alexander utilizzan
 $$k = \frac{E A}{\ell}.$$
 
 (8.1) Qui $E$ denota il modulo elastico del cavo d'acciaio, $A$ la sua area della sezione trasversale e $\ell$ la lunghezza del cavo. La massa del cavo va trascurata rispetto alla massa della cabina. Si supponga inoltre che la puleggia motrice e il cavo siano completamente bloccati dal freno e che, altrimenti, l'attrito possa essere trascurato. 8.a) Determinare un'espressione per la forza di richiamo agente sulla cabina dell'ascensore quando questa viene spostata nella direzione verticale di una piccola distanza $x$, con $|x| \ll \ell$, rispetto alla rispettiva posizione di equilibrio. (2,0 punti) Contrappeso Cabina Puleggia motrice Cavo Freno Fig. 2. Schizzo dell'ascensore con il suo sistema di sospensione. La forza di richiamo determina un'oscillazione verticale della cabina dell'ascensore. 8.b) Dare il periodo $T$ di questa oscillazione ed esprimerlo in funzione delle grandezze $E$, $A$, $\ell$ nonché della massa totale $m$ della cabina dell'ascensore con le persone al suo interno. (3,0 punti) 55ª IPhO 2025 - Esame del 2° turno Codice: Codice La tabella seguente mostra i periodi di oscillazione $T$ determinati da Sophia e Alexander per una fermata ai vari piani. Il piano terra (GF) si trova approssimativamente al livello del suolo e ogni piano è alto circa $3{,}0\ \text{m}$. Piano 18 16 14 12 10 8 6 4 2 GF $T$ / s $0{,}21$ $0{,}23$ $0{,}28$ $0{,}29$ $0{,}30$ $0{,}33$ $0{,}36$ $0{,}38$ $0{,}40$ $0{,}42$ $T'$ / s $0{,}24$ $0{,}30$ $0{,}32$ $0{,}34$ $0{,}38$ $0{,}42$ $0{,}43$ $0{,}48$ $0{,}50$ $0{,}53$ La riga inferiore della tabella, con i valori per $T'$, è necessaria solo nell'ultima parte del problema. 8.c) Tracciare un grafico di $T^2$ in funzione del piano. Da esso, determinare l'altezza approssimativa dell'edificio. (6,0 punti) I resoconti di Alexander e Sophie motivano anche il loro gruppo di amici. Ripetono l'esperimento in un altro giorno con una massa aggiuntiva di $500\ \text{kg}$ nella cabina dell'ascensore: evidentemente i due hanno molti amici. I periodi di oscillazione determinati in questo caso sono elencati come $T'$ nella tabella sopra. 8.d) Utilizzando i dati, determinare approssimativamente la massa $m$ della cabina dell'ascensore con Sophia e Alexander al suo interno. (7,0 punti) Il modello considerato è solo un'approssimazione più o meno buona della realtà. 8.e) Indicare almeno due aspetti fisici che, nella realtà, probabilmente portano a deviazioni dal modello. (2,0 punti) Risposta alla sezione 8.a) Calcoli e spiegazioni Espressione per la forza di richiamo: 55ª IPhO 2025 - 2° Round Esame Codice: Codice 8.b) Calcoli e spiegazioni Espressione per il periodo: 8.c) Calcoli e spiegazioni 55ª IPhO 2025 - 2° Round Esame Codice: Codice Risultato del grafico per l'altezza dell'edificio: 55ª IPhO 2025 - 2° Round Esame Codice: Codice 8.d) Calcoli e spiegazioni Risultato per la massa: 8.e) Calcoli e spiegazioni 55ª IPhO 2025 - 2° Round Esame Codice: Codice
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p12_f6.png]]
@@ -693,7 +686,6 @@ Values for the forces and their ratio:
 55th IPhO 2025 - 2nd Round Exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p17_f7.png]]
 *laser che colpisce cellula (Abb. 3)*
@@ -721,7 +713,6 @@ Qui $f$ e $\lambda$ denotano rispettivamente la frequenza e la lunghezza d'onda 
 $$p = \frac{n E}{c},$$
 
 dove $c$ indica la velocità della luce nel vuoto. (2,0 punti) 9.b) Si consideri l'impatto dei fotoni del fascio laser sulla parete frontale della cella e si determini un'espressione per il trasferimento di quantità di moto $\Delta p_1$ alla parete della cella. (4,0 punti) 9.c) Si ricavi un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono rispettivamente sulla parete frontale e su quella posteriore della cella. (4,0 punti) Le due forze determinano sia un'accelerazione della cella nel suo insieme sia una deformazione della cella lungo il fascio laser. 9.d) Si descriva in che modo le forze deformano la cella. Si calcolino sia la forza totale $F_1 + F_2$ agente sulla cella sia la forza di deformazione $F_D$. Si fornisca inoltre il rapporto tra la forza totale e la forza di deformazione. (5,0 punti) In pratica, si utilizzano due fasci laser che si propagano in direzioni opposte, con uguale frequenza e potenza. Ciò annulla la forza totale agente sulla cella, lasciando solo una forza deformante. Risposta alla sezione 55ª IPhO 2025 - 2º Turno Codice d'esame: Codice 9.a) Calcoli e spiegazioni 9.b) Calcoli e spiegazioni Espressione per il trasferimento di quantità di moto: 55ª IPhO 2025 - 2º Turno Codice d'esame: Codice 9.c) Calcoli e spiegazioni Espressioni per le forze: 9.d) Calcoli e spiegazioni Valori delle forze e loro rapporto: 55ª IPhO 2025 - 2º Turno Codice d'esame: Codice
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p17_f7.png]]
@@ -834,7 +825,6 @@ Code: Code
 Additional worksheet
 Graph paper
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p20_f8.png]]
 *schemi circuiti in scatole A, B, C*
@@ -854,7 +844,6 @@ Graph paper
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 10 Intreccio di circuiti (20,0 punti). In una collezione di fisica ben ordinata ci sono tre piccole scatole, ciascuna con due morsetti elettrici. Le scatole contengono circuiti realizzati con componenti identici: resistori con valore di resistenza $R$, induttori con induttanza $L$ e condensatori con capacità $C$. Nelle scatole A e B è installato esattamente un esemplare di ciascun componente, mentre nella scatola C è collegato un ulteriore resistore con valore di resistenza $R$, cosicché in totale quattro elementi sono collegati tra loro. A B C Per scoprire come sono collegati i componenti nelle scatole, le scatole vengono collegate a una sorgente di tensione alternata a frequenza variabile e si determina la resistenza apparente, cioè il modulo dell'impedenza complessa. I seguenti grafici mostrano le curve delle resistenze apparenti $|Z|$ delle scatole in funzione della frequenza angolare $\omega$ della tensione alternata. A 20 40 60 80 100 120 140 100 200 300 400 500 $\omega / (10^3\ \text{s}^{-1})$ $|Z| / \Omega$ B 20 40 60 80 100 120 140 100 200 300 400 500 $\omega / (10^3\ \text{s}^{-1})$ $|Z| / \Omega$ C 20 40 60 80 100 120 140 100 200 300 400 500 $\omega / (10^3\ \text{s}^{-1})$ $|Z| / \Omega$ Fig. 4. Grafici delle resistenze apparenti $|Z|$ delle tre scatole in funzione della frequenza angolare $\omega$ della tensione alternata applicata. Si può assumere che tutti i componenti siano ideali e che gli elementi nelle scatole non siano in cortocircuito né abbiano morsetti aperti. I circuiti che differiscono solo per lo scambio dell'ordine degli elementi in un collegamento in serie o per la disposizione dei singoli rami in un collegamento in parallelo possono essere considerati equivalenti e non devono essere presi in considerazione separatamente. 10.a) Fornite tutti i possibili e distinti schemi di circuito per la costruzione delle tre scatole A, B e C che siano compatibili con le rispettive curve delle resistenze apparenti. Giustificate i vostri circuiti e spiegate perché non ne esistono altri possibili. (11,0 punti.) 55ª IPhO 2025 - 2ª Prova Codice: Codice 10.b) Utilizzando i grafici, determinate i valori $R$, $L$ e $C$. (5,0 punti.) Se le scatole A e B sono collegate in serie, la resistenza apparente del circuito, a certe frequenze angolari della tensione applicata, è esattamente $2R$. 10.c) Determina i valori di queste frequenze angolari. (4,0 punti) Risposta alla sezione 10.a) Calcoli e spiegazioni 55ª IPhO 2025 - 2ª Prova Codice: Codice 10.b) Calcoli e spiegazioni Valori per $R$, $L$ e $C$: 10.c) Calcoli e spiegazioni Valori delle frequenze angolari: 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo 55ª IPhO 2025 - 2ª Prova Codice: Codice Foglio di lavoro aggiuntivo Carta millimetrata
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufgaben/55_IPhO_2025_2Rd_Aufgaben_p20_f8.png]]

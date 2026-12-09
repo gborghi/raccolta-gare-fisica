@@ -120,7 +120,6 @@ y
 (vii) Find the maximum kinetic energy of the coil.
 (viii) Find the maximum energy stored in the magnetic field of the coil, and when it happens.
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p2_f1.png]]
 *bobina rettangolare in campo magnetico uniforme*
@@ -187,7 +186,6 @@ m
 g (v) Dimostra che la bobina compie un MHS. (vi) Trova . (t) y
 
 (vii) Determina l'energia cinetica massima della bobina. (viii) Determina l'energia massima immagazzinata nel campo magnetico della bobina e indica quando si verifica.
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p2_f1.png]]
@@ -540,7 +538,6 @@ i(t), $\omega(t$)
 
 t = 0
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p3_f2.png]]
 *disco metallico rotante in campo magnetico esterno*
@@ -699,7 +696,6 @@ i(t), $\omega(t$)
 
 t = 0
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p3_f2.png]]
 *disco metallico rotante in un campo magnetico esterno*
@@ -845,7 +841,6 @@ dz
 $\sqrt{}\alpha-z2$ = 2
 $\pi$
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p4_f4.png]]
 *pendolo conico 3D con assi x y z*
@@ -915,7 +910,6 @@ Un integrale utile:
 ,
 
 $\int$ 1 2 1 dy $y\sqrt{}(1-y$ )(y $-$) 2 2 4 1 = $\pi \int$ $\sqrt{}\alpha$ 0 dz $\sqrt{}\alpha-z2$ = 2 $\pi$
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p4_f4.png]]
@@ -1116,7 +1110,6 @@ A0
 0
 Mock APhO test - Time: 5 hours 150 marks total
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p5_f5.png]]
 *catena di N masse collegate da molle*
@@ -1214,7 +1207,6 @@ velocità angolare, trovare un'equazione differenziale di e la sua condizione al
 (s, ) $\eta(s$) A sin(B s) u t = = 0 0
 
 . , B A0 0 Prova simulata APhO - Tempo: 5 ore, 150 punti in totale
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p5_f5.png]]
@@ -1493,7 +1485,6 @@ s
 $-1$ x
 a
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p7_f6.png]]
 *orologio A e B in campo gravitazionale, altezza h*
@@ -1642,7 +1633,6 @@ dr $d\phi$
 per risolvere rispetto a . $\phi$ $\Delta$
 
 Si noti che la seguente formula matematica potrebbe essere utile: sin d dx $-1$ x a = 1 $\sqrt{}a -x$ 2 2 ( si trova nel primo o nel quarto quadrante.​) in s $-1$ x a
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p7_f6.png]]
@@ -1826,7 +1816,6 @@ z-direction, its mass is
     m
     $-e$
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p10_f8.png]]
 *livelli energetici atomo a due stati, emissione*
@@ -1945,7 +1934,6 @@ v0
 Direzione z: la sua massa è , la carica è , , poiché la velocità dell'elettrone è
 
 m $-e$
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p10_f8.png]]
@@ -2481,7 +2469,6 @@ under this
 condition.
 Theoretical test 2 - Time: 4 hours, Total marks: 100
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p12_f11.png]]
 *livello di Fermi EF e potenziale U(r) nel metallo*
@@ -2722,7 +2709,6 @@ Stato legato. A partire da come Bohr considera l'atomo di idrogeno, trova l'espr
 $\beta$
 
 Condizione. Prova teorica 2 - Durata: 4 ore, Punteggio totale: 100
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p12_f11.png]]
@@ -2973,7 +2959,6 @@ n
 .
 $\phi$
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p14_f12.png]]
 *cavità cubica con onda elettromagnetica*
@@ -3050,7 +3035,6 @@ L'energia è chiamata energia del punto zero. Possiamo dire che l'esistenza dell
 (ix) L'incertezza dei fasori può anche essere scritta come . Trova $n\Delta\phi$
 
 $\Delta$ $\geq\zeta$ $.\zeta$ Questa disuguaglianza significa che i fotoni presentano un'incertezza riguardo al numero di particelle e alla fase n. $\phi$
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p14_f12.png]]
@@ -3196,7 +3180,6 @@ shows the data from a few Hall measurements. If the lattice constant of the meta
 .3926 nm
 0
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p16_f14.png]]
 *piastra metallica in campo magnetico Bz, Hall*
@@ -3240,7 +3223,6 @@ e B/m $\omega c$ = e $.\tau$
 La differenza di potenziale nella direzione y è la corrente che passa. La seconda figura Ix
 
 Mostra i dati di alcune misurazioni di Hall. Se la costante reticolare del metallo è , determina il numero di particelle cariche per reticolo. .3926 nm 0
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p16_f14.png]]
@@ -3473,7 +3455,6 @@ Q >
 
 resonant frequency.
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p17_f16.png]]
 *giroscopio vibrante, piattaforma quadrata con molle*
@@ -3552,7 +3533,6 @@ Utilizzato per rilevare la rotazione. (iii) La possibilità di rilevare la veloc
 > 1 Q >
 
 Frequenza di risonanza.
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p17_f16.png]]
@@ -3786,7 +3766,6 @@ S*
 T *
 $c'$
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p18_f18.png]]
 *sistemi di riferimento S e S* con righello*
@@ -3841,7 +3820,6 @@ tempo in cui si raggiunge , misurato dall'osservatore a ? Quando il tempo di è 
 ha raggiunto . Il segnale si propaga con velocità rispetto a . Se vogliamo il segnale O P * $c'$ S*
 
 Per raggiungere prima del tempo di è , qual è il valore minimo di ? S* T * $c'$
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p18_f18.png]]
@@ -4049,7 +4027,6 @@ $\beta$ = 1
 
 --------------------------------------------------------
 
-
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p19_f19.png]]
 *reticolo 1D, vettori d'onda incidente e diffratto*
@@ -4126,7 +4103,6 @@ I
 $\phi \approx0$ /2 $\phi' \approx\pi$ $\pm$ . $\beta$ = 1
 
 --------------------------------------------------------
-
 
 <!--fig:start-->
 ![[_attachments/2020_Taiwan_TST-Translation/2020_Taiwan_TST-Translation_p19_f19.png]]

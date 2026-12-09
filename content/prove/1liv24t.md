@@ -1303,7 +1303,6 @@ tags:
 - **D.** variazione di energia cinetica rotazionale
 - **E.** variazione di velocità angolare
 
-
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p8_f17.png]]
 <!--fig:end-->
@@ -1324,7 +1323,6 @@ tags:
 - **C.** change in angular momentum
 - **D.** variation of rotational kinetic energy
 - **E.** angular velocity variation
-
 
 <!--fig:start-->
 ![[_attachments/1liv24T/1liv24T_p8_f17.png]]

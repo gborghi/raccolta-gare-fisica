@@ -54,7 +54,6 @@ respecto a la normal al piso).
 
 f) Calcule la pérdida de energía en el rebote.
 
-
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p2_f1.png]]
 *piano inclinato 40° con palla che rimbalza*
@@ -87,7 +86,6 @@ Rispetto alla normale al pavimento).
 
 f) Calcoli la perdita di energia nel rimbalzo.
 
-
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p2_f1.png]]
 *piano inclinato 40° con palla che rimbalza*
@@ -118,7 +116,6 @@ e) Calculate the velocity at point B after the rebound (magnitude and direction
 with respect to the normal to the floor).
 
 f) Calculate the energy loss during the bounce.
-
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p2_f1.png]]
@@ -169,7 +166,6 @@ c) ¿cuál es el ancho del río?
 
 d) ¿Cuánto tiempo tarda en recorrer todo el trayecto A $\to$ B $\to$ C $\to$ A?
 
-
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p3_f2.png]]
 *fiume con sponde A, B, C e corrente*
@@ -199,7 +195,6 @@ c) Qual è la larghezza del fiume?
 
 d) Quanto tempo occorre per percorrere l'intero tragitto A $\to$ B $\to$ C $\to$ A?
 
-
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p3_f2.png]]
 *fiume con sponde A, B, C e corrente*
@@ -227,7 +222,6 @@ Knowing that, on the journey from C to A, the velocity vector of the boat relati
 c) What is the width of the river?
 
 d) How long does it take to cover the entire route A $\to$ B $\to$ C $\to$ A?
-
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p3_f2.png]]
@@ -703,7 +697,6 @@ $15\pm3$
 $27\pm3$
 18
 2
-
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p4_f3.png]]
@@ -1448,7 +1441,6 @@ Qualitative explanation of the results and observations made.
 
 a) and b) Tables.
 In the experiments, polenta, rice, and coarse salt were used. N Polenta (covers) L Polenta (cm) N Rice (covers) L Rice (cm) N Coarse Salt (covers) L Coarse Salt (cm) 0 $270\pm10$ 0 $220\pm20$ 0 $233\pm20$ 1 $119\pm10$ 1 $120\pm10$ 1 $114\pm3$ 2 $67\pm6$ 2 $85\pm4$ 2 $70\pm3$ 3 $59\pm8$ 4 $55\pm4$ 4 $48\pm2$ 4 $46\pm3$ 6 $43\pm4$ 6 $40\pm3$ 6 $37\pm3$ 10 $32\pm3$ 10 $30\pm1$ 8 $30\pm3$ 14 $28\pm2$ 14 $15\pm3$ 10 $27\pm3$ 18 2
-
 
 <!--fig:start-->
 ![[_attachments/2016_1ra_prueba_preparatoria/2016_1ra_prueba_preparatoria_p4_f3.png]]

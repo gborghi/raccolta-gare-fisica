@@ -1173,7 +1173,6 @@ A horizontal strut of length $L$ hinged at O; a support cable with tension $\vec
 *Due cariche puntiformi $q_1$ e $q_2$ su una retta, a distanza $d$.*
 <!--fig:end-->
 
-
 <!--fig:start-->
 ![[_attachments/1liv19T/1liv19T_p3_f3.png]]
 <!--fig:end-->
@@ -1194,7 +1193,6 @@ A horizontal strut of length $L$ hinged at O; a support cable with tension $\vec
 ![[_attachments/1liv19T/1liv19T_p9_f21.png]]
 *Two point charges $q_1$ and $q_2$ on a straight line, at a distance $d$.*
 <!--fig:end-->
-
 
 <!--fig:start-->
 ![[_attachments/1liv19T/1liv19T_p3_f3.png]]
@@ -1358,7 +1356,6 @@ A horizontal strut of length $L$ hinged at O; a support cable with tension $\vec
 *Sfera appesa a un filo di lunghezza $L$ da un supporto in movimento; il filo forma un angolo costante $\theta$ con la verticale.*
 <!--fig:end-->
 
-
 <!--fig:start-->
 ![[_attachments/1liv19T/1liv19T_p3_f1.png]]
 ![[_attachments/1liv19T/1liv19T_p3_f4.png]]
@@ -1380,7 +1377,6 @@ A horizontal strut of length $L$ hinged at O; a support cable with tension $\vec
 ![[_attachments/1liv19T/1liv19T_p10_f24.png]]
 *A sphere suspended from a moving support by a thread of length $L$; the thread makes a constant angle $\theta$ with the vertical.*
 <!--fig:end-->
-
 
 <!--fig:start-->
 ![[_attachments/1liv19T/1liv19T_p3_f1.png]]
@@ -1404,7 +1400,6 @@ A horizontal strut of length $L$ hinged at O; a support cable with tension $\vec
 
 **Q40.** In una corda la potenza trasferita da un'onda sinusoidale, mediata su un periodo $\langle P\rangle$, dipende da tutte queste grandezze tranne una. Quale? A) frequenza; B) fase; C) periodo; D) ampiezza; E) velocità.
 
-
 <!--fig:start-->
 ![[_attachments/1liv19T/1liv19T_p3_f2.png]]
 <!--fig:end-->
@@ -1420,7 +1415,6 @@ A horizontal strut of length $L$ hinged at O; a support cable with tension $\vec
 <div class="qlang-split" data-lang="en"></div>
 
 **Q40.** In a string, the power transferred by a sinusoidal wave, averaged over one period $\langle P\rangle$, depends on all of these quantities except one. Which one? A) frequency; B) phase; C) period; D) amplitude; E) speed.
-
 
 <!--fig:start-->
 ![[_attachments/1liv19T/1liv19T_p3_f2.png]]

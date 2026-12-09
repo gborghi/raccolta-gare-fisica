@@ -43,7 +43,6 @@ Per alimentare il generatore di segnali, collega il pacco di batterie al connett
 
 **Multimetri digitali:** I multimetri digitali possono essere utilizzati per misure di corrente e di voltaggio. Connetti sempre i due estremi alle prese chiamate $\text{"VmA}\Omega\text{"}$ e $\text{"GND"}$. Scegli se fare misure di corrente o voltaggio e il range di misurazione ruotando il selettore.
 
-
 <!--fig:start-->
 ![[_attachments/IPhO16 - Experiment Q0 - Italiano/IPhO16 - Experiment Q0 - Italiano_p3_f1.png]]
 ![[_attachments/IPhO16 - Experiment Q0 - Italiano/IPhO16 - Experiment Q0 - Italiano_p4_f2.png]]
@@ -70,7 +69,6 @@ Experiments E-I and E-II share some of their equipment. Among the various items 
 To power the signal generator, connect the battery pack to the signal generator's USB connector (1) using the USB cable. Note that many turns are required to move from one end of the potentiometer's range to the other. The potentiometers have no mechanical stops at the ends of their range.
 
 **Digital multimeters:** Digital multimeters can be used to measure current and voltage. Always connect the two ends to the terminals labeled $\text{"VmA}\Omega\text{"}$ and $\text{"GND"}$. Choose whether to measure current or voltage, and select the measurement range by turning the selector.
-
 
 <!--fig:start-->
 ![[_attachments/IPhO16 - Experiment Q0 - Italiano/IPhO16 - Experiment Q0 - Italiano_p3_f1.png]]

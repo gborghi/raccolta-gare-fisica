@@ -70,7 +70,6 @@ B about $2{,}0\ P$
 C about $7{,}7\ P$
 D about $16\ P$
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_1Rd_Handzettel_web/51_IPhO_2020_1Rd_Handzettel_web_p2_f1.png]]
 *Ruler, can and table with arrow*
@@ -125,7 +124,6 @@ Quanto è grande la potenza irradiata se la temperatura del metallo viene portat
 
 A circa $1{,}7\ P$ B circa $2{,}0\ P$ C circa $7{,}7\ P$ D circa $16\ P$
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_1Rd_Handzettel_web/51_IPhO_2020_1Rd_Handzettel_web_p2_f1.png]]
 *Regolo, compasso e tavola con freccia*
@@ -162,7 +160,6 @@ Can
 Table
 M
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_1Rd_Handzettel_web/51_IPhO_2020_1Rd_Handzettel_web_p2_f2.png]]
 *Ball M held by two fingers*
@@ -178,7 +175,6 @@ M
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2 (10 punti) Ben fatto! Si potrebbe pensare che tenere una palla con le dita non sia difficile. Diventa però più difficile quando si possono usare per farlo solo le due punte delle dita. Nella figura adiacente, una palla di massa $M$ è sostenuta in soli due punti, precisamente una volta esattamente dall'alto e una volta dal lato. La palla non aderisce alle dita, e la forza massima con cui una dita può premere sulla palla è pari a cinque volte il peso della palla. Dimostra che è effettivamente possibile tenere la palla in questo modo e determina il coefficiente minimo richiesto di attrito statico tra la dita e la superficie della palla. Iscriviti subito su www.ipho.info per la competizione! Righello Può Tavolo M
-
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_1Rd_Handzettel_web/51_IPhO_2020_1Rd_Handzettel_web_p2_f2.png]]

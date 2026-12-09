@@ -334,7 +334,7 @@ N3631 Figura 2.1 Figura 2.2
 
 La Figura 2.1 mostra una fotografia della galassia N3631. L'asse di rotazione di questa galassia a forma di disco è perpendicolare al piano della fotografia. La velocità delle stelle in galassie simili, osservate di taglio, può essere determinata dallo spostamento Doppler delle righe spettrali delle stelle che le compongono. I tassi di rotazione sono lenti e le velocità delle stelle sono di molto inferiori alla velocità della luce. La Figura 2.2 mostra una fotografia dell'Ammasso della Chioma di Galassie. Esso contiene almeno una galassia approssimativamente sferica. L'ingrandimento dell'Ammasso della Chioma è inferiore a quello di N3631.
 
-a) Una guscio sferico a densità uniforme sottile ha massa M e raggio R. Dimostrare che non c'è alcun
+a) Un guscio sferico a densità uniforme sottile ha massa M e raggio R. Dimostrare che non c'è alcun
 Campo gravitazionale dovuto alla guscia all'interno del volume delimitato dalla guscia.
 
 [4]

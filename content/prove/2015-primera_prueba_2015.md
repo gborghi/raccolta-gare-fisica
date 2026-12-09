@@ -450,7 +450,6 @@ OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
 olimpiada_de_fisica.unizar.es
 
-
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p2_f1.png]]
 *Fotografia del cometa 67P da lontano*
@@ -595,7 +594,6 @@ c c e R M G v 2 2
 c T T c T e R R M M g v , m/s 88 , 0
 
 e v OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es
-
 
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p2_f1.png]]
@@ -1097,7 +1095,6 @@ OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
 olimpiada_de_fisica.unizar.es
 
-
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p5_f3.png]]
 *Fotografia di porta girevole reale*
@@ -1213,7 +1210,6 @@ Si noti che, con il modello considerato, le perdite di calore dovute all'ingress
 Fig. 3 S
 
 v OLIMPIADE SPAGNOLA DI FISICA FASE D'ARAGONA olimpiada_de_fisica.unizar.es
-
 
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p5_f3.png]]
@@ -1639,7 +1635,6 @@ m
 
 El resultado que aparece en la pantalla de la calculadora es 1 013 970,90595. Pero se supone que m debe ser
 entero, por lo que es tentador redondear al entero más próximo y responder que el orden del modo implica
-
 
 <!--fig:start-->
 ![[_attachments/2015 primera_prueba_2015/2015 primera_prueba_2015_p7_f5.png]]

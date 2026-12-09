@@ -38,7 +38,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p2_f1.png]]
 *balance with glass of water and stone*
@@ -125,7 +124,6 @@ D about $3{,}0\cdot10^3\ \text{g/m}^3$
 Answer section
 Calculations and explanations
 Correct answer:
-
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p3_f2.png]]
@@ -295,7 +293,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p7_f3.png]]
 *pulley with cabins and pendulum*
@@ -358,7 +355,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p9_f4.png]]
 *optical emission spectra A B C D*
@@ -374,7 +370,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 6 Spettri (problema MC) (5 punti) Gli atomi di un elemento fittizio occupano stati sui livelli energetici $$E_n = -\frac{C}{n^2} \quad \text{mit} \quad n = 1, 2, \ldots$$, dove $C$ è una costante. Solo le righe della serie di transizioni verso lo stato fondamentale $n = 1$ ricadono nell'intervallo ottico, ma vi ricadono per intero. Quale degli spettri mostrati di seguito, scalati linearmente in lunghezza d'onda, rappresenta correttamente le righe di emissione dell'elemento descritto? A B C D Fig. 2. Spettri di emissione ottica. Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p9_f4.png]]
@@ -549,7 +544,6 @@ Calculations and explanations
 Calculations and explanations
 Expression for the magnetic flux density:
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p14_f5.png]]
 *cyclotron diagram with magnets and dees*
@@ -565,7 +559,6 @@ Expression for the magnetic flux density:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 9 Ciclotrone (20 punti). Fino agli anni '50 del secolo scorso, i ciclotroni erano gli acceleratori di particelle più potenti. Un ciclotrone è costituito da due elettrodi semicircolari cavi, posti in un campo magnetico omogeneo di densità di flusso $B$ orientato perpendicolarmente agli elettrodi. Tra gli elettrodi vi è una fessura molto stretta, attraverso la quale viene applicata una tensione ad alta frequenza dipendente dal tempo $t$, della forma $$U(t) = U_0 \sin(\omega t)$$. Qui $U_0$ denota l'ampiezza e $\omega$ la frequenza angolare della tensione. Le particelle cariche vengono introdotte al centro dell'insieme. La frequenza della tensione è impostata in modo che le particelle vengano accelerate ogni volta che attraversano la fessura. Magnete Magnete $\vec{B}$ U Fig. 3. Disegno schematico, non in scala, di un ciclotrone. Non è rappresentata la camera a vuoto che racchiude gli elettrodi. Di conseguenza, le particelle si muovono approssimativamente lungo una traiettoria a spirale verso l'esterno, finché, dopo molte rivoluzioni, raggiungono il bordo dell'insieme, dove abbandonano il ciclotrone (cfr. Fig. 3). Si consideri un ciclotrone sviluppato dal suo inventore E.O. Lawrence alla fine degli anni '30. Gli elettrodi del ciclotrone avevano un raggio di $R = 0{,}76\ \text{m}$, e la densità di flusso magnetico, approssimativamente costante sull'intera sezione trasversale del ciclotrone, era $B = 0{,}71\ \text{T}$. Nel ciclotrone venivano accelerati protoni con carica $e = 1{,}602 \cdot 10^{-19}\ \text{As}$ e massa $m = 1{,}673 \cdot 10^{-27}\ \text{kg}$. L'ampiezza della tensione ad alta frequenza era $U_0 = 87\ \text{kV}$. Nelle proprie considerazioni, si trascurino gli effetti relativistici. 9.a) Si ricavi un'espressione per la frequenza angolare $\omega$ necessaria per accelerare i protoni e si fornisca il valore della frequenza angolare per la configurazione descritta. (4 punti) 9.b) Si determini l'energia cinetica nonché la velocità dei protoni all'uscita dal ciclotrone. Si giustifichi perché trascurare gli effetti relativistici costituisce una buona approssimazione per questo problema. (4 punti) 9.c) Si calcoli il numero minimo di rivoluzioni che un protone compie nel ciclotrone prima di uscirne, nonché il tempo che trascorre all'interno del ciclotrone. (5 punti) Se, invece dei protoni, si accelerano elettroni, che hanno una massa di $m_e = 9{,}109 \cdot 10^{-31}\ \text{kg}$, gli effetti relativistici entrano in gioco più rapidamente. 9.d) Si considerino elettroni che siano stati accelerati fino all'energia cinetica determinata nel problema 9.b) e si dimostri che la loro velocità è molto prossima alla velocità della luce. (4 punti) A queste velocità estremamente elevate, bisogna tenere conto dell'aumento relativistico della massa degli elettroni; ciò fa sì che, nel ciclotrone, la velocità degli elettroni non aumenti più ad ogni rivoluzione nella misura necessaria per essere nuovamente accelerati nella rivoluzione successiva. Un modo per aggirare questo problema è rendere il campo magnetico più intenso verso l'esterno, mantenendo fissa la frequenza dell'alta tensione. 9.e) Ricava un'espressione per la densità di flusso magnetico richiesta a tale scopo in funzione della distanza $r$ dal centro del ciclotrone. (3 punti) Risposta alla sezione 9.a) Calcoli e spiegazioni Espressione e valore della frequenza angolare $\omega$: 9.b) Calcoli e spiegazioni Risultato per l'energia cinetica e la velocità dei protoni: 9.c) Calcoli e spiegazioni Risultato per il numero di rivoluzioni e il tempo trascorso nel ciclotrone da parte dei protoni: 9.d) Calcoli e spiegazioni 9.e) Calcoli e spiegazioni Espressione per la densità di flusso magnetico:
-
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p14_f5.png]]
@@ -609,7 +602,6 @@ Result for the capacitance of the capacitor network between adjacent vertices:
 Additional worksheet
 Graph
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p18_f6.png]]
 *capacitor network in the shape of an octahedron*
@@ -627,7 +619,6 @@ Graph
 Problema 10 Rete capacitiva ottaedrica (15 punti) Dodici condensatori identici di capacità $C$ sono, come mostrato accanto, collegati in una rete capacitiva simmetrica a forma di ottaedro. 10.a) Determinare la capacità totale della rete capacitiva tra i vertici A e
 B. (5 punti)
 10.b) Determinare la capacità totale della rete di condensatori tra due vertici adiacenti. (10 punti) A B C Fig. 4. Schizzo della rete di condensatori. Risposta alla sezione 10.a) Calcoli e spiegazioni Risultato per la capacità della rete di condensatori tra i vertici A e B: 10.b) Calcoli e spiegazioni Risultato per la capacità della rete di condensatori tra vertici adiacenti: Foglio di lavoro aggiuntivo Grafico
-
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2022_2Rd_Aufgaben/52_IPhO_2022_2Rd_Aufgaben_p18_f6.png]]

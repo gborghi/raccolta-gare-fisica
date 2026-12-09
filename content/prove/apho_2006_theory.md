@@ -242,7 +242,7 @@ Quando si considera la resistenza a un movimento, di solito si tratta di due tip
 
 Come esempio specifico del secondo tipo, si può considerare un corpo solido su una superficie orizzontale alla fine di una molla, la cui altra estremità è fissata. La massa del corpo è $m$, il coefficiente di elasticità della molla è $k$, il coefficiente di attrito tra il corpo e la superficie è $\mu$. Supponiamo che il corpo si muova lungo una linea retta con la coordinata $x$ ($x = 0$ corrisponde alla sorgente che non è estesa). Supponiamo che i coefficienti di attrito statico e dinamico siano gli stessi. Al momento iniziale il corpo ha una posizione $x = A_0$ ($A_0 > 0$) e velocità zero.
 
-**B1. [0,8 punti]** Scrivere l'equazione di movimento dell'oscillato armonico attenuato dalla frizione scorrevole.
+**B1. [0,8 punti]** Scrivere l'equazione di movimento dell'oscillato armonico attenuato dall'attrito scorrevole.
 
 **B2. [2.0 punti]** Fare un tracciato della traiettoria di fase di questo oscillatore e trovare i punti di equilibrio.
 

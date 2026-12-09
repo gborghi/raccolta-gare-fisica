@@ -240,7 +240,7 @@ f) Calcolare il vettore velocità al punto $C$.
 
 g) Di quanto la massa $M$ comprime la molla?
 
-h) Quanto raggiunge la massa $M$ dopo aver lasciato la primavera?
+h) Quanto raggiunge la massa $M$ dopo aver lasciato la molla?
 
 **Dati:**
 

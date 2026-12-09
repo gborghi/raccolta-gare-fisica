@@ -37,7 +37,6 @@ Ep
 v
 A
 
-
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]

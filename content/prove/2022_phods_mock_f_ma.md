@@ -157,7 +157,6 @@ watching from top?
 (B)
 (D)
 
-
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p3_f1.png]]
 *tubo a quattro vie rotante con omega*
@@ -183,7 +182,6 @@ Ruota con una velocità angolare $\omega$ in senso antiorario e l'acqua fluisce 
 (E)
 (B)
 (D)
-
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p3_f1.png]]
@@ -220,7 +218,6 @@ initial crater
 - **D.** $2^{3/4}$
 - **E.** $2^{1/3}$
 
-
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p4_f3.png]]
 *cratere cubico sezione trasversale*
@@ -242,7 +239,6 @@ Cavo foro cubico di lunghezza $L$, creato quando il materiale che inizialmente s
 - **C.** 2
 - **D.** $2^{3/4}$
 - **E.** $2^{1/3}$
-
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p4_f3.png]]
@@ -273,7 +269,6 @@ due to friction after a time $t$?
 - **D.** $0.9t$
 - **E.** $1.8t$
 
-
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p4_f4.png]]
 *cilindro cavo verticale con forza F e omega*
@@ -295,7 +290,6 @@ Coefficiente di attrito cinetico e statico pari a 0,3. Viene applicata una forza
 - **C.** $1.2t$
 - **D.** $0.9t$
 - **E.** $1.8t$
-
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p4_f4.png]]
@@ -722,7 +716,6 @@ A
 B
 A
 
-
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p8_f5.png]]
 *traiettorie masse A e B con velocita*
@@ -753,7 +746,6 @@ B A
 B A
 (D)
 B A
-
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p8_f5.png]]
@@ -853,7 +845,7 @@ If the length of a relaxed spring is 50 cm, how many springs are needed?
 <div class="qlang-split" data-lang="it"></div>
 
 18. Una sorgente senza massa con costante $k = 100\ \text{N/m}$ che è fissata al soffitto di una stanza di 10 m. A
-un piccolo blocco di massa $1\ \text{kg}$ è attaccato alla fine della primavera. Un'immagine identica è fissata sotto
+un piccolo blocco di massa $1\ \text{kg}$ è attaccato alla fine della molla. Un'immagine identica è fissata sotto
 Il quartiere. Questo modello viene ripetuto, aggiungendo blocchi e molla finché l'apparecchio non tocca il pavimento.
 Se la lunghezza di una sorgente rilassata è di 50 cm, quante sorgenti sono necessarie?
 - **A.** 6
@@ -892,7 +884,6 @@ B
 - **D.** $2\omega_0$
 - **E.** $3\omega_0$
 
-
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p10_f7.png]]
 *tavolo elastico vista laterale e dall'alto*
@@ -914,7 +905,6 @@ costante $k$. Il tavolo viene spinto delicatamente verso il basso al centro di u
 - **C.** $\omega_0$
 - **D.** $2\omega_0$
 - **E.** $3\omega_0$
-
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p10_f7.png]]
@@ -1000,7 +990,6 @@ time taken by the spaceship through the dust cloud?
 - **D.** $1.03T_0$
 - **E.** $1.05T_0$
 
-
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p10_f8.png]]
 *due anelli su superficie ruvida con asta*
@@ -1024,7 +1013,6 @@ Dopo essere passato attraverso, la sua massa è aumentata del 2%. Se il tempo ne
 - **C.** $1.02T_0$
 - **D.** $1.03T_0$
 - **E.** $1.05T_0$
-
 
 <!--fig:start-->
 ![[_attachments/2022_PhODS_Mock_F_ma_/2022_PhODS_Mock_F_ma__p10_f8.png]]

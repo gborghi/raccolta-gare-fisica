@@ -157,7 +157,6 @@ Datos
 Carga del electrón: $-1{,}602\times10^{-19}$ C
 Se desprecia la aceleración de la gravedad.
 
-
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p3_f1.png]]
 *spettrometro di massa con camere*
@@ -188,7 +187,6 @@ c) Determina la massa atomica di questa impurità.
 
 Dati: 1 uma = $1{,}6605\times10^{-27}$ kg. Carica dell'elettrone: $-1{,}602\times10^{-19}$ C. Si trascura l'accelerazione di gravità.
 
-
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p3_f1.png]]
 *spettrometro di massa con camere*
@@ -217,7 +215,6 @@ Following the analysis, the presence of an impurity is observed; this impurity p
 c) Determine the atomic mass of this impurity.
 
 Data: 1 uma = $1{,}6605\times10^{-27}$ kg. Electron charge: $-1{,}602\times10^{-19}$ C. The acceleration due to gravity is neglected.
-
 
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p3_f1.png]]
@@ -605,7 +602,6 @@ mfLN
 ,4
 2
 
-
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p4_f2.png]]
 *geometria due cariche Q1 e orbita Q2*
@@ -882,7 +878,6 @@ Poiché questa massa è inferiore alla massa iniziale di LN2, vediamo che, intro
 
 kg kg kg mfLN 936 ,3 099 ,0 035 ,4 2
 
-
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p4_f2.png]]
 *geometria di due cariche Q1 e orbita Q2*
@@ -1157,7 +1152,6 @@ Where m1N2 is the mass of LN2 that vaporizes. If this mass is less than the tota
 Since this mass is less than the initial mass of LN2, we see that when the aluminum cube is introduced, only part of the LN2 vaporizes. So, in the thermos, there remains
 
 kg kg kg mfLN 936 ,3 099 ,0 035 ,4 2
-
 
 <!--fig:start-->
 ![[_attachments/2019_2da_prueba_preparatoria/2019_2da_prueba_preparatoria_p4_f2.png]]

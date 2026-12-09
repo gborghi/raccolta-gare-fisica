@@ -21,7 +21,6 @@ tags:
 
 Problem 1 (13 points)
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_1Rd_Handzettel_web/43_IPhO_2012_1Rd_Handzettel_web_p2_f1.png]]
 *tracce raggi su griglia per ricostruzione lente*
@@ -37,7 +36,6 @@ Problem 1 (13 points)
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 1 (13 punti)
-
 
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_1Rd_Handzettel_web/43_IPhO_2012_1Rd_Handzettel_web_p2_f1.png]]
@@ -90,7 +88,6 @@ than that of the mouse.
 Explain why, despite this, the mouse nevertheless has the
 better chances of survival in the fall.
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_1Rd_Handzettel_web/43_IPhO_2012_1Rd_Handzettel_web_p2_f2.png]]
 *grafico temperatura acqua vs tempo raffreddamento*
@@ -106,7 +103,6 @@ better chances of survival in the fall.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2 (9 punti) Il lato di un quadrato della griglia corrisponde a 5,0 mm. 2012 Segreteria di contatto Lulu Hoffmeister Tel.: 04 31 / 8 80-53 87 Fax: 04 31 / 8 80-31 48 E-mail: sekretariat@ipho.info Gestione della competizione Dr. Stefan Petersen Tel.: 04 31 / 8 80-51 20 E-mail: petersen@ipho.info IPN • Olshausenstr. 62 • D-24098 Kiel Di qua e di là Quando un topo cade da un edificio alto, nella maggior parte dei casi se la cava con non più di un bello spavento, mentre la stessa caduta sarebbe fatale per un essere umano. A determinare questa differenza è il comportamento delle leggi fisiche sotto scala. Topi e esseri umani sono, almeno in prima approssimazione, strutturati allo stesso modo. Si supponga che, in un essere umano, tutte le lunghezzhe siano ingrandite per mezzo di un fattore di scala k. Si consideri la caduta di un topo e di un essere umano da grande altezza e, usando semplici approssimazioni, si determini come si confrontano tra loro le forze che si generano all'impatto per il topo e per l'essere umano. Le forze di frenamento che i muscoli e le ossa possono esercitare al massimo sono proporzionali alla loro area trasversale. Pertanto, la forza di frenamento massima dell'essere umano è maggiore di un fattore k2 rispetto a quella del topo. Si spieghi perché, nonostante ciò, il topo abbia comunque maggiori possibilità di sopravvivere alla caduta.
-
 
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_1Rd_Handzettel_web/43_IPhO_2012_1Rd_Handzettel_web_p2_f2.png]]

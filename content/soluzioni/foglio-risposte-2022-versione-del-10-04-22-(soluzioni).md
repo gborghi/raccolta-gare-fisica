@@ -1,7 +1,7 @@
 ---
 tipo: soluzione
 pdf: Gara individuale/nazionale/sperim/naz22spe/FOGLIO RISPOSTE 2022 versione del
-title: OII 2022 Nazionale Sperimentale · Foglio risposte · Soluzioni
+title: OII Nazionale Sperimentale · Foglio risposte · Soluzioni
 ---
 
 

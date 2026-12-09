@@ -2049,7 +2049,7 @@ Una sottile asta uniforme, di lunghezza $\ell = 0.200\ \text{m}$ e di massa tras
 
 Dichiarazione (1): la coppia dell'asta a causa della forza magnetica è di 0,1 Nm nel senso orario.
 
-Dichiarazione (2): In equilibrio l'energia immagazzinata nella primavera è di 0,039 J.
+Dichiarazione (2): In equilibrio l'energia immagazzinata nella molla è di 0,039 J.
 
 <!--fig:start-->
 **Quesito 44**
@@ -2472,7 +2472,7 @@ An insulated non-conducting solid sphere of radius $a$, carrying a positive char
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sfera solida non conduttiva isolata di raggio $a$, con una carica positiva $+4Q$ uniformemente distribuita in tutto il suo volume, è circondata da una conchiglia contigliante spessa di raggio interno $b$ e di raggio esterno $c$. Questa conchiglia spessa ha una carica negativa $-2Q$ (vedere figura). L'opzione corretta è
+Una sfera solida non conduttiva isolata di raggio $a$, con una carica positiva $+4Q$ uniformemente distribuita in tutto il suo volume, è circondata da un guscio conduttrice spessa di raggio interno $b$ e di raggio esterno $c$. Questa guscio spessa ha una carica negativa $-2Q$ (vedere figura). L'opzione corretta è
 
 <!--fig:start-->
 **Quesito 53**
@@ -2480,8 +2480,8 @@ Una sfera solida non conduttiva isolata di raggio $a$, con una carica positiva $
 <!--fig:end-->
 
 - a) La resistenza del campo elettrico a distanza $r$ ($r < a$) dal centro è $E = \dfrac{1}{4\pi\varepsilon_0}\dfrac{4Q}{a^3}r$.
-- (b) La carica sulla superficie interna della conchiglia sferica conduttrice è $+2Q$.
-- (c) La carica sulla superficie esterna della conchiglia sferica conduttrice è $+2Q$.
+- (b) La carica sulla superficie interna del guscio sferica conduttrice è $+2Q$.
+- (c) La carica sulla superficie esterna del guscio sferica conduttrice è $+2Q$.
 - d) Energia elettrica immagazzinata nella regione $0 < r < a$ [cioè nella sfera interna] è $\dfrac{2Q^2}{5\pi\varepsilon_0 a}$.
 
 **Topic:** [[Electrostatics]]

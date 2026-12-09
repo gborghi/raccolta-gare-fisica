@@ -38,7 +38,6 @@ Correct answer:
 Code: Code
 3 / 24
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p2_f1.png]]
 *bucket with cork tied to the bottom*
@@ -54,7 +53,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 1 Tappo di sughero nel secchio (problema MC) (5 punti) Un secchio pieno d'acqua è sospeso a una corda. All'interno del secchio, come mostrato accanto, c'è un tappo di sughero fissato al fondo del secchio con un filo. Quando il filo viene tagliato, il tappo di sughero sale fino alla superficie dell'acqua. Se la corda del secchio viene tagliata, il secchio cade verso il basso insieme al suo contenuto. Come si muove il tappo di sughero rispetto al secchio, immediatamente dopo che la corda e il filo sono stati tagliati contemporaneamente? A Il tappo di sughero sale più rapidamente verso la superficie dell'acqua. B Il tappo di sughero sale verso la superficie dell'acqua esattamente alla stessa velocità. C Il tappo di sughero rimane fermo. D Il tappo di sughero affonda fino al fondo del secchio. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - esame del 2° turno Codice: Codice 3 / 24
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p2_f1.png]]
@@ -147,7 +145,6 @@ Correct answer:
 Code: Code
 4 / 24
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p3_f2.png]]
 *graph a(t) and four graphs v(t)*
@@ -163,7 +160,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2: Moto! (problema MC) (5 punti) Il grafico accanto mostra l'accelerazione a di un corpo in un moto unidimensionale in funzione del tempo t. Quale dei seguenti grafici rappresenta correttamente la velocità v del corpo in funzione del tempo? 1 2 3 4 5 6 7 8 0 t / s a A 1 2 3 4 5 6 7 8 0 t / s v B 1 2 3 4 5 6 7 8 0 t / s v C 1 2 3 4 5 6 7 8 0 t / s v D 1 2 3 4 5 6 7 8 0 t / s v Sezione risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - 2° Round esame Codice: Codice 4 / 24
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p3_f2.png]]
@@ -202,7 +198,6 @@ Correct answer:
 Code: Code
 5 / 24
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p4_f3.png]]
 *rotating cube with axis and dimension a*
@@ -218,7 +213,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 Cubo in rotazione (problema MC) (5 punti). Sia I il momento d'inerzia del cubo mostrato accanto, rispetto alla rotazione attorno all'asse indicato che passa per i punti medi di due facce opposte. Qual è il corrispondente momento d'inerzia di un cubo costituito dallo stesso materiale ma con lunghezza del lato a pari al doppio? A 2 I B 4 I C 16 I D 32 I a Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - Esame del 2° turno Codice: Codice 5 / 24
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p4_f3.png]]
@@ -409,7 +403,6 @@ Correct answer:
 Code: Code
 8 / 24
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p7_f4.png]]
 *pentagon circuit of resistors with battery*
@@ -425,7 +418,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 6 Pentagono di resistori (problema MC) (5 punti) Una batteria con una tensione di 9,0 V è collegata in serie con un amperometro ideale. Il circuito in serie può essere collegato a due qualsiasi vertici del pentagono di resistori mostrato. Qual è, in valore assoluto, la corrente minima che scorre nell'amperometro in questo caso? A 0,30 A B 0,60 A C 1,2 A D 2,3 A 4,0 Ω 5,0 Ω 6,0 Ω 7,0 Ω 8,0 Ω A 9,0 V Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - 2nd Round exam Codice: Codice 8 / 24
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p7_f4.png]]
@@ -539,7 +531,6 @@ Correct answer:
 Code: Code
 10 / 24
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p9_f5.png]]
 *graph of current amplitude vs frequency RLC*
@@ -559,7 +550,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 8 Circuito a corrente alternata (problema MC) (5 punti) Un resistore di resistenza R, un condensatore di capacità C e una bobina di induttanza L sono collegati a una sorgente di tensione alternata. L'ampiezza della tensione alternata è U e si può supporre che i componenti siano ideali. Il seguente grafico mostra l'ampiezza I della corrente nel circuito in funzione della frequenza f della tensione alternata sinusoidale. Quale dei seguenti schemi del circuito rappresenta correttamente il circuito utilizzato? 100 200 300 400 50 100 150 200 f / kHz I / mA R C L U A R L C U B L C R U C R C L U D Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50th IPhO 2019 - 2nd Round exam Codice: Codice 10 / 24
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p9_f5.png]]
@@ -622,7 +612,6 @@ Correct answer:
 Code: Code
 11 / 24
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p10_f7.png]]
 *three graphs of thermodynamic cycle p-V, T-p, V-T*
@@ -638,7 +627,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 9 Processo ciclico (problema MC) (5 punti). Un gas ideale subisce un processo ciclico. Partendo dallo stato A, per prima cosa viene riscaldato a volume costante fino allo stato B, poi si espande senza variazione di temperatura fino allo stato C e infine viene compresso a pressione costante tornando allo stato iniziale A. Siano p, V e T la pressione, il volume e la temperatura del gas. Quali dei seguenti grafici rappresentano correttamente il processo ciclico? I 0 A B C V p II 0 A B C p T III 0 A B C T V A Solo i grafici I e II. B Solo i grafici I e III. C Solo i grafici II e III. D Tutti e tre i grafici. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 50ª IPhO 2019 - Esame del 2º turno Codice: Codice 11 / 24
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p10_f7.png]]

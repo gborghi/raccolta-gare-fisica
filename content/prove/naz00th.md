@@ -277,8 +277,6 @@ Un fascio di protoni entra dapprima in una regione di larghezza $d = 4.0\times10
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information is provided for in the Annex to this Regulation:
-
 A proton beam enters first a region of width $d = 4.0\times10^{-2}\,\mathrm{m}$ where a uniform magnetic induction field of the form $B_1 = 0.20\,\mathrm{T}$ exists and then a region of width equal to the previous one where a uniform magnetic induction field of the form $B_2 = 2 B_1$ exists, as shown in Figure 1. The two vectors $\vec B$ are parallel to each other and are equivalent. The initial proton velocity is perpendicular to both the $\vec B$ lines and the surface bounding the region where the fields exist and was obtained from a d.d.p. The speedometer $V_0$.
 
 <!--fig:start-->

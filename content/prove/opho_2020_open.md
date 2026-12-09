@@ -129,7 +129,7 @@ Non farmi arrivare al mio punto di arrivo. Questa domanda è stata rimossa dall'
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Distrito 12.** In una vecchia fabbrica di carbone, una cintura trasportatrice si muove a una velocità costante di $20.3\text{ m/s}$ e può fornire una potenza massima di $15\text{ MW}$. Ogni ruota della cintura trasportatrice ha un diametro di $2\text{ m}$. Tuttavia, una domanda in evoluzione ha spinto la fabbrica di carbone a riempire le loro caselle di carbone con un materiale diverso con una certa densità specifica costante. Questi "carbone" sono stati modificati per fornire una costante $18\text{ m}^3\,\text{s}^{-1}$ del nuovo materiale alla cintura trasportatrice. Supponiamo che la frizione cinetica e statica siano le stesse e che non ci sia alcuna scivolatura. Qual è la densità massima del materiale?
+**Distrito 12.** In una vecchia fabbrica di carbone, una cintura trasportatrice si muove a una velocità costante di $20.3\text{ m/s}$ e può fornire una potenza massima di $15\text{ MW}$. Ogni ruota della cintura trasportatrice ha un diametro di $2\text{ m}$. Tuttavia, una domanda in evoluzione ha spinto la fabbrica di carbone a riempire le loro caselle di carbone con un materiale diverso con una certa densità specifica costante. Questi "carbone" sono stati modificati per fornire una costante $18\text{ m}^3\,\text{s}^{-1}$ del nuovo materiale alla cintura trasportatrice. Supponiamo che l'attrito cinetica e statica siano le stesse e che non ci sia alcuna scivolatura. Qual è la densità massima del materiale?
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]

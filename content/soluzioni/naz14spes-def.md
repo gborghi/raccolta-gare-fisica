@@ -16,7 +16,7 @@ tags:
   - paese/Italia
   - comp/OII
   - cluster/Ottica
-title: OII 2014 Nazionale Sperimentale · Soluzioni
+title: OII Nazionale Sperimentale · Soluzioni
 ---
 
 

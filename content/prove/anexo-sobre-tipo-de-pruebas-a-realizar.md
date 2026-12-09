@@ -250,7 +250,7 @@ a) A che velocità la palla usciva dalla fucile?
 
 b) Qual è la velocità del suo vettore quando raggiunge i 8 m?
 
-c) Qual è la costante elastica della primavera, considerando che il ruggine è sconsiderato?
+c) Qual è la costante elastica della molla, considerando che il ruggine è sconsiderato?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

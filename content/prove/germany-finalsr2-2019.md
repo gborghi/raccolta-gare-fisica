@@ -35,7 +35,6 @@ How does the cork move relative to the bucket immediately after the rope and thr
 - (C) The cork stays in place.
 - (D) The cork sinks to the bottom of the bucket.
 
-
 ---
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
@@ -67,7 +66,6 @@ Come si muove il canne rispetto al secchio immediatamente dopo che la corda e il
 - (C) Il cork rimane in posizione.
 - (D) Il cork si fonda al fondo del secchio.
 
-
 ---
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
@@ -98,7 +96,6 @@ How does the cork move relative to the bucket immediately after the rope and thr
 - (C) The cork stays in place.
 - (D) The cork sinks to the bottom of the bucket.
 
-
 ---
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
@@ -127,7 +124,6 @@ Which of the following graphs correctly represents the speed $v$ of the body as 
 
 *(Il grafico di $a(t)$ e le quattro opzioni $v(t)$ sono figure embedded nel PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -151,7 +147,6 @@ Quale dei grafici seguenti rappresenta correttamente la velocità $v$ del corpo 
 
 Il grafico di $a(t)$ e le quattro opzioni $v(t)$ sono figure embedded nel PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -173,7 +168,6 @@ Which of the following graphs correctly represents the velocity $v$ of the body 
 Which of the following graphs correctly represents the speed $v$ of the body as a function of time?
 
 *(The graph of $a(t)$ and the four options $v(t)$ are figures embedded in the PDF; refer to the original PDF page.)*
-
 
 ---
 
@@ -221,7 +215,6 @@ $$\text{(C)}\quad P = \frac{32}{5}\,\frac{G^5 m^4}{c^5 r^5}$$
 
 $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Circuits]], [[Thermodynamics]]
@@ -263,7 +256,6 @@ $$\text{(C)}\quad P = \frac{32}{5}\,\frac{G^5 m^4}{c^5 r^5}$$
 
 $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Circuits]], [[Thermodynamics]]
@@ -304,7 +296,6 @@ $$\text{(C)}\quad P = \frac{32}{5}\,\frac{G^5 m^4}{c^5 r^5}$$
 
 $$\text{(D)}\quad P = \frac{32}{5}\,\frac{G^4 m^5}{c^5 r^5}$$
 
-
 ---
 
 **Topic:** [[Gravitation]], [[Circuits]], [[Thermodynamics]]
@@ -343,7 +334,6 @@ How big is the smallest amount of current that flows through the ammeter?
 
 *(Il diagramma del Widerstandfünfeck con i valori delle resistenze è una figura embedded nel PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Circuits]]
@@ -377,7 +367,6 @@ Quanto è grande la minima quantità di corrente che scorre attraverso l'ammetro
 
 *(Il diagramma del cinque resistenze con i valori delle resistenze è una figura emessa nel PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Circuits]]
@@ -409,7 +398,6 @@ How big is the smallest amount of current that flows through the ammeter?
 - (D) $2.30\ \text{A}$
 
 The diagram of the five resistance areas with the values of the resistance is an embedded figure in the PDF; refer to the original PDF page.
-
 
 ---
 
@@ -443,7 +431,6 @@ Which of the following circuit diagrams correctly represents the circuit used?
 
 *(Il grafico $I(f)$ e le quattro schematiche di circuito sono figure embedded nel PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]
@@ -457,9 +444,9 @@ Which of the following circuit diagrams correctly represents the circuit used?
 
 **Compito 7 — Circuito RLC (compito a scelta multipla) (ufficiale: Aufgabe 8)**
 
-Un resistore con resistenza $R$, un condensatore di capacità $C$ e una coil di induttura $L$ sono collegati a una sorgente di voltazione alternativa. L'amplitudine della tensione di cambio è $U$ e le componenti possono essere considerate ideali.
+Un resistore con resistenza $R$, un condensatore di capacità $C$ e una coil di induttura $L$ sono collegati a una sorgente di voltazione alternativa. L'ampiezza della tensione di cambio è $U$ e le componenti possono essere considerate ideali.
 
-Il grafico seguente mostra l'amplitudine $I$ della potenza di corrente nel circuito elettrico come funzione della frequenza $f$ della sinusa volta intercalare.
+Il grafico seguente mostra l'ampiezza $I$ della potenza di corrente nel circuito elettrico come funzione della frequenza $f$ della sinusa volta intercalare.
 
 Qual è il diagramma di circuito corretto utilizzato?
 
@@ -470,7 +457,6 @@ Il grafico seguente mostra l'ampiezza $I$ del corrente nel circuito come funzion
 Quale dei seguenti diagrammi di circuito rappresenta correttamente il circuito utilizzato?
 
 Il grafico $I(f)$ e il quattro schemi di circuiti sono figure embedded nel PDF; fare riferimento alla pagina PDF originale.)*
-
 
 ---
 
@@ -514,7 +500,6 @@ Which of the following graphs represent the cycle correctly?
 
 *(I tre grafici del ciclo sono figure embedded nel PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -552,7 +537,6 @@ Quali dei seguenti grafici rappresentano correttamente il ciclo?
 
 *(I tre grafici del ciclo sono figure embedded in PDF; fare riferimento alla pagina PDF originale.)*
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -588,7 +572,6 @@ Which of the following graphs represent the cycle correctly?
 - (D) All three graphs.
 
 The following table shows the results of the study:
-
 
 ---
 
@@ -630,7 +613,6 @@ The heating elements are designed in such a way that they heat the entire mass o
 - (C) It will take about $130$ minutes to melt all of the ice in the third box.
 - (D) With the voltage used, it is not possible to melt all of the ice.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
@@ -666,7 +648,6 @@ Gli elementi riscaldanti sono progettati in modo tale da riscaldare simultaneame
 - (C) Ci vorranno circa $130$ minuti per sciogliere tutto il ghiaccio nella terza scatola.
 - (D) Con la tensione utilizzata, non è possibile sciogliere tutto il ghiaccio.
 
-
 ---
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
@@ -700,7 +681,6 @@ The heating elements are designed in such a way that they heat the entire mass o
 - (B) It takes about $100$ minutes to melt all of the ice in the third box.
 - (C) It will take about $130$ minutes to melt all of the ice in the third box.
 - (D) With the voltage used, it's not possible to melt all of the ice.
-
 
 ---
 
@@ -738,7 +718,6 @@ Determine both the capacitance of the capacitor and the resistance value of the 
 
 **Note:** It is not known to which voltages the capacitor was charged in the two experiments. In particular, the voltages in the two tests can be different.
 
-
 ---
 
 **Topic:** [[Circuits]]
@@ -770,7 +749,6 @@ Determina sia la capacitance del condensatore che il valore di resistenza dell'i
 
 Nota: non è noto a quali voltaggi il condensatore è stato caricato nei due esperimenti. In particolare, le tensioni nei due test possono essere diverse.
 
-
 ---
 
 **Topic:** [[Circuits]]
@@ -800,7 +778,6 @@ In a second attempt, the recharged capacitor is discharged via the unknown resis
 Determine both the capacitance of the capacitor and the resistance value of the unknown resistor from the measured values. Create a suitable graph for this.
 
 Note: It is not known to which voltages the capacitor was charged in the two experiments. In particular, the voltages in the two tests can be different.
-
 
 ---
 
@@ -836,7 +813,6 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 - (B) Calculate the distance from the earth at which the supernova took place. Give your result in light years.
 - (C) Determine how long the proton's journey took in its frame of reference.
 
-
 ---
 
 **Topic:** [[Special Relativity]], [[Astrophysics]]
@@ -866,7 +842,6 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 - (B) Calcola la distanza dalla Terra a cui è avvenuta la supernova. Esprimi il risultato in anni luce.
 - (C) Determina quanto è durata la traiettoria del protone nel suo sistema di riferimento.
 
-
 ---
 
 **Topic:** [[Special Relativity]], [[Astrophysics]]
@@ -894,7 +869,6 @@ $$E = 9.38\ \text{TeV} = 9.38 \times 10^{12}\ \text{eV}.$$
 - (A) Show that the total energy of the proton is about $10\,000$ times its rest energy.
 - (B) Calculate the distance from Earth at which the supernova occurred. Give your result in light-years.
 - (C) Determine how long the proton's journey took in its frame of reference.
-
 
 ---
 

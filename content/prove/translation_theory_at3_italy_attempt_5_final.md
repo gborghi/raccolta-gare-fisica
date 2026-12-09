@@ -19,7 +19,6 @@ tags:
 
 **Italy**
 
-
 A1
 A2
 
@@ -27,7 +26,6 @@ wr
 wm
 $w\Lambda$
 
-
 a(t)
 a(t)
 a(t)
@@ -35,7 +33,6 @@ a(t)
 $(\Omega -1$)
 
 $(\Omega -1$)
-
 
 ε $\approx$
 $\approx$
@@ -47,7 +44,6 @@ $\approx$
 $\phi end$
 
 r
-
 
 ns
 
@@ -63,7 +59,6 @@ ns
 
 **Italy**
 
-
 A1
 A2
 
@@ -71,7 +66,6 @@ wr
 wm
 $w\Lambda$
 
-
 a(t)
 a(t)
 a(t)
@@ -79,7 +73,6 @@ a(t)
 $(\Omega -1$)
 
 $(\Omega -1$)
-
 
 ε $\approx$
 $\approx$
@@ -91,7 +84,6 @@ $\approx$
 $\phi end$
 
 r
-
 
 ns
 

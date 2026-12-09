@@ -95,7 +95,6 @@ The unit of measurement: $\text{A}\cdot\text{m}^2$. Precision required: 0.5%.
 
 Un oggetto $A$ parte da fermo dalla sommità di un piano inclinato, su cui si muove senza attrito. Nello stesso istante, un oggetto $B$ viene lanciato dal punto $O$, corrispondente alla proiezione sul suolo della sommità del piano inclinato, muovendosi in seguito di moto parabolico come in figura. $A$ e $B$ arrivano in $P$, il punto in cui il piano inclinato incontra il suolo, con la stessa velocità in modulo e nello stesso istante. Quanto vale il seno dell'angolo formato dal vettore velocità iniziale di $B$ rispetto all'orizzontale?
 
-
 Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -117,7 +116,6 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 They came together.
 
 An object $A$ starts steadily from the top of an inclined plane, on which it moves without friction. At the same time, an object $B$ is launched from the point $O$, corresponding to the projection on the ground of the sloping plane summit, moving as a result of parabolic motion as shown in Figure 1. $A$ and $B$ arrive at $P$, the point where the inclined plane meets the ground, at the same speed in the module and at the same instant. What is the value of the breast of the angle formed by the vector initial velocity of $B$ with respect to the horizontal?
-
 
 Unit of measurement: dimension. Precision required: 0.5%.
 
@@ -334,7 +332,6 @@ Unit of measurement: dimension. Precision required: 0.5%.
 
 Tre sfere di metallo di raggio $R$, $R/2$ e $R/3$ sono fissate su dei supporti isolanti e molto lontani dal suolo. Le due sfere di raggio $R$ e $R/3$ vengono caricate separatamente fino a raggiungere lo stesso potenziale $V$ rispetto al suolo. Successivamente le tre sfere vengono distanziate il più possibile l'una dall'altra, ma collegate con un sottile filo di rame, che le tocca come in figura (non in scala). Quale frazione della carica totale presente inizialmente sulle due sfere viene trasferita alla sfera di raggio $R/2$?
 
-
 Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -356,7 +353,6 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 The three spheres
 
 Three metal balls of $R$, $R/2$ and $R/3$ radius are fixed to insulating supports very far from the ground. The two radius spheres $R$ and $R/3$ shall be charged separately until the same potential $V$ is reached with respect to the soil. The three spheres are then as far apart as possible from each other, but connected by a thin copper thread, which touches them as in the figure (not in scale). What fraction of the total charge initially present on the two spheres is transferred to the radius sphere $R/2$?
-
 
 Unit of measurement: dimension. Precision required: 0.5%.
 
@@ -384,7 +380,6 @@ Unit of measurement: dimension. Precision required: 0.5%.
 
 Un cilindro cavo omogeneo, lungo $90.0\,\text{cm}$, poggia su un piano orizzontale privo di attrito e contiene ad un'estremità un oggetto pressoché puntiforme. Il centro di massa del sistema è spostato rispetto al centro del cilindro di $10.0\,\text{cm}$. Si scopre che l'oggetto è in realtà un animaletto che inizia a muoversi all'interno del cilindro con velocità di $4.00\,\text{cm/s}$ rispetto al cilindro stesso, parallelamente al suo asse, arrivando fino a $20.0\,\text{cm}$ dall'estremità opposta, come in figura. Determina con quale velocità il cilindro si è spostato rispetto al piano durante la corsa dell'animaletto.
 
-
 Unità di misura: m/s. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -406,7 +401,6 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 The following table shows the number of units in the unit:
 
 A homogeneous cable cylinder, $90.0\,\text{cm}$ long, rests on a frictionless horizontal plane and contains at one end an almost pointed object. The centre of mass of the system shall be shifted relative to the centre of the cylinder of $10.0\,\text{cm}$. It turns out that the object is actually a small animal that starts moving inside the cylinder at a speed of $4.00\,\text{cm/s}$ with respect to the cylinder itself, parallel to its axis, reaching up to $20.0\,\text{cm}$ from the opposite end, as shown in the figure. Determine how fast the cylinder moved relative to the plane during the pet's run.
-
 
 The following shall be added: Precision required: 0.5%.
 

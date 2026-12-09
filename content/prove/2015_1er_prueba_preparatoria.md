@@ -81,7 +81,6 @@ Entonces el rango de distancia medida desde la orilla este es,
 
 $$[0;\, 6128.571]\ \text{m}$$
 
-
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p2_f1.png]]
 *barco, isola, montagna 1800m, traiettoria*
@@ -153,7 +152,6 @@ $x_1$ corrisponde alla posizione della nave nemica e $x_2$ alla distanza a cui i
 
 $$[0;\, 6128.571]\ \text{m}$$
 
-
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p2_f1.png]]
 *barca, isola, montagna 1800 m, traiettoria*
@@ -224,7 +222,6 @@ $x_1$ corresponds to the position of the enemy ship, and $x_2$ to the distance a
 
 $$[0;\, 6128.571]\ \text{m}$$
 
-
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p2_f1.png]]
 *boat, island, 1800m mountain, trajectory*
@@ -294,7 +291,6 @@ Luego
 
 $$\mu_d= \frac{F_R}{N}= \frac{T-m_2(a+ g\sin 30)}{m_2g\cos 30}= \frac{1}{\sqrt{3}}$$
 
-
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p3_f2.png]]
 *blocchi collegati da fune su piano inclinato 30°*
@@ -362,7 +358,6 @@ Poi
 
 $$\mu_d= \frac{F_R}{N}= \frac{T-m_2(a+ g\sin 30)}{m_2g\cos 30}= \frac{1}{\sqrt{3}}$$
 
-
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p3_f2.png]]
 *blocchi collegati da fune su piano inclinato 30°*
@@ -428,7 +423,6 @@ From the equation of motion in the y-direction for body 2 $$N= m_2g\cos 30$$
 Then
 
 $$\mu_d= \frac{F_R}{N}= \frac{T-m_2(a+ g\sin 30)}{m_2g\cos 30}= \frac{1}{\sqrt{3}}$$
-
 
 <!--fig:start-->
 ![[_attachments/2015_1er_prueba_preparatoria/2015_1er_prueba_preparatoria_p3_f2.png]]
@@ -570,7 +564,6 @@ determinadas dividido 2. En este caso:
 $$\varepsilon= \frac{M_\text{max}-M_\text{min}}{2}= 0.6\ \text{g}$$
 
 $$M= 18.7 \pm 0.6\ \text{g}$$
-
 
 <!--fig:start-->
 *blocco su loma con due molle R1 e R2*
@@ -722,7 +715,6 @@ $$\varepsilon= \frac{M_\text{max}-M_\text{min}}{2}= 0.6\ \text{g}$$
 
 $$M= 18.7 \pm 0.6\ \text{g}$$
 
-
 <!--fig:start-->
 *blocco su loma con due molle R1 e R2*
 <!--fig:end-->
@@ -871,7 +863,6 @@ Another option is to associate an uncertainty equal to half the width of the int
 $$\varepsilon= \frac{M_\text{max}-M_\text{min}}{2}= 0.6\ \text{g}$$
 
 $$M= 18.7 \pm 0.6\ \text{g}$$
-
 
 <!--fig:start-->
 *block on a ramp with two springs R1 and R2*

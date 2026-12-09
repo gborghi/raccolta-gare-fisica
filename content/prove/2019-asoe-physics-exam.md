@@ -180,7 +180,6 @@ Fnormal
 Ffriction
 Fapplied
 
-
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f1.png]]
 *Trolley con scatola su rampa*
@@ -210,7 +209,6 @@ d.
 Fgravitazionale Fnormale Fattrito Fapplicata
 e.
 F gravitazionale F normale F attrito F applicata
-
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f1.png]]
@@ -264,7 +262,6 @@ Page 3 of 12
 2019 Australian Science Olympiads Exam – Physics
 c⃝Australian Science Innovations 2019 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f3.png]]
 *Cinque diagrammi forze sulla scatola Q5*
@@ -290,7 +287,6 @@ d.
 Fgravitazionale Fnormale Fattrito Fapplicata
 e.
 Fgravitazionale Fnormale Fattrito Fapplicata Pagina 3 di 12 2019 Esame delle Olimpiadi Australiane di Scienze – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p3_f3.png]]
@@ -722,7 +718,6 @@ Page 9 of 12
 2019 Australian Science Olympiads Exam – Physics
 c⃝Australian Science Innovations 2019 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p8_f4.png]]
 *Foto caustiche fondo piscina*
@@ -766,7 +761,6 @@ c) Mavis può anche vedere un anello luminoso attorno all'ombra di Daphne.
 Sul fondo della pozza. A destra è mostrato uno schema della ombra dal bordo luminoso. Spiega l'origine di questo anello luminoso. Daphne decide di tuffarsi di nuovo sul fondo della piscina, portando con sé una bolla d'aria. Il principio di Archimede afferma che la forza di galleggiamento su un oggetto è uguale al peso del volume di fluido spostato da quell'oggetto. La bolla di Daphne può essere modellata come 0,9 di una sfera di raggio rB e priva di massa, mentre Daphne ha forma semisferica, con raggio rs e massa ms (vedi a destra). L'acqua ha densità $\rho$.
 d) Trova il più grande rB tale che Daphne possa affondare fino al fondo del
 pool. Pagina 9 di 12 Esame delle Olimpiadi Australiane di Scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p8_f4.png]]
@@ -852,7 +846,6 @@ Page 10 of 12
 2019 Australian Science Olympiads Exam – Physics
 c⃝Australian Science Innovations 2019 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p10_f10.png]]
 *Foto calamite da frigo*
@@ -882,7 +875,6 @@ b) Mostra come si potrebbero disporre le barre magnetiche per creare un campo mo
 D'altra parte. Non è necessario includere un diagramma completo delle linee del campo magnetico insieme alla tua disposizione, ma dovresti indicare dove la sovrapposizione dei campi produce un campo più intenso o più debole, nonché la direzione approssimativa del campo. Quando i due magneti da frigorifero di Maggie sono attaccati insieme con i lati neri a contatto, è più facile farli scivolare allontanandoli verticalmente rispetto che orizzontalmente. Maggie nota anche che allontanarli scivolando in orizzontale dà una sensazione a scossoni, con i magneti che si alternano tra una leggera attrazione e una repulsione reciproca. Scivolano in modo fluido e facile. È più difficile farli scivolare: ci sono scossoni e punti in cui i magneti sembrano incollati.
 c) Sul diagramma a p. 7 del Quaderno delle risposte, disegna come potrebbero essere disposti dei piccoli magneti a barra,
 Sia come griglia, righe o colonne, in uno dei magneti da frigorifero di Maggie. Puoi utilizzare tutti i diagrammi di cui hai bisogno, o solo alcuni, per descrivere la disposizione. Puoi disegnare i magneti a barra come frecce per semplificare i tuoi diagrammi. Pagina 10 di 12 Esame delle Olimpiadi Australiane di Scienze 2019 – Fisica c⃝Australian Science Innovations 2019 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2019-asoe-physics-exam/2019-asoe-physics-exam_p10_f10.png]]

@@ -267,7 +267,7 @@ Qual o deslocamento da massa $m$ entre $t = 0$ e $t = 5\,\mathrm{s}$?
 
 Il numero di persone che hanno ricevuto la domanda è stato di:
 
-Il grafico seguente descrive il movimento armonico (amplitude $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
+Il grafico seguente descrive il movimento armonico (ampiezza $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
 
 Qual è il spostamento della massa $m$ tra $t = 0$ e $t = 5\,\mathrm{s}$?
 
@@ -329,7 +329,7 @@ Qual velocidade média da massa $m$ entre $t = 10\,\mathrm{s}$ e $t = 11\,\mathr
 
 Il numero di persone che hanno ricevuto la domanda è stato di circa un milione di persone.
 
-Il grafico seguente descrive il movimento armonico (amplitude $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
+Il grafico seguente descrive il movimento armonico (ampiezza $x$ come funzione del tempo $t$) effettuato da un insieme di massa-molla.
 
 Qual è la velocità media di massa $m$ tra $t = 10\,\mathrm{s}$ e $t = 11\,\mathrm{s}$?
 

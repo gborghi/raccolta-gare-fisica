@@ -148,7 +148,6 @@ Chinese Physics Olympiad
 and hn+1, the distance for the (n + 1)th time; and
 (ii) the relationship between hn and h1 and between hn+1 $-hn$ and h1.
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p2_f1.png]]
 *Modello ragazzo su altalena*
@@ -164,7 +163,6 @@ and hn+1, the distance for the (n + 1)th time; and
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 (35 punti). I bambini che conoscono bene l'altalena del parco giochi possono far oscillare il sedile sempre più in alto alzandosi in piedi e accovacciandosi nei momenti opportuni.1 Un ragazzo di massa m sta giocando con un'altalena il cui sedile e le aste di sospensione (non le catene) sono leggeri e rigidi. Si assume che tutta la massa del ragazzo sia concentrata nel suo centro di massa. Quando il ragazzo è in piedi, la distanza tra il suo centro di massa e il perno dell'altalena è l; quando si accovaccia, questa distanza è l + d. In realtà, il ragazzo dovrebbe impiegare qualche istante per passare da una postura all'altra, ma trascureremo questo aspetto. Modellizziamo la situazione come segue (vedi Figura 3.1 per un'illustrazione): il ragazzo si accovaccia istantaneamente nel punto A, dove è momentaneamente fermo, partendo da una posizione in piedi. Poi oscilla fino al punto B, che è più in basso di A di h1; in quel punto si alza in piedi (sempre istantaneamente), in modo che la sua velocità radiale finale sia nulla. Infine, il ragazzo oscilla fino al punto C, dove è di nuovo momentaneamente fermo. Il processo si ripete in direzione opposta e così via, avanti e indietro, in modo che il bambino oscilli sempre più in alto a ogni oscillazione successiva. Si assume che la forza tra il bambino e il sedile sia in ogni istante parallela alle aste di sospensione. Si ponga pari a zero l'energia potenziale gravitazionale in B. O A $A'$ B $B'$ C l0 h1 h2 d Figura 3.1: Un modello di un ragazzo sull'altalena. Le linee continue indicano la traiettoria del centro di massa del ragazzo. (1) Supponendo che non si perda energia meccanica mentre il ragazzo mantiene la propria postura, ad esempio quando si accovaccia da $A'$ a B o si alza in piedi da $B'$ a C, determina l'energia meccanica del ragazzo durante ciascuna delle quattro fasi del suo moto, A $\to A' \to B \to B' \to C$. Determina inoltre la variazione della sua energia meccanica da A a C. (2) Ora cerchiamo di modellizzare la perdita di energia meccanica anche quando il ragazzo mantiene la propria postura. Si assume che la relazione tra la perdita di energia $\Delta E$ e il valore assoluto della variazione di altezza $\Delta h$ sia data da $\Delta E$ = ( k1mg(h0 + $\Delta h$) quando il ragazzo è accovacciato, e $k2mg(h'$ 0 + $\Delta h$) quando il ragazzo è in piedi, dove 0 < k1, k2 < 1, h0 e $h'$ 0 sono costanti e g è l'accelerazione di gravità. Prendendo come riferimento il piano orizzontale passante per B come livello del suolo, determina 1Nota del traduttore. Era comune, per i bambini cinesi (e forse, ancora oggi, per ragazzi temerari e matti sia in Cina sia altrove), stare in piedi, anziché sedersi, sui sedili delle altalene dei parchi giochi. A causa di problemi igienici e di sicurezza, non ti consigliamo di provare a farlo nel parco giochi locale. 2ª Olimpiade Cinese di Fisica: (i) la relazione tra hn, la distanza del ragazzo dal suolo quando egli rimane momentaneamente fermo per la n-esima volta (considerando il punto A come la prima volta, come mostrato nella Figura 3.1), e hn+1, la distanza per la (n + 1)-esima volta; e (ii) la relazione tra hn e h1 e tra hn+1 $-hn$ e h1.
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p2_f1.png]]
@@ -219,7 +217,6 @@ relationship between $\alpha$ and $\theta1$. Find also the minimum value of $\al
 3
 Chinese Physics Olympiad
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p3_f2.png]]
 *Spira quadrata rotante campo magnetico*
@@ -235,7 +232,6 @@ Chinese Physics Olympiad
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 4 (35 punti). Si faccia riferimento alla Figura 4.1. Una spira quadrata di filo abcd, a densità uniforme, di massa m, con lato di lunghezza l e resistenza R, giace in un campo magnetico uniforme di intensità B orientato verticalmente verso l'alto. La spira può ruotare liberamente attorno all'asse $OO'$, che passa per i punti medi dei lati ad e bc. Le due estremità della spira sono collegate ai terminali P e Q. $OO'$ e l'asse x sono coplanari e ortogonali. Si trascura l'autoinduttanza della spira di filo. x $O'$ O P a b c d Q $\theta0$ B Figura 4.1: Una spira di filo in rotazione. (1) Determinare il momento d'inerzia J del filo rispetto a $OO'$. (2) Quando t = 0, il filo è fermo e il suo piano forma un piccolo angolo $\theta0$ con l'asse x. In questo istante, si impone nel filo una corrente continua I nella direzione data da P $\to a \to b \to c \to d \to Q$. Determinare la relazione successiva tra $\theta$, $\dot\theta$ e $\ddot\theta$, dove $\theta$ è l'angolo tra il piano del filo e l'asse x. (3) Quando t = t0 > 0, il filo raggiunge di nuovo una posizione orizzontale; a quel punto si scollega la sorgente di corrente tra i terminali P e Q. Descrivere il moto successivo del filo. Di conseguenza, ricavare un'espressione per la differenza di potenziale VPQ tra P e Q. (4) Si lascia che il filo compia il moto sopra descritto per un certo intervallo di tempo. Si cortocircuitano i terminali P e Q quando l'angolo $\theta1$ tra il piano del filo e l'asse x si trova da qualche parte nell'intervallo $\pi/4 \leq\theta1 \leq3\pi/4$. Il filo si fermerà dopo aver ruotato di un angolo $\alpha$. Determinare la relazione tra $\alpha$ e $\theta1$. Determinare inoltre il valore minimo di $\alpha$. 3ª Olimpiade Cinese di Fisica
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p3_f2.png]]
@@ -301,7 +297,6 @@ where C is a constant of integration.
 4
 Chinese Physics Olympiad
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p4_f3.png]]
 *Disco in campo elettromagnetico cilindrico*
@@ -322,7 +317,6 @@ u + $\sqrt{}$ 1 + u2
 
 + C,
 dove C è una costante di integrazione. 4ª Olimpiade di Fisica Cinese
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p4_f3.png]]
@@ -501,7 +495,6 @@ the laser such that the wafer rotates through a given angle $\alpha$.
 6.10 $\times$ 103 kg $m-3$, $\epsilon0$ = 8.85 $\times 10-12$ F $m-1$, and g = 9.80 m $s-2$, determine the value of $\alpha$.
 7
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p7_f4.png]]
 *Wafer GaN/Si sospeso schema*
@@ -517,7 +510,6 @@ the laser such that the wafer rotates through a given angle $\alpha$.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 8. Un campione di nitruro di gallio su silicio (GaN/Si) è stato preparato depositando uniformemente uno strato sottile di nitruro di gallio su una wafer di silicio, come mostrato nella Figura 8.1. base in silicio nitruro di gallio Figura 8.1: Una wafer di GaN/Si. (1) Quando un fascio di luce con lunghezze d'onda comprese nell'intervallo 400 nm–1200 nm incide ortogonalmente sulla wafer GaN/Si e si misura la luce riflessa, si osserva che due lunghezze d'onda particolari vengono amplificate per interferenza di film sottile, una delle quali è 600 nm. La relazione tra l'indice di rifrazione n del GaN e la lunghezza d'onda $\lambda$ della luce incidente dal vuoto, cioè la relazione di dispersione, è data da n2 = 2.262 + 330.12 $\lambda2 -265.72$, mentre l'indice di rifrazione del silicio è compreso nell'intervallo 3.49–5.49. Considerando la riflessione sulla superficie del GaN e all'interfaccia GaN/Si, determinare lo spessore dello strato di GaN e il valore della seconda lunghezza d'onda amplificata. (2) Sull'altro lato della wafer, due tipi di materiali selettivi spettralmente vengono rivestiti uniformemente su ciascuna metà della wafer, come mostrato nella Figura 8.2. Per la luce la cui lunghezza d'onda è un certo valore, il rivestimento sulla metà sinistra è completamente assorbente, mentre quello sulla metà destra è completamente riflettente. metà sinistra metà destra base in silicio nitruro di gallio materiale selettivo spettralmente Figura 8.2: Una wafer GaN/Si rivestita. Come mostrato nella Figura 8.3, sospendiamo la wafer da un supporto fisso con due corde, entrambe di lunghezza a, in modo che le corde siano verticali. La wafer ha lunghezza a e larghezza b, ed è libera di ruotare attorno all'asse $OO'$, il che fa sì che si muova contemporaneamente verso l'alto e verso il basso. La wafer è 6 Olimpiade Cinese di Fisica O $O'$ a a b a/2 a/2 Figura 8.3: Schema della wafer sospesa. inizialmente ferma. Irradiamo il rivestimento sensibile allo spettro con un intenso fascio laser la cui lunghezza d'onda possiede la suddetta proprietà, in modo che la luce incida ortogonalmente e sia distribuita uniformemente sulla superficie della wafer, e attendiamo che la wafer abbia ruotato attorno a $OO'$ fino a raggiungere una posizione in cui sia di nuovo ferma. La direzione del fascio rimane invariata durante tutto il processo. Il rivestimento è illuminato per tutto il tempo. Trascuriamo gli effetti della radiazione sui bordi sottili della wafer. Ci vengono forniti lo spessore $d'$ e la densità $\rho'$ della wafer di silicio, lo spessore d e la densità $\rho$ dello strato di GaN, e trascuriamo la massa del rivestimento. Ci vengono inoltre forniti la permittività del vuoto $\epsilon0$ e l'accelerazione di gravità g. Trovare il valore quadratico medio E del campo elettrico associato al laser in modo che il wafer ruoti di un angolo dato $\alpha$. (3) Assumendo i valori E = 5.00 $\times$ 104 V $m-1$, $d'$ = 3.00 $\times 10-4$ m, $\rho'$ = 2.33 $\times$ 103 kg $m-3$, $\rho$ = 6.10 $\times$ 103 kg $m-3$, $\epsilon0$ = 8.85 $\times 10-12$ F $m-1$ e g = 9.80 m $s-2$, determinare il valore di $\alpha$. 7
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2017-F/CPhO-2017-F_p7_f4.png]]

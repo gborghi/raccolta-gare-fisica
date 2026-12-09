@@ -612,7 +612,6 @@ Australian Science Olympiads
 
 Page 8
 
-
 <!--fig:start-->
 ![[_attachments/2007-asoe-physics-exam/2007-asoe-physics-exam_p6_f1.png]]
 *rifrazione suono aria-acqua con pesce*
@@ -666,7 +665,6 @@ f. In che modo cambierebbe il pattern di interferenza della parte (c) con la rad
 Esame Nazionale di Qualificazione di Fisica 2007
 
 Pagina 8
-
 
 <!--fig:start-->
 ![[_attachments/2007-asoe-physics-exam/2007-asoe-physics-exam_p6_f1.png]]

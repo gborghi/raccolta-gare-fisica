@@ -270,7 +270,6 @@ A
 XXXVII OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
 
-
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f1.png]]
 *Balle su filo: Fig.1a e Fig.1b*
@@ -371,7 +370,6 @@ Tenendo conto dell'espressione approssimata di F(x) che hai ottenuto nella sezio
 
 d d x q q m q, O Fig. 1 A XXXVII OLIMPIADE SPAGNOLA DI FISICA FASE DI ARAGONA
 
-
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f1.png]]
 *Palle su filo: Fig.1a e Fig.1b*
@@ -470,7 +468,6 @@ e)
 Taking into account the approximate expression for F(x) that you obtained in part b), calculate the time it will take the sphere to travel from A to B.
 
 d d x q q m q, O Fig. 1 1st Spanish Physics Olympiad Aragon Stage
-
 
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p2_f1.png]]
@@ -872,7 +869,6 @@ T
 33%
 XXXVII OLIMPIADA ESPAÑOLA DE FÍSICA
 FASE DE ARAGÓN
-
 
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p5_f6.png]]
@@ -1782,7 +1778,6 @@ T
 
 Esta nueva temperatura es más $confortable\dots$ y acorde con la realidad.
 
-
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p7_f7.png]]
 *Schema effetto serra atmosferico*
@@ -1908,7 +1903,6 @@ K 286 14 ,1
 T T T T
 
 Questa nuova temperatura è più $confortable\dots$ e conforme alla realtà.
-
 
 <!--fig:start-->
 ![[_attachments/2016 primera_prueba_2016/2016 primera_prueba_2016_p7_f7.png]]

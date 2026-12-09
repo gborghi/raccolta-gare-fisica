@@ -117,7 +117,7 @@ You are standing in a moving bus, facing forward, and you suddenly fall forward 
 Stai in un autobus in movimento, rivolto in avanti, e improvvisamente ti trovi cadendo in avanti quando l'autobus si ferma. La forza che agisce sul tuo corpo per farti cadere in avanti è
 
 - **(A)** la forza dovuta a attrito statico tra te e il pavimento dell'autobus
-- **(B)** la forza dovuta alla frizione cinetica tra te e il pavimento dell'autobus
+- **(B)** la forza dovuta all'attrito cinetica tra te e il pavimento dell'autobus
 - **(C)** la forza di gravità
 - **(D)** la forza normale dovuta al tuo contatto con il pavimento dell'autobus
 - Non ci sono forze che ti influenzano per farti cadere.

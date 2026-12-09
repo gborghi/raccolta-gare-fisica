@@ -56,7 +56,6 @@ Batman, aboard his relativistic Batmobile moving at a constant speed of magnitud
 
 A Chiara, appassionata di elettronica, viene regalato un kit con una batteria da $12\ \text{V}$, 30 resistenze (di cui 24 da $1\ \Omega$ e 6 da $2\ \Omega$), fili conduttori e un amperometro con resistenza interna trascurabile. Decide di collegare tra di loro le resistenze, disponendone 4 da $1\ \Omega$ a formare un quadrato ed una da $2\ \Omega$ lungo una delle diagonali, ripetendo la costruzione separatamente fino ad esaurire le resistenze disponibili, come in figura. In seguito dispone i quadrati così ottenuti in serie, collegando al cavo due vertici adiacenti di ciascuno di essi. Chiude il circuito collegando la batteria e l'amperometro. Qual è il valore della corrente segnato da quest'ultimo?
 
-
 *Unità di misura:* A. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -77,7 +76,6 @@ A Chiara, appassionata di elettronica, viene regalato un kit con una batteria da
 The following is the list of the types of resistance measurements:
 
 A keen electronics enthusiast, Chiara is given a kit with a battery of $12\ \text{V}$, 30 resistors (of which 24 are from $1\ \Omega$ and 6 are from $2\ \Omega$), conductive wires and an ampere meter with negligible internal resistance. Decides to connect the resistors, arranging 4 from $1\ \Omega$ to form a square and one from $2\ \Omega$ along one of the diagonals, repeating the construction separately until the available resistors are exhausted, as shown in Figure 1. The following table lists the squares obtained in series, connecting to the cable two adjacent vertices of each. It closes the circuit by connecting the battery and the ammeter. What is the current value of the current?
-
 
 The following is the list of the measurement units: The following information is provided:
 
@@ -179,7 +177,6 @@ Chiara is taking a walk when she sees a drinking fountain in the square and deci
 
 In una fiera, Maria viene attratta da uno stand dove si gioca al tiro al bersaglio. Le viene spiegato il gioco. C'è una sbarretta di massa $M = 0.8\ \text{kg}$ e lunghezza $L = 1.2\ \text{m}$ rivestita di velcro e imperniata nel suo centro $C$. La sbarretta ruota in verso orario con velocità angolare $\omega_0 = 10\ \text{rad/s}$, attorno a un asse fisso e orizzontale, perpendicolare ad essa e passante per $C$. L'obiettivo è attaccare delle palline da tennis di massa $m = 56\ \text{g}$ alla sagoma in rotazione. Le palline sono sparate in direzione orizzontale e possono essere considerate puntiformi. Inoltre, le palline vengono sparate da distanza ravvicinata in modo che la loro traiettoria sia approssimabile ad una retta parallela al terreno, percorsa con velocità costante $v_0 = 20\ \text{m/s}$, come in figura. Maria effettua due tiri diversi che vanno a segno: riesce a far attaccare due palline all'estremità inferiore della sbarretta, colpendola mentre questa è disposta verticalmente e mentre la velocità di tale estremità è concorde con la velocità delle palline. Qual è la velocità angolare della sagoma dopo i due tiri effettuati?
 
-
 *Unità di misura:* rad/s. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -200,7 +197,6 @@ In una fiera, Maria viene attratta da uno stand dove si gioca al tiro al bersagl
 **Target shooting**
 
 At a fair, Maria is attracted by a stall where people play target shooting. The game is explained to her. There is a rod of mass $M = 0.8\ \text{kg}$ and length $L = 1.2\ \text{m}$, covered with Velcro and pivoted at its centre $C$. The rod rotates clockwise with angular velocity $\omega_0 = 10\ \text{rad/s}$, about a fixed horizontal axis, perpendicular to it and passing through $C$. The aim is to attach tennis balls of mass $m = 56\ \text{g}$ to the rotating target. The balls are shot in a horizontal direction and can be considered point-like. Moreover, the balls are shot from a short distance so that their trajectory can be approximated by a straight line parallel to the ground, travelled with constant speed $v_0 = 20\ \text{m/s}$, as in the figure. Maria makes two different shots that hit the target: she manages to attach two balls to the lower end of the rod, hitting it while it is vertical and while the velocity of that end is in the same direction as the velocity of the balls. What is the angular velocity of the target after the two shots?
-
 
 *Unit of measurement:* rad/s. *Required precision:* 0.5%.
 
@@ -228,7 +224,6 @@ At a fair, Maria is attracted by a stall where people play target shooting. The 
 
 Felice decide di costruire in laboratorio un'altalena magnetica. Prende una sbarretta di rame $AB$, di massa $m = 50\ \text{g}$ e lunghezza $L = 15\ \text{cm}$, e ne collega le due estremità a due aste rigide, ortogonali alla sbarretta e parallele tra loro, ciascuna con resistenza interna $R = 1.5\ \Omega$, incernierate in $C$ e $D$. L'altalena così costruita è libera di ruotare rigidamente rispetto all'asse $CD$. Felice chiude il circuito congiungendo i punti $C$ e $D$ con un filo conduttore ed inserendo una batteria ideale di $9\ \text{V}$ insieme ad un interruttore come in figura. Il sistema è immerso in un campo magnetico $\vec{B} = B\hat{z}$ uniforme, costante e verticale, di modulo $B = 0.5\ \text{T}$, e nel campo gravitazionale terrestre $\vec{g} = -g\hat{z}$. Chiudendo l'interruttore, nel circuito $ABCD$ inizia a circolare una corrente e l'altalena ruota, fino a raggiungere l'equilibrio quando le aste formano un angolo $\theta$ con la verticale. Calcolare l'ampiezza di $\theta$.
 
-
 *Unità di misura:* °. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -249,7 +244,6 @@ Felice decide di costruire in laboratorio un'altalena magnetica. Prende una sbar
 The following is the list of the main components of the test:
 
 Felice decides to build a magnetic shield in the lab. It takes a copper rod $AB$, of mass $m = 50\ \text{g}$ and length $L = 15\ \text{cm}$, and connects its two ends to two rigid rods, orthogonal to the rod and parallel to each other, each with internal resistance $R = 1.5\ \Omega$, inlaid in $C$ and $D$. The gearbox thus constructed is free to rotate rigidly with respect to the $CD$ axis. Felice closes the circuit by joining the $C$ and $D$ points with a conductive wire and inserting an ideal $9\ \text{V}$ battery together with a switch as shown in Figure 1. The system is immersed in a uniform, constant and vertical magnetic field $\vec{B} = B\hat{z}$, of the form $B = 0.5\ \text{T}$, and in the earth's gravitational field $\vec{g} = -g\hat{z}$. When the switch is closed, a current starts to circulate in the $ABCD$ circuit and the gearbox rotates until the axles form an angle $\theta$ with the vertical. Calculate the width of $\theta$.
-
 
 The following is the list of the measurement units: The following information is provided:
 
@@ -359,7 +353,6 @@ The following is the list of the measurement units: The following information is
 
 Un blocco di massa $M = 5\ \text{kg}$ è tenuto in contatto con un muro tramite l'uso di una forza $\vec{F}$ di intensità pari a $450\ \text{N}$. La forza giace interamente sul piano mostrato in figura e forma un angolo $\alpha = 30°$ con l'orizzontale. Sapendo che i coefficienti di attrito statico e dinamico tra blocco e muro valgono rispettivamente $\mu_s = 0.4$ e $\mu_d = 0.3$, calcola il modulo dell'accelerazione del blocco.
 
-
 *Unità di misura:* m/s$^2$. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -380,7 +373,6 @@ Un blocco di massa $M = 5\ \text{kg}$ è tenuto in contatto con un muro tramite 
 Wall-mounted block
 
 A block of mass $M = 5\ \text{kg}$ is held in contact with a wall by means of a force $\vec{F}$ of magnitude $450\ \text{N}$. The force lies entirely in the plane shown in the figure and makes an angle $\alpha = 30°$ with the horizontal. Given that the coefficients of static and kinetic friction between the block and the wall are $\mu_s = 0.4$ and $\mu_d = 0.3$, respectively, calculate the magnitude of the block's acceleration.
-
 
 *Unit of measurement:* m/s$^2$. *Required precision:* 0.5%.
 
@@ -519,7 +511,6 @@ The following shall be added to the list of the units: The following information
 
 Due altoparlanti identici sono posti nei punti $A$ e $B$ della figura. Gli altoparlanti emettono un suono in fase alla frequenza $\nu = 100\ \text{Hz}$. La velocità del suono in aria è $v = 343\ \text{m/s}$ e la distanza tra i punti $A$ e $B$ è $L = 10\ \text{m}$. Fabio si pone nel punto $P$ della figura, in maniera tale che il segmento $AP$ sia ortogonale al segmento $AB$, e percepisce interferenza costruttiva tra i suoni dei due altoparlanti. Qual è il minimo valore che può avere la distanza $AP$?
 
-
 *Unità di misura:* m. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -540,7 +531,6 @@ Due altoparlanti identici sono posti nei punti $A$ e $B$ della figura. Gli altop
 The following table shows the number of speakers in the range of the range:
 
 Two identical speakers are placed in $A$ and $B$ in the figure. The speakers shall emit a phase sound at the frequency $\nu = 100\ \text{Hz}$. The speed of sound in the air is $v = 343\ \text{m/s}$ and the distance between the points $A$ and $B$ is $L = 10\ \text{m}$. Fabio is placed in the $P$ point of the figure so that the $AP$ segment is orthogonal to the $AB$ segment, and perceives constructive interference between the sounds of the two speakers. What is the minimum value that the distance $AP$ can have?
-
 
 The following is the list of the measurement units: The following information is provided:
 

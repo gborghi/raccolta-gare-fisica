@@ -188,7 +188,6 @@ b) Calculate how long the shuttle's journey takes. Determine the angle by which 
 so that the shuttle arrives exactly at station 2.
 The mass of the Earth is 6,0 $\cdot$ 1024 kg.
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2021_1Rd_Handzettel_web/52_IPhO_2021_1Rd_Handzettel_web_p3_f1.png]]
 *Orbits of Shuttle, Station 1 and 2 around the Earth*
@@ -212,7 +211,6 @@ a) Determina le variazioni di velocità dello shuttle necessarie in ciascuna del
 Il trasferimento descritto può funzionare solo se la seconda stazione spaziale si trova nella posizione giusta quando arriva lo shuttle.
 b) Calcola quanto dura il viaggio dello shuttle. Determina l'angolo di cui la stazione spaziale 2 deve essere avanti rispetto alla stazione spaziale 1 sulla propria orbita nel momento in cui lo shuttle parte,
 così che lo shuttle arrivi esattamente alla stazione 2. La massa della Terra è di 6,0 $\cdot$ 1024 kg.
-
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2021_1Rd_Handzettel_web/52_IPhO_2021_1Rd_Handzettel_web_p3_f1.png]]
@@ -250,7 +248,6 @@ the temperature of the resistor.
 Determine the maximum voltage that may be applied to the thermistor so that it does not heat up above 65 ̊C.
 Assume that the thermistor is initially at room temperature.
 
-
 <!--fig:start-->
 ![[_attachments/52_IPhO_2021_1Rd_Handzettel_web/52_IPhO_2021_1Rd_Handzettel_web_p3_f2.png]]
 *Resistance R and power P vs temperature NTC*
@@ -266,7 +263,6 @@ Assume that the thermistor is initially at room temperature.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 (10 punti) Resistore dipendente dalla temperatura Un termistore NTC è un resistore elettrico dipendente dalla temperatura che conduce meglio la corrente a temperature più elevate che a temperature basse. A sinistra dei grafici adiacenti è mostrata la resistenza R di un particolare termistore in funzione della sua temperatura $\vartheta$. Nel grafico a destra è analogamente mostrata, in funzione della temperatura del resistore, la potenza termica P dissipata verso l'ambiente dal resistore a una temperatura ambiente di 22 ̊C. Determina la tensione massima che può essere applicata al termistore affinché esso non si riscaldi oltre i 65 ̊C. Si assuma che il termistore sia inizialmente alla temperatura ambiente.
-
 
 <!--fig:start-->
 ![[_attachments/52_IPhO_2021_1Rd_Handzettel_web/52_IPhO_2021_1Rd_Handzettel_web_p3_f2.png]]

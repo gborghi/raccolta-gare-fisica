@@ -500,7 +500,7 @@ of inertia of a solid sphere of radius $r$ and mass $m$ about the center of mass
 <div class="qlang-split" data-lang="it"></div>
 
 12. Un guscio sferico di massa $M$ e di raggio $R$ è completamente riempito di un fluido senza attrito, anche di massa $M$. Viene rilasciata
-Partendo da fermo, poi rotola senza strisciare lungo un piano inclinato che forma un angolo $\theta$ con l'orizzontale. Quale sarà l'accelerazione della guscio lungo il piano inclinato subito dopo il rilascio? Si assuma che l'accelerazione di gravità sia $g$. Il momento d'inerzia di un guscio sottile di raggio $r$ e massa $m$ rispetto al centro di massa è $I = \frac{2}{3}mr^2$; il momento d'inerzia di una sfera solida di raggio $r$ e massa $m$ rispetto al centro di massa è $I = \frac{2}{5}mr^2$.
+Partendo da fermo, poi rotola senza strisciare lungo un piano inclinato che forma un angolo $\theta$ con l'orizzontale. Quale sarà l'accelerazione del guscio lungo il piano inclinato subito dopo il rilascio? Si assuma che l'accelerazione di gravità sia $g$. Il momento d'inerzia di un guscio sottile di raggio $r$ e massa $m$ rispetto al centro di massa è $I = \frac{2}{3}mr^2$; il momento d'inerzia di una sfera solida di raggio $r$ e massa $m$ rispetto al centro di massa è $I = \frac{2}{5}mr^2$.
 - **A.** $a = g\sin\theta$
 - **B.** $a = \frac{3}{4}g\sin\theta$
 - **C.** $a = \frac{1}{2}g\sin\theta$

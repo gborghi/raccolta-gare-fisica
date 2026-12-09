@@ -3,7 +3,7 @@ tipo: soluzione
 pdf: >-
   Gara individuale/nazionale/sperim/naz15spe/FOGLIO RISPOSTE (con numerazione
   delle
-title: OII 2015 Nazionale Sperimentale · Foglio risposte · Soluzioni
+title: OII Nazionale Sperimentale · Foglio risposte · Soluzioni
 ---
 
 

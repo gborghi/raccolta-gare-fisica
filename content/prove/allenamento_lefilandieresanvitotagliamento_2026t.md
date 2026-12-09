@@ -19,7 +19,6 @@ tags:
 
 In un fiume avente larghezza $L = 143\ \mathrm{m}$ l'acqua fluisce parallelamente alle sponde con velocità massima al centro, $v_\mathrm{max} = 3.60\ \mathrm{m/s}$, e nulla in corrispondenza delle sponde. Si assuma che il grafico che rappresenta la velocità della corrente in funzione della distanza da una delle due sponde sia una parabola. Un nuotatore (di dimensioni trascurabili) desidera attraversare il fiume. Egli procede nuotando sempre con velocità costante $v_0 = 0.93\ \mathrm{m/s}$ perpendicolare alle sponde, come in figura. Si determini lo spostamento a valle del nuotatore durante l'attraversamento.
 
-
 **Unità di misura:** m. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -40,7 +39,6 @@ In un fiume avente larghezza $L = 143\ \mathrm{m}$ l'acqua fluisce parallelament
 The following table shows the results of the calculation of the total amount of the subsidy:
 
 In a river with a width of $L = 143\ \mathrm{m}$, the water flows parallel to the shores at maximum speed in the center, $v_\mathrm{max} = 3.60\ \mathrm{m/s}$, and nothing in line with the shores. The graph representing the speed of the current in relation to the distance from one side of the two sides is assumed to be a parabola. A swimmer (of negligible size) wants to cross the river. He proceeds swimming at constant speed $v_0 = 0.93\ \mathrm{m/s}$ perpendicular to the shores, as shown in Figure 1. The downward movement of the swimmer during the crossing shall be determined.
-
 
 The following is the list of the measurement units: The following information is provided:
 
@@ -105,7 +103,6 @@ The measuring unit:  additional dimension. The following information is provided
 
 Un oggetto $A$ di dimensioni trascurabili e massa $230\ \mathrm{g}$ è appoggiato su un tavolino inamovibile $B$, al centro di una tovaglietta sottile $C$ avente massa $100\ \mathrm{g}$ e lunga $140\ \mathrm{cm}$; la figura illustra la situazione iniziale. I coefficienti di attrito statico e dinamico tra i vari oggetti descritti valgono $\mu_{AB} = 0.65$, $\mu_{AC} = 0.45$ e $\mu_{BC} = 0$. Si desidera rimuovere la tovaglietta spostando $A$ al massimo di $5\ \mathrm{cm}$ dal punto iniziale, senza toccarlo. Qual è la forza minima $F$ con cui bisogna tirare $C$ per realizzare questo proposito? Si assuma che la forza, applicata orizzontalmente, sia costante nel tempo e che durante la sua applicazione la tovaglietta rimanga interamente sul tavolo.
 
-
 **Unità di misura:** N. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -126,7 +123,6 @@ Un oggetto $A$ di dimensioni trascurabili e massa $230\ \mathrm{g}$ è appoggiat
 The tablecloth trick
 
 An object $A$ of negligible size and mass $230\ \mathrm{g}$ is resting on a stationary table $B$, in the centre of a thin $C$ towel with mass $100\ \mathrm{g}$ and length $140\ \mathrm{cm}$; the figure illustrates the initial situation. The coefficients of static and dynamic friction between the various described objects are $\mu_{AB} = 0.65$, $\mu_{AC} = 0.45$ and $\mu_{BC} = 0$. You want to remove the towel by moving $A$ to a maximum of $5\ \mathrm{cm}$ from the starting point, without touching it. What is the minimum force $F$ to pull $C$ to achieve this? The force applied horizontally is assumed to be constant over time and the towel remains entirely on the table during its application.
-
 
 The following is the list of the measurement units: The following information is provided:
 
@@ -230,7 +226,6 @@ In un grande recipiente aperto superiormente e pieno di acqua fino all'altezza d
 
 *Si ricorda che:* $1\ \mathrm{bar} = 10^5\ \mathrm{Pa}$.
 
-
 **Unità di misura:** $\mathrm{cm^3}$. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -253,7 +248,6 @@ In un grande recipiente aperto superiormente e pieno di acqua fino all'altezza d
 In a large container open above and filled with water up to $20\ \mathrm{cm}$ from the bottom, a glass vial of $2.4\ \mathrm{g}$ mass and containing a volume of $V_0$ air is placed, as shown in Figure 1. The vial is very wide and has a negligible height compared to that of water. The bottle is placed on the bottom of the container, the container facing downwards, and a long period of time is expected. Next, the whole is placed under a stainless steel glass bell and the pressure inside is very slowly reduced from atmospheric to $0.763\ \mathrm{bar}$, observing that the vial is detached from the bottom as soon as this pressure is reached. The environmental conditions surrounding the glass bell shall not change during the process. Assuming that no air was leaked from the vial during the experiment, $V_0$ is calculated knowing that the glass density is $2.55\ \mathrm{g/cm^3}$ and that the air density in the laboratory is $0.001\ \mathrm{g/cm^3}$.
 
 *Si ricorda che:* $1\ \mathrm{bar} = 10^5\ \mathrm{Pa}$.
-
 
 **Unità di misura:** $\mathrm{cm^3}$. **Precisione richiesta:** 0.5%.
 
@@ -281,7 +275,6 @@ In a large container open above and filled with water up to $20\ \mathrm{cm}$ fr
 
 In un piccolo recipiente di forma cilindrica, chiuso sul fondo e con raggio di base di $2.00\ \mathrm{cm}$, sono presenti due pistoni, che lo dividono in due sezioni non comunicanti ($A$ e $B$), come in figura. I pistoni sono privi di massa e possono scorrere senza attrito, rimanendo perpendicolari all'asse del cilindro; il trasferimento di calore attraverso pistoni e pareti del recipiente è trascurabile. Si pone il recipiente in un laboratorio circondato da aria alla pressione atmosferica. Inizialmente ciascuna delle due sezioni contiene lo stesso volume $V_0$ di gas alla temperatura $20\ ^\circ\mathrm{C}$ e i pistoni sono in equilibrio meccanico. Il gas in $A$ è monoatomico mentre il gas in $B$ è biatomico. Quanto vale la massa $M$ che, posta sul pistone superiore, produce una differenza di temperatura tra le sezioni $A$ e $B$ pari a $30\ ^\circ\mathrm{C}$ quando l'equilibrio meccanico viene nuovamente realizzato?
 
-
 **Unità di misura:** kg. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -302,7 +295,6 @@ In un piccolo recipiente di forma cilindrica, chiuso sul fondo e con raggio di b
 The following is the list of the types of products which are subject to the approval procedure:
 
 In a small cylindrical container, closed at the bottom and with a base radius of $2.00\ \mathrm{cm}$, there are two pistons, which divide it into two non-communicating sections ($A$ and $B$), as shown in Figure 1. Pistons are massless and can flow without friction, remaining perpendicular to the cylinder axis; heat transfer through piston and container walls is negligible. Place the container in a laboratory surrounded by air at atmospheric pressure. Initially each of the two sections contains the same volume $V_0$ of gas at $20\ ^\circ\mathrm{C}$ temperature and the pistons are in mechanical equilibrium. The gas in $A$ is monoatomic while the gas in $B$ is biatomic. What is the mass $M$ which, when placed on the upper piston, produces a temperature difference between the $A$ and $B$ sections equal to $30\ ^\circ\mathrm{C}$ when the mechanical balance is restored?
-
 
 The unit of measurement:  kg. The following information is provided:
 
@@ -530,8 +522,6 @@ Il fabbisogno di ossigeno medio di una persona adulta può essere calcolato cons
 
 
 <div class="qlang-split" data-lang="en"></div>
-
-The following information is provided for in the Annex to this Regulation:
 
 The average oxygen requirement of an adult can be calculated by taking into account that under normal conditions, $25\%$ of the oxygen present is removed from a breath of air (of a standard composition). Estimate how long an adult consumes $10\%$ of oxygen in a side cubic room of $3\ \mathrm{m}$, isolated from the outside world.
 

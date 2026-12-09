@@ -1136,7 +1136,7 @@ Calculate the distance *d* (in m). Show the main steps of your calculation.
 
 <div class="qlang-split" data-lang="it"></div>
 
-[6 punti] Gli smartphone possono essere utilizzati per eseguire semplici esperimenti relativi al suono. Ci sono varie app che registrano l'intensità di un segnale audio. Un'app (WaveEditorTM qui) visualizza il segnale audio sotto forma di un'onda, la cui amplitudine è proporzionale alla altezza del segnale audio.
+[6 punti] Gli smartphone possono essere utilizzati per eseguire semplici esperimenti relativi al suono. Ci sono varie app che registrano l'intensità di un segnale audio. Un'app (WaveEditorTM qui) visualizza il segnale audio sotto forma di un'onda, la cui ampiezza è proporzionale alla altezza del segnale audio.
 
 <!--fig:start-->
 **Quesito 20**

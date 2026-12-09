@@ -222,14 +222,14 @@ Consider a slinky (i.e. a flexible open spring) suspended from its top and at re
 
 **Falling Slinky** (Martin van Exter  Leiden University)
 
-Considerate un slinky (cioè: una molla aperta flessibile) sospesa dalla sua parte superiore e in riposo. Quando si libera la parte superiore, l'evoluzione temporale della griglia è affascinante, come mostrato nella serie di immagini qui sotto. Per descrivere questo fenomeno, consideriamo un idealista slinky uniforme di massa $m$, e lunghezza di riposo trascurabile, per il quale ogni segmento obbedisce alla legge di Hooke (forza $\propto$ estensione): $F = kL$. Considereremo sia la sua forma statica che la sua evoluzione dinamica nella caduta libera.
+Considerate un slinky (cioè: una molla aperta flessibile) sospesa dalla sua parte superiore e in riposo. Quando si libera la parte superiore, l'evoluzione nel tempo dello slinky è sorprendente, come mostrato nella serie di immagini qui sotto. Per descrivere questo fenomeno, consideriamo uno slinky ideale e uniforme di massa $m$, e lunghezza di riposo trascurabile, per il quale ogni segmento obbedisce alla legge di Hooke (forza $\propto$ estensione): $F = kL$. Considereremo sia la sua forma statica che la sua evoluzione dinamica nella caduta libera.
 
 > ![[PLANCKS_2015_p3_f1.png]]
 > *Figura 1.*
 
-**(3.1)** *[1 punto] * Descrivere la forma (verticale) del pendolo in riposo (quadro sinistro). Suggerimento: indicare i punti sul slinky con una variabile senza dimensioni $x$, che va da $x = 0$ in basso a $x = l$ in alto e descrivere la sua forma specificando l'altezza $L(x)$ di ogni segmento sopra il fondo del slinky.
+**(3.1)** *[1 punto] * Descrivere la forma verticale dello slinky a riposo (quadro sinistro). Suggerimento: indicare i punti dello slinky con una variabile adimensionale $x$, che va da $x = 0$ in basso a $x = l$ in alto e descrivere la sua forma specificando l'altezza $L(x)$ di ogni segmento sopra il fondo del slinky.
 
-**(3.2)** *[1 punto] * Spiegare in parole perché il pesce si comporta come fa quando cade.
+**(3.2)** *[1 punto] * Spiegare in parole perché lo slinky si comporta così mentre cade.
 
 **(3.3)** *[1 punto] * Quanto tempo ci vorrà prima che la parte superiore del slinky raggiunga il fondo del slinky? Come si confronta questo risultato con il tempo di caduta di un piccolo oggetto che cade dalla stessa altezza $L$?
 

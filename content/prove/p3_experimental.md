@@ -1,5 +1,5 @@
 ---
-title: Spagna 2020 · Prova 3 · Campo magnetico terrestre
+title: Spagna · Prova 3 · Campo magnetico terrestre
 tipo: prova
 tags:
   - kg/prova
@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -59,7 +59,7 @@ function of .
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/battery,object/coil,topic/magnetism"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/battery,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -165,7 +165,7 @@ Potentiometer Compass Milliammeter Battery Helmholtz Coil Pair Helmholtz Coil Pa
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -202,7 +202,7 @@ Potentiometer Compass Milliammeter Battery Helmholtz Coil Pair Helmholtz Coil Pa
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -248,7 +248,7 @@ on the order axis.
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -285,7 +285,7 @@ on the order axis.
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -322,7 +322,7 @@ on the order axis.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/coil,topic/magnetism"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/coil,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -362,7 +362,7 @@ horizontal magnetic field, BH, at the location where the measurements have been 
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -411,7 +411,7 @@ P3 Solution
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2020 · Prova 3 · Campo magnetico terrestre — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna · Prova 3 · Campo magnetico terrestre — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,topic/magnetism"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

@@ -216,7 +216,7 @@ dove $\psi$ è una funzione a valori reali appropriata che soddisfa le condizion
 
 (h) Dimostra che la funzione $f(z) = \frac{i(1 - z)}{(1 + z)}$ mappa il cerchio unitario $\mathcal{C}$, centrato nell'origine, sulla retta reale e l'interno del cerchio su $\mathcal{H}$. Determina l'inversa $g$ della funzione $f$ e spiega perché esiste una corrispondenza biunivoca tra i punti delimitati da $\mathcal{C}$ e $\mathcal{H}$.
 
-(i) Determinare il potenziale elettrostatico nella regione compresa tra un'asta infinita di densità di carica $\lambda$ e una guscio cilindrico conduttore concentrico messo a terra, di raggio $R$.
+(i) Determinare il potenziale elettrostatico nella regione compresa tra un'asta infinita di densità di carica $\lambda$ e un guscio cilindrico conduttore concentrico messo a terra, di raggio $R$.
 
 (j) Ora si consideri la stessa sbarra infinita sospesa sopra una piastra conduttrice a potenziale di riferimento zero, a un'altezza di $h$. Utilizzando i risultati ottenuti per le domande (h) e (i), si ricavi il potenziale elettrostatico $\phi$ nella regione sopra la piastra.
 

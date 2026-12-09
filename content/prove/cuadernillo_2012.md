@@ -287,7 +287,6 @@ q)
  
 OAF 2012 - 8
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p04_f1.png]]
 ![[cuadernillo_2012_p05_f2.png]]
@@ -497,7 +496,6 @@ q)
  
 OAF 2012 - 8
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p04_f1.png]]
 ![[cuadernillo_2012_p05_f2.png]]
@@ -705,7 +703,6 @@ q)
 
  
 OAF 2012 - 8
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p04_f1.png]]
@@ -1021,7 +1018,6 @@ Parte 4.
  
 OAF 2012 - 14
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p08_f1.png]]
 ![[cuadernillo_2012_p09_f2.png]]
@@ -1247,7 +1243,6 @@ Parte 4.
  
 OAF 2012 - 14
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p08_f1.png]]
 ![[cuadernillo_2012_p09_f2.png]]
@@ -1471,7 +1466,6 @@ Part 4.
 
  
 OAF 2012 - 14
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p08_f1.png]]
@@ -2812,8 +2806,6 @@ Problemas Teóricos
 
  
 OAF 2012 - 45
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -5658,8 +5650,6 @@ F
  
 OAF 2012 - 52
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -5912,8 +5902,6 @@ Desde lo alto de un acantilado se deja caer una piedra, 2 seg después desde el
 mismo lugar se lanza otra piedra con una velocidad de 30 m/seg. Si ambas 
 golpean el piso simultáneamente, calcular la altura del acantilado.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -5929,8 +5917,6 @@ San Salvatore di Jujuy.
 Da un'alta scogliera si lascia cadere una pietra, 2 secondi dopo dal
 In questo stesso luogo, viene lanciato un'altra pietra a una velocità di 30 m/sec. Se entrambi
 Colpiscono il pavimento contemporaneamente, calcolano l'altezza del crinale.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -5970,8 +5956,6 @@ a) Calcular el volumen del corcho.
 b) Explicar cómo se comportaría el conjunto corcho-piedra si se lo colocara 
 en un recipiente sólo con aceite. 
 c) Ídem al anterior, sólo con agua.
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -6035,8 +6019,6 @@ a) La aceleración del sistema.
 b) La tensión de la cuerda. 
 c) La aceleración y la tensión si el coeficiente de rozamiento entre los 
 bloques y el plano vale 0,2.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -6145,8 +6127,6 @@ batería con f.e.m. de 6.0 V y resistencia interna de 1.8  .
  
 Estime la resistencia R del resistor variable necesaria para limitar la corriente a 
 0.82 A.
-
-
 
 **Topic:** [[Electrostatics]], [[Circuits]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -6317,8 +6297,6 @@ c. La masa del autobús es de 8.5 ×103 kg. Determine el ritmo de incremento de
 la energía potencial gravitatoria del autobús. 
 d. Utilizando su respuesta de c. y los datos de b., estime el módulo de las 
 fuerzas de resistencia que actúan sobre el autobús.
-
-
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -6528,7 +6506,6 @@ iii. determinar el calor latente de fusión del hielo.
  
 OAF 2012 - 57
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p57_f2.png]]
 <!--fig:end-->
@@ -6596,7 +6573,6 @@ kg−1K−1. Utilizzi questi dati e i dati del grafico per i. dedurre che l'ener
  
 OAF 2012 - 57
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p57_f2.png]]
 <!--fig:end-->
@@ -6614,19 +6590,7 @@ PT18. Colegio San Jorge
 
 A. The diagram shows how the pressure p varies as a function of the volume V of an ideal gas undergoing a cyclic change of state.
 
-
 OAF 2012 - 56
-
-
-
-
-
-
-
-
-
-
-
 
 AB and CD are adiabatic changes of state. The pressure at point B is 1.8
 ×105 Pa and the change in the volume of the gas between B and C is 4.8 ×10– 4 m3.
@@ -6659,7 +6623,6 @@ b. The mass of the ice is 0.25 kg and the specific heat capacity of water is 420
 Use these data and the data from the graph to i. deduce that energy is supplied to the ice at a rate of about 530 W.
 ii. determine the specific heat capacity of the ice.
 iii. determine the latent heat of fusion of the ice.
-
 
 OAF 2012 - 57
 
@@ -6760,8 +6723,6 @@ cabeza abajo en lo alto del rizo.
 c) La velocidad de la vagoneta en 
 la parte más alta del rizo.
 
-
-
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -6841,8 +6802,6 @@ electrón.
 
  
 OAF 2012 - 58
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -7155,8 +7114,6 @@ sea horizontal, si el objeto lleva 0,2 segundos de caída.
 f) Calcular el alcance horizontal y la altura máxima para ángulos de 14° y 
 de 20°.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7390,8 +7347,6 @@ e) Repita el punto c), considerando que entre el bloque y la pendiente hay
 un coeficiente de rozamiento μ=0.8 
 Datos: g=9.8m/s2
 
-
-
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7492,7 +7447,6 @@ Figura 1
  
 OAF 2012 - 62
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p61_f1.png]]
 <!--fig:end-->
@@ -7532,7 +7486,6 @@ H h 30º Figura 1 70 cm 200 cm2
  
 OAF 2012 - 62
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p61_f1.png]]
 <!--fig:end-->
@@ -7559,21 +7512,11 @@ The gas continues to be heated until it reaches a temperature of 250ºC.
 e) Calculate the displacement of the piston and the pressure inside the gas
 Data: 1atm=1013hPa; R=0.082 l.atm/mol.K
 
-
-
-
-
-
-
-
-
-
 H h
 30º
 Figure 1
 70 cm
 200 cm2
-
 
 OAF 2012 - 62
 
@@ -7744,8 +7687,6 @@ h) Calcular el porcentaje de energía que se disipó en forma de calor.
  
 OAF 2012 - 63
 
-
-
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7850,7 +7791,6 @@ C I  Determine el coeficiente de expansión lineal del vidrio pirex
     II Si el coeficiente del vidrio común es 9 * 10-6, explique porque este no se 
 utiliza comúnmente en el laboratorio.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p63_f1.png]]
 <!--fig:end-->
@@ -7883,7 +7823,6 @@ Se si introduce il cilindro in una vasca contenente una miscela di acqua e vapor
  
 C I Determinare il coefficiente di dilatazione lineare del vetro Pyrex. II Se il coefficiente del vetro comune è 9 × 10⁻⁶, spiegare perché questo non viene comunemente utilizzato in laboratorio.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p63_f1.png]]
 <!--fig:end-->
@@ -7914,7 +7853,6 @@ Helium Oxygen Grams/Mol (approx.) 4 32
 The cylinder is placed in a tank containing a mixture of water and steam in thermal equilibrium; after several minutes, the length of the cylinder is 1.0002688 Lo.
  
 C I Determine the linear expansion coefficient of Pyrex glass. II If the coefficient for ordinary glass is 9 × 10⁻⁶, explain why ordinary glass is not commonly used in the laboratory.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p63_f1.png]]
@@ -8103,8 +8041,6 @@ peso sobre la balsa, a lo sumo permiten que la superficie de la balsa
 quede rasante con la superficie del agua (supuesta quieta, en calma), 
 pero sin mojar la carga. Esquematice la situación. 
 d) ¿Qué presión ejerce la balsa sin la carga sobre la superficie del agua?
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -8601,7 +8537,6 @@ IV) Si se entrega a la barra inicial una cantidad de calor entre C y D
 habrá una parte de los 100g de estaño en estado líquido y la otra 
 parte en estado gaseoso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p67_f1.png]]
 <!--fig:end-->
@@ -8647,7 +8582,6 @@ ai 2500ºC
 e) Determina la quantità di calore necessaria affinché il materiale si trovi
 nei punti: A, B, C, D ed E f) Rispondi a quali delle seguenti affermazioni sono vere e a quali sono false I) Il valore C è la quantità di calore necessaria per far evaporare la barra iniziale II) Il valore D è la quantità di calore necessaria per far evaporare lo stagno liquido a 2270º°C III) La differenza B-A è il calore latente di fusione IV) Se alla barra iniziale viene fornita una quantità di calore compresa tra C e D, una parte dei 100 g di stagno sarà allo stato liquido e l'altra parte sarà allo stato gassoso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p67_f1.png]]
 <!--fig:end-->
@@ -8665,24 +8599,8 @@ PT37. Instituto Privado Lucio V. Mansilla
 
 Given the following graph representing the changes produced in a 100 g tin bar by the action of heat
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 a) Using the coefficient tables (Annex 1) complete the temperatures missing in the graph
 b) Find the heat necessary to bring the bar to the melting temperature.
-
 
 OAF 2012 - 68
 c) Find the heat necessary to melt the bar
@@ -8723,7 +8641,6 @@ constante.
 c- El tiempo que tardó en bajar el primer plano inclinado. 
 d- Hasta que altura del segundo plano inclinado logró subir.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p68_f1.png]]
 <!--fig:end-->
@@ -8741,7 +8658,6 @@ PT38. Instituto Privado Lucio V. Mansilla Caleufú, La Pampa.
  
 Nel grafico della figura, si deve tenere conto che h=20 m. E la sfera ha una massa di 45 kg. La lunghezza del piano orizzontale è di 50 m. Il piano inclinato con angolo di 30º misura 10 m. Con questi dati, determinare: a- La velocità della sfera al raggiungimento della base della prima pendenza. b- Il tempo impiegato per percorrere il piano orizzontale a velocità costante. c- Il tempo impiegato per scendere il primo piano inclinato. d- Fino a quale altezza del secondo piano inclinato è riuscita a salire.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p68_f1.png]]
 <!--fig:end-->
@@ -8757,7 +8673,6 @@ Nel grafico della figura, si deve tenere conto che h=20 m. E la sfera ha una mas
 PT38. Lucio V. Mansilla Private Institute, Caleufú, La Pampa.
  
 In the diagram in the figure, it should be taken into account that h=20 m, and the sphere has a mass of 45 kg. The length of the horizontal plane is 50 m. The inclined plane with an angle of 30º measures 10 m. Using this data, determine: a- The speed of the sphere when it reaches the foot of the first incline. b- The time it took to travel along the horizontal plane at constant speed. c- The time it took to descend the first inclined plane. d- The height on the second inclined plane to which it managed to rise.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p68_f1.png]]
@@ -8886,7 +8801,6 @@ horizontal y vertical de su velocidad cuando fue golpeada? c)¿ Cual era su
 velocidad en el instante en que fue recogida? d)¿Bajo qué ángulo sobre la 
 horizontal salió despedida por el bate? (Despreciar la resistencia del aire)
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p69_f1.png]]
 <!--fig:end-->
@@ -8904,7 +8818,6 @@ PT39. Instituto María Auxiliadora Comodoro Rivadavia, Chubut.
  
 Una palla da baseball viene colpita da una mazza e, 3 s più tardi, viene raccolta a 30 m di distanza. a) Se la palla si trovava a 1 m sopra il terreno sia al momento dell'impatto sia al momento della raccolta, qual è stata l'altezza massima raggiunta nel suo percorso, misurata rispetto al terreno? b) Quali sono stati i componenti orizzontale e verticale della sua velocità al momento dell'impatto? c) Qual era la sua velocità nell'istante in cui è stata raccolta? d) Con quale angolo rispetto all'orizzontale è stata scagliata dalla mazza? (Si trascuri la resistenza dell'aria)
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p69_f1.png]]
 <!--fig:end-->
@@ -8920,7 +8833,6 @@ Una palla da baseball viene colpita da una mazza e, 3 s più tardi, viene raccol
 PT39. Instituto María Auxiliadora, Comodoro Rivadavia, Chubut.
  
 A baseball is struck by a bat, and 3 s later it is caught 30 m away. a) If the ball was 1 m above the ground when it was struck and when it was caught, what was the maximum height it reached in its trajectory, measured relative to the ground? b) What were the horizontal and vertical components of its velocity when it was struck? c) What was its velocity at the instant it was caught? d) At what angle above the horizontal was it launched by the bat? (Neglect air resistance)
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p69_f1.png]]
@@ -9324,7 +9236,6 @@ Datos:
 g = 9,8 m/s2                   R = 0,082 atm.l/mol.K = 8,314 J/mol.K  
 1atm = 101300 Pa         Densidad del mercurio = 13500 Kg/m3
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p71_f1.png]]
 ![[cuadernillo_2012_p72_f2.png]]
@@ -9376,7 +9287,6 @@ Per tutti i calcoli, si assuma che: * La lunghezza dei rami è sufficientemente 
  
 Dati: g = 9,8 m/s2 R = 0,082 atm·l/mol·K = 8,314 J/mol·K 1 atm = 101300 Pa Densità del mercurio = 13500 kg/m3
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p71_f1.png]]
 ![[cuadernillo_2012_p72_f2.png]]
@@ -9414,11 +9324,8 @@ c) the temperature the gas reaches in this process (T1)
 After some time, it is observed that the system again reaches thermal equilibrium with the environment, returning to the initial temperature (T0).
 The situation in figure 3 remains.
 
-
-
 Figure 1
 Figure 2
-
 
 OAF 2012 - 73
 Calculate:
@@ -9570,8 +9477,6 @@ Datos:
 Masa de la tierra = 5,97.1024 kg  
 Constante de gravitación universal G = 6,67.10-11 Nm2/kg2 
 Masa de la luna = 7,349.1022 kg
-
-
 
 **Topic:** [[Gravitation]], [[Conservation of Momentum]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -10404,7 +10309,6 @@ Fig 2.1
  
 a) Determine la rapidez de rotación de la bola.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p77_f1.png]]
 <!--fig:end-->
@@ -10484,7 +10388,6 @@ Fig. 2.1
  
 a) Determina la velocità angolare di rotazione della sfera.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p77_f1.png]]
 <!--fig:end-->
@@ -10562,7 +10465,6 @@ OAF 2012 - 79 constant v in a horizontal circle of radius r = 0.33 m. The string
 Fig. 2.1
  
 a) Determine the rotational speed of the ball.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p77_f1.png]]
@@ -10661,7 +10563,6 @@ inicial de la partícula
 Para la partícula cuando pasa por la placa.  
 Cociente = ….............................................
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p79_f3.png]]
 <!--fig:end-->
@@ -10722,7 +10623,6 @@ Fig. 2.2
  
 Determinare il quoziente: Quantità di moto finale della particella / Quantità di moto iniziale della particella, per la particella quando passa attraverso la piastra. Quoziente = ….............................................
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p79_f3.png]]
 <!--fig:end-->
@@ -10781,7 +10681,6 @@ Fig. 2.2
 (i) In Fig. 2.2, indicate the direction of the particle's motion with an arrow. (ii) On either side of the plate, the particle's path has different radii: 7.4 cm and 5.7 cm.
  
 Determine the quotient: final momentum of the particle / initial momentum of the particle for the particle as it passes through the plate. Quotient = ….............................................
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p79_f3.png]]
@@ -11215,7 +11114,6 @@ momento?
 d) Realiza un gráfico de la posición en función del tiempo para ambos 
 móviles.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p82_f1.png]]
 <!--fig:end-->
@@ -11245,7 +11143,6 @@ momento?
 d) Realizza un grafico della posizione in funzione del tempo per entrambi
 mobili.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p82_f1.png]]
 <!--fig:end-->
@@ -11264,7 +11161,6 @@ PT63. Escuela Nacional Ernesto Sábato
  Tandil, Buenos Aires.
 
 A driver, upon overtaking a motorcyclist, realizes that it is a friend and instantly (reaction time is neglected) applies the brakes. The necessary information is contained in the graph of v (as a function of t), in which the stopwatch has been started at the instant in which the car overtakes the motorcycle.
-
 
 OAF 2012 - 83
 a) Four seconds after the car passes the motorcycle, who is ahead?, or are they together?
@@ -11574,7 +11470,6 @@ Figura 2: Aceleración de la bola en función de la corriente (para    )
  
 OAF 2012 - 86
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p84_f1.png]]
 <!--fig:end-->
@@ -11685,7 +11580,6 @@ Figura 2: Accelerazione della palla in funzione della corrente (per )
  
 OAF 2012 - 86
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p84_f1.png]]
 <!--fig:end-->
@@ -11704,41 +11598,15 @@ PT66. Philips Technical School Argentina
 Levitating objects.
 Figure 1 shows a physical system that allows metallic objects to levitate. This system consists of an electromagnet powered by a voltage source. By varying the voltage in the circuit, the finite solenoid generates a magnetic field that varies with time and with position. Said
 
-
 OAF 2012 - 84 magnetic field produces a force on the metallic ball causing it to levitate.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Figure 1: Representative image of the system
 
 Where      is the supply voltage,      is the current flowing through the circuit,    is the resistance of the solenoid,    is the inductance of the solenoid, is the equilibrium distance of the ball,    is the mass of the metallic ball, is the magnetic force on the metallic ball,     is the weight of the metallic ball due to gravity and    is gravity.
 
-
-
-
-
-
 Supply equilibrium
 
 Equilibrium position
-
-
 
 a) Obtain the expression for the magnetic field inside a solenoid (at points far from its ends). Assume that the turns are equidistant, that the number of turns is  , that the length of the solenoid is   and that the relative permeability of the material is   .
  
@@ -11746,14 +11614,7 @@ b) Assume that you have the system of Figure 1 and that it has a weight   . If a
 
 c) The magnetic force on the ball can be approximated as a function of the circuit current according to:
 
-
-
-
-
-
-
 Where   is the distance between the center of the ball and the end of the electromagnet (see current direction and reference axis in Figure 1). Knowing that at the equilibrium point of the metal ball, the supply voltage is    and the position of the ball relative to the end of the electromagnet is   , obtain the expression for
-
 
 OAF 2012 - 85 the constant    as a function of   ,   ,   ,    and   . Using the data of the problem, calculate    .
 
@@ -11766,32 +11627,7 @@ f) Assume that the system is at its equilibrium position with
        . At      a 0.5V step begins, that is,              .
 Obtain the expression for the acceleration of the ball as a function of time using the result from point (5).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figure 2: Acceleration of the ball as a function of current (for    )
-
 
 OAF 2012 - 86
 
@@ -11906,7 +11742,6 @@ Diagrama de los coeficientes de sustentación y arrastre
  
 OAF 2012 - 88
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p87_f1.png]]
 <!--fig:end-->
@@ -11981,7 +11816,6 @@ Diagramma dei coefficienti di portanza e di resistenza
  
 OAF 2012 - 88
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p87_f1.png]]
 <!--fig:end-->
@@ -12028,7 +11862,6 @@ The force on the sail has two components: the drag force, parallel to the wind d
 
 To test the sail, Jack gets into the boat and orients it in a northerly direction, while the wind blows from the west at 35 km/h, and sets the sail at an angle of 30º with respect to the wind.
 
-
 OAF 2012 - 87
 g) What is the initial acceleration of the boat? Assume that it can only move forward, that is, it CANNOT slide sideways.
  
@@ -12045,21 +11878,7 @@ Jack's height: 1.78 m
 The center of mass of a man is located at 56% of his height.
 The centroid of a right triangle is located where the following figure shows
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 Diagram of the lift and drag coefficients
-
 
 OAF 2012 - 88
 
@@ -12231,8 +12050,6 @@ Figura 3
  
  
 Figura 4
-
-
 
 **Topic:** [[Geometric Optics]], [[Modern-Quantum Physics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Snell's Law (metodo)|Snell's Law]]
@@ -12516,7 +12333,6 @@ debe construirse el punto donde se aplicará la tensión?
 Datos    = 1,18 kg/m³ 
 g = 9,8 m/s²
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p91_f2.png]]
 <!--fig:end-->
@@ -12571,7 +12387,6 @@ g) Il punto in cui si applica la tensione dipende dall'assetto del deltaplano. S
  
 Dati  = 1,18 kg/m³ g = 9,8 m/s²
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p91_f2.png]]
 <!--fig:end-->
@@ -12615,14 +12430,6 @@ a) Draw the free-body diagram for the flat kite in flight at an angle  and he
 
 To fly it, Benjamín and Franco hold the kite at 15 with respect to the horizontal as shown in the figure. The wind speed at the surface is v = 10 km/h.
 
-
-
-
-
-
-
-
-
 b) At what speed do they need to run (against the wind) to make the kite take off?
 
  
@@ -12634,12 +12441,6 @@ f) In full flight the string is cut; the kite loses its aerodynamic qualities, a
 
 The forces on the kite are not applied at the same point. The
 Weight force is applied at the center of gravity (Cg), which, since it is built homogeneously, will be at the geometric center. The aerodynamic forces are applied at the center of pressure (Cp), whose location depends on the inclination of the kite and is given by the following graph.
-
-
-
-
-
-
 
 g) The point where the tension is applied depends on the assembly of the kite.
 If it is desired that the kite fly with an inclination of 50, where should the point where the tension will be applied be built?
@@ -12806,8 +12607,6 @@ Densidad del agua: 1 g/cm³
 
  
 OAF 2012 - 94
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -13032,7 +12831,6 @@ A
 
 
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p93_f2.png]]
 <!--fig:end-->
@@ -13090,8 +12888,6 @@ Supponiamo che un treno funzioni in questo modo. Un passeggero sale sul treno, c
 10 C
  (che possono essere generati per elettrostatica). Se l'uomo misura 1,6 metri.
 g) Cosa succederà a lui quando il treno raggiunge i 450 km/h?
-
-
 
 OAF 2012 - 95
 Inoltre l'organizzazione mondiale della sanità, non raccomanda l'esposizione umana a campi magnetici superiori a 100 µT.
@@ -13177,8 +12973,6 @@ with a charge of —
 man is 1.6 meters tall.
 g) What will happen to him when the train reaches 450 km/h?
 
-
-
 OAF 2012 - 95
 In addition, the World Health Organization does not recommend human
 exposure to magnetic fields greater than 100 µT.
@@ -13191,7 +12985,6 @@ Tm
 A
 
 
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p93_f2.png]]
@@ -13244,8 +13037,6 @@ máxima. ¿Es ésto verdad?
 f) ¿Cuánto vale la fuerza de roce entre el pavimento de la curva y las 
 ruedas del segundo automóvil? 
 g) Determine la pérdida de energía cinética en el choque.
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -13779,7 +13570,6 @@ para que el sistema permanezca en equilibrio con el mismo valor de la
 relación   
   encontrada en el inciso anterior?
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p96_f1.png]]
 <!--fig:end-->
@@ -13841,7 +13631,6 @@ A che altezza deve essere immerso il primo cilindro?
 
  
 OAF 2012 - 99 affinché il sistema rimanga in equilibrio con lo stesso valore del rapporto trovato nel comma precedente?
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p96_f1.png]]
@@ -14155,8 +13944,6 @@ a) Debemos determinar los valores de la intensidad en cada unas de la
 mallas (I1, I2 y I3) para saber si el circuito esta en buenas condiciones  
 b) Y que ocurre con las intensidades cuando el se abre el interruptor (Int.) 
 c) calcular el VABCDE
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -14565,7 +14352,6 @@ Calor específico molar del oxígeno a presión constante: 29.40 J mol-1C-1
 Calor específico molar del oxígeno a volumen constante: 21.10 J mol-1C-1 
 Constante Universal de los Gases: 8.314 J.mol-1.K-1
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p102_f1.png]]
 <!--fig:end-->
@@ -14599,7 +14385,6 @@ Acqua
 
  
 OAF 2012 - 103 Coefficiente di dilatazione lineare della gomma: 8x10-6 C-1 Calore specifico della gomma: 2010 J kg-1 C-1 Calore specifico dell'acqua: 4180 J kg-1 C-1 Calore specifico molare dell'ossigeno a pressione costante: 29.40 J mol-1 C-1 Calore specifico molare dell'ossigeno a volume costante: 21.10 J mol-1 C-1 Costante universale dei gas: 8.314 J.mol-1.K-1
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p102_f1.png]]
@@ -14648,7 +14433,6 @@ Coefficient of expansion of water: 25x10-5C-1
 O2
 
 Water
-
 
 OAF 2012 - 103
 Coefficient of linear expansion of rubber: 8x10-6C-1
@@ -14831,8 +14615,6 @@ V = 2 2 r2 R (ver figura).
 Calcular las dimensiones r y R, teniendo en cuenta que el torso de un adulto 
 medio tiene un ancho aproximado de 45 [cm].
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -14946,7 +14728,6 @@ f) Demostrar en forma teórica (sin utilizar datos numéricos), y suponiendo
 que m1 está a punto de deslizarse hacia arriba, que el coeficiente de 
 fricción estático del caso de la figura es:
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p104_f1.png]]
 <!--fig:end-->
@@ -14971,9 +14752,6 @@ Supponiamo inoltre che m2=0 [kg] e
 Ɵ= 40º.
 Realizzare un diagramma di corpo libero con tutte le forze che agiscono sulla persona.
 Si trascurano il peso della corda e l'attrito tra questa e la carrucola.
-
-
-
 
 OAF 2012 - 105
 b) Calcolare e dimostrare numericamente se la persona scivola lungo il piano tenendo conto di tutti i dati del punto precedente.
@@ -15003,9 +14781,6 @@ We also assume that m2=0 [kg] and
 Ɵ= 40º.
 Draw a free-body diagram with all the forces acting on the person.
 The weight of the rope and the friction between it and the pulley are neglected.
-
-
-
 
 OAF 2012 - 105
 b) Calculate and demonstrate numerically whether the person slides down the plane taking into account all the data from the previous part.
@@ -15201,8 +14976,6 @@ del agua. Se pide:
 h) encontrar la relación matemática entre las dos alturas y explicar. 
 i) Calcular la altura que se encuentra debajo del agua sabiendo que la 
 densidad del cuerpo es 0,62g/cm3  y el radio del cilindro es de 5 cm.
-
-
 
 **Topic:** [[Conservation of Energy]], [[Fluid Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -15669,8 +15442,6 @@ c) Calcula la diferencia de potencial en los extremos del generador.
 d) Calcula la diferencia de potencial en extremos de cada una de las 
 resistencias y el valor de la intensidad que las atraviesa.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -15695,8 +15466,6 @@ b) Calcola l'intensità I del corrente che attraversa il circuito.
 c) Calcola la differenza di potenziale nelle estremità del generatore. 
 d) Calcola la differenza di potenziale a fine di ciascuna delle
 le resistenze e il valore dell'intensità che le attraversa.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -16332,8 +16101,6 @@ salida Vi la misma para todos los objetos? De su expresión. Ajuste la
 expresión genérica del punto de impacto para que funcione con el 
 nuevo mecanismo.
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -16465,7 +16232,6 @@ que la corriente deberá pasar por cada espira.
  
 g. Calcule la corriente que circula con módulo y fase.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p112_f1.png]]
 <!--fig:end-->
@@ -16514,7 +16280,6 @@ Se si rimette il sistema in quiete, le piastre vengono sostituite con altre più
  
 g. Calcoli la corrente che circola, con modulo e fase.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p112_f1.png]]
 <!--fig:end-->
@@ -16561,7 +16326,6 @@ f. Plate voltage as a function of time, and plot it.
 The system is brought to rest again, and the plates are replaced with more massive plates of mass m such that, at all times, the electrostatic force between the plates is negligible compared with the weight. A variable voltage Vi = 2 V·sin(1000·t·1/s) is applied between the lower plate and the coil turn closest to the ceiling. The turns of the spring do not touch one another, so the current must pass through each turn.
  
 g. Calculate the current, giving its magnitude and phase.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p112_f1.png]]
@@ -16656,7 +16420,6 @@ respecto a la horizontal. Y si la barra sobresale 12 metros de la muralla.
 e. Grafique la fuerza que deben hacer los bueyes en función del ángulo de 
 inclinación de la barra con respecto al piso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p113_f1.png]]
 ![[cuadernillo_2012_p114_f2.png]]
@@ -16722,7 +16485,6 @@ Finalmente Archimede opta per il progetto che appare nella figura. Se inizialmen
 e. Graficare la forza che i buoi devono esercitare in funzione dell'angolo di
 Inclinazione della barra rispetto al pavimento.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p113_f1.png]]
 ![[cuadernillo_2012_p114_f2.png]]
@@ -16786,7 +16548,6 @@ Finally, Archimedes opts for the design shown in the figure. Suppose initially t
  
 e. Graph the force that the oxen must exert as a function of the angle of
 Inclination of the bar relative to the floor.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p113_f1.png]]
@@ -17326,7 +17087,6 @@ OAF 2012 - 118
 4) Si todas los resistores fueran iguales a un valor generico  `R` calcular el 
 valor de resistencia que ve la fuente expresado en funcion de  `R`
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p118_f1.png]]
 <!--fig:end-->
@@ -17348,7 +17108,6 @@ PT109. Scuola Tecnica Raggio, Città di Buenos Aires.
  
 OAF 2012 - 118 4) Se tutti i resistori fossero uguali a un valore generico `R`, calcolare il valore della resistenza vista dalla sorgente, espresso in funzione di `R`.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p118_f1.png]]
 <!--fig:end-->
@@ -17368,7 +17127,6 @@ PT109. Raggio Technical School, City of Buenos Aires.
 
  
 OAF 2012 - 118 4) If all the resistors were equal to a generic value `R`, calculate the resistance seen by the source, expressed in terms of `R`.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p118_f1.png]]
@@ -17603,7 +17361,6 @@ anteriormente con los resortes individuales.
  
 Escriba su conclusión lo más detalladamente posible.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p121_f2.png]]
 <!--fig:end-->
@@ -17647,19 +17404,10 @@ Per il presente lavoro, si potrebbe prescindere dal segno negativo dell'equazion
  
 Se si considera la forza Fd (positiva) invece di Fr (negativa), la legge di Hooke può essere rappresentata graficamente nel modo seguente:
 
-
-
-
-
-
-
-
-
 dove la pendenza della retta ha lo stesso valore della costante elastica K della molla.
 
 Parte 1:
 Nel presente lavoro si intende che determini sperimentalmente il valore della costante elastica di due molle.
-
 
 OAF 2012 - 121
 Per riuscirci, dovrà sospendere una molla a un supporto, appendervi un carico di peso noto e misurare il valore della deformazione. Entrambi i dati (F; x) dovranno essere registrati in una tabella.
@@ -17730,19 +17478,10 @@ For the present work, the negative sign of the previous equation could be omitte
  
 If the force Fd (positive) is considered instead of Fr (negative), Hooke's law can be represented graphically as follows:
 
-
-
-
-
-
-
-
-
 where the slope of the line has the same value as the spring constant K of the spring.
 
 Part 1:
 In this work, you are expected to experimentally determine the value of the spring constant of two springs.
-
 
 OAF 2012 - 121
 To do this, you must suspend a spring from a support, hang a load of known weight from it, and measure the value of the deformation. Both data (F; x) must be recorded in a table.
@@ -18252,8 +17991,6 @@ De la expresión (2) resulta  = .      F       .
 
  
 OAF 2012 - 126
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -18869,8 +18606,6 @@ k = ………..
  
 OAF 2012 - 130
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -19033,8 +18768,6 @@ transmite energía a la carga.
 
  
 OAF 2012 - 131
-
-
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
@@ -19573,8 +19306,6 @@ c) Determinación de incertezas de medición indirecta
 d) Realización de gráfico F(ΔL) 
 e) Confección de un breve informe, conteniendo análisis y conclusiones
 
-
-
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -19889,8 +19620,6 @@ e) Explique el significado físico de la pendiente de la recta y la ordenada al
 origen de la misma. 
 f) Redacte un informe y sus conclusiones.
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -20135,7 +19864,6 @@ realización de  la experiencia.
  
 OAF 2012 - 138
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p136_f1.png]]
 <!--fig:end-->
@@ -20249,7 +19977,6 @@ Requisiti: Al termine dell'esperienza, dovrà consegnare una relazione scritta c
  
 OAF 2012 - 138
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p136_f1.png]]
 <!--fig:end-->
@@ -20277,7 +20004,6 @@ PE12. Colegio del Carmen y San José(1)
 Heating curve of water.
 Introduction:
 Heat is energy that is transferred from one substance to another by virtue of a temperature difference. The amount of heat that is
-
 
 OAF 2012 - 136 transferred can be determined by measuring the temperature change of a known mass of water that absorbs heat.
 Some liquids heat up more easily than others. Likewise, the greater the amount of the same liquid, the longer the time taken for heating.
@@ -20361,12 +20087,6 @@ At the end of the experiment, you must submit a written report in clear handwrit
  Conclusions:
  Comments you wish to make regarding difficulties related to carrying out the experiment.
 
-
-
-
-
-
-
 OAF 2012 - 138
 
 <!--fig:start-->
@@ -20433,7 +20153,6 @@ conste de :
  Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p138_f1.png]]
 <!--fig:end-->
@@ -20469,7 +20188,6 @@ Procedura: 1- Assemblare il dispositivo secondo la fig. 1; 2- Misurare il peso d
  
 Requisiti: Al termine dell'esperienza, dovrà consegnare una relazione scritta in carattere chiaro, composta da:  Enunciazione del problema  Valori ottenuti dalle misurazioni, tabelle, grafici.  Fonti di errore e analisi di come influenzano il risultato finale.  Risultato sperimentale di quanto richiesto.  Conclusioni  Commenti che desidera formulare riguardo alle difficoltà connesse all'esecuzione dell'esperienza.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p138_f1.png]]
 <!--fig:end-->
@@ -20503,7 +20221,6 @@ List of materials: Universal support, nut, dynamometer, body, ruler
 Procedure: 1- Assemble the device according to Fig. 1; 2- Measure the weight of the body using the dynamometer; 3- Slide the body a vertical distance; 3- Measure the vertical distance traveled by the body; 4- Calculate the potential energy of the body; 5- Create a table of values with different distances traveled and their respective potential energies; 6- Draw conclusions.
  
 Requirements: At the end of the experiment, you must submit a written report in clear handwriting, consisting of:  Statement of the problem  Values obtained from the measurements, tables, and graphs  Sources of error and an analysis of how they affect the final result  Experimental result for what was requested  Conclusions  Any comments you wish to make regarding difficulties related to carrying out the experiment.
-
 
 <!--fig:start-->
 ![[cuadernillo_2012_p138_f1.png]]
@@ -21386,8 +21103,6 @@ Comentarios que desee hacer.
  
 OAF 2012 - 145
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -21675,8 +21390,6 @@ obtenidos con bolitas de diferentes tamaños. Indicar  la opción correcta
 en la siguiente afirmación: 
 La velocidad límite para cuerpos  más pequeños, pero de igual forma y 
 material, resulta ser mayor/menor/igual.
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -22001,8 +21714,6 @@ sea lo más grande posible,
 e) Cómo se mide la fuerza entre las placas, 
 f) Todas las medidas precautorias que se tomarán.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Coulomb's Law (metodo)|Coulomb's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -22136,7 +21847,6 @@ sugerir otros instrumentos o procedimientos.
  
 OAF 2012 - 150
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p147_f1.png]]
 <!--fig:end-->
@@ -22202,7 +21912,6 @@ v = .............................................cm s–1
  
 OAF 2012 - 150
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p147_f1.png]]
 <!--fig:end-->
@@ -22224,27 +21933,11 @@ When an object falls in the air, it experiences a drag force that opposes the mo
 (b) (i) Tape the straight edges of the paper to produce a cone, as shown in Fig. 2.2.
 Fig. P1.1
 
-
 OAF 2012 - 149 (ii) Measure and record the diameter of the cone.
 d= ..................................................cm
 
 (c) (i) Set up a ruler vertically as shown below.
 (ii) Release the cone from a distance close above the ruler, Fig. 2.3.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Make and record measurements to determine the time it takes the cone to fall the distance from the top tip of the ruler.
 h = .................................................cm t = ....................................................s
@@ -22263,12 +21956,6 @@ Explain your reasoning clearly, and make a graph on the attached paper.
 
 (h) (i) Suggest 4 sources of error or limitations of the procedure carried out.
 (ii) Suggest 4 improvements that could be made to the experiment. You may suggest other instruments or procedures.
-
-
-
-
-
-
 
 OAF 2012 - 150
 
@@ -22371,8 +22058,6 @@ en torno a un eje que pasa por uno de sus extremos es:
 Donde M es la masa total de la varilla y l su longitud. 
 Compare este valor con el obtenido experimentalmente en la consigna  
 1 a.
-
-
 
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -22568,8 +22253,6 @@ Nota:
 Para obtener resultados aceptables conviene utilizar una longitud para el 
 péndulo no menor a 2 metros.
 
-
-
 **Topic:** [[Oscillations & Waves]], [[Gravitation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -22725,8 +22408,6 @@ b. Utilizando un multímetro, medir la intensidad
 de corriente que circula por cada foco y la 
 diferencia de potencial entre los terminales 
 de cada foco.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -22884,7 +22565,6 @@ La densidad lineal de masa del alambre provisto es
   
 El diámetro del alambre es
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p153_f1.png]]
 <!--fig:end-->
@@ -22920,7 +22600,6 @@ Dati: la densità lineare di massa del filo fornito è
   
 Il diametro del filo è
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p153_f1.png]]
 <!--fig:end-->
@@ -22941,16 +22620,12 @@ Objective: determine the resistivity value of a chromium-nickel-aluminum alloy
 Introduction
 Conductive materials have a greater or lesser ability to conduct electric current according to their molecular characteristics. This ability can be quantified by a quantity that depends on temperature and is called resistivity and is symbolized   . Depending on the geometry, the resistance of a conductor of length   and uniform cross-section of area  , can be written as
 
-
-
-
 Assuming that     and   are constant for a given temperature.
 
 Materials
  Adjustable voltage source
  Resistive wire
  Voltmeter
-
 
 OAF 2012 - 154
  Ammeter
@@ -23330,7 +23005,6 @@ h) Explique como obtendría la posición del centro de masa de la estructura
 i) Suponiendo conocida la masa de la estructura T + la tuerca fija, 
 explique como calcularía la masa de tuerca móvil de la estructura.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p164_f2.png]]
 <!--fig:end-->
@@ -23416,7 +23090,6 @@ La posizione Y della rondella mobile. Indichi le unità, se presenti, e gli erro
 e) Ottenga, con il proprio errore, la migliore pendenza e l'ordinata all'origine della
 relazione lineare osservata nel grafico che ha costruito nel passo precedente. f) Spieghi perché i punti del grafico del passo d) rappresentano una funzione lineare. g) Da quali variabili fisiche dipendono la pendenza e l'ordinata all'origine del grafico ottenuto nel passo d)? h) Spieghi come otterrebbe la posizione del centro di massa della struttura "T" + la dado fisso. i) Supponendo nota la massa della struttura T + il dado fisso, spieghi come calcolerebbe la massa del dado mobile della struttura.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p164_f2.png]]
 <!--fig:end-->
@@ -23450,7 +23123,6 @@ Note that the protractor together with the plumb bob allows us to obtain the ang
 
 Figure - A
 
-
 OAF 2012 - 157
 Location of the center of mass of a system: a system such as the "T" and the fixed nut have their center of mass (CM) at a height Yo. The addition of the movable nut causes the total CM of the system to change to a position YCM given by the expression
 
@@ -23460,40 +23132,14 @@ Where Yo and Mo are the position of the center of mass and the mass of the "T" +
 Both positions are measured with respect to the base of the structure. See
 FIGURE-B
 
-
-
-
-
-
-
-
-
-
-
-
-
 Figure – B 
  
 Tipping of a rigid body. An object resting on a flat base will be in stable equilibrium if the vertical line passing through the center of mass intersects the support base; if the vertical line falls outside it, the body leaves the initial equilibrium position through a rotation and tips over, reaching a new equilibrium position. In FIGURE–C a body is observed that does not tip over, since the vertical containing the weight vector is within the base of length B. In
 FIGURE–D the body is at the limit; beyond this position it will rotate and end up tipping over.
 
-
-
-
-
-
-
-
-
-
-
-
-
 Note that when a body is at the tipping limit, this limit angle ( L) of the inclined plane is related to the body according to the following trigonometric relation.
 
  [ 2 ]
-
-
 
 OAF 2012 - 158
 Relating [1] and [2] we obtain the following expression for our system
@@ -23693,7 +23339,6 @@ rozamiento estático entre el imán y la superficie de papel, midiendo la distan
 obtenidoenla experiencia anterior. Repita el experimento diez veces y determine 
 el promedio y la varianza del coeficiente de rozamiento.
 
-
 <!--fig:start-->
 ![[cuadernillo_2012_p166_f2.png]]
 <!--fig:end-->
@@ -23729,7 +23374,6 @@ In questa esperienza vedremo come misurare il momento magnetico di un magnete in
 
 2 Materiali Disponibili
 
-
 OAF 2012 - 159
  Righelli, compasso e goniometro.
  Carta bianca.
@@ -23741,11 +23385,6 @@ OAF 2012 - 159
 2.1 Attrazione frontale tra magneti
 Il modulo della forza che un magnete cilindrico permanente di momento magnetico   esercita su un secondo magnete identico che si trova a una distanza   dal primo, lungo l'asse di simmetria del sistema (vedi
 Figura 1) è dato dalla relazione:
-
-
-
-
-
 
 Consideriamo ora una situazione come quella mostrata nella Figura 2, in cui si osserva che il magnete inferiore è ostacolato da un righello fisso di plastica. Con i materiali a disposizione, assemblare tale sistema. Poi, aumentare gradualmente la distanza tra i magneti sollevando il magnete numero 1 e cercando di non cambiarne l'orientamento. Per un determinato valore della distanza  , il magnete numero 2 cadrà. La determinazione di tale valore di   permette, mediante la relazione (1) e il corrispondente bilancio delle forze, di determinare il valore del momento magnetico   dei magneti.
 Effettuare 20 (venti) misurazioni del momento magnetico e determinare il suo valore medio e la deviazione standard.
@@ -23772,33 +23411,10 @@ Figura 3) è dato da:
 Consideriamo ora la situazione schematizzata nella Figura 4. Sulla parete viene incollato un foglio di carta sul quale è stata disegnata una semicirconferenza di raggio   .
 Inoltre, è stato costruito un pendolo formato da un filo inestensibile e da un magnete cilindrico. Il pendolo ha come punto di sospensione il centro della circonferenza e ha una lunghezza   . Si colloca un secondo magnete sulla circonferenza, in modo che il suo centro sia contenuto in essa, in una posizione
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 OAF 2012 - 160 tale che la linea che unisce il centro del magnete con il centro della circonferenza formi un angolo   con la verticale. Poi, si colloca il pendolo in una posizione tale che rimanga in equilibrio, sotto un angolo   con la verticale.
 a) Dimostrare che la distanza tra i magneti è data dalla relazione
 
-
-
 b) Fare un bilancio delle forze che agiscono sul magnete del pendolo e dimostrare, facendo uso della relazione (2), che il momento magnetico dei magneti è dato da:
-
-
 
 dove  è dato dalla relazione (3),   è il valore dell'accelerazione di gravità,   la massa dei magneti e   un parametro dipendente dagli angoli  e  :
                
@@ -23853,7 +23469,6 @@ In this experiment we will see how to measure the magnetic moment of a magnet in
 
 2 Available Materials
 
-
 OAF 2012 - 159
  Rulers, compass and protractor.
  Blank paper.
@@ -23865,11 +23480,6 @@ OAF 2012 - 159
 2.1 Frontal attraction between magnets
 The magnitude of the force exerted by a permanent cylindrical magnet of magnetic moment   on a second identical magnet located at a distance   from the first, along the axis of symmetry of the system (see
 Figure 1) is given by the relation:
-
-
-
-
-
 
 Let us now consider a situation such as the one shown in Figure 2, in which it is observed that the lower magnet is obstructed by a fixed plastic ruler. With the materials available, assemble said system. Then, gradually increase the distance between the magnets by lifting magnet number 1, taking care not to change its orientation. For a certain value of the distance  , magnet number 2 will fall. The determination of said value of   allows, by means of relation (1) and the corresponding force balance, determining the value of the magnetic moment   of the magnets.
 Carry out 20 (twenty) measurements of the magnetic moment and determine its average value and standard deviation.
@@ -23896,33 +23506,10 @@ Figure 3) is given by:
 Let us now consider the situation outlined in Figure 4. On the wall, a sheet of paper is pasted on which a semicircle of radius   was drawn.
 In addition, a pendulum was constructed consisting of an inextensible string and a cylindrical magnet. The pendulum has as its suspension point the center of the circle and has a length   . A second magnet is placed on the circle, so that its center is contained in it, in a position
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 OAF 2012 - 160 such that the line joining the center of the magnet to the center of the circle forms an angle   with the vertical. Then, the pendulum is placed in a position such that it remains in equilibrium, at an angle   with the vertical.
 a) Show that the distance between the magnets is given by the relation
 
-
-
 b) Make a balance of the forces acting on the pendulum magnet and show, using relation (2), that the magnetic moment of the magnets is given by:
-
-
 
 where  is given by relation (3),   is the value of the acceleration due to gravity,   the mass of the magnets and   a parameter dependent on the angles  and  :
                
@@ -24311,8 +23898,6 @@ la tabla confeccionada en la primera parte del práctico, informando
 como sería el resultado de dicha medición indirecta (       ). 
  Método utilizado para medir el espesor de la tira de papel (H) y error 
 cometido.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
@@ -24890,8 +24475,6 @@ b), su error y acotar
 e) Compare los resultados obtenidos en c) y d) y explique. 
 Redacte un informe con sus conclusiones.
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -25084,8 +24667,6 @@ Hilos conductores
 
  
 OAF 2012 - 168
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -25352,8 +24933,6 @@ información:
 • Resultados obtenidos 
 • Comentarios finales 
 • Conclusiones
-
-
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]

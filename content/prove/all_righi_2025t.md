@@ -115,8 +115,6 @@ Una cassa acustica emette un suono di frequenza $f_0$ ed è montata sopra un car
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information is provided for in the Annex to this Regulation:
-
 An acoustic case emits a frequency sound $f_0$ and is mounted on a cart bound to move along straight tracks. At $t = 0$ the sound box is in a quiet state. A microphone is fixed on the track, some distance from the initial position of the cart, so that the sound emitted by the box can be recorded in a timely manner, and sampled once a second. The microphone data shows a frequency of sound increasing by $0.01\%$ every second. Assuming that the cart never reaches the microphone during sampling, at what speed does the cart move at the instant $t_f = 10\ \text{s}$? Consider the sound speed in air $343.4\ \text{m/s}$.
 
 The following is the maximum amount of the measurement: The following information is provided:
@@ -140,7 +138,6 @@ The following is the maximum amount of the measurement: The following informatio
 
 A Francesco piace cominciare la giornata nel migliore dei modi. In particolare, adora uno specifico tipo di fetta biscottata rettangolare di massa $8\ \text{g}$, con un lato lungo $l = 10\ \text{cm}$, un lato di lunghezza incognita $x$ e spessore trascurabile. Oggi, però, la fetta gli scivola di mano e, cadendo con le sue facce principali parallele al terreno, colpisce un tavolo di altezza $h = 50\ \text{cm}$ sbattendo sullo spigolo, come mostrato in figura. Con l'urto la fetta acquista un momento angolare $\vec{J}$ rispetto al proprio centro geometrico, orientato parallelamente ai lati di lunghezza $l$ e di modulo pari a $15 \times 10^{-3}\ \text{Nms}$. Francesco nota che, immediatamente dopo l'impatto con il tavolo, la velocità verticale del centro di massa della fetta biscottata è nulla. La marmellata ha una densità superficiale $\sigma = 10.0\ \text{g/cm}^2$. Francesco oggi è un ragazzo fortunato: la fetta cade perfettamente sul lato non coperto dalla marmellata. Quanto vale al massimo $x$ affinché questo sia possibile?
 
-
 *Unità di misura:* cm. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -161,7 +158,6 @@ A Francesco piace cominciare la giornata nel migliore dei modi. In particolare, 
 A good breakfast.
 
 Francesco likes to start the day in the best way possible. In particular, she loves a specific type of rectangular biscuit slice of mass $8\ \text{g}$, with a long side $l = 10\ \text{cm}$, a side of unknown length $x$ and negligible thickness. Today, however, the slice slips by hand and, falling with its main faces parallel to the ground, hits a table of $h = 50\ \text{cm}$ height by slamming on the handle, as shown in the figure. The impact gives the slice an angular momentum $\vec{J}$ relative to its geometric center, oriented parallel to the sides of length $l$ and shape $15 \times 10^{-3}\ \text{Nms}$. Francis notes that immediately after impact with the table, the vertical velocity of the mass center of the cookie slice is zero. The marmalade has a surface density $\sigma = 10.0\ \text{g/cm}^2$. Francesco is a lucky boy today: the slice falls perfectly on the side not covered with jam. What is the maximum value of $x$ for this to be possible?
-
 
 The unit of measurement: * cm. The following information is provided:
 
@@ -189,7 +185,6 @@ The unit of measurement: * cm. The following information is provided:
 
 In figura è mostrato un recipiente cilindrico chiuso, completamente pieno d'acqua, al cui interno si trova un cubetto di $20\ \text{cm}^3$ di volume, la cui densità media è molto minore di quella dell'acqua. Il cubetto è collegato alla base $B$ del recipiente tramite una molla di costante elastica $5.0\ \text{N/m}$ e lunghezza a riposo $15\ \text{cm}$. Il recipiente sta ruotando, da molto tempo, con velocità angolare $0.5\ \text{rad/s}$ intorno a un'asta verticale, a cui è collegato tramite una fune lunga $2\ \text{m}$, attaccata alla base $B$. Quanto vale la lunghezza della molla?
 
-
 *Unità di misura:* cm. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -210,7 +205,6 @@ In figura è mostrato un recipiente cilindrico chiuso, completamente pieno d'acq
 **If the container is rotating**
 
 A closed cylindrical container, completely filled with water, inside which is a volume cube of $20\ \text{cm}^3$, the average density of which is much lower than that of water is shown. The cube shall be connected to the $B$ base of the container by means of a spring of constant elasticity $5.0\ \text{N/m}$ and length at rest $15\ \text{cm}$. The vessel has been spinning, for a long time, at angular speed $0.5\ \text{rad/s}$ around a vertical axis, to which it is connected by a long $2\ \text{m}$ rope attached to the base $B$. How much is the length of the spring?
-
 
 The unit of measurement: * cm. The following information is provided:
 
@@ -385,7 +379,6 @@ The following is the list of the measurement units: The following information is
 **Un rilevatore che non rileva**
 
 Un sistema ottico è costituito da un "anello" miniaturizzato schematizzato in figura. Un raggio laser, modellizzabile come un'onda piana monocromatica, è emesso con frequenza pari a $f = 2.82 \times 10^{14}\ \text{Hz}$ all'interno dell'anello in corrispondenza del punto $C$. Tale raggio si propaga sia verso destra che verso sinistra. Un sistema di specchi modifica la direzione dei raggi in modo tale che essi si sovrappongano di nuovo al termine di un percorso chiuso, in corrispondenza del punto $B$ dove è presente un rilevatore. Il ramo alla sinistra dei punti $B$ e $C$ è composto da plexiglass (indice di rifrazione $n_P = 1.48$), mentre il ramo di destra è composto da un materiale incognito, trasparente e con indice di rifrazione $n_x$ maggiore di $1$. La distanza percorsa dal laser per andare da $D$ ad $A$ vale $28.60\ \mu\text{m}$, mentre $\overline{AB} = \overline{CD} = 2.95\ \mu\text{m}$. Si nota che, in questa situazione, il rilevatore non rileva alcun segnale. Si determini il minimo valore dell'indice di rifrazione $n_x$ del materiale incognito compatibile con la situazione osservata. Si trascurino i processi di riflessione sulle interfacce in corrispondenza di $B$ e $C$.
-
 
 *Unità di misura:* adimensionale. *Precisione richiesta:* 0.5%.
 

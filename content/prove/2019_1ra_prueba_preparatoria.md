@@ -34,7 +34,6 @@ piso.
 
 Considere $g = 10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p13_f4.png]]
 *edificio con sistema coordinate e proiettile*
@@ -61,7 +60,6 @@ piano.
 
 Considera $g = 10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p13_f4.png]]
 *edificio con sistema di coordinate e proiettile*
@@ -86,7 +84,6 @@ d) Calculate the magnitude of the ball's velocity vector at the instant it impac
 floor.
 
 Consider $g = 10\ \text{m/s}^2$
-
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p13_f4.png]]
@@ -127,7 +124,6 @@ autito.
 
 Considere $g = 10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p16_f5.png]]
 *diagramma forze autino su piattaforma circolare*
@@ -157,7 +153,6 @@ Montacarichi. Spieghi qualitativamente il tipo di movimento che ora avrà l'auti
 
 Considera $g = 10\ \text{m/s}^2$
 
-
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p16_f5.png]]
 *diagramma delle forze autino su piattaforma circolare*
@@ -185,7 +180,6 @@ e) At a certain point during the ascent, the rope used to ascend to the
 Elevator. Qualitatively explain the type of motion the little car will now have.
 
 Consider $g = 10\ \text{m/s}^2$
-
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p16_f5.png]]
@@ -748,7 +742,6 @@ m
 mg
 N
 
-
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p4_f1.png]]
 *pendolo colpisce blocco su superficie*
@@ -1023,7 +1016,6 @@ a m P N
 0
 
 4 0 g m mg N
-
 
 <!--fig:start-->
 ![[_attachments/2019_1ra_prueba_preparatoria/2019_1ra_prueba_preparatoria_p4_f1.png]]

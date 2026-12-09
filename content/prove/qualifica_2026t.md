@@ -282,7 +282,6 @@ The aliens from the planet Electron have improved their bizarre method of impris
 
 Due cilindri, di raggio $R = 10\ \mathrm{cm}$ e massa $m = 1\ \mathrm{kg}$, sono appoggiati con le loro superfici laterali su un piano orizzontale. I loro assi, vincolati a restare paralleli e orizzontali, sono collegati da una molla di lunghezza a riposo nulla, massa trascurabile e costante elastica $k = 200\ \mathrm{N/m}$. Un terzo cilindro, identico ai primi, viene appoggiato sopra agli altri due, come in figura. Non è presente alcuna forma di attrito. Nella posizione di equilibrio (instabile) del sistema, quanto vale l'angolo al centro $\alpha$ individuato dai punti di contatto tra i cilindri?
 
-
 **Unità di misura:** rad. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -303,7 +302,6 @@ Due cilindri, di raggio $R = 10\ \mathrm{cm}$ e massa $m = 1\ \mathrm{kg}$, sono
 The following table shows the number of cylinders in the cylinder:
 
 Two cylinders, of $R = 10\ \mathrm{cm}$ radius and $m = 1\ \mathrm{kg}$ mass, shall be supported with their side surfaces on a horizontal plane. Their axes, bound to remain parallel and horizontal, are connected by a spring of zero rest length, negligible mass and constant elasticity $k = 200\ \mathrm{N/m}$. A third cylinder, identical to the first, is supported above the other two, as shown in the figure. There is no form of friction. In the system's equilibrium (unstable) position, what is the angle to the centre $\alpha$ as determined by the contact points between the cylinders?
-
 
 The following is the list of the measurement units: The following information is provided:
 
@@ -444,7 +442,6 @@ Tre cilindri identici, chiamati $A$, $B$ e $C$, sono alti $76\ \mathrm{cm}$ e co
 
 *Nota: si ricorda che la pressione esercitata da una colonna di mercurio alta $76\ \mathrm{cm}$ è pari alla pressione atmosferica.*
 
-
 **Unità di misura:** m. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -467,7 +464,6 @@ Mercury in the cylinders
 Three identical cylinders, called $A$, $B$, and $C$, are $76\ \mathrm{cm}$ high and are made of a material with high thermal conductivity. The bottom of cylinder $B$ is connected to the other two by tubes with negligible cross-section, as shown in the figure. Initially, cylinders $A$ and $C$ are closed at the top by an airtight cap, while cylinder $B$ is open. The surroundings are at a constant temperature and atmospheric pressure. A fourth cylinder, identical to the previous ones, is completely filled with mercury and transferred into cylinder $B$. From there, some of the mercury diffuses into the other two cylinders through the tubes, which do not allow air to pass during the process. At thermal and mechanical equilibrium, let $h_A$, $h_B$, and $h_C$ be the heights of the mercury columns in the three cylinders. The cap on cylinder $A$ is then removed, and the mercury columns reach a new equilibrium, with heights $h'_A$, $h'_B$, and $h'_C$. What is the value of $h'_C - h_C$?
 
 *Note: It is recalled that the pressure exerted by a column of mercury $76\ \mathrm{cm}$ high is equal to atmospheric pressure.*
-
 
 **Unit of measurement:** m. **Required precision:** 0.5%.
 

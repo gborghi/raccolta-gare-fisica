@@ -53,7 +53,6 @@ Domanda compulsoria, con brevi quesiti indipendenti:
 - m) Una sorgente di suono, che emette una nota di frequenza $500\ \text{Hz}$, parte da un osservatore stazionario e viaggia direttamente verso una parete a velocità $v$. La velocità del suono è $c_s = 340\ \text{m/s}$; $v$ è molto minore di $c_s$. Ricavare un'espressione per la frequenza ricevuta dall'osservatore stazionario: (i) direttamente dalla sorgente; (ii) dopo riflessione dalla parete; (iii) determinare il valore di $v$, piccolo rispetto a $c_s$, se l'osservatore rileva una frequenza di battimento di $30\ \text{Hz}$.
 - n) Le abbondanze attuali degli isotopi $\text{U}^{238}$ e $\text{U}^{235}$ sono nel rapporto $140:1$. Hanno emivite rispettive di $4{,}5\times 10^9$ e $7{,}1\times 10^8$ anni. Stimare l'età della Terra assumendo che quantità uguali di ciascun isotopo esistessero alla formazione della Terra.
 
-
 **Topic:** [[Newtonian Mechanics]], [[Electromagnetic Induction]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Radioactive Decay Law (metodo)|Radioactive Decay Law]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
@@ -118,7 +117,6 @@ Sei resistori con resistenze, in ohm, di $r_1, r_2, r_3, r_4, r_5, r_6$ sono col
 *rete a stella sei resistori A B C*
 <!--fig:end-->
 
-
 a) Se tutte le resistenze hanno valore $r$, determinare la resistenza: (i) $R_1$ ai capi di $AB$; (ii) $R_2$ ai capi di $AB$ quando $r_2$ è cortocircuitato; (iii) $R_3$ ai capi di $AB$ quando $AC$ è cortocircuitato.
 
 b) I resistori in Figura 2.1 hanno resistenze di $1, 2, 3, 4, 5$ e $6$ ohm, con nessun resistore avente lo stesso valore. Inizialmente tutti i resistori sono non specificati.
@@ -128,7 +126,6 @@ b) I resistori in Figura 2.1 hanno resistenze di $1, 2, 3, 4, 5$ e $6$ ohm, con 
 - (iv) Valutare $p$ per tutti e sei i possibili valori di $n_3$ e dedurre il valore di $r_3$. Analogamente dedurre i valori di $r_2$ e $r_1$ se $13R_{AC} = 87$ e $13R_{BC} = 131$.
 - (v) Determinare i possibili valori di $n_1$ e $n_2$, e quindi $r_4$ e $r_5$, per $R_{AB}$.
 - (vi) Analogamente ottenere i possibili valori di $n_1$ e $n_2$ per $R_{AC}$ e $R_{BC}$, e dedurre i valori di $r_4$, $r_5$ e $r_6$.
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -286,7 +283,6 @@ b) Due contenitori cilindrici identici, $A$ e $B$, entrambi di volume $V$ e capa
 - (i) Scrivere le equazioni del gas iniziale e finale per il sistema.
 - (ii) Determinare il lavoro fatto dal pistone, $W$, e l'energia interna acquisita dal gas, $U$.
 - (iii) Dedurre il valore numerico del rapporto $T/T_f$.
-
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -463,13 +459,11 @@ Due armature conduttrici circolari parallele, distanti $1{,}00\ \text{mm}$, sono
 *vista in pianta circolare angolo theta (Figura 8.2)*
 <!--fig:end-->
 
-
 a) Determinare usando la fisica classica: (i) la forza elettrica su una particella beta; (ii) l'ordine di grandezza del rapporto della forza gravitazionale a quella elettrica su una particella beta; (iii) la velocità massima della particella beta in $O$; (iv) la condizione affinché le particelle beta, che viaggiano nel piano orizzontale attraverso $O$, emergano dalle armature; (v) l'intervallo di velocità delle particelle beta emergenti dalle armature; (vi) l'intervallo angolare di $\theta$ (Figura 8.2) delle particelle beta in (v).
 
 b)
 - (i) I calcoli in (a) assumono che le particelle beta non viaggino a velocità relativistiche. Questa assunzione è giustificata? Dare una risposta quantitativa. La massa relativistica $m$ degli elettroni è data da $m = m_0(1 - v^2/c^2)^{-1/2}$, dove $m_0 = m_e$ è la massa a riposo dell'elettrone e $v$ è la velocità dell'elettrone.
 - (ii) In che modo l'energia cinetica di un elettrone relativistico differisce da quella di una particella non relativistica?
-
 
 **Topic:** [[Electrostatics]], [[Magnetism]], [[Special Relativity]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -491,7 +485,6 @@ Two parallel circular conducting plates, spaced $1{,}00\ \text{mm}$ apart, are i
 ![[_attachments/BPhO_Paper2_2008_QP/BPhO_Paper2_2008_QP_p11_f10.png]]
 *view in circular plan, angle theta (Figure 8.2)*
 <!--fig:end-->
-
 
 a) Determine, using classical physics: (i) the electric force on a beta particle; (ii) the order of magnitude of the ratio of the gravitational force to the electric force on a beta particle; (iii) the maximum speed of the beta particle in $O$; (iv) the condition for beta particles traveling in the horizontal plane through $O$ to emerge from the electrodes; (v) the speed range of the beta particles emerging from the electrodes; (vi) the angular range of $\theta$ (Figure 8.2) for the beta particles in (v).
 

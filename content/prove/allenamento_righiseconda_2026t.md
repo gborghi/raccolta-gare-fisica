@@ -19,7 +19,6 @@ tags:
 
 Il sistema in figura è composto da una carrucola mobile centrale e due carrucole fisse laterali. Gli oggetti appesi alle carrucole fisse hanno masse uguali tra loro e pari a $1.0\ \mathrm{kg}$. L'oggetto appeso alla carrucola mobile ha massa pari a $3.0\ \mathrm{kg}$. Le masse delle carrucole sono trascurabili. Determinare l'accelerazione in modulo dell'oggetto appeso alla carrucola mobile.
 
-
 **Unità di misura:** $\mathrm{m/s^2}$. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -39,7 +38,6 @@ Il sistema in figura è composto da una carrucola mobile centrale e due carrucol
 **Carrucole**
 
 The system in the figure consists of a central moving carriage and two fixed side carriages. The objects suspended in the fixed cartridges have equal masses to each other and $1.0\ \mathrm{kg}$. The object suspended from the mobile trailer shall have a mass of $3.0\ \mathrm{kg}$. The masses of the cartridges are negligible. Determine the acceleration in the form of the object suspended from the mobile trailer.
-
 
 **Unità di misura:** $\mathrm{m/s^2}$. **Precisione richiesta:** 0.5%.
 
@@ -177,7 +175,6 @@ Richard wants to design a unique electric stove. It consists of a network of res
 
 In figura è mostrato un piano inclinato su cui può scivolare un cuneo di massa $M = 1.0\ \mathrm{kg}$ sopra il quale è poggiato all'estremo destro un blocchetto di massa $m = 0.40\ \mathrm{kg}$. L'angolo di inclinazione del piano inclinato, uguale a quello del cuneo, vale $30°$. Il lato orizzontale del cuneo su cui è poggiato il blocchetto è lungo $10\ \mathrm{cm}$, mentre il blocchetto è di dimensioni trascurabili. Non sono presenti attriti tra le singole parti del sistema. Quanto tempo impiega il blocchetto ad arrivare all'estremo sinistro del cuneo quando quest'ultimo viene lasciato libero di scivolare lungo il piano inclinato?
 
-
 **Unità di misura:** s. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -197,7 +194,6 @@ In figura è mostrato un piano inclinato su cui può scivolare un cuneo di massa
 Let's make the inclined plane more complex
 
 The figure shows an inclined plane on which a wedge of mass $M = 1.0\ \mathrm{kg}$ can slide; on top of the wedge, at its right end, a small block of mass $m = 0.40\ \mathrm{kg}$ is placed. The angle of inclination of the inclined plane, which is equal to the wedge's angle, is $30°$. The horizontal side of the wedge on which the block rests is $10\ \mathrm{cm}$ in length, while the block is negligibly small. There is no friction between the individual parts of the system. How long does it take for the block to reach the left end of the wedge when the wedge is released to slide along the inclined plane?
-
 
 **Unit of measurement:** s. **Required precision:** 0.5%.
 
@@ -339,7 +335,6 @@ The measuring unit:  additional dimension. The following information is provided
 
 In figura è mostrato un cilindro contenente un gas perfetto con pistone mobile di superficie $S = 1.5\ \mathrm{dm^2}$. Il pistone è collegato ad una molla di costante elastica $k = 150\ \mathrm{N/dm}$, a sua volta collegata ad un blocco di massa $m = 5.0\ \mathrm{kg}$. Tra il blocco e il piano d'appoggio è presente una forza d'attrito statico di coefficiente $\mu = 0.50$. Il cilindro è ancorato al piano d'appoggio e in contatto termico con una sorgente di calore (a sinistra in figura). Il gas è in equilibrio termico e meccanico con l'ambiente per tutto il processo. In particolare all'istante iniziale il gas è a temperatura $T = 20\ ^\circ\mathrm{C}$, pressione $p = 1.0\ \mathrm{Atm}$ e occupa un volume $V = 3.0\ \mathrm{L}$. Mentre la molla è a riposo. A quale temperatura bisogna portare la sorgente di calore (e quindi il gas) affinché il blocco inizi a muoversi?
 
-
 **Unità di misura:** K. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -359,7 +354,6 @@ In figura è mostrato un cilindro contenente un gas perfetto con pistone mobile 
 **Heat and push**
 
 The figure shows a cylinder containing a perfect gas with a movable piston surface $S = 1.5\ \mathrm{dm^2}$. The piston is connected to a spring of constant elasticity $k = 150\ \mathrm{N/dm}$, which in turn is connected to a block of mass $m = 5.0\ \mathrm{kg}$. Tra il blocco e il piano d'appoggio è presente una forza d'attrito statico di coefficiente $\mu = 0.50$. The cylinder is attached to the support plane and in thermal contact with a heat source (left in figure). The gas is in thermal and mechanical balance with the environment throughout the process. In particular, at the initial moment the gas is at $T = 20\ ^\circ\mathrm{C}$ temperature, pressure $p = 1.0\ \mathrm{Atm}$ and occupies a volume $V = 3.0\ \mathrm{L}$. While the spring is at rest. At what temperature does the heat source (and therefore the gas) have to be brought in for the block to start moving?
-
 
 **Unità di misura:** K. **Precisione richiesta:** 0.5%.
 
@@ -457,7 +451,6 @@ The unit of measurement:  kg. The following information is provided:
 
 Un tubo di Venturi, o venturimetro, è uno strumento per misurare la velocità di un fluido, nel nostro caso acqua, in una conduttura. Lo strumento viene collegato tra le due sezioni di un condotto come in figura. Le sezioni $A = 64\ \mathrm{cm^2}$ di entrata e di uscita del tubo di Venturi sono collegate al condotto principale su cui si deve effettuare la misura e queste sezioni devono essere uguali a quella del condotto in cui la velocità è $V$. Tra l'entrata e l'uscita del dispositivo l'acqua passa in una strettoia di sezione $a = 32\ \mathrm{cm^2}$. Un manometro, che unisce la sezione più grande a quella più piccola dello strumento, misura una differenza di pressione $\Delta p = 14\ \mathrm{kPa}$. Quanto vale la portata dell'acqua nella conduttura?
 
-
 **Unità di misura:** $\mathrm{m^3/s}$. **Precisione richiesta:** 0.5%.
 <!--fig:start-->
 ![[_attachments/allenamento_RighiSeconda_2026t/allenamento_RighiSeconda_2026t_p5_f4.png]]
@@ -477,7 +470,6 @@ Un tubo di Venturi, o venturimetro, è uno strumento per misurare la velocità d
 **Il tubo di Venturi**
 
 A Venturi tube, or venturometer, is a device for measuring the speed of a fluid, in our case water, in a pipe. The instrument is connected between the two sections of a pipe as shown in the figure. The $A = 64\ \mathrm{cm^2}$ sections of the Venturi tube input and output shall be connected to the main pipe on which the measurement shall be carried out and these sections shall be equal to those of the pipe in which the speed is $V$. Between the input and output of the device, water passes through a $a = 32\ \mathrm{cm^2}$ section narrowing. A pressure gauge, which joins the largest section to the smallest section of the instrument, measures a pressure difference $\Delta p = 14\ \mathrm{kPa}$. How much is the flow of water in the pipe?
-
 
 **Unità di misura:** $\mathrm{m^3/s}$. **Precisione richiesta:** 0.5%.
 <!--fig:start-->

@@ -24,7 +24,6 @@ Circuit puzzle
 Sophie has built a circuit using two identical light bulbs, a battery and a few resistors, in which both bulbs glow equally brightly. She decides to pose a riddle to her physics teacher: she draws the circuit diagram of her arrangement on a puzzle and gives her teacher the individual pieces.
 Help the teacher and indicate how the puzzle pieces must be assembled. Justify why, in this arrangement, both bulbs glow equally brightly and why this can be the only possible solution.
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_1Rd_Handzettel_web/50_IPhO_2019_1Rd_Handzettel_web_p2_f1.png]]
 *circuit puzzle with resistors and bulbs*
@@ -43,7 +42,6 @@ Problema 1 (10 punti)
 Puzzle di circuito
 Sophie ha costruito un circuito utilizzando due lampadine identiche, una batteria e alcuni resistori, in cui entrambe le lampadine brillano ugualmente. Decide di mettere un enigma al suo insegnante di fisica: disegna il circuito di un piano di arrangiamento su un puzzle e dà al suo insegnante i singoli pezzi.
 Aiuta il maestro e indica come devono essere assemblati i pezzi del puzzle. Giustificare perché, in questo accordo, entrambe le lampadine brillano ugualmente brillante e perché questo può essere l'unica soluzione possibile.
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_1Rd_Handzettel_web/50_IPhO_2019_1Rd_Handzettel_web_p2_f1.png]]
@@ -150,7 +148,6 @@ Smoke trails
 Two ships travel at a constant speed of 16 knots along straight courses. The accompanying scale drawing shows the crossing paths of the ships as well as the smoke trails emanating from the ships' funnels, viewed from above. A wind blowing at constant speed from a constant direction carries the smoke along with it.
 Determine the wind direction and the wind speed.
 
-
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_1Rd_Handzettel_web/50_IPhO_2019_1Rd_Handzettel_web_p3_f2.png]]
 *ships crossing, smoke and compass*
@@ -169,7 +166,6 @@ Problema 3 (10 punti)
 Tracce di fumo
 Due navi viaggiano a velocità costante di 16 nodi lungo rotte rette. Il disegno di scala che accompagna mostra i percorsi di attraversamento delle navi e i sentieri di fumo che emettono dai funelli delle navi, visti da sopra. Un vento che soffia a velocità costante da una direzione costante porta il fumo insieme con esso.
 Determina la direzione del vento e la velocità del vento.
-
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_1Rd_Handzettel_web/50_IPhO_2019_1Rd_Handzettel_web_p3_f2.png]]

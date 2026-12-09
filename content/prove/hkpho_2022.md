@@ -42,7 +42,7 @@ Come mostrato di seguito, Bob usa la corda attraverso una polla fissa per sposta
 ![[_attachments/HKPhO_2022/HKPhO_2022_p1_f1.png]]
 
 - **(A)** La forza sulla corda è costante.
-- **(B)** L'entità della frizione tra il terreno e la scatola sta diminuendo.
+- **(B)** L'entità dell'attrito tra il terreno e la scatola sta diminuendo.
 - **(C)** L'entità della forza normale del terreno sulla scatola è in aumento.
 - **(D)** La pressione della scatola sul terreno aumenta.
 - **(E)** La pressione della scatola sul terreno è costante.
@@ -331,7 +331,7 @@ Four identical springs, with spring constant $k$, are mounted on 3 rigid and ver
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro molle identiche, con costante elastica $k$, sono montate su 3 piastre sottili, rigide e verticali, come segue nella loro configurazione di equilibrio. Ora, comprimiamo l'intero assemblaggio nel suo complesso nella direzione perpendicolare alle placche. Qual è l'effettiva costante di primavera nel suo insieme? Si assuma che le masse sia delle molle sia delle piastre possano essere trascurate e che lo spostamento sia piccolo.
+Quattro molle identiche, con costante elastica $k$, sono montate su 3 piastre sottili, rigide e verticali, come segue nella loro configurazione di equilibrio. Ora, comprimiamo l'intero assemblaggio nel suo complesso nella direzione perpendicolare alle placche. Qual è l'effettiva costante di molla nel suo insieme? Si assuma che le masse sia delle molle sia delle piastre possano essere trascurate e che lo spostamento sia piccolo.
 
 ![[_attachments/HKPhO_2022/HKPhO_2022_p8_f1.png]]
 
@@ -1231,13 +1231,13 @@ If you cannot solve part (b), you may still use the result of part (b) to answer
 
 <div class="qlang-split" data-lang="it"></div>
 
-**[20 punti]** La legge di gravitazione universale di Newton vale solo per due oggetti puntiformi. Tuttavia, per oggetti di dimensioni finite con distribuzioni di massa simmetriche sfericamente, le forze gravitazionali restano semplici grazie al seguente "teorema della guscio":
+**[20 punti]** La legge di gravitazione universale di Newton vale solo per due oggetti puntiformi. Tuttavia, per oggetti di dimensioni finite con distribuzioni di massa simmetriche sfericamente, le forze gravitazionali restano semplici grazie al seguente "teorema del guscio":
 
-La forza gravitazionale esercitata su una piccola massa di prova da una guscio sferico sottile (di spessore trascurabile) con densità di massa uniforme
+La forza gravitazionale esercitata su una piccola massa di prova da un guscio sferico sottile (di spessore trascurabile) con densità di massa uniforme
 
-(i) è uguale a quanto accadrebbe se tutta la sua massa fosse concentrata in un punto situato al suo centro, qualora la massa di prova si trovi all'esterno della guscio, e
+(i) è uguale a quanto accadrebbe se tutta la sua massa fosse concentrata in un punto situato al suo centro, qualora la massa di prova si trovi all'esterno del guscio, e
 
-(ii) è zero (nessuna forza gravitazionale netta) se la massa di prova si trova all'interno della guscio.
+(ii) è zero (nessuna forza gravitazionale netta) se la massa di prova si trova all'interno del guscio.
 
 ![[_attachments/HKPhO_2022/HKPhO_2022_pp3_f1.png]]
 

@@ -525,7 +525,7 @@ ciascuno in funzione del tempo per tre giri. (2 punti)
 
 **Parte 2**
 
-In seguito al feedback dello skater, il consiglio aggiunge alla superficie piana un materiale ruvido con una certa frizione, ma bassa. Le rampe restano lisce e nessuna dimensione viene modificata.
+In seguito al feedback dello skater, il consiglio aggiunge alla superficie piana un materiale ruvido con una certa attrito, ma bassa. Le rampe restano lisce e nessuna dimensione viene modificata.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q11_f2.png]]
 

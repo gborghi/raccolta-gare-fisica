@@ -1,5 +1,5 @@
 ---
-title: OII 2013 Nazionale Sperimentale
+title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OII 2013 Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/electromagnetism,topic/magnetism,argomento/elettromagnetismo,object/coil,object/battery,object/galvanometer"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OII Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/electromagnetism,topic/magnetism,argomento/elettromagnetismo,object/coil,object/battery,object/galvanometer"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -71,7 +71,7 @@ Question No. 1. The horizontality of the strip can be checked with the small set
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OII 2013 Nazionale Sperimentale — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/newtonian-mechanics,topic/rigid-body-statics,argomento/elettromagnetismo,object/lever"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OII Nazionale Sperimentale — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/newtonian-mechanics,topic/rigid-body-statics,argomento/elettromagnetismo,object/lever"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -247,7 +247,7 @@ Question No. 2. In the procedures given as examples, the preliminary operation i
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OII 2013 Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/electromagnetism,argomento/elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OII Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/electromagnetism,argomento/elettromagnetismo,object/coil"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -400,7 +400,7 @@ Question No. 3. To balance the repulsive force between the coils, the weight sam
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OII 2013 Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/newtonian-mechanics,argomento/elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OII Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/newtonian-mechanics,argomento/elettromagnetismo,object/coil"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -476,7 +476,7 @@ Question No. 4. By equating the magnitude of the electrodynamic force $\vec{F}$ 
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OII 2013 Nazionale Sperimentale — Problema 5" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/electromagnetism,argomento/elettromagnetismo,object/coil,object/battery"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OII Nazionale Sperimentale — Problema 5" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/electromagnetism,argomento/elettromagnetismo,object/coil,object/battery"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -524,7 +524,7 @@ Question No. 5. For the force to be attractive, the current must flow in the sam
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OII 2013 Nazionale Sperimentale — Problema 6" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/electromagnetism,argomento/elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OII Nazionale Sperimentale — Problema 6" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/electromagnetism,argomento/elettromagnetismo,object/coil"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -555,7 +555,7 @@ The measures are set out in Table 36 at p. 3.
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="OII 2013 Nazionale Sperimentale — Problema 7" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics,topic/rigid-body-statics,topic/magnetism,argomento/elettromagnetismo,object/coil,object/beam"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="OII Nazionale Sperimentale — Problema 7" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/newtonian-mechanics,topic/rigid-body-statics,topic/magnetism,argomento/elettromagnetismo,object/coil,object/beam"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -600,7 +600,7 @@ Question No. 7. The difficulty arises from the fact that the electrodynamic forc
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="OII 2013 Nazionale Sperimentale — Problema 8" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/newtonian-mechanics,argomento/elettromagnetismo,object/coil"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="OII Nazionale Sperimentale — Problema 8" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/magnetism,topic/newtonian-mechanics,argomento/elettromagnetismo,object/coil"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 

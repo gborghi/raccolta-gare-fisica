@@ -17,7 +17,6 @@ tags:
 
 A massa de um sólido cúbico homogêneo, de aresta $1\ \text{m}$, é distribuída uniformemente e de valor $10\ \text{kg}$. Determine a massa, em quilogramas, correspondente a uma secção cúbica interna ao sólido, de $5\ \text{dm}$ de aresta, conforme ilustra a figura.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -32,7 +31,6 @@ A massa de um sólido cúbico homogêneo, de aresta $1\ \text{m}$, é distribuí
 
 La massa di un solido cubico omogeneo, di bordo $1\ \text{m}$, è distribuita uniformemente e di valore $10\ \text{kg}$. Determina la massa, in chilogrammi, corrispondente a una sezione cubica interna al solido, di $5\ \text{dm}$ di bordo, come illustrato nella figura.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -45,7 +43,6 @@ La massa di un solido cubico omogeneo, di bordo $1\ \text{m}$, è distribuita un
 <div class="qlang-split" data-lang="en"></div>
 
 The mass of a homogeneous cubic solid with an edge $1\ \text{m}$ is evenly distributed and has a value $10\ \text{kg}$. Determine the mass, in kilograms, corresponding to a cubic section inside the solid, of $5\ \text{dm}$ of the edge, as shown in the figure.
-
 
 ---
 
@@ -66,7 +63,6 @@ The mass of a homogeneous cubic solid with an edge $1\ \text{m}$ is evenly distr
 
 A figura seguinte exibe o gráfico do movimento de duas partículas $A$ e $B$, segundo uma trajetória retilínea. De acordo com o diagrama, os movimentos ocorrem simultaneamente com sentidos opostos, oriundos de pontos diferentes do mesmo trajeto. Determine a posição, em metros, de encontro destas partículas.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -80,7 +76,6 @@ A figura seguinte exibe o gráfico do movimento de duas partículas $A$ e $B$, s
 
 La figura seguente mostra il grafico del movimento di due particelle $A$ e $B$ in un percorso reticolo. Secondo il diagramma, i movimenti si verificano simultaneamente con sentieri opposti, provenienti da punti diversi dello stesso percorso. Determina la posizione, in metri, di incontro di queste particelle.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -92,7 +87,6 @@ La figura seguente mostra il grafico del movimento di due particelle $A$ e $B$ i
 <div class="qlang-split" data-lang="en"></div>
 
 The following figure shows the motion graph of two particles $A$ and $B$, in a reticulated path. According to the diagram, the movements occur simultaneously with opposite directions, coming from different points of the same path. Determine the position, in metres, of these particles.
-
 
 ---
 
@@ -112,7 +106,6 @@ The following figure shows the motion graph of two particles $A$ and $B$, in a r
 
 A figura abaixo mostra um bloco abandonado do topo de um plano de inclinação $30°$, deslizando sem atrito até a base. Ao longo da descida existem dois sensores $S_1$ e $S_2$, que são acionados no exato momento em que o corpo é abandonado, registrando o instante em que o bloco passa sob a vertical do apoio que contém os sensores. Sabe-se que no início do movimento do bloco os sensores tinham indicação nula e que após o movimento do bloco o sensor $S_1$ registrou $1\ \text{s}$ e o sensor $S_2$ registrou $3\ \text{s}$. Determine a distância $D$, em metros, entre os sensores.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -126,7 +119,6 @@ A figura abaixo mostra um bloco abandonado do topo de um plano de inclinação $
 
 La figura seguente mostra un blocco abbandonato dalla parte superiore di un piano di inclinazione $30°$, scivolando senza attrito fino alla base. Lungo la discesa ci sono due sensori $S_1$ e $S_2$, che vengono attivati esattamente quando il corpo viene abbandonato, registrando l'istante in cui il blocco passa sotto la verticale del supporto contenente i sensori. È noto che all'inizio del movimento del blocco i sensori avevano indicazione zero e che dopo il movimento del blocco il sensore $S_1$ registrò $1\ \text{s}$ e il sensore $S_2$ registrò $3\ \text{s}$. Determina la distanza $D$, in metri, tra i sensori.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]]
@@ -138,7 +130,6 @@ La figura seguente mostra un blocco abbandonato dalla parte superiore di un pian
 <div class="qlang-split" data-lang="en"></div>
 
 The figure below shows a block that is released from the top of an inclined plane $30°$ and slides without friction to the base. Along the descent, there are two sensors $S_1$ and $S_2$; these are activated at the exact moment the body is released, recording the instant at which the block passes beneath the vertical of the support containing the sensors. It is known that at the start of the block's motion the sensors read zero, and that after the block's motion the sensor $S_1$ recorded $1\ \text{s}$ and the sensor $S_2$ recorded $3\ \text{s}$. Determine the distance $D$, in meters, between the sensors.
-
 
 ---
 
@@ -158,7 +149,6 @@ The figure below shows a block that is released from the top of an inclined plan
 
 Um caminhão se desloca em MRU (Movimento Retilíneo Uniforme) sobre uma estrada plana e horizontal. Um bloco $M$ está suspenso a uma altura $L/2$ da carroceria do caminhão. No momento em que o caminhão passa pelo ponto $A$, o barbante de sustentação se rompe e o bloco cai em queda livre. Determine a velocidade do caminhão para que o bloco atinja sua carroceria no ponto $P$.
 
-
 ---
 
 ## PARTE II — Questões de Resposta Aberta
@@ -174,7 +164,6 @@ Um caminhão se desloca em MRU (Movimento Retilíneo Uniforme) sobre uma estrada
 
 Un camion si muove in MRU (Movimento Retilineo Uniforme) su una strada piana e orizzontale. Un blocco $M$ è sospeso ad una altezza $L/2$ della carrozzeria del camion. Quando il camion passa il punto $A$, il battito di supporto si rompe e il blocco cade in caduta libera. Determina la velocità del veicolo per far raggiungere il blocco della carrozzeria al punto $P$.
 
-
 ---
 
 ## PARTE II  Domande di risposta aperta
@@ -188,7 +177,6 @@ Un camion si muove in MRU (Movimento Retilineo Uniforme) su una strada piana e o
 <div class="qlang-split" data-lang="en"></div>
 
 A truck moves in a MRU (Uniform Retinal Movement) on a flat, horizontal road. A $M$ block is suspended at a $L/2$ height from the body of the truck. The moment the truck passes the $A$ point, the support bead breaks and the block falls into free fall. Determine the speed of the truck so that the block reaches its body at $P$.
-
 
 ---
 
@@ -217,7 +205,6 @@ Em trabalhos científicos, a física utiliza unidades do Sistema Internacional b
 | G = giga | $1\ \text{GJ} = 10^3\ \text{MJ}$ | $1\ \text{GB} = 2^{10}\ \text{MB}$ |
 | T = tera | $1\ \text{TJ} = 10^3\ \text{GJ}$ | $1\ \text{TB} = 2^{10}\ \text{GB}$ |
 
-
 ---
 
 **Topic:** [[Order-of-Magnitude Estimation]]
@@ -239,7 +226,6 @@ In lavori scientifici, la fisica utilizza unità del Sistema Internazionale basa
 | G = giga | $1\ \text{GJ} = 10^3\ \text{MJ}$ | $1\ \text{GB} = 2^{10}\ \text{MB}$ |
 | T = tera | $1\ \text{TJ} = 10^3\ \text{GJ}$ | $1\ \text{TB} = 2^{10}\ \text{GB}$ |
 
-
 ---
 
 **Topic:** [[Order-of-Magnitude Estimation]]
@@ -260,7 +246,6 @@ In scientific works, physics uses units from the International System based on t
 | G = giga | $1\ \text{GJ} = 10^3\ \text{MJ}$ | $1\ \text{GB} = 2^{10}\ \text{MB}$ |
 | T = tera | $1\ \text{TJ} = 10^3\ \text{GJ}$ | $1\ \text{TB} = 2^{10}\ \text{GB}$ |
 
-
 ---
 
 **Topic:** [[Order-of-Magnitude Estimation]]
@@ -280,7 +265,6 @@ In scientific works, physics uses units from the International System based on t
 
 Um carrinho, de $500\ \text{g}$ de massa, estava se deslocando numa superfície plana e horizontal com velocidade constante de $36\ \text{km/h}$ quando, num dado instante, entra numa superfície rugosa cujo atrito consome $20\%$ de sua energia mecânica, enquanto que $16\%$ da referida energia mecânica é transformada em energia sonora. Determine a velocidade do carrinho ao sair desta superfície rugosa.
 
-
 ---
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -295,7 +279,6 @@ Um carrinho, de $500\ \text{g}$ de massa, estava se deslocando numa superfície 
 
 Un carrello, di massa $500\ \text{g}$, si muoveva su una superficie piana e orizzontale con velocità costante $36\ \text{km/h}$ quando, in un certo istante, entra su una superficie rugosa il cui attrito consuma $20\%$ della sua energia meccanica, mentre $16\%$ della suddetta energia meccanica viene trasformata in energia sonora. Determina la velocità del carrello al momento di uscire da questa superficie rugosa.
 
-
 ---
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
@@ -308,7 +291,6 @@ Un carrello, di massa $500\ \text{g}$, si muoveva su una superficie piana e oriz
 <div class="qlang-split" data-lang="en"></div>
 
 A cart, $500\ \text{g}$ in mass, was moving on a flat, horizontal surface at a constant speed of $36\ \text{km/h}$ when, at a given moment, it enters a rough surface whose friction consumes $20\%$ of its mechanical energy, while $16\%$ of that mechanical energy is converted into sound energy. Determine the speed of the cart as it leaves this rough surface.
-
 
 ---
 
@@ -329,7 +311,6 @@ A cart, $500\ \text{g}$ in mass, was moving on a flat, horizontal surface at a c
 
 Considere dois termômetros, um graduado em Celsius ($°\text{C}$) e outro graduado em Fahrenheit ($°\text{F}$), conforme figura. Seja $d_1$ a distância entre duas marcações consecutivas da escala Celsius e $d_2$ a distância entre duas marcas consecutivas correspondentes na escala Fahrenheit. Encontre a relação $d_1/d_2$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -343,7 +324,6 @@ Considere dois termômetros, um graduado em Celsius ($°\text{C}$) e outro gradu
 
 Considerate due termometri, uno a grado Celsius ($°\text{C}$) e un altro a grado Fahrenheit ($°\text{F}$), come mostrato nella figura. Si deve $d_1$ essere la distanza tra due segni consecutivi della scala Celsius e $d_2$ la distanza tra due segni consecutivi corrispondenti della scala Fahrenheit. Trova il rapporto $d_1/d_2$.
 
-
 ---
 
 **Topic:** [[Thermodynamics]]
@@ -355,7 +335,6 @@ Considerate due termometri, uno a grado Celsius ($°\text{C}$) e un altro a grad
 <div class="qlang-split" data-lang="en"></div>
 
 Consider two thermometers, one graduated in Celsius ($°\text{C}$) and one graduated in Fahrenheit ($°\text{F}$), as shown in Figure 1. The distance between two consecutive marks on the Celsius scale shall be $d_1$ and the distance between two consecutive marks on the Fahrenheit scale shall be $d_2$. Find the ratio $d_1/d_2$.
-
 
 ---
 

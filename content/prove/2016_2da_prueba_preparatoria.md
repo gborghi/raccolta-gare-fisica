@@ -49,7 +49,6 @@ g) La eficiencia de esta máquina.
 Ayuda: recordar que el trabajo se puede calcular como el área bajo la curva que representa
 al proceso.
 
-
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p2_f1.png]]
 *Ciclo termodinamico P-V gas ideale*
@@ -87,7 +86,6 @@ g) L'efficienza di questa macchina.
 
 Aiuto: ricordare che il lavoro può essere calcolato come l'area sottesa alla curva che rappresenta il processo.
 
-
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p2_f1.png]]
 *Ciclo termodinamico P-V del gas ideale*
@@ -123,7 +121,6 @@ f) How does the temperature of state 1 compare with the temperatures of states 2
 g) The efficiency of this machine.
 
 Help: remember that work can be calculated as the area under the curve representing the process.
-
 
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p2_f1.png]]
@@ -171,7 +168,6 @@ y $P_2$ (presión sobre la interfase liquido-sólido a $T=-5{,}2^{\circ}C$)
 c) Encuentre una expresión para $\Delta P$
 
 d) Calcule la densidad del sólido.
-
 
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p3_f2.png]]
@@ -612,7 +608,6 @@ $P_2 = \rho_l g h_2 + P_o$
 
 Donde $P_o$
 
-
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p4_f3.png]]
 *Elettrone in regioni campo E e B*
@@ -824,7 +819,6 @@ $P_1 = \rho_l g h_1 + P_o$
 $P_2 = \rho_l g h_2 + P_o$
 
 Da dove $P_o$
-
 
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p4_f3.png]]
@@ -1202,7 +1196,6 @@ calor neto absorbido:
 $Q_{12} + Q_{23} = \tfrac{3}{2} P_1 V_1 + \tfrac{3}{2} P_1 V_1 = 3 P_1 V_1$
 $$\eta = \frac{W_T}{Q_{12} + Q_{23}} = \frac{\tfrac{1}{2} P_1 V_1}{3 P_1 V_1} = \frac{1}{6}$$
 
-
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p17_f7.png]]
 *Diagramma P-V ciclo con area ombreggiata*
@@ -1261,7 +1254,6 @@ g- L'efficienza di una macchina è definita come il quoziente tra il lavoro nett
 
 $Q_{12} + Q_{23} = \tfrac{3}{2} P_1 V_1 + \tfrac{3}{2} P_1 V_1 = 3 P_1 V_1$ $$\eta = \frac{W_T}{Q_{12} + Q_{23}} = \frac{\tfrac{1}{2} P_1 V_1}{3 P_1 V_1} = \frac{1}{6}$$
 
-
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p17_f7.png]]
 *Diagramma P-V del ciclo con area ombreggiata*
@@ -1318,7 +1310,6 @@ e- States 2 and 3 belong to the same isotherm because: $2 P_1 V_1 = R T_2$ $P_1\
 g- The efficiency of a machine is defined as the quotient of the net work and the net heat absorbed:
 
 $Q_{12} + Q_{23} = \tfrac{3}{2} P_1 V_1 + \tfrac{3}{2} P_1 V_1 = 3 P_1 V_1$ $$\eta = \frac{W_T}{Q_{12} + Q_{23}} = \frac{\tfrac{1}{2} P_1 V_1}{3 P_1 V_1} = \frac{1}{6}$$
-
 
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p17_f7.png]]
@@ -1453,7 +1444,6 @@ $q\vec{E} + q\, \vec{V} \times \vec{B} = 0$
 $q\vec{E} - q V_A B\,\hat{\jmath} = 0$
 $\vec{E} = V_A B\,\hat{\jmath} = 1.34\times10^{-10}\ \text{N C}^{-1}\,\hat{\jmath}$
 
-
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p20_f9.png]]
 *Elettrone in campo elettrico uniforme E*
@@ -1525,7 +1515,6 @@ $\vec{F}_B = q\, (\vec{V} \times \vec{B}) = m \vec{a}$ $\vec{a} = -\dfrac{q}{m} 
 c-
 
 d- $\vec{F} = \vec{F}_B + \vec{F}_E = 0$ $q\vec{E} + q\, \vec{V} \times \vec{B} = 0$ $q\vec{E} - q V_A B\,\hat{\jmath} = 0$ $\vec{E} = V_A B\,\hat{\jmath} = 1.34\times10^{-10}\ \text{N C}^{-1}\,\hat{\jmath}$
-
 
 <!--fig:start-->
 ![[_attachments/2016_2da_prueba_preparatoria/2016_2da_prueba_preparatoria_p20_f9.png]]

@@ -244,7 +244,6 @@ frictionless pulley. What is the acceleration of block 2?
 - **D.** 3.8 $\text{m s}^{-2}$
 - **E.** 0 $\text{m s}^{-2}$
 
-
 <!--fig:start-->
 ![[_attachments/2013-asoe-physics-exam/2013-asoe-physics-exam_p3_f1.png]]
 *blocchi collegati da corda su carrucola*
@@ -266,7 +265,6 @@ Domanda 6: Due blocchi sono collegati come mostrato. Il blocco 1 ha una massa di
 - **C.** 6.0 $\text{m s}^{-2}$
 - **D.** 3.8 $\text{m s}^{-2}$
 - **E.** 0 $\text{m s}^{-2}$
-
 
 <!--fig:start-->
 ![[_attachments/2013-asoe-physics-exam/2013-asoe-physics-exam_p3_f1.png]]
@@ -388,7 +386,6 @@ at rest?
 - **D.** 0 N
 - **E.** 19.6 N upwards
 
-
 <!--fig:start-->
 ![[_attachments/2013-asoe-physics-exam/2013-asoe-physics-exam_p4_f2.png]]
 *tre blocchi impilati su piano*
@@ -410,7 +407,6 @@ Domanda 9
 - **C.** 78,4 N verso il basso
 - **D.** 0 N
 - **E.** 19,6 N in su
-
 
 <!--fig:start-->
 ![[_attachments/2013-asoe-physics-exam/2013-asoe-physics-exam_p4_f2.png]]
@@ -516,7 +512,6 @@ booklet.
 (ii) Would you expect to see the same thing on most other clear days? Explain why or why not
 in the box on page 3 of the answer booklet.
 
-
 <!--fig:start-->
 ![[_attachments/2013-asoe-physics-exam/2013-asoe-physics-exam_p5_f3.png]]
 *setup lampada penna carta per ombre*
@@ -548,7 +543,6 @@ c) Le lampadine fluorescenti compatte sono disponibili in una gamma di colori le
 emettono luce bianca definita "fredda" e irradiano luce dal colore più blu, mentre altre, descritte come bianche "calde", emettono luce di colore più arancione. Una stanza è illuminata da una o più lampade dotate di lampade fluorescenti compatte. Sul soffitto, vicino a una lampada da soffitto non accesa, si forma un motivo di ombre, come mostrato nello schema sottostante. (i) Sulla pianta dell'ambiente a pagina 3 del libretto delle risposte, segna le posizioni di eventuali lampade accese e i colori delle loro lampadine. (ii) Nella casella a pagina 3 del libretto delle risposte, disegna uno schema che mostri l'aspetto del soffitto visto dalla porta della stanza. Indica i colori di tutte le zone d'ombra.
 d) Un foglio di cartoncino nero con un foro rotondo molto piccolo al centro viene tenuto a 10 cm di altezza sopra un bianco
 Area pavimentata all'aperto a mezzogiorno con cielo sereno, e si osserva l'immagine sottostante. (i) Disegna degli schemi per spiegare come si forma questa immagine nello spazio previsto a pagina 3 del libretto delle risposte. (ii) Ti aspetteresti di vedere la stessa cosa nella maggior parte degli altri giorni sereni? Spiega perché sì o perché no nello spazio previsto a pagina 3 del libretto delle risposte.
-
 
 <!--fig:start-->
 ![[_attachments/2013-asoe-physics-exam/2013-asoe-physics-exam_p5_f3.png]]

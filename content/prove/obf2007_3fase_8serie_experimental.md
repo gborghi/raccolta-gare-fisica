@@ -35,7 +35,6 @@ Repita o procedimento usando o pêndulo com comprimento de 60 cm e 90 cm, e anot
 
 *Obs:* Pode ser difícil realizar experimentos com os valores exatos dos comprimentos pedidos (30 cm, 60 cm e 90 cm). Se encontrar alguma dificuldade, faça a experiência com valores próximos aos pedidos e os registre ao lado dos valores acima.
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -67,7 +66,6 @@ Ripeti la procedura con il pendolo di 60 cm e 90 cm di lunghezza e annotate i ri
 
 *Obs:* Può essere difficile fare esperimenti con le precise valori delle lunghezze richieste (30 cm, 60 cm e 90 cm). Se trovate qualche difficoltà, fate l'esperimento con valori vicini alle richieste e registrateli accanto ai valori sopra.
 
-
 ---
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -97,7 +95,6 @@ Repeat the procedure using the 60 cm and 90 cm length pendulum and note the resu
 *(Time of 10 complete oscillations in each measurement.)*
 
 *Obs:* It may be difficult to perform experiments with the exact values of the lengths requested (30 cm, 60 cm and 90 cm). If you find any difficulty, experiment with values close to the orders and register them next to the values above.
-
 
 ---
 

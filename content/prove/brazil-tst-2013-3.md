@@ -132,7 +132,6 @@ p) How would you define the efficiency of such a reaction? With your definition,
 efficiency of the process above. Note that this question is open-ended, because you need to
 justify your definition.
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p1_f1.png]]
 *Collisione tra due particelle con angoli di scattering*
@@ -291,7 +290,6 @@ substance up until
 
 2. The cylinder is isolated and the radiation expands adiabatically.
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p6_f2.png]]
 *Ciclo di Carnot con due buchi neri e pistone*
@@ -346,7 +344,6 @@ sostanza fino a .
 
 2. Il cilindro è isolato e la radiazione si espande adiabaticamente.
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p6_f2.png]]
 *Ciclo di Carnot con due buchi neri e pistone*
@@ -368,7 +365,6 @@ sostanza fino a .
 
 3. The cylinder is opened in the cold reservoir and radiation is exchanged.
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p9_f3.png]]
 *Spazio k 2D con cerchio di Fermi*
@@ -384,7 +380,6 @@ sostanza fino a .
 <div class="qlang-split" data-lang="it"></div>
 
 3. Il cilindro viene aperto nel serbatoio freddo e viene scambiata la radiazione.
-
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2013-3/Brazil-TST-2013-3_p9_f3.png]]

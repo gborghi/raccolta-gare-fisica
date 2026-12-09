@@ -537,7 +537,6 @@ Page 7 of 12
 2017 Australian Science Olympiads Exam – Physics
 c⃝Australian Science Innovations 2017 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p6_f1.png]]
 *Serbatoio con latte al cioccolato e latte normale*
@@ -562,7 +561,6 @@ lo spazio previsto a p. 2 del Quaderno delle risposte. Pagina 6 di 12 Esame dell
 - **B.** Trova U.
 - **C.** Due limitazioni di questo modello sono che
 • il latte al cioccolato e il latte semplice potrebbero mescolarsi, e • la polvere di cacao potrebbe non essere completamente disciolta nel latte al cioccolato. Completa la tabella a p. 3 del Quaderno delle risposte (i) individuando eventuali ulteriori limitazioni significative del modello ondulatorio e (ii) discutendo brevemente e qualitativamente in che modo ciascuno degli effetti individuati potrebbe influenzare l'onda del latte al cioccolato. Pagina 7 di 12 Esame delle Olimpiadi australiane di scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p6_f1.png]]
@@ -715,7 +713,6 @@ Page 9 of 12
 2017 Australian Science Olympiads Exam – Physics
 c⃝Australian Science Innovations 2017 ABN 81731558309
 
-
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p9_f3.png]]
 *Trampolino con pali e molle, schema 2D*
@@ -747,7 +744,6 @@ c) Sugli assi a p. 7 del Quaderno delle risposte, traccia lo schizzo del modulo 
 Altezza sopra la superficie del tappeto elastico non teso per un singolo rimbalzo su e giù. Etichettare chiaramente ciascuna curva, inclusa la direzione del moto. Un tappeto elastico reale è tridimensionale e le sue molle e il suo materiale non sono ideali. Il grafico a destra mostra la forza netta verso l'alto agente su una persona in funzione dell'altezza, per la parte di un singolo rimbalzo in cui la persona è a contatto con il tappeto elastico.
 d)
 (i) Determina la massa della persona sul trampolino. (ii) Sul grafico a p. 7 del Quaderno delle risposte, etichetta le due curve con "in discesa" e "in salita". Giustifica la tua risposta. (iii) Stima l'area compresa tra le due curve. (iv) Spiega il significato fisico di questa area. Altezza sopra il trampolino (cm) Forza (N) -30 -20 -10 0 500 1000 1500 -500 Pagina 9 di 12 Esame delle Olimpiadi Australiane di Scienze 2017 – Fisica c⃝Australian Science Innovations 2017 ABN 81731558309
-
 
 <!--fig:start-->
 ![[_attachments/2017-asoe-physics-exam/2017-asoe-physics-exam_p9_f3.png]]

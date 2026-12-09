@@ -19,7 +19,6 @@ tags:
 
 Un oggetto di massa $m = 1\ \text{kg}$ si muove senza attrito e sotto l'effetto della gravità su una guida semicircolare fissata al suolo. La guida è disposta su un piano verticale e il suo diametro, i cui estremi sono i punti $A$ e $B$, è orizzontale, come in figura. Sappiamo che l'oggetto impiega $t_0 = 2.2\ \text{s}$ per andare da $A$ a $B$ partendo da fermo. Se il raggio della guida raddoppiasse, quanto tempo impiegherebbe l'oggetto?
 
-
 *Unità di misura:* s. *Precisione richiesta:* $0.5\%$.
 
 <!--fig:start-->
@@ -40,7 +39,6 @@ Un oggetto di massa $m = 1\ \text{kg}$ si muove senza attrito e sotto l'effetto 
 **Riscalare il tempo**
 
 An object of mass $m = 1\ \text{kg}$ moves without friction and under the influence of gravity on a semi-circular guide fixed to the ground. The guide is arranged on a vertical plane and its diameter, the ends of which are $A$ and $B$, is horizontal, as shown in Figure 1. We know that the object uses $t_0 = 2.2\ \text{s}$ to go from $A$ to $B$ starting from the stationary. If the driving radius doubled, how long would it take the object?
-
 
 *Unità di misura:* s. *Precisione richiesta:* $0.5\%$.
 
@@ -191,7 +189,6 @@ A cylindrical bucket with a base area of $A$ shall be filled with water up to an
 
 Un cilindro cavo, di raggio $r = 10\ \text{cm}$, rotola senza strisciare su una superficie fissa a forma di semicilindro, di raggio $R = 1\ \text{m}$, sotto l'effetto della gravità. Sia $\theta$ l'angolo formato dalla verticale con la congiungente i centri dei due oggetti, come in figura. Sapendo che quando $\theta = 0$ la velocità del cilindro è molto piccola, qual è il valore di $\theta$ nel momento in cui il cilindro si stacca dalla superficie?
 
-
 *Unità di misura:* rad. *Precisione richiesta:* $0.5\%$.
 
 <!--fig:start-->
@@ -303,7 +300,6 @@ where $I_0$ and $\eta$ are diode-specific constants, $e$ is the elementary charg
 
 In un mezzo trasparente di indice di rifrazione $n$ è possibile che una particella si muova a velocità $v > c/n$. In tal caso, se la particella è carica, si osserva l'emissione di radiazione elettromagnetica (radiazione Cherenkov) e la conseguente formazione di un "cono d'urto", in analogia con un aereo supersonico. Calcolare l'angolo di semiapertura del cono (indicato con $\alpha$ in figura) per un elettrone che si muove nell'acqua ($n = 4/3$) con velocità $v = 0.95c$.
 
-
 *Unità di misura:* °. *Precisione richiesta:* $0.5\%$.
 
 <!--fig:start-->
@@ -324,7 +320,6 @@ In un mezzo trasparente di indice di rifrazione $n$ è possibile che una partice
 **Radiazione Cherenkov**
 
 In a transparent medium of refractive index $n$ it is possible for a particle to move at $v > c/n$ speed. In this case, if the particle is charged, the emission of electromagnetic radiation (Cherenkov radiation) and the resulting formation of a 'collision cone' is observed, analogous to a supersonic aircraft. Calculate the cone semiapperture angle (indicated by $\alpha$ in Figure) for an electron moving in water ($n = 4/3$) at a speed $v = 0.95c$.
-
 
 *Unità di misura:* °. *Precisione richiesta:* $0.5\%$.
 
@@ -389,7 +384,6 @@ $10^{19}$ particles of equal mass $m = 1\ \mu\text{g}$ are bound to move over a 
 
 Una piattaforma circolare, di densità uniforme, massa $M = 50\ \text{kg}$ e raggio $R = 0.75\ \text{m}$, è in grado di ruotare liberamente attorno al proprio centro. Sul bordo della piattaforma è collocato un cannone che lancia un proiettile di massa $m = 15\ \text{kg}$, con una velocità di $v' = 5.44\ \text{m/s}$ rispetto al cannone. Il proiettile viaggia di moto rettilineo uniforme, fino ad essere raccolto da uno schermo di sabbia posto sul bordo di un'identica piattaforma. La velocità del proiettile è tangente ad entrambe le piattaforme e le masse del cannone e della sabbia sono trascurabili. Sapendo che inizialmente le piattaforme sono ferme, quanto vale la velocità angolare finale della seconda piattaforma?
 
-
 *Unità di misura:* rad/s. *Precisione richiesta:* $0.5\%$.
 <!--fig:start-->
 ![[_attachments/allenamento2023t/allenamento2023t_p5_f4.png]]
@@ -409,7 +403,6 @@ Una piattaforma circolare, di densità uniforme, massa $M = 50\ \text{kg}$ e rag
 **Lanci da piattaforme rotanti**
 
 A circular platform, of uniform density, mass $M = 50\ \text{kg}$ and radius $R = 0.75\ \text{m}$, is capable of rotating freely around its centre. A cannon is placed on the edge of the platform, which launches a bullet of mass $m = 15\ \text{kg}$, with a speed of $v' = 5.44\ \text{m/s}$ with respect to the cannon. The bullet travels in a uniform straight-line motion until it is picked up by a sand screen placed on the edge of an identical platform. The speed of the bullet is tangent to both platforms and the mass of the gun and sand is negligible. Knowing that the platforms are initially stationary, what is the final angular velocity of the second platform?
-
 
 *Unità di misura:* rad/s. *Precisione richiesta:* $0.5\%$.
 <!--fig:start-->

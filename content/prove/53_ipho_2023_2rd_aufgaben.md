@@ -94,7 +94,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p3_f1.png]]
 *Four loops moving toward a magnetic field*
@@ -110,7 +109,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2: Induzione in spire conduttrici (problema a scelta multipla) (5 punti) Le quattro spire conduttrici mostrate nella figura (da a a d) hanno ciascuna lunghezze dei lati pari a $\ell$ o $2\ell$. Si muovono con velocità costante $v$ verso l'interno di una regione dai confini netti che contiene un campo magnetico uniforme di densità di flusso $B$, orientato perpendicolarmente verso l'interno del piano del disegno. In che modo si confrontano tra loro le tensioni $U_a$-$U_d$ indotte nelle spire nel momento in cui entrano direttamente nella regione in cui è presente il campo magnetico? A $|U_a| = |U_b| = |U_c| = |U_d|$ B $|U_a| < |U_b| < |U_c| < |U_d|$ C $|U_a| = |U_b| < |U_c| = |U_d|$ D $|U_a| < |U_b| = |U_c| < |U_d|$ Regione con campo magnetico $B$ $v$ d $v$ c $v$ b $v$ a $2\ell$ $\ell$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p3_f1.png]]
@@ -149,7 +147,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p4_f2.png]]
 *Infrared thermography of the resistors*
@@ -165,7 +162,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 Riscaldamento di resistori (problema MC) (5 punti) Due resistori di identica costruzione sono collegati in parallelo a una sorgente di tensione con una tensione di $2{,}6\ \text{V}$. Circola una corrente totale di $310\ \text{mA}$. L'immagine adiacente del circuito è stata ripresa con una telecamera a infrarossi. Dopo la calibrazione, la telecamera può anche determinare le temperature superficiali dei due resistori. Queste sono $33\ ^\circ\text{C}$ e $67\ ^\circ\text{C}$. La temperatura ambiente è $21\ ^\circ\text{C}$. Quali sono i valori approssimativi dei due resistori? Fig. 1. Immagine a infrarossi dei resistori. A $1{,}7\ \Omega$ e $6{,}7\ \Omega$ B $12\ \Omega$ e $30\ \Omega$ C $10\ \Omega$ e $45\ \Omega$ D $20\ \Omega$ e $80\ \Omega$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p4_f2.png]]
@@ -211,7 +207,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p5_f3.png]]
 *Single and coupled spring pendulums*
@@ -227,7 +222,6 @@ Correct answer:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 4 Pendolo a molle doppio (problema MC) (5 punti) In ciascuno dei due pendoli a molla mostrati nella figura, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillano con frequenze diverse $f_1$ e $f_2$. $m$ $D_1$ $f_1 = 1{,}2\ \text{Hz}$ $m$ $D_2$ $f_2 = 1{,}6\ \text{Hz}$ Qual è la frequenza di oscillazione (frequenza naturale) del sistema mostrato di seguito, in cui le molle sono accoppiate? $m$ $D_1$ $D_2$ $f = ?$ A $1{,}4\ \text{Hz}$ B $2{,}0\ \text{Hz}$ C $2{,}4\ \text{Hz}$ D $2{,}8\ \text{Hz}$ Sezione delle risposte Calcoli e spiegazioni Risposta corretta:
-
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p5_f3.png]]
@@ -340,7 +334,6 @@ Answer section
 Calculations and explanations
 Correct answer:
 
-
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p7_f4.png]]
 *Cross-section of two coaxial cables*
@@ -432,7 +425,6 @@ Long-answer problems
 Work on the following three problems also in the boxes provided. Unlike the
 multiple-choice problems, no answer options are given. Describe your solution method so
 that it is easy to follow but not unnecessarily long. So if, for example, you use the law of conservation of energy, write this down briefly.
-
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p8_f5.png]]
@@ -672,7 +664,6 @@ Result for velocity and velocity ratio:
 Calculations and explanations
 Result for time:
 
-
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p13_f6.png]]
 *Rocket velocity and air density vs altitude*
@@ -688,7 +679,6 @@ Result for time:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 9 Lanci di razzi e satelliti (20 punti) Il numero di lanci di razzi è aumentato bruscamente negli ultimi anni: nel 2021 ci sono stati più di 140 lanci miranti a raggiungere un'orbita terrestre. Durante la fase di lancio, i razzi e i loro carichi utili sono sottoposti a sollecitazioni enormi. Il carico aerodinamico dovuto all'attrito nell'atmosfera svolge un ruolo fondamentale. Come modello semplice, si consideri un razzo con una punta a forma di cono che ha un diametro di $d$ e un angolo di apertura di $\alpha$ all'apice del cono. Il razzo vola a una velocità di $v$ attraverso l'atmosfera, la quale, all'altitudine attuale, ha una densità di $\rho_\text{atm}$. Si può supporre che il moto delle molecole d'aria nell'atmosfera sia trascurabile rispetto alla velocità del razzo. A causa delle collisioni tra la punta del razzo e le molecole d'aria, trattate per semplicità come elastiche, il razzo subisce una forza di attrito. 9.a) Derivare un'espressione per la forza di attrito che agisce sul razzo in funzione dei parametri $d$, $\alpha$, $v$ e $\rho_\text{atm}$. Determinare il modulo della forza di attrito per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$, $v = 2{,}0\ \text{km/s}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg/m}^3$. (4,0 punti) R O C C E T T E C I E N Z A $v$ $d$ $\alpha$ La forza di attrito che agisce su un razzo varia durante il volo del razzo. Le figure seguenti mostrano la velocità di un razzo dopo il lancio in funzione dell'altitudine di volo (a sinistra) e la pressione atmosferica in funzione dell'altitudine sopra il suolo (a destra). Per semplicità, si assume che la temperatura dell'atmosfera sia costante. 10 20 30 40 50 0,5 1,0 1,5 2,0 $h$ / km $v$ / km s$^{-1}$ 10 20 30 40 50 0,1 0,2 0,3 0,4 0,5 0,6 0,7 0,8 0,9 1,0 $h$ / km $p_\text{atm}$ / $1 \cdot 10^5$ Pa Fig. 4. Velocità $v$ del razzo (a sinistra) e pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) in funzione dell'altitudine $h$ sopra il suolo. 9.b) Utilizzando i dati dei grafici, stimare l'altitudine sopra il suolo a cui la forza di attrito sul razzo è massima. (6,0 punti) Questo punto, critico durante un lancio, è chiamato Max Q e indica il luogo e il momento in cui il carico aerodinamico sul razzo è massimo. Per mettere i satelliti in un'orbita terrestre, il razzo deve accelerare ulteriormente. Sia $m_E = 5{,}97 \cdot 10^{24}\ \text{kg}$ la massa della Terra e $R_E = 6{,}37 \cdot 10^6\ \text{m}$ il raggio della Terra. 9.c) Determinare la velocità a cui il razzo deve accelerare prima che i motori vengano spenti, al fine di orbitare attorno alla Terra in un'orbita terrestre bassa al di fuori dell'atmosfera senza schiantarsi sulla Terra. Indicare inoltre il periodo orbitale dell'orbita. (3,0 punti) 9.d) Determinare analogamente la velocità minima a cui il razzo deve accelerare prima che i motori vengano spenti, al fine di sfuggire completamente all'influenza terrestre. Indicare il rapporto tra questa velocità e quella determinata nella parte precedente. (3,0 punti) Ora si supponga che un satellite orbiti attorno al Sole su un'orbita il cui raggio corrisponda al raggio medio dell'orbita terrestre attorno al Sole, pari a circa $1{,}5 \cdot 10^{11}\ \text{m}$. Il satellite si trova a grande distanza dalla Terra e da tutti gli altri corpi celesti. La massa del Sole è di circa $m_S = 1{,}99 \cdot 10^{30}\ \text{kg}$ e si può supporre che il raggio del Sole sia molto piccolo rispetto al raggio dell'orbita terrestre. Improvvisamente il satellite si ferma completamente rispetto al Sole. 9.e) Stimare quanto tempo occorre affinché il satellite si schianti sul Sole. A seconda dell'approccio adottato per la soluzione, le leggi di Keplero potrebbero essere utili a tale scopo. (4,0 punti) Risposta alla sezione 9.a) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Espressione per la forza di attrito: Valore della forza di attrito: 9.b) Calcoli e spiegazioni Grafico Calcoli e spiegazioni (continuazione) Risultato per l'altitudine al massimo dell'attrito: 9.c) Calcoli e spiegazioni Risultato per la velocità e il periodo orbitale: 9.d) Calcoli e spiegazioni Risultato per la velocità e il rapporto tra le velocità: 9.e) Calcoli e spiegazioni Risultato per il tempo:
-
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p13_f6.png]]
@@ -757,7 +747,6 @@ Additional worksheet
 Additional worksheet
 Graph paper
 
-
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p19_f7.png]]
 *Goethe barometer photo and diagram*
@@ -777,7 +766,6 @@ Problema 10 Barometro di Goethe (15 punti) Un barometro di Goethe può essere ut
 $V_i, p_i$ $V_i', p_i'$ $A_i$ $A$ $\Delta h < 0$ $\Delta h_i > 0$ $p, p', \Delta p = p' - p > 0$ $h$ $h'$
 (b) Barometro di Goethe semplice con sezioni trasversali costanti.
 Le frecce rosse indicano lo spostamento in seguito a un aumento della pressione. Fig. 5. Barometro a tubo o barometro di Goethe 10.a) Deriva una relazione tra la variazione della pressione dell'aria $\Delta p$ e la corrispondente variazione del livello dell'acqua $\Delta h$ nel tubo risalitore. Calcola il valore della variazione della pressione dell'aria quando il livello dell'acqua nel tubo risalitore diminuisce di $1{,}0\ \text{cm}$. Per la densità dell'acqua usa $\rho = 1{,}00 \cdot 10^3\ \text{kg/m}^3$ e per l'accelerazione di gravità usa $g = 9{,}81\ \text{m/s}^2$. (11,0 punti) 10.b) Determina approssimativamente quanto grande sarebbe la variazione del livello dell'acqua nel tubo risalitore per la stessa variazione di pressione, nel caso di un barometro di Goethe ridotto in scala con un fattore 1:2. (4,0 punti) Nota: per $x \ll 1$ puoi usare l'approssimazione $(1 - x)^n \approx 1 - n\,x$. Risposta alla sezione 10.a) Calcoli e spiegazioni Calcoli e spiegazioni (continuazione) Relazione tra la variazione della pressione dell'aria e la corrispondente variazione del livello dell'acqua: Valore della variazione della pressione dell'aria: 10.b) Calcoli e spiegazioni Variazione del livello dell'acqua nel tubo risalitore per un barometro di Goethe ridotto in scala: Foglio di lavoro aggiuntivo Foglio di lavoro aggiuntivo Foglio di lavoro aggiuntivo Carta millimetrata
-
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p19_f7.png]]

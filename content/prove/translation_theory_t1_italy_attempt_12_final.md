@@ -19,7 +19,6 @@ tags:
 
 **vrms**
 
-
 N
 R
 M
@@ -35,7 +34,6 @@ fi
 i = 1 $\dots$ N f0
 N
 c
-
 
 vrms
 N fi
@@ -63,7 +61,6 @@ N mg R
 vrms
 mg
 
-
 Rg
 Rg
 mS
@@ -82,7 +79,6 @@ Rg
 v0
 Rg
 
-
 r Rg v0 n
 mS
 r < Rg
@@ -99,7 +95,6 @@ n(r)
 (r)
 $m'$
 r
-
 
 (r)
 $m'$
@@ -125,7 +120,6 @@ r
 
 **vrms**
 
-
 N
 R
 M
@@ -141,7 +135,6 @@ fi
 i = 1 $\dots$ N f0
 N
 c
-
 
 Other
 N fi
@@ -169,7 +162,6 @@ N mg R
 Other
 mg
 
-
 Rg
 Rg
 mS
@@ -188,7 +180,6 @@ Rg
 v0
 Rg
 
-
 r Rg v0 n
 mS
 r < Rg
@@ -205,7 +196,6 @@ n(r)
 (r)
 $m'$
 r
-
 
 (r)
 $m'$

@@ -140,8 +140,6 @@ Dato: velocidad de propagación de la luz en el vacío: C0= 300000 km/seg.
  
   28 - OAF 2019
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -245,7 +243,6 @@ calculada en el punto anterior?
  
 Dato: relación carga/masa del electrón: q/m = 1,76 x 1011 C/kg
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p28_f1.png]]
 <!--fig:end-->
@@ -275,7 +272,6 @@ calcolata nel punto precedente?
  
 Dato: rapporto carica/massa dell'elettrone: q/m = 1,76 x 10^11 C/kg
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p28_f1.png]]
 <!--fig:end-->
@@ -300,7 +296,6 @@ a) Find the incident velocity so that, once the field is on, the electron remain
 
 b) Another situation given in a laboratory to measure the velocity of an electron is produced by combining a magnetic field and an electric field, as shown in the figure. By varying the values of both fields, it is verified that when E= 1.0 x 103 N/C and B= 2.0 x10-2 T, the electron crosses the 2 fields in a straight line. Find the velocity of the electron.
 c) What potential difference was applied to the e- so that it reaches the velocity calculated in the previous point?
-
 
 Data: charge-to-mass ratio of the electron: q/m = 1.76 x 1011 C/kg
 
@@ -599,7 +594,6 @@ c) Indicar para que tiempo la cuerda rompe de forma grafica
 d) De forma anlitica 
 e) Cual es su deformación x y su longitud total en ese instante
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p29_f1.png]]
 <!--fig:end-->
@@ -626,7 +620,6 @@ c) Indicare graficamente per quale tempo la corda si rompe
 d) In forma analitica
 e) Qual è la sua deformazione x e la sua lunghezza totale in quell'istante?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p29_f1.png]]
 <!--fig:end-->
@@ -651,7 +644,6 @@ b) Create a graph of weight as a function of time
 c) Indicate graphically at what time the rope breaks
 d) Analytically
 e) What is its deformation x and its total length at that instant?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p29_f1.png]]
@@ -679,8 +671,6 @@ Tres bloques están apoyados sobre una mesa con rozamientos μ1=0.35 μ2=0.85
 m1=650Kg, m2= 250 Kg y m3=1000 Kg.(tomar  g = 10 m/seg2). 
 a) Que aceleración recibe el sistema en cada caso A B y C, si logra moverse 
 b) Los cuerpos que están arriba del 1 logran quedarse en él?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -746,7 +736,6 @@ La caja no intercambia calor con el
 exterior.(1000 cm3 de agua equivalen a 
 1000 grs y 1000 litros a 1 m3)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p30_f1.png]]
 <!--fig:end-->
@@ -772,7 +761,6 @@ e) Le calorie che riceve e
 e) La temperatura finale dell'olio.
 Il contenitore non scambia calore con l'esterno. (1000 cm³ d'acqua equivalgono a 1000 g e 1000 litri equivalgono a 1 m³)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p30_f1.png]]
 <!--fig:end-->
@@ -796,7 +784,6 @@ d) On its mass.
 e) The calories it receives and
 e) The final oil temperature.
 The box does not exchange heat with the outside. (1000 cm³ of water equals 1000 g, and 1000 liters equals 1 m³.)
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p30_f1.png]]
@@ -977,7 +964,6 @@ Figura del aula vista desde arriba
  
   32 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p31_f1.png]]
 <!--fig:end-->
@@ -1008,7 +994,6 @@ Figura dell'aula vista dall'alto
  
 32 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p31_f1.png]]
 <!--fig:end-->
@@ -1034,7 +1019,6 @@ d) Graphically represent the direction and sense of the magnetic force acting on
 e) If the charge of the particle had been negative, represent the magnetic force vector acting on it.
 
 Figure of the classroom seen from above
-
 
   32 - OAF 2019
 
@@ -1303,7 +1287,6 @@ entre ellos y no con el resto de las masas con las que están en contacto.
  
   34 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p33_f1.png]]
 <!--fig:end-->
@@ -1339,7 +1322,6 @@ Calore specifico dell'acqua: CeH2O = 1 cal/g°C Calore specifico del PVC: CePVC 
  
 34 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p33_f1.png]]
 <!--fig:end-->
@@ -1373,7 +1355,6 @@ Specific heat of water: CeH2O = 1 cal/g°C Specific heat of PVC: CePVC = 0.24 ca
 
  
 34 - OAF 2019
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p33_f1.png]]
@@ -1477,8 +1458,6 @@ c) Calcular el valor de la intensidad de corriente
 en cada resistencia. 
 d) Calcular el valor de la resistencia equivalente.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1558,7 +1537,6 @@ altura para salir de cuerpo completo en la fotografía?
  
 OAF 2019- 35
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p34_f1.png]]
 <!--fig:end-->
@@ -1589,7 +1567,6 @@ A quale distanza minima dalla fotocamera deve essere posizionata una tartaruga a
  
 OAF 2019- 35
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p34_f1.png]]
 <!--fig:end-->
@@ -1613,11 +1590,7 @@ Adaptation of the material Problems of Geometrical and Instrumental Optics. Unit
 a) Determine the angular field of a lens with f’ = 50 mm coupled to a full frame camera (35 mm). The previous camera is enclosed, in a watertight manner, in a glazed and transparent box in order to be able to take underwater photographs as shown in the figure. If the thickness of the front face of the lens is negligible, determine:
 b) The new angular field of the camera.
 
-
 At what minimum distance from the camera must a turtle 30 centimeters tall be located in order to appear full body in the photograph?
-
-
-
 
 OAF 2019- 35
 
@@ -1730,7 +1703,6 @@ c) ¿Cuál debe ser valor de la resistencia X para que la potencia sea de 128 Wa
 d) ¿Qué cantidad de energía consume el circuito si permanece conectado durante 
 una hora?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p35_f1.png]]
 <!--fig:end-->
@@ -1748,15 +1720,6 @@ PT20. EPET N° 16
  Dos de Mayo, Misiones.
 
 Il seguente circuito elettrico è collegato a una fonte di 32 volt (che considereremo senza resistenza interna), con una resistenza totale sconosciuta e una potenza di 128 Watt
-
-
-
-
-
-
-
-
-
 
 a) Determina il valore della resistenza totale
 b) Calcola l'intensità in ciascun ramo
@@ -1791,7 +1754,6 @@ b) Calculate the current in each branch
 c) What should the value of resistor X be for the power to be 128 watts?
 d) What amount of energy does the circuit consume if it remains connected for
 One hour?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p35_f1.png]]
@@ -1904,7 +1866,6 @@ b) ¿Cuál es la velocidad vertical inicial de la flecha?
 c) ¿Cuál es el valor de la aceleración de la gravedad 
 en el planeta Titán?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p36_f1.png]]
 <!--fig:end-->
@@ -1929,7 +1890,6 @@ b) Qual è la velocità verticale iniziale della freccia?
 c) Qual è il valore dell'accelerazione di gravità?
 sul pianeta Titano?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p36_f1.png]]
 <!--fig:end-->
@@ -1952,7 +1912,6 @@ a) What is the horizontal velocity of the arrow?
 b) What is the initial vertical velocity of the arrow?
 c) What is the value of the acceleration due to gravity?
 On the planet Titan?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p36_f1.png]]
@@ -2312,7 +2271,6 @@ expulsados.
 g) La intensidad I de la corriente iónica expulsada. 
 h) La potencia P empleada en la aceleración de los iones.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p38_f1.png]]
 <!--fig:end-->
@@ -2349,7 +2307,6 @@ d) Il lavoro compiuto su ciascun ione da ∆V.
 e) La velocità v di espulsione di ciascun ione (all'uscita della 2ª griglia). (usare
 Conservazione dell'energia). f) La forza F di spinta del motore ionico prodotta dalla massa totale di ioni espulsi. g) L'intensità I della corrente ionica espulsa. h) La potenza P impiegata nell'accelerazione degli ioni.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p38_f1.png]]
 <!--fig:end-->
@@ -2375,9 +2332,7 @@ PT27. Colegio del Carmen y San José* - Escuela Secundaria N° 2 Clara Amstrong*
 Ion-Propelled Spacecraft
 A spacecraft uses the principle of action and reaction of forces (F= - F') for its propulsion. Gases at very high speed are expelled through the spacecraft's nozzle with great force; in turn, the air propels the spacecraft in the opposite direction with the same force. If an ion engine is used, neutral argon gas atoms (although xenon, cesium, or mercury atoms could also be used) enter a first chamber where they are ionized by a microwave beam that strips one electron from each atom. The Ar+ ions are conducted by a weak electric field to another chamber, where an intense electric field accelerates them to a high speed and expels them into outer space. To create this field, a potential difference is established between two grids, through which the ions pass. The spacecraft must remain electrically neutral, so a circuit collects the electrons produced in the ionization and, by means of a hollow cathode, also expels them into space, where they recombine with the Ar+ ions, forming neutral gas again and emitting a beautiful glow. Electrons are much lighter than ions, so their propulsion effect is irrelevant. (see figure)
 
-
   38 - OAF 2019
-
 
 Data
 The spacecraft begins its journey with 100 kg of Ar gas and its daily consumption is C= 0.2 kg/day, where C is defined as:
@@ -2741,8 +2696,6 @@ e) Calcular ahora la velocidad máxima y la mínima con que debe abandonar la
 rampa para pasar por el interior del aro y las fuerzas máxima y mínima que debió 
 realizar en el tramo AB para poder llegar a esas velocidades en C. 
 Figura 1. Esquema de la pista de patinaje
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -3196,7 +3149,6 @@ Como Jaime sabía que aún lo buscaba el jefe de un prestigioso laboratorio cien
 personal del hospital de donde se escapó, decidió esconderse por un año antes de volver 
 a buscar trabajo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p43_f1.png]]
 <!--fig:end-->
@@ -3235,7 +3187,6 @@ Dati ρW = 5,65 × 10-8 Ω m
  
 Poiché Jaime sapeva che il capo di un prestigioso laboratorio scientifico e il personale dell'ospedale da cui era fuggito lo stavano ancora cercando, decise di nascondersi per un anno prima di ricercare di nuovo un lavoro.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p43_f1.png]]
 <!--fig:end-->
@@ -3270,7 +3221,6 @@ h) Considering only lamp R2 and knowing that the filament is made of tungsten, w
 
 Data
 ρW = 5.65 × 10-8 Ω m
-
 
 Since Jaime knew that the head of a prestigious scientific laboratory and the staff of the hospital from which he had escaped were still looking for him, he decided to hide for a year before looking for work again.
 
@@ -3439,7 +3389,6 @@ f) Si la batería utilizada tuviera una resistencia interna de 1 Ω ¿cuál ser�
 del voltímetro? 
 g) ¿Cuánta energía se transforma en calor en el interior de la batería cada 10 𝑠?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p45_f1.png]]
 <!--fig:end-->
@@ -3466,7 +3415,6 @@ c) Scriva l'equazione della resistenza in funzione della temperatura.
 d) Calcoli la temperatura del sistema quando la resistenza è di 124,4 Ω.
 e) Quale sarà la lettura del voltmetro per la condizione precedente?
 f) Se la batteria utilizzata avesse una resistenza interna di 1 Ω, quale sarebbe la lettura del voltmetro? g) Quanta energia si trasforma in calore all'interno della batteria ogni 10 s?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p45_f1.png]]
@@ -3689,7 +3637,6 @@ altitud h sobre la superficie del planeta, Radio de la Tierra = Rt
 4) Determine el período de revolución del satélite TP (el tiempo para una revolución 
 alrededor de la Tierra)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p46_f1.png]]
 <!--fig:end-->
@@ -3743,7 +3690,6 @@ Se si decide di lanciare un satellite che si muova in un'orbita circolare attorn
  
 Tenendo conto dei seguenti dati: massa del satellite = mS, velocità del satellite costante = v, massa della Terra = MT, altitudine h sopra la superficie del pianeta, raggio della Terra = Rt 3) Determinare la velocità del satellite in funzione di G, h, Rt e MT. 4) Determinare il periodo di rivoluzione del satellite TP (il tempo necessario per una rivoluzione attorno alla Terra)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p46_f1.png]]
 <!--fig:end-->
@@ -3795,7 +3741,6 @@ Data • Universal gravitational constant: G = 6.672 × 10⁻¹¹ (N·m²)/kg²
 It is decided to launch a satellite to move in a circular orbit around the Earth with the aim of improving global communications.
  
 Taking into account the following data: satellite mass = mS, constant satellite speed = v, Earth mass = MT, altitude h above the planet's surface, Earth radius = Rt 3) Determine the satellite's speed as a function of G, h, Rt, and MT. 4) Determine the satellite's revolution period TP (the time for one revolution around the Earth).
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p46_f1.png]]
@@ -3918,7 +3863,6 @@ g = 10 m/s2
  (cobre) = 0.071 Ωm 
 1 Hp = 746 W
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p47_f1.png]]
 <!--fig:end-->
@@ -3950,7 +3894,6 @@ Sezione di 36 mm²: qual è il valore dell'energia persa per effetto Joule ogni 
  
 Costanti g = 10 m/s², ρ (rame) = 0,071 Ω·m, 1 HP = 746 W
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p47_f1.png]]
 <!--fig:end-->
@@ -3972,7 +3915,6 @@ a) Develop the equation for the exit velocity of the water, considering that it 
 b) Assuming that the outlet valve has a flow resistance R measured in sec/m2, show that the outlet flow rate QO is h/R.
 c) In the outlet pipe a turbine is connected that generates electricity; this turbine supplies
 57 houses that have: 3 LED lamps of
-
 
   48 - OAF 2019
 10W each, a ¾ Hp refrigerator, a 50W television and a 360W space heater. If the cross-section of the pipe is 15 cm, what will be the height of water that must be maintained in the tank to be able to supply the houses? (Atmospheric pressure 101300 Pascals)
@@ -4016,7 +3958,6 @@ sentido inverso,  y llega a una atura de 4 [m] sobre la rampa. ¿ Cuál sera la
 velocidad inicial de salida despues del choque  del cuerpo de 55 [g] 
 inmediatamente después del impacto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p48_f1.png]]
 <!--fig:end-->
@@ -4040,7 +3981,6 @@ L'urto?
 c) Dopo l'impatto, il corpo di massa 300 [g] percorre la stessa traiettoria, in
 In senso opposto, raggiunge un'altezza di 4 [m] sopra la rampa. Quale sarà la velocità iniziale di uscita dopo l'urto del corpo di 55 [g] immediatamente dopo l'impatto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p48_f1.png]]
 <!--fig:end-->
@@ -4062,7 +4002,6 @@ b) How much time elapsed from the release of the body from position E until
 The collision?
 c) After the impact, the body with a mass of 300 [g] travels along the same trajectory, in
 In the opposite direction, it reaches a height of 4 [m] above the ramp. What will the initial exit velocity be right after the impact of the 55 [g] body?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p48_f1.png]]
@@ -4238,7 +4177,6 @@ a), ¿Dónde cayó?
  
 Considerar g=10m/s2
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p49_f1.png]]
 <!--fig:end-->
@@ -4262,7 +4200,6 @@ a), Dove è caduto?
  
 Si consideri g=10 m/s²
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p49_f1.png]]
 <!--fig:end-->
@@ -4284,7 +4221,6 @@ b) If your speed is only half of the value obtained in
 a), Where did it fall?
  
 Consider g=10 m/s²
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p49_f1.png]]
@@ -4322,8 +4258,6 @@ c) ¿Cuál es la altura máxima que alcanza la caja al desprenderse del resorte?
  
  
 Considerar g=10m/s2
-
-
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -4401,8 +4335,6 @@ Carga del electrón  e = 1,6021 x 10 -19 C
 Masa del electrón  me = 9,1091 x 10-31 kg 
 Considerar g=10m/s2
 
-
-
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -4479,7 +4411,6 @@ puntos A y B)?
 c) Muestre en un dibujo la orientación de la imagen. Indique si la misma es real o 
 virtual.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p50_f1.png]]
 <!--fig:end-->
@@ -4508,7 +4439,6 @@ punti A e B)?
 c) Mostri in un disegno l'orientamento dell'immagine. Indichi se essa è reale o
 virtuale.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p50_f1.png]]
 <!--fig:end-->
@@ -4529,7 +4459,6 @@ PT49. Provincial School of Technical Education No. 24
 Object at an angle. A 16cm long pencil is placed at an angle of 45º, with its center 15cm above the optical axis and 45cm from a lens with a focal length of
 20cm, as shown in the figure, (Note that the figure is not drawn to scale). Assume that the diameter of the lens is large enough for the paraxial approximation to be valid.
 a) Where is the image of the pencil? Indicate the location of the images of points A, B and C
-
 
 OAF 2019- 51 of the object from the lens and from the principal axis.
 b) What is the length of the image (that is, the distance between the images of points A and B)?
@@ -4566,8 +4495,6 @@ encuentra la cara superior del bloque metálico.
  
 Densidad del mercurio  𝛿= 13600𝑘𝑔/𝑚3 
 Considere 𝑔= 10𝑚/𝑠2
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -4723,7 +4650,6 @@ b) La velocidad máxima,
 c) La aceleración máxima y  
 d) El desplazamiento, la velocidad y la aceleración como funciones del tiempo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p51_f1.png]]
 <!--fig:end-->
@@ -4749,7 +4675,6 @@ b) La velocità massima,
 c) L'accelerazione massima e
 d) Lo spostamento, la velocità e l'accelerazione come funzioni del tempo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p51_f1.png]]
 <!--fig:end-->
@@ -4769,7 +4694,6 @@ A 200 g mass is connected to a light spring whose spring constant is
 5.00
 N/m and can oscillate freely on a horizontal frictionless track. If the mass is displaced 5.00 cm from equilibrium and released from rest as shown in the figure, find:
 a) The period of its motion
-
 
   52 - OAF 2019
 b) The maximum speed,
@@ -4806,7 +4730,6 @@ c) ¿Qué fuerza (magnitud y dirección) ejerce la cuerda sobre la
 gimnasta? 
 d) ¿Qué tensión hay en la parte superior de la cuerda?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p52_f1.png]]
 <!--fig:end-->
@@ -4829,7 +4752,6 @@ b) Quanto pesa la ginnasta?
 c) Quale forza (intensità e direzione) esercita la corda sul
 ginnasta?
 d) Quale tensione c'è nella parte superiore della corda?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p52_f1.png]]
@@ -5021,8 +4943,6 @@ d) Suponga que se desea que ambos sistemas (1 y 2) tengan el mismo período.
 ¿Qué masa M' se debería colgar en la situación 2 para que esto suceda? 
 Expresar el resultado en función de M.
 
-
-
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -5109,7 +5029,6 @@ positivo, ¿cuál será la aceleración adquirida por el
 electrón? Dibuje un esquema representando los vectores campo magnético, 
 velocidad y fuerza que actúa sobre el electrón. 
 Datos: µ0 = 4π × 10-7 N·m2·A-2; me = 9,1 × 10-31 Kg; mp = 1,7 × 10-27 Kg; e = 1,6 × 10-19 C
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p53_f1.png]]
@@ -5634,7 +5553,6 @@ duración del año en Neptuno sabiendo que el semieje mayor de su órbita mide
  
   58 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p57_f2.png]]
 <!--fig:end-->
@@ -5695,7 +5613,6 @@ La terza legge mette in relazione le orbite di diversi pianeti dello stesso sist
  
 58 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p57_f2.png]]
 <!--fig:end-->
@@ -5720,9 +5637,6 @@ However, it was not until the following century that Kepler, in his Astronomia n
 
 To understand this, we must study what is called an ellipse: by definition, it is the geometric locus of the points such that the sum of their distances to two fixed points, called foci, is constant.
 
-
-
-
 OAF 2019- 57
 
 𝑑1 + 𝑑2 𝑑1
@@ -5743,9 +5657,6 @@ e) What is the semiminor axis?
 
 Kepler's second law states that the vector going from the Sun to the planet sweeps equal areas in equal times:
 
-
-
-
 ∆𝐴
 ∆𝑡= 𝐾 
  
@@ -5759,8 +5670,6 @@ Kepler's third law relates the orbits of different planets in the same solar sys
 𝑇2 = 𝑐𝑜𝑛𝑠𝑡𝑎𝑛𝑡
 h) Estimate the radius of Mercury's orbit knowing that its year lasts 88 days, and the duration of the year on Neptune knowing that the semimajor axis of its orbit measures
 4.5×109 km.
-
-
 
   58 - OAF 2019
 
@@ -5932,7 +5841,6 @@ densidad del aire = 0,00129g/cm3
 viscosidad del aire = 1,8 .10-5Ns/m2 (a 20ºC)  
 g = 9,81 m/s2.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p58_f1.png]]
 <!--fig:end-->
@@ -5967,7 +5875,6 @@ Dati: densità dell'olio = 0,919 g/cm³
  
 Densità dell'aria = 0,00129 g/cm³, viscosità dell'aria = 1,8·10⁻⁵ N·s/m² (a 20ºC), g = 9,81 m/s².
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p58_f1.png]]
 <!--fig:end-->
@@ -6001,7 +5908,6 @@ c) The reason it was smudged is because they considered it an imprecise method. 
 
 Data
 Oil density = 0.919 g/cm3
-
 
 air density = 0.00129 g/cm3 air viscosity = 1.8 .10-5 Ns/m2 (at 20ºC)
 g = 9.81 m/s2.
@@ -6339,7 +6245,6 @@ c) Calcule la intensidad de corriente (I) que atraviesa el circuito eléctrico.
 d) Encuentra la diferencia de potencial en los extremos de cada resistencia y el 
 valor de la intensidad de corriente que atraviesa a cada una.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p61_f2.png]]
 <!--fig:end-->
@@ -6367,7 +6272,6 @@ b) Calcoli la resistenza equivalente del circuito elettrico.
 c) Calcoli l'intensità di corrente (I) che attraversa il circuito elettrico.
 d) Trova la differenza di potenziale agli estremi di ciascuna resistenza e il
 Valore dell'intensità di corrente che attraversa ciascuna.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p61_f2.png]]
@@ -6437,7 +6341,6 @@ masa de 2 kg luego que golpea el resorte.
 c) Considere ahora que la masa luego de golpear el resorte se queda inmóvil y que 
 el resorte se comprimió 13 cm. Determine la energía cinética perdida.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p61_f1.png]]
 <!--fig:end-->
@@ -6464,7 +6367,6 @@ massa di 2 kg dopo che colpisce la molla.
 c) Considera ora che, dopo aver urtato la molla, la massa rimane immobile e che
 La molla si è compressa di 13 cm. Determina l'energia cinetica persa.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p61_f1.png]]
 <!--fig:end-->
@@ -6482,7 +6384,6 @@ PT67. Colegio N° 4-016 Ing. Antonio Marcelo Arboit
 
 There is a mass m= 2 kg attached to a rod (of negligible mass) fixed to the ceiling (at the end opposite the 2 kg mass) by means of a hinge and of unknown length as shown in the figure.
 This mass strikes a spring (this spring will bend) causing the spring to compress
-
 
   62 - OAF 2019
 12 cm.  Consider that the spring constant of the spring is 2000 N/m.
@@ -6525,7 +6426,6 @@ que haya salido de la región magnética.
  
 La masa de un electrón es de 9,1 × 10-31 kg y la carga del electrón es −1,6 × 10−19 C.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p62_f1.png]]
 <!--fig:end-->
@@ -6550,7 +6450,6 @@ b) Determina la distanza orizzontale che la separa dal suo
 Traiettoria orizzontale originale, due secondi dopo essere uscito dalla regione magnetica.
  
 La massa di un elettrone è di 9,1 × 10⁻³¹ kg e la carica dell'elettrone è −1,6 × 10⁻¹⁹ C.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p62_f1.png]]
@@ -6783,7 +6682,6 @@ constante de Boltzmann y  es la temperatura a la que opera la máquina. Este pri
 es en realidad una ley, dado que ha sido demostrado tanto para bits clásicos como para 
 bits que operan en régimen cuántico, más conocidos como qubits.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p63_f1.png]]
 <!--fig:end-->
@@ -6828,7 +6726,6 @@ Costante g=9,8 m/s²
  
 Commenti finali Questo problema è ispirato a un postulato della fisica applicata all'informatica chiamato "Principio di Landauer". Formulato da Rolf Landauer nel 1961, esso postula che, quando si cancella un bit di informazione, si dissipa sempre energia (oppure aumenta l'entropia del sistema). Ciò significa che, a differenza di altre operazioni logiche, la cancellazione di un bit è sempre un processo irreversibile. Inoltre, esiste un limite inferiore per l'energia dissipata in tale operazione, che si può calcolare come , dove è la costante di Boltzmann e è la temperatura a cui opera la macchina. Questo principio è in realtà una legge, poiché è stato dimostrato sia per i bit classici sia per i bit che operano in regime quantistico, più noti come qubit.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p63_f1.png]]
 <!--fig:end-->
@@ -6851,7 +6748,6 @@ It is the year 1949. The company "Instrumental Bastante Malo SRL" has been devel
 After thinking about different systems to implement, you come up with the system schematized in Figure 1. This consists of two identical containers with a hemispherical bottom of radius , joined by an edge. Inside the containers there is a small ball of negligible radius that can move from one container to the other by the action of needles  and . When the ball is in the left container, which we will call the state
 , the bit is said to have a value of 0, while the bit takes the value 1 in the right container, or state
 . You have not yet thought of a way to read this portion of the memory, but it occurs to you that to erase the information of the bit it is enough to actuate needle  to leave the bit at 0.
-
 
 Figure 1: One-bit system devised by you. 
  
@@ -6960,7 +6856,6 @@ G=6,67 x 10-11 N.m2/kg2
 (*) Este ejercicio está realizado en base a personas y problemáticas reales pero muy 
 adaptado en los detalles, para un mejor desarrollo del ejercicio, por lo que los datos 
 numéricos no se condicen con la realidad, al igual que mucha física fue despreciada.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p65_f1.png]]
@@ -7181,8 +7076,6 @@ la cual la materia es una forma concentrada de energía, y las dos son intercamb
 Las partículas son tan pequeñas que la tarea de hacerlas colisionar es similar a disparar 
 dos agujas a 10 kilómetros de distancia con tal precisión que se encuentran a medio 
 camino.
-
-
 
 **Topic:** [[Special Relativity]], [[Electromagnetism]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
@@ -7656,7 +7549,6 @@ líquido de 0ºC a 100ºC.
 Datos 
 1 cal = 4,186 J
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p69_f1.png]]
 <!--fig:end-->
@@ -7689,7 +7581,6 @@ f) Calcolare il tempo necessario per cui la resistenza elettrica dovrà rimanere
  
 Dati: 1 cal = 4,186 J
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p69_f1.png]]
 <!--fig:end-->
@@ -7720,7 +7611,6 @@ e) Calculate the electric current flowing through the resistor.
 f) Calculate the time required for the electrical resistor to remain connected so that the temperature of the 500 g of the substance in the liquid state changes from 0º°C to 100º°C.
  
 Data: 1 cal = 4.186 J
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p69_f1.png]]
@@ -7775,7 +7665,6 @@ resortes sobre la flecha.
 f) Determinar la velocidad con que la flecha de 0.1 kg de masa, saldría disparada 
 del dispositivo en cuestión.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p70_f1.png]]
 <!--fig:end-->
@@ -7811,7 +7700,6 @@ Che, tra i punti trovati, la variazione è lineare.
 e) Con l'aiuto del grafico, calcolare il lavoro compiuto dalla forza risultante dei
 Molle sulla freccia. f) Determinare la velocità con cui la freccia di 0,1 kg di massa uscirebbe proiettata dal dispositivo in questione.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p70_f1.png]]
 <!--fig:end-->
@@ -7831,7 +7719,6 @@ PT78. Instituto Primo Capraro - Colegio San Patricio
 
 Archery
 When an arrow is shot with a bow, we can imagine the elastic string of that bow as two springs of equal elasticity and with half the length of the string, joined at one of their ends and with the other end fixed to the rigid structure of the bow. When drawing the string (in our case stretching the springs) by moving the arrow to the left a certain distance, the springs lengthen and exert a combined force on the arrow that will allow it to accelerate once it is released. In the image, the mechanism of our simplification can be seen.
-
 
   70 - OAF 2019 
  
@@ -8033,7 +7920,6 @@ a) Rapidez en los puntos A, B y C.
 b) Altura mínima del punto de partida, para que el cuerpo desarrolle el rizo sin 
 perder contacto con la pista.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p71_f1.png]]
 <!--fig:end-->
@@ -8056,7 +7942,6 @@ a) Velocità nei punti A, B e C.
 b) Altezza minima del punto di partenza, affinché il corpo sviluppi il ricciolo senza
 perdere il contatto con la pista.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p71_f1.png]]
 <!--fig:end-->
@@ -8077,7 +7962,6 @@ Calculate
 a) Speed at points A, B, and C.
 b) Minimum height of the starting point, so that the body can perform the curl without
 Lose contact with the runway.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p71_f1.png]]
@@ -8169,8 +8053,6 @@ recorrida x? (ver Figura 1b) Aplicarla para obtener la altura desde la que habr�
 que soltar la bola para que alcanzara una distancia x = 0,8 metros Considérese 
 g=10m/s2
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -8246,7 +8128,6 @@ hallar
 a) La constante elástica del resorte  
 b) El periodo de oscilación del resorte
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p72_f1.png]]
 <!--fig:end-->
@@ -8265,7 +8146,6 @@ PT84. IPET n. 89 Paula Albarracín Devoto, Córdoba.
 Un blocco di massa M=980 g è in quiete su una superficie orizzontale, collegato a una molla di massa trascurabile che, all'altra estremità, è rigidamente fissata al muro. Una massa di plastilina di 20 g viene lanciata con una velocità orizzontale di 20 m/s, urta il blocco e vi rimane attaccata. La molla si comprime di 4 cm e il blocco inizia a compiere un moto oscillatorio. Supposto che non ci sia attrito, trovare
 a) La costante elastica della molla
 b) Il periodo di oscillazione della molla
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p72_f1.png]]
@@ -8402,8 +8282,6 @@ c) Calcular la F42 (d=0.07m).
 d) Calcular la fuerza resultante sobre q2. 
 e) Calcular el ángulo de la fuerza resultante.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -8430,8 +8308,6 @@ b) Calcolare la F32.
 c) Calcolare la F42 (d=0.07m). 
 d) Calcolare la forza risultante su q2. 
 e) Calcolare l'angolo della forza risultante.
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -8551,8 +8427,6 @@ una aceleración horizontal constante av=g/2 hacia la derecha como indica la fig
 pelota P alcanza el suelo en el punto Q a una distancia H=5R del pie de la noria. Calcula 
 la aceleración angular α de la noria. Expresar el resultado en función de R y g.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -8611,7 +8485,6 @@ lado, también de corcho de la misma densidad, que flota en el
 agua. La parte superior del tapón está a 40 cm de profundidad. ¡Cuánto tiene que estar 
 sumergido el bloque, como mínimo, para que el tapón se desprenda?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p73_f1.png]]
 <!--fig:end-->
@@ -8632,7 +8505,6 @@ Il serbatoio della figura, che contiene acqua ed è aperto all'atmosfera, presen
  
 74 - OAF 2019 acqua. La parte superiore del tappo si trova a 40 cm di profondità. Di quanto deve essere sommerso il blocco, almeno, affinché il tappo si stacchi?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p73_f1.png]]
 <!--fig:end-->
@@ -8649,7 +8521,6 @@ PT89. Escuela Superior de Comercio Prudencio Cornejo
  Bahía Blanca, Buenos Aires.
 
 The tank in the figure, which contains water and is open to the atmosphere, has a cylindrical drain at the bottom, with an internal diameter of 6 cm in which there is a vacuum. Said drain is sealed by a cork stopper 10 cm high and 0.3 g/cm3 density, which fits perfectly and which is attached by means of a thin, strong thread to a cubic block 40 cm on a side, also made of cork of the same density, which floats in the
-
 
   74 - OAF 2019 water. The upper part of the stopper is at a depth of 40 cm. How much must the block be submerged, at minimum, for the stopper to come off?
 
@@ -8698,8 +8569,6 @@ del choque.
 Datos 
 Calor específico del plomo:0,03 Cal/g.ºC 
 Calor específico del acero:0,12 Cal/g.ºC
-
-
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -8816,8 +8685,6 @@ Datos a considerar
 
  
 OAF 2019- 75
-
-
 
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -9060,7 +8927,6 @@ El nudo es una unidad náutica de velocidad que equivale a 1 milla/hora.
 1 milla (náutica) = 1,852 km 
 1 CV = 735,5 W
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p76_f1.png]]
 <!--fig:end-->
@@ -9094,14 +8960,11 @@ Nella figura 2 è mostrata la pianta di un veliero la cui vela riceve vento con 
 𝑣𝑎 relativa alla barca, che è la velocità con cui il vento viene percepito dal veliero (vento apparente). Detto vento produce due forze aerodinamiche: una di portanza
 𝑆 perpendicolare a va, e un'altra di resistenza, 𝑅, nella direzione di va. La componente 𝑆𝑋 della portanza è la responsabile di far avanzare l'imbarcazione, mentre la componente  𝑆𝑦  tende a spostarla di lato, il che, naturalmente, non interessa. Di evitarlo si occupa la deriva, situata longitudinalmente sotto lo scafo. Come mostrato nella figura 3, quando l'asse del veliero forma un piccolo angolo δ (sbandata) con la
 
-
   76 - OAF 2019 direzione di movimento del veliero (rotta), subisce anche delle forze, idrodinamiche in questo caso, di portanza 𝑆´ perpendicolare alla velocità V del veliero, e di resistenza R′ parallela a detta velocità e in senso opposto, sulla quale influiscono anche lo scafo del natante e la sbandata stessa.
 
 Una volta stabilite queste nozioni elementari di nautica, il problema che si pone è il seguente.
 Supponiamo che un veliero stia navigando con un vento che soffia da Nord con una velocità  𝑣 0= 15 nodi.
 In queste condizioni naviga verso Ovest a V = 18 nodi di velocità e con una sbandata δ (figura 4).
-
-
 
 a) Determinate la velocità va r del vento rispetto al veliero (vento apparente).
 Calcolate il suo modulo va e la sua direzione β.  
@@ -9118,8 +8981,6 @@ Rt = R + R′ e l'angolo θ che Rt forma con la direzione del moto del veliero.
 I velieri da diporto, non destinati alla competizione, sono di solito provvisti di un motore per facilitare le manovre e, naturalmente, per poter navigare in assenza di vento.
 Supponiamo che, in queste condizioni, un veliero di massa m = 2500 kg navighi con una velocità costante, V′ = 3,0 nodi, con il suo motore che sviluppa una potenza P pari al
 90% della sua potenza massima, Pmax =15CV.
-
-
 
 OAF 2019- 77
 d) Calcolate la forza di resistenza, Fr che l'acqua oppone all'avanzamento della barca. 
@@ -9164,14 +9025,11 @@ Figure 2 shows the plan view of a sailboat whose sail receives wind with a veloc
 𝑣𝑎 relative to the boat, which is the speed with which the wind is perceived from the sailboat (apparent wind). Said wind produces two aerodynamic forces: a lift
 𝑆 perpendicular to va, and a drag, 𝑅, in the direction of va. The component 𝑆𝑋 of the lift is the one responsible for making the vessel advance, while the component  𝑆𝑦  tends to displace it sideways, which, naturally, is not of interest. The keel, located longitudinally beneath the hull, is in charge of preventing this. As shown in figure 3, when the axis of the sailboat forms a small angle δ (leeway) with the
 
-
   76 - OAF 2019 direction of motion of the sailboat (course), it also undergoes forces, hydrodynamic in this case, of lift 𝑆´ perpendicular to the velocity V of the sailboat, and of drag R′ parallel to said velocity and in the opposite direction, in which the hull of the ship and the leeway itself also influence.
 
 Once these elementary notions of sailing have been established, the problem posed is the following.
 Suppose that a sailboat is sailing with a wind that blows from the North with a speed  𝑣 0= 15 knots.
 Under these conditions it sails toward the West at V = 18 knots of speed and with a leeway δ (figure 4).
-
-
 
 a) Determine the velocity va r of the wind with respect to the sailboat (apparent wind).
 Calculate its magnitude va and its direction β.  
@@ -9188,8 +9046,6 @@ Rt = R + R′ and the angle θ that Rt forms with the direction of motion of the
 Recreational sailboats, not intended for competition, are usually equipped with an engine to facilitate maneuvers and, naturally, to be able to sail in the absence of wind.
 Let us suppose that, under these conditions, a sailboat of mass m = 2500 kg sails with a constant speed, V′ = 3.0 knots, with its engine developing a power P equal to
 90% of its maximum power, Pmax =15CV.
-
-
 
 OAF 2019- 77
 d) Calculate the drag force, Fr that the water opposes to the advance of the boat. 
@@ -9291,7 +9147,6 @@ le toma a la resistencia generar el calor necesario para realizar el proceso
 descrito. ¿Existe trabajo WA y WB entre los compartimientos, durante el 
 proceso? Si la respuesta es si ¿Cuál es la relación entre dichos trabajos?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p77_f1.png]]
 <!--fig:end-->
@@ -9328,7 +9183,6 @@ Istruzioni 1. Determina la pressione e il volume finali del compartimento B (p2,
 4. Usando che la resistenza del vano A ha il valore R = 242 e che è
 Collegata a una sorgente di tensione di 220 V, determina il tempo t necessario affinché la resistenza generi il calore necessario per realizzare il processo descritto. Durante il processo, esistono lavori WA e WB tra i compartimenti? Se la risposta è sì, qual è la relazione tra detti lavori?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p77_f1.png]]
 <!--fig:end-->
@@ -9363,7 +9217,6 @@ Instructions 1. Determine the pressure and final volume of compartment B (p2, V2
 3. Determine the change in energy in both compartments.
 4. Using that the resistance of compartment A has the value R = 242 and that it is
 Connected to a 220 V voltage source, determine the time t required for the resistor to generate the heat needed to carry out the described process. During the process, do work WA and WB exist between the compartments? If the answer is yes, what is the relationship between these works?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p77_f1.png]]
@@ -9430,7 +9283,6 @@ Finalmente si R1 = 100.00 Ω, R2 = 40.00 Ω, R3 = 125.00 Ω y Rx = 37.50 Ω, y s
 sustituye el galvanómetro por su resistencia interna Rg = 25Ω. Determine la corriente y la 
 potencia que suministra una fuente de valor Ɛ = 40V al puente.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p78_f1.png]]
 <!--fig:end-->
@@ -9459,7 +9311,6 @@ a) In questa situazione, dimostri che la resistenza sconosciuta è data da:
 𝑅𝑥= 𝑅3 . 𝑅2 𝑅1 (Questo metodo consente una precisione molto elevata quando si confrontano i resistori.)
 b) Se il galvanometro G mostra una deviazione nulla quando R2 = 850,0 Ω, R1 =
 15.00 Ω e R3 = 33.48 Ω, qual è il valore della resistenza sconosciuta Rx? Infine, se R1 = 100.00 Ω, R2 = 40.00 Ω, R3 = 125.00 Ω e Rx = 37.50 Ω, e se il galvanometro viene sostituito con la sua resistenza interna Rg = 25 Ω, determini la corrente e la potenza che una sorgente di valore Ɛ = 40 V fornisce al ponte.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p78_f1.png]]
@@ -9808,7 +9659,6 @@ constante!!!
  
 OAF 2019- 81
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p80_f1.png]]
 <!--fig:end-->
@@ -9832,7 +9682,6 @@ Una famiglia viaggia con la propria auto lungo un percorso qualsiasi della Repub
  
 OAF 2019- 81
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p80_f1.png]]
 <!--fig:end-->
@@ -9854,7 +9703,6 @@ A family is traveling in their car along some random route in the Argentine Repu
 
  
 OAF 2019- 81
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p80_f1.png]]
@@ -9898,7 +9746,6 @@ potencial eléctrico.
 e) Esboce en un dibujo aparte, la disposición de las superficies equipotenciales 
 dentro y fuera de la membrana del axón.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p81_f1.png]]
 <!--fig:end-->
@@ -9929,7 +9776,6 @@ Fossero aperti in modo permanente? Perché? Spieghi in termini di potenziale ele
 e) Abbozzi, in un disegno a parte, la disposizione delle superfici equipotenziali
 All'interno e all'esterno della membrana dell'assone.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p81_f1.png]]
 <!--fig:end-->
@@ -9958,7 +9804,6 @@ d) Would the foregoing processes occur spontaneously if the protein channels
 Would they be open permanently? Why? Explain in terms of electric potential.
 e) Sketch the arrangement of the equipotential surfaces in a separate drawing.
 Inside and outside the axon membrane.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p81_f1.png]]
@@ -10134,7 +9979,6 @@ Si las esferas tienen cargas de q=±5 × 10−8 C, determine cuánto
 debe valer la intensidad del campo eléctrico para que las esferas 
 estén en equilibrio para θ = 10°.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p82_f1.png]]
 <!--fig:end-->
@@ -10154,7 +9998,6 @@ Due sfere di massa 2 g sono sospese dallo stesso punto, sul soffitto, tramite un
  
 Se le sfere hanno cariche di q=±5 × 10−8 C, determini quanto deve valere l'intensità del campo elettrico affinché le sfere siano in equilibrio per θ = 10°.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p82_f1.png]]
 <!--fig:end-->
@@ -10172,7 +10015,6 @@ PT105. Escuela Nueva Juan Mantovani Argüello, Córdoba.
 Two spheres with a mass of 2 g are suspended from the same point on the ceiling by a non-conducting thread 10 cm long. A uniform electric field is applied in the direction indicated in the figure.
  
 If the spheres have charges of q = ±5 × 10⁻⁸ C, determine what the magnitude of the electric field must be for the spheres to be in equilibrium at θ = 10°.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p82_f1.png]]
@@ -10399,8 +10241,6 @@ b) ¿Cuánto tarda en caer cada piedra, si las dos
 llegan al mismo sitio? 
 c) ¿Cuánto vale hB?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10472,7 +10312,6 @@ rugosa entre B y C.
  
   84 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p83_f1.png]]
 <!--fig:end-->
@@ -10501,7 +10340,6 @@ rugosa tra B e C.
  
 84 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p83_f1.png]]
 <!--fig:end-->
@@ -10519,12 +10357,10 @@ PT110. Escuela Normal Superior N° 6
 
 A 10 kg block is released from point A in the figure. The track has no friction except for the portion between points B and C, which has a length of 6 m. The block travels along the track, hits a spring with a spring constant of 2250 N/m and compresses the spring 30 cm from its equilibrium position before momentarily coming to rest.
 
-
 a) Determine the speed of the block just before reaching point B.
 b) Draw a free-body diagram analyzing the forces present on the block when it travels between points B and C.
 c) Find the speed of the block after passing point C.
 d) Determine the coefficient of kinetic friction between the block and the rough surface between B and C.
-
 
   84 - OAF 2019
 
@@ -10560,8 +10396,6 @@ R5.
 d) Hallar la resistencia equivalente de las 
 resistencias R3 y R2. 
 e) ¿Cuál es el valor de la resistencia R4?
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -10634,7 +10468,6 @@ a) ¿Que rapidez se necesita en el tope de la rampa para alcanzar apenas el bord
 de la ribera lejana?  
 b) Si su rapidez era solo la mitad del valor obtenido en a) ¿donde cayó?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p84_f1.png]]
 <!--fig:end-->
@@ -10655,7 +10488,6 @@ a) Quale velocità è necessaria in cima alla rampa per raggiungere appena il bo
 della riva lontana?
 b) Se la velocità fosse stata solo la metà del valore ottenuto in a), dove sarebbe caduto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p84_f1.png]]
 <!--fig:end-->
@@ -10674,7 +10506,6 @@ A motorcyclist from Pirano performed daring stunts in his spare time. His latest
 a) What speed is required at the top of the ramp to just reach the edge?
 From the far bank?
 b) If its speed was only half of the value obtained in a), where did it fall?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p84_f1.png]]
@@ -10723,8 +10554,6 @@ contra el suelo?
  
 Nota 
 Considerar g = 10 m/s²
-
-
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -10803,8 +10632,6 @@ a) El peso del cilindro
 b) La altura del mismo que sale de la superficie  
 c) Realizar un esquema del problema.
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10879,7 +10706,6 @@ d) El lugar donde la pelota tocara el suelo.
  
   86 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p85_f1.png]]
 <!--fig:end-->
@@ -10917,7 +10743,6 @@ d) Il punto in cui la palla avrebbe toccato il suolo.
  
 86 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p85_f1.png]]
 <!--fig:end-->
@@ -10953,7 +10778,6 @@ d) The point where the ball would touch the ground.
 
  
 86 - OAF 2019
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p85_f1.png]]
@@ -11077,8 +10901,6 @@ campo eléctrico total en P.
 Datos 
 q = 1,5.10-6 C; d = 50 cm; r = 120 cm; Ke = 9.109 N.m2/C2.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -11174,7 +10996,6 @@ c.2) debido a su choque con el carrito A.
 d) Manteniendo iguales al resto de los parámetros, ¿cuál debería ser la constante 
 del resorte para que los carritos se detengan al chocar?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p86_f1.png]]
 <!--fig:end-->
@@ -11205,7 +11026,6 @@ c.2) a causa della sua collisione con il carrello A.
 d) Mantenendo uguali tutti gli altri parametri, quale dovrebbe essere la costante
 della molla affinché i carrellini si fermino all'urto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p86_f1.png]]
 <!--fig:end-->
@@ -11225,7 +11045,6 @@ There is a track like the one in the figure, with a surface that exerts negligib
 At the ends there are two carts: cart A has a mass of 4 kg and is initially at rest on a ramp at
 2.45 meters height, while cart B, of 3 kg, is at rest against a spring of constant 2028 N/m, compressed
 50 cm from its equilibrium state. At a certain moment both carts are released and move along the track until they collide plastically on the horizontal part.
-
 
 OAF 2019- 87
 a) Determine the velocities of both carts immediately before and after the collision.
@@ -11349,7 +11168,6 @@ R3= 400 Ω
  
   88 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p87_f1.png]]
 <!--fig:end-->
@@ -11380,7 +11198,6 @@ Dati V= 6 V R1= 120 Ω R2= 100 Ω R3= 400 Ω
  
 88 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p87_f1.png]]
 <!--fig:end-->
@@ -11401,17 +11218,11 @@ a) What current value does the ammeter indicate?
 b) What electrical power is dissipated in the 400 Ω resistor?
 c) By how much does each power increase if the source was 12 V?
 
-
-
-
-
 Data
 V= 6 V
 R1= 120 Ω
 R2= 100 Ω
 R3= 400 Ω
-
-
 
   88 - OAF 2019
 
@@ -11669,7 +11480,6 @@ Considerar la Fuerza de gravedad 9,8m/s2
  
   90 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p89_f1.png]]
 <!--fig:end-->
@@ -11696,11 +11506,7 @@ b) La velocità nel punto C.
 c) La velocità al passaggio per il punto B, quando ritorna.
 d) Altezza massima a cui sale e dove si ferma.
 
-
-
 Considerare la Forza di gravità 9,8 m/s2
-
-
 
   90 - OAF 2019
 
@@ -11727,11 +11533,7 @@ b) The speed at point C.
 c) The speed when passing through point B, when it returns.
 d) Maximum height it rises to and where it stops.
 
-
-
 Consider the force of gravity 9.8 m/s2
-
-
 
   90 - OAF 2019
 
@@ -11834,7 +11636,6 @@ Ayuda
  
 OAF 2019- 91
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p90_f1.png]]
 <!--fig:end-->
@@ -11880,7 +11681,6 @@ Aiuto
  
 OAF 2019- 91
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p90_f1.png]]
 <!--fig:end-->
@@ -11916,10 +11716,6 @@ e) If the mass of the dragster is M = 1500 kg and neglecting any other friction 
 
 Help
 
-
-
-
-
 𝑑𝑣
 𝑣2 = 1
 𝑣1
@@ -11927,8 +11723,6 @@ Help
 𝑣2
 𝑣2
 𝑣1
-
-
 
 OAF 2019- 91
 
@@ -11999,8 +11793,6 @@ transformación, completando el cuadro siguiente,
  
  
 c) Calcule el rendimiento del ciclo.
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -12158,8 +11950,6 @@ masas de las partículas?
  
 Datos 
 k = 9.109 Nm2/C2
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Small-Angle Approximation (metodo)|Small-Angle Approximation]]
@@ -12396,8 +12186,6 @@ resistencia R que está en paralelo con L2 es
 utilizada para calentar 200g de agua a la temperatura inicial de 10⁰C.  
 ¿Cuánto tiempo tardará en empezar a hervir el agua?
 
-
-
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -12479,7 +12267,6 @@ na = 4/3 ; b = 15 cm.
  
   94 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p93_f1.png]]
 <!--fig:end-->
@@ -12508,7 +12295,6 @@ Dati na = 4/3; b = 15 cm.
  
 94 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p93_f1.png]]
 <!--fig:end-->
@@ -12530,9 +12316,6 @@ D?
 b) What must be the water level in the cube for the observer to begin to see an object F that is at a distance b from vertex D?
 
 Data na = 4/3 ; b = 15 cm.
-
-
-
 
   94 - OAF 2019
 
@@ -12573,7 +12356,6 @@ d) Teniendo en cuenta que el coeficiente de rozamiento dinámico es µ = 0.02 en
 el bloque y el piso, y que no se produce ningún rebote del bloque con el piso, 
 determinar la distancia E, entre D y su detención al segundo de caer.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p94_f1.png]]
 <!--fig:end-->
@@ -12599,7 +12381,6 @@ Proseguendo lungo una traiettoria parabolica, cadendo da un'altezza H = 0,6 m, d
 d) Tenendo conto che il coefficiente di attrito dinamico è µ = 0,02 tra
 Il blocco e il pavimento, e il fatto che non si verifica alcun rimbalzo del blocco sul pavimento: determinare la distanza E tra D e il suo arresto al secondo di caduta.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p94_f1.png]]
 <!--fig:end-->
@@ -12623,7 +12404,6 @@ c) The steel block shoots out horizontally at speed V and continues at
 Subsequently, a parabolic trajectory, falling from a height of H = 0.6 m; find the value of D.
 d) Considering that the coefficient of kinetic friction is µ = 0.02 between
 For the block and the floor, and given that there is no rebound of the block from the floor, determine the distance E between D and its stopping point at the second of falling.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p94_f1.png]]
@@ -13205,8 +12985,6 @@ Datos
 Densidad del agua: 1.103 kg/m3 
 Presión atmosférica: 1,01. 105 N/m2
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -13276,7 +13054,6 @@ c) Si el alambre puede resistir una tensión máxima de
 900N, ¿Cuál es la distancia máxima que el oso puede 
 caminar antes de que se rompa el alambre?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p97_f1.png]]
 <!--fig:end-->
@@ -13299,7 +13076,6 @@ b) Quando l'orso si trova in x=1m, determini la tensione del
 filo e le componenti della reazione vincolare nella cerniera
 c) Se il filo può sopportare una tensione massima di
 900 N, qual è la distanza massima che l'orso può percorrere prima che il filo si rompa?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p97_f1.png]]
@@ -13429,7 +13205,6 @@ a) el punto a
 b) el punto b 
 c) el punto c
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p98_f1.png]]
 <!--fig:end-->
@@ -13451,7 +13226,6 @@ Campo di un dipolo elettrico Le cariche puntiformi q1 e q2, pari rispettivamente
 a) il punto a
 b) il punto b
 c) il punto c
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p98_f1.png]]
@@ -13827,7 +13601,6 @@ hasta que se absorbió el haz de luz.
 - No se preocupe, Tomás tiene suficiente aire, agua y comida para sobrevivir el 
 tiempo necesario.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p99_f1.png]]
 ![[cuadernillo_2019_p100_f2.png]]
@@ -13876,7 +13649,6 @@ Parte 3: L'energia La nave spaziale ha capacità sufficiente per immagazzinare l
  
 OAF 2019- 101 Note - Si considerino in ogni momento orbite circolari. - Si considerino la nave, il pianeta e la stella come masse puntiformi. - Si trascuri in ogni momento l'effetto gravitazionale del pianeta. - Durante l'“urto esplosivo” si può trascurare anche il contributo della gravità della stella. - Nel punto a), si può trascurare il moto orbitale dal momento in cui il fascio di luce è stato emesso fino a quando è stato assorbito. - Costante gravitazionale di Newton: G = 6.674 ×10−11 N⋅m2/kg2 - Costante di Stefan-Boltzmann:  = 5.67 × 10−8 W/(m2⋅K4) - Non preoccuparti: Tomás ha abbastanza aria, acqua e cibo per sopravvivere per il tempo necessario.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p99_f1.png]]
 ![[cuadernillo_2019_p100_f2.png]]
@@ -13923,7 +13695,6 @@ Part 3: Energy The spacecraft has sufficient capacity to store the necessary ene
 
  
 OAF 2019-101 Notes - Consider circular orbits at all times. - Treat the spacecraft, the planet, and the star as point masses. - Ignore the gravitational effect of the planet at all times. - During the "explosive collision," the contribution of the star's gravity can also be ignored. - In part a), the orbital motion can be ignored from the time the light beam was emitted until it was absorbed. - Newton's gravitational constant: G = 6.674 × 10⁻¹¹ N⋅m²/kg² - Stefan-Boltzmann constant: σ = 5.67 × 10⁻⁸ W/(m²⋅K⁴) - Don't worry—Tomás has enough air, water, and food to survive for the necessary time.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p99_f1.png]]
@@ -14036,7 +13807,6 @@ posible elegir resistores de cualquier valor.
 - Considere que cortar el cilindro no genera desecho, es decir, la suma de las 
 longitudes de los dos nuevos cilindros es igual a la longitud del cilindro original.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p102_f2.png]]
 <!--fig:end-->
@@ -14087,7 +13857,6 @@ Imax = 20 mA
  
 Note - Si supponga che le spire dell'induttore siano attaccate l'una accanto all'altra, ma isolate elettricamente. - In un circuito a corrente alternata in risonanza, l'impedenza del circuito è puramente resistiva. - Non preoccupatevi dei valori standard delle resistenze; considerate che è possibile scegliere resistori di qualsiasi valore. - Considerate che tagliare il cilindro non genera scarto, cioè la somma delle lunghezze dei due nuovi cilindri è uguale alla lunghezza del cilindro originale.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p102_f2.png]]
 <!--fig:end-->
@@ -14136,7 +13905,6 @@ c = 299792458 m/s
 Imax = 20 mA
  
 Notes - Assume that the turns of the inductor are placed side by side but are electrically isolated from one another. - In an AC resonant circuit, the impedance of the circuit is purely resistive. - Don't worry about standard resistor values; assume that resistors of any value can be chosen. - Assume that cutting the cylinder produces no waste; that is, the sum of the lengths of the two new cylinders equals the length of the original cylinder.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p102_f2.png]]
@@ -14240,7 +14008,6 @@ deseada.
  
   104 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p103_f1.png]]
 <!--fig:end-->
@@ -14264,7 +14031,6 @@ Un fresco pomeriggio in cui la temperatura ambiente è di 25℃ vuoi bere qualch
 Hai in casa una sorgente di tensione continua e decidi di utilizzarla per alimentare una resistenza in modo che, immersa questa in una brocca con acqua, si possa raggiungere la temperatura di 80℃ che desideri per i tuoi mate.
 Monti allora il circuito adeguato e immergi la resistenza nell'acqua ma presto ti accorgi che la temperatura dell'acqua non sale. Prendi allora il tuo multimetro, misuri la resistenza e concludi che è aperta.
 Ma anche questo non ti fermerà perché hai un rotolo di filo resistivo di 0,4𝑚𝑚 di diametro e resistività 𝜌𝐴= 70 × 10−6 Ω ∙𝑚. Sfortunatamente non sei fortunato e quando vai a montare la resistenza, ti trovi che nel rotolo rimangono solamente
-
 
 OAF 2019- 103
 10𝑐𝑚 di filo. Ma fortunatamente, trovi un secondo rotolo nuovo con filo di 0,2 𝑚𝑚 e resistività 𝜌𝐵= 15 × 10−7 Ω ∙𝑚. Se la resistenza di immersione deve avere 100 Ω,
@@ -14295,7 +14061,6 @@ Sapendo che il vostro recipiente è fondamentalmente un cilindro di 15𝑐𝑚 d
 
 e) stimate il tempo (𝜏3) che dovete attendere affinché l'acqua raggiunga la temperatura desiderata.
 
-
   104 - OAF 2019
 
 <!--fig:start-->
@@ -14318,7 +14083,6 @@ On a cool afternoon when the ambient temperature is 25℃ you want to drink some
 At home you have a DC voltage source and you decide to use it to power a resistor so that, submerged in a jug of water, the temperature of 80℃ that you want for your mates can be reached.
 You then assemble the appropriate circuit and submerge the resistor in the water but soon you realize that the water temperature is not rising. You then take your multimeter, measure the resistance and conclude that it is open.
 But this won't stop you either because you have a roll of resistive wire 0.4𝑚𝑚 in diameter and resistivity 𝜌𝐴= 70 × 10−6 Ω ∙𝑚. Unfortunately you are not in luck and when you go to make the resistor, you find that in the roll there are only
-
 
 OAF 2019- 103
 10𝑐𝑚 of wire left. But fortunately, you find a second new roll with 0.2 𝑚𝑚 wire and resistivity 𝜌𝐵= 15 × 10−7 Ω ∙𝑚. If the immersion resistor must have 100 Ω,
@@ -14347,7 +14111,6 @@ Where 𝑘= 0.12 𝑊/℃∙𝑚 is a constant of the jug material, 𝐴 is the 
 Knowing that your jug is basically a cylinder with an external diameter of 15𝑐𝑚, a height of 10𝑐𝑚 and a thickness of 2𝑚𝑚,
 
 e) estimate the time (𝜏3) you must wait until the water reaches the desired temperature.
-
 
   104 - OAF 2019
 
@@ -14644,7 +14407,6 @@ b) ¿A qué distancia, por encima o por debajo
 de su nivel inicial, golpeara la pelota sobre 
 la pared opuesta?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p105_f1.png]]
 <!--fig:end-->
@@ -14665,7 +14427,6 @@ a) Con quale velocità è stata lanciata la palla?
 b) A che distanza, al di sopra o al di sotto
 Dal suo livello iniziale, avrebbe colpito la palla contro il muro opposto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p105_f1.png]]
 <!--fig:end-->
@@ -14684,7 +14445,6 @@ As shown in the figure, a ball is thrown from the top of one building toward ano
 a) At what speed was the ball thrown?
 b) At what distance, above or below
 From their initial level, would they hit the ball onto the opposite wall?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p105_f1.png]]
@@ -14719,7 +14479,6 @@ b) Encontrar la rapidez de la pelota en su
 trayectoria circular si el cordel forma un ángulo 
 de 30° con la vertical.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p105_f1.png]]
 <!--fig:end-->
@@ -14742,7 +14501,6 @@ pelota.
 b) Trovare la velocità della palla nel suo
 Traiettoria circolare se la corda forma un angolo di 30° con la verticale.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p105_f1.png]]
 <!--fig:end-->
@@ -14763,7 +14521,6 @@ a) Draw the free-body diagram of the
 ball.
 b) Find the speed of the ball at its
 Circular trajectory if the cord makes an angle of 30° with the vertical.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p105_f1.png]]
@@ -15620,7 +15377,6 @@ turísticamente como la “Capilla de los ángeles manquitos”.
 secreto ruso, aunque nunca llegó a la prisión de Siberia. Seguramente, dice el 
 guardián, los agentes se lo deben haber olvidado en algún lado.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p110_f1.png]]
 <!--fig:end-->
@@ -15666,7 +15422,6 @@ OAF 2019- 111 Dati - Usa 𝑔= 10 m/s². - Momento d'inerzia baricentrico 𝐼�
  
 Note 1: È l'equivalenza, calcolata nel Sistema Internazionale, della lunghezza della sala che i Guardiani indicano in unità egiziane come pari a 15 cubiti reali e quasi 7 dita. Galileo diceva che "gli è mancato un capello": una differenza che scatenò controversie tra i metrologi moreriani, poiché i faraoni in generale erano calvi. 2: La collocazione che Galileo diede al Propelant patronus fu tale che, facendo sì che la gomma colpisse la parete della lavagna alla stessa altezza da cui era partita, la testa dell'Abate si frapponeva sempre sulla sua traiettoria. 3: Tra i Guardiani c'è chi dice che il braccio propulsore fu la causa della sua misteriosa scomparsa e del successivo oblio. 4: Il lavoro di Galileo coincise con la cosiddetta "settimana desapocalittica". Per sette giorni consecutivi, le immagini degli angeli annunciatori dell'apocalisse della cappella dell'abbazia apparvero successivamente senza il braccio che regge la tromba, tranne il settimo. Questo conservò la tromba ma perse il braccio che aveva il pugno chiuso. Tra i monaci si ritenne che si trattasse di un segno divino che indicava che Dio stava valutando la sospensione dell'apocalisse, sebbene, a giudicare dall'ultimo angelo (che poteva suonare la tromba con la manina che gli era rimasta), non fosse del tutto deciso. Oggi la cappella dell'abbazia è conosciuta a fini turistici come la "Cappella degli angeli monchi". 5: Qualcuno dei Guardiani dice che fu rapito da agenti del servizio segreto russo, anche se non arrivò mai nel carcere della Siberia. Probabilmente, dice il Guardiano, gli agenti devono esserselo dimenticato da qualche parte.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p110_f1.png]]
 <!--fig:end-->
@@ -15693,7 +15448,6 @@ Galileo defines the Propulsa as follows:
 In his feverish obsession with the Propulsa, and in his eagerness to have it included among the magnitudes of the metric systems, Galileo worked tirelessly on its standardization. In the image below one sees a spoken reconstruction of the
 Propellant patronus or Prolpulsa standard, made by the Paleoinstrumental Group. (The student should not be impressed by the forearm that appears in the figure. It was not
 
-
   110 - OAF 2019 obtained from any professor, it is molded in a material of very high density covered in latex and painted adequately).
  
  
@@ -15713,7 +15467,6 @@ Approximate the axis of rotation of the ruler to the point of contact with the s
 All the arms he tested had a hole of 1.6 cm in diameter along their entire length (surely it was the fitting with the rest of the statuette). Galileo saw the possibility of filling it with some heavy material (perhaps some transuranide) and disappeared from the abbey for three months along with the chosen little arm. No one remembered him, so the monks did not notice his absence. Upon reappearing, notably deteriorated, he managed to make the Propulsa patron work correctly and finally managed to define the Gg. A few months later Galileo Galimberti disappeared5.
 
 c) Identify in the periodic table the filling material of the little arm from the calculation of its density.
-
 
 OAF 2019- 111
 Data
@@ -15833,7 +15586,6 @@ cien bombuchas cada uno.
 4Si bien la cantidad de CO2 necesaria es pequeña, los viajes debieron ser muchos 
 porque Galileo escondía el hielo seco en el bolsillo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p112_f1.png]]
 <!--fig:end-->
@@ -15873,7 +15625,6 @@ Dati - Costante universale dei gas ideali: 𝑅= 8,31 𝐽 𝐾𝑚𝑜𝑙= 0,0
  
 Note 1: Galileo rimase sorpreso della propria fama e si sentì orgoglioso del fatto che qualcuno a cui veniva dato il titolo di primo fisico avesse voluto portare il suo nome. 2: Quando Galileo chiese al proprio compagno di cella il permesso di lavorare lì, questi si oppose con fermezza, sostenendo che l'ambiente era piccolo, poco ventilato e che avevano sempre discussioni riguardo alle questioni dei gas. 3: Per trovare un palloncino più o meno sferico, Galileo gonfiò 50 pacchetti, ciascuno contenente cento bombucce. 4: Sebbene la quantità di CO2 necessaria fosse piccola, i viaggi devono essere stati molti, perché Galileo nascondeva il ghiaccio secco in tasca.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p112_f1.png]]
 <!--fig:end-->
@@ -15898,7 +15649,6 @@ Despite having managed to size his standard Propulsa,
 Galileo found small fluctuations in the range that 1Gg produced in the rubber. He then thought that it was surely due to changes in the density of the air in the room and, since this depends on the temperature, he devoted himself to building a thermometer. He found out from the librarian that a namesake of his with the surname
 Galilei1 had invented one a couple of years earlier. But when he saw the design it seemed very imprecise to him, and since he did not remember the existence of other thermometers he decided to invent and build his own. In any case he liked the idea of that Galileo Galilei of using things that float, although he decided to do it with gases2.
 Having decided this, he inflated a small spherical balloon3 with air (one of those for water) to set it floating in carbon dioxide (CO2) in the hope of finding
-
 
   112 - OAF 2019 a function between the height at which the balloon floats and the ambient temperature. It was by chance in those days that the town's ice cream parlor noticed missing dry ice in its storage every time Galileo went for an ice cream4 at the same time that Mr. Abad inexplicably lost his aluminum basin.
 
@@ -16300,8 +16050,6 @@ c) Calcula el trabajo eléctrico que se debe realizar para acercar una carga
 q3= 40 stc desde el infinito hasta un punto P situado una distancia r1= 100 mm de 
 la q1 y a una distancia r2= 100mm+r de la q2.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -16479,7 +16227,6 @@ instrumento.
 resistencia 3 y hacia dónde es si se encuentra dentro de un campo magnético de 
 5.10-5T entrante y tiene una longitud de 20cm.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p115_f1.png]]
 <!--fig:end-->
@@ -16503,7 +16250,6 @@ y voltmetro. Mostri la procedura utilizzata per calcolare i suddetti. Rappresent
  
 116 - OAF 2019 2. Determina la forza che subisce il cavo che collega l'amperometro 3 alla resistenza 3 e la direzione di tale forza, qualora il cavo si trovi all'interno di un campo magnetico entrante di 5,10⁻⁵ T e abbia una lunghezza di 20 cm.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p115_f1.png]]
 <!--fig:end-->
@@ -16521,9 +16267,6 @@ PT168. Ecos Institute High School
 
 1. In the following circuit, indicate the measurements recorded by each ammeter and voltmeter. Show the procedure used to calculate them.
 Draw the equivalent circuits you have used for the solution, indicating the values of the resistors in it, and find what each instrument measures.
-
-
-
 
   116 - OAF 2019
 2. Determine the force that the wire connecting ammeter 3 to resistor 3 receives and in which direction it is if it is inside an incoming magnetic field of
@@ -16599,7 +16342,6 @@ d) faltan datos
  
 Datos: n vidrio = 1,46
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p116_f1.png]]
 <!--fig:end-->
@@ -16658,7 +16400,6 @@ d) mancano i dati
  
 Dati: n vetro = 1,46
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p116_f1.png]]
 <!--fig:end-->
@@ -16715,7 +16456,6 @@ b) 43°
 d) Data missing
  
 Data: n_glass = 1.46
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p116_f1.png]]
@@ -17039,8 +16779,6 @@ intensidad de la corriente eléctrica que recorre el circuito y su sentido.
 c) ¿Qué fuerza externa hay que aplicar para mantener el movimiento de la varilla?.  
 d) Calcular la potencia necesaria para mantener el movimiento de la varilla.
 
-
-
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -17109,7 +16847,6 @@ b) Suponer que se cierra el interruptor central.
 Una vez cerrado, ¿cuál es el nuevo consumo total y el individual?. 
 c) ¿Cuál es ahora la bombilla “más brillante” y la “menos brillante”?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p118_f1.png]]
 <!--fig:end-->
@@ -17132,7 +16869,6 @@ b) Supporre che venga chiuso l'interruttore centrale.
 Una volta chiuso, qual è il nuovo consumo totale e quello individuale?
 c) Qual è ora la lampadina "più luminosa" e quella "meno luminosa"?
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p118_f1.png]]
 <!--fig:end-->
@@ -17153,7 +16889,6 @@ for this assembly, as well as the total consumption of the assembly. Which one g
 b) Assume that the central switch is closed.
 Once it is closed, what are the new total consumption and individual consumption?
 c) What are the “brightest” and “least bright” bulbs now?
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p118_f1.png]]
@@ -17823,7 +17558,6 @@ pelota
 caerá en la taza cuando la taza este sostenida en su ángulo límite y se 
 coloque a una distancia r= 2l /(3 cosδ)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p121_f1.png]]
 <!--fig:end-->
@@ -17862,7 +17596,6 @@ Rimarrà indietro rispetto alla tazza che cade quando l'angolo δ< 35,3°
 e) Dimostri
 Che la palla cadrà nella tazza quando la tazza sarà sostenuta al suo angolo limite e sarà collocata a una distanza r = 2l / (3 cosδ)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p121_f1.png]]
 <!--fig:end-->
@@ -17899,7 +17632,6 @@ d) Prove that the ball se
 It will lag behind the falling cup when the angle δ < 35,3°
 e) Prove
 That the ball will fall into the cup when the cup is held at its limiting angle and is placed at a distance r = 2l/(3 cosδ)
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p121_f1.png]]
@@ -17961,7 +17693,6 @@ cuerpo en el líquido.
  
 OAF 2019- 123
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p122_f1.png]]
 ![[cuadernillo_2019_p122_f2.png]]
@@ -18002,7 +17733,6 @@ corpo nel liquido.
 
  
 OAF 2019- 123
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p122_f1.png]]
@@ -18164,7 +17894,6 @@ calorífica? Justifique.
  
   124 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p123_f2.png]]
 <!--fig:end-->
@@ -18198,7 +17927,6 @@ b) In pieno funzionamento, il circuito subisce un aumento di temperatura ΔT e d
 c) Perché non scaldi tanto, alla resistenza si intende applicare un dissipatore.
 Il calore specifico della resistenza è 𝐶𝑒𝑐 e la sua temperatura 𝑇𝑐. L'idea è portarla da quella temperatura a una molto inferiore 𝑇𝑓. Se la massa della resistenza è 𝑚. Potremmo consigliare un materiale la cui capacità termica si avvicini alle nostre esigenze? Se si dovesse abbassare ulteriormente la temperatura, è consigliabile un materiale con capacità termica maggiore o minore? Giustificare.
 
-
   124 - OAF 2019
 
 <!--fig:start-->
@@ -18230,7 +17958,6 @@ a) There is a cylindrical resistor as shown in Fig.1, where its diameter is 7�
 b) In full operation, the circuit experiences a temperature rise ΔT and consequently the previous resistor expands. Knowing its thermal expansion coefficient 𝛼 and that the expansion only occurs transversally (only its diameter 𝐷 increases), find algebraically the new expanded cross-section. Does the resistance change? What power does it dissipate if we are talking about a current of 𝐼?
 c) So that it does not heat up so much, a heat sink is intended to be attached to the resistor.
 The specific heat of the resistor is 𝐶𝑒𝑐 and its temperature 𝑇𝑐. The idea is to bring it from that temperature to a much lower 𝑇𝑓. If the mass of the resistor is 𝑚. Could you recommend a material whose heat capacity approaches our intentions? If the temperature had to be lowered even further, is a material with more or less heat capacity recommended? Justify.
-
 
   124 - OAF 2019
 
@@ -18479,7 +18206,6 @@ OAF 2019- 127
 Instancias Locales 
 Problemas Experimentales
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p125_f1.png]]
 ![[cuadernillo_2019_p126_f2.png]]
@@ -18533,7 +18259,6 @@ Il personaggio continua a pensare a come avrebbe potuto evitare i raggi che per 
  
 OAF 2019- 127 Istanze Locali Problemi Sperimentali
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p125_f1.png]]
 ![[cuadernillo_2019_p126_f2.png]]
@@ -18568,13 +18293,11 @@ Superman tries to incinerate him with a beam of intensely hot light; as shown in
 b) Setting aside the fact that the refractive index cannot be less than
 1. Would it have been of any use to the outlaw for the sphere to have an index lower than the medium in which they are fighting? Explain, and if necessary, graph.
 
-
 After receiving the first blow, the master of mirrors rebuilds his defense with the remains of the sphere. Resulting in only a quarter of it. With one of its faces mirrored, internally (as shown in the next image).
  
  
 c) In the present situation. Assuming that the villain is at the central vertex of the sphere; can the son of Krypton hit him again with heat vision? Develop your answer, and graph, demonstrating your answer.
 d) Mirror Master positions himself at point X on one of the radii of his sphere, believing that in this way he would manage to win. Superman, who attended all geometric optics classes, and passed the demanding exams of the University
-
 
   126 - OAF 2019 of Metropolis for Superheroes, once again catches up with the ignorant man of the mirrors. Given the situation presented in the preceding image, calculate the distance X.
 e) Weeks later, still in the hospital for criminals, the burned character keeps thinking about how he could have avoided the rays that almost incinerated him. The only idea that occurs to him is: a sphere made of a large number of layers, all of different materials. Arranged in such a way that, upon entering the ball, in the direction of the center, each layer increases the refractive index with respect to the immediately outer one.
@@ -18585,18 +18308,6 @@ Data
 Radius of the sphere = 40 meters h = 5 meters
 Refractive index of the sphere = 1.5
 Refractive index of air = 1
-
-
-
-
-
-
-
-
-
-
-
-
 
 OAF 2019- 127
 Local Instances
@@ -18721,7 +18432,6 @@ t2±Δt2(seg)
 t3±Δt3(seg) 
 t±Δt (seg)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p127_f1.png]]
 <!--fig:end-->
@@ -18774,7 +18484,6 @@ Dati: g = 980 cm/s² ± 1 cm/s² δc = 7,85 g/cm³ ± 0,01 g/cm³ δL = 1,047 g/
  
 TABELLA d±Δd (cm) r±Δr (cm) (1/r2) ±Δ(1/r2) (cm-2) t1±Δt1(s) t2±Δt2(s) t3±Δt3(s) t±Δt (s)
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p127_f1.png]]
 <!--fig:end-->
@@ -18808,17 +18517,11 @@ where   δc is the density of the sphere
  
 The terminal velocity is obtained as uniform rectilinear motion, observing that the velocity is constant, measuring the distance "e" between 2 marks on the graduated cylinder and the time t taken to travel it
 
-
-
-
-
-
 vlim = e/t
 Equating both equations we obtain:
 
 𝜂= 2𝑟2𝑔(𝛿𝑐−𝛿𝐿)𝑡
 9𝑒
-
 
 Elements used:
 Detergent base
@@ -18847,12 +18550,6 @@ d: diameter r: radius
 3rd) Calculate the slope from the graph with its error
 4th) Calculate the value of η with its error.
 5th) With the elements used in this experiment, could the viscosity of water be measured? Justify the answer. (data: η water approximately: 0.01 poise)
-
-
-
-
-
-
 
 TABLE d±Δd (cm)
 r±Δr (cm)
@@ -18971,7 +18668,6 @@ a) Calcular la energía máxima del péndulo antes de que comience a oscilar.
 b) Determinar la cantidad de energía perdida por cada oscilación, según Planck. 
 c) Comparar el punto a) con b).
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p128_f1.png]]
 <!--fig:end-->
@@ -19040,7 +18736,6 @@ a) Calcolare l'energia massima del pendolo prima che inizi a oscillare.
 b) Determinare la quantità di energia persa per ogni oscillazione, secondo Planck.
 c) Confrontare il punto a) con il b).
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p128_f1.png]]
 <!--fig:end-->
@@ -19066,10 +18761,6 @@ If the particle is displaced to a position θ0 and then released, the pendulum b
 The pendulum describes a circular trajectory, an arc of a circumference of radius l.
 
 The frequency (f) of oscillation of the pendulum is found by applying a formula that relates it to the length of the pendulum (l) and the acceleration of gravity (g).
-
-
-
-
 
 OAF 2019- 129
 Principle of conservation of energy
@@ -19108,7 +18799,6 @@ a) Build a table with five values of l (length of the thread) that are approxima
 b) Calculate an average of the ten timed periods for each length.
 c) Determine the acceleration due to gravity, g, for the three thread lengths using the formula determined in part A.
 d) Plot T2 versus L, linearize the expression.
-
 
   130 - OAF 2019
 e) Determine the acceleration due to gravity from the slope of the line.
@@ -19540,7 +19230,6 @@ Figura 2. Diagrama esquemático del dispositivo experimental
  
 OAF 2019- 133
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p131_f1.png]]
 ![[cuadernillo_2019_p132_f2.png]]
@@ -19587,7 +19276,6 @@ Figura 2. Diagramma schematico del dispositivo sperimentale
  
 OAF 2019- 133
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p131_f1.png]]
 ![[cuadernillo_2019_p132_f2.png]]
@@ -19617,9 +19305,7 @@ The phenomenon of light interference when passing through a double slit was stud
 Thomas Young, a doctor who felt an interest in optical phenomena.
 When a beam of monochromatic light is passed through a very small double slit (tenths of a millimeter in thickness), an interference spectrum is produced on a screen (see Figure 1)
 
-
 Figure 1. Experimental setup for the study of double-slit interference.
-
 
   132 - OAF 2019
 
@@ -19637,9 +19323,7 @@ and taking measurements of a for different values of L, we again establish a lin
 It will therefore be the objective of the experimental work to set up the device shown in Figure 2. For this, the support can be assembled with a 5 cm x 5 cm cardboard frame, placing transversely a hair or a strand of copper wire (from electrical cables). Place at a distance of about 2 m, a screen where the laser interference is projected as it passes through the hair.
 L and a are measured. Then L is varied and the corresponding value of a is measured. A graph of a as a function of L is plotted. From it, the diameter e must be found with its corresponding uncertainty.
 
-
 Figure 2. Schematic diagram of the experimental device
-
 
 OAF 2019- 133
 
@@ -19784,7 +19468,6 @@ resultado obtenido.
  
 OAF 2019- 135
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p133_f1.png]]
 <!--fig:end-->
@@ -19861,7 +19544,6 @@ Nota: Tutte le misurazioni devono essere espresse con la propria unità di misur
  
 OAF 2019- 135
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p133_f1.png]]
 <!--fig:end-->
@@ -19890,8 +19572,6 @@ List of Materials
 Description
 We call a simple pendulum an ideal entity consisting of a point mass suspended from an inextensible and weightless thread, capable of oscillating freely in a vacuum and without friction.
 
-
-
 When the mass is separated from its equilibrium position at angles of reduced amplitude (no greater than 15º), it oscillates on both sides of said position, performing a simple harmonic motion and its period (time it takes to perform a complete oscillation)
 is given by the expression:
 𝑇= 2𝜋√ l g   (I)
@@ -19907,8 +19587,6 @@ By means of this device it is possible to determine the value of the acceleratio
 𝑔  (II)
 Where g will be:
 
-
-
                           𝑔=
 4𝜋2𝑙
 𝑇2                (III)
@@ -19917,8 +19595,6 @@ To calculate the value from the function mentioned in equation (2),
 T² is replaced by "y", leaving the expression
 4𝜋2
 𝑔 as the slope of the line fitted graphically.
-
-
 
   134 - OAF 2019
 That is:       
@@ -19968,10 +19644,6 @@ c) Graph the period squared as a function of the length.  𝑇2 = 𝑓(𝑙), us
 d) Determine the value of the acceleration due to gravity in Santiago del Estero with its corresponding uncertainty.
  
 Note: All measurements must be expressed with their unit and the appropriate error propagation must be carried out, analyzing the sources of uncertainty that have the greatest impact on the result obtained.
-
-
-
-
 
 OAF 2019- 135
 
@@ -20090,7 +19762,6 @@ N°
 3. Corroborar los resultados experimentales con los analíticos. 
 4. Obtener conclusiones de los errores y desvíos de la experiencia.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p135_f1.png]]
 <!--fig:end-->
@@ -20138,7 +19809,6 @@ Calcoli e risultati: osservare che le equazioni precedenti sono soddisfatte. 1. 
  
 3. Confermare i risultati sperimentali con quelli analitici.
 4. Trarre conclusioni dagli errori e dalle deviazioni dell'esperienza.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p135_f1.png]]
@@ -20201,24 +19871,13 @@ No.
 𝑁
 1
 
-
-
 2
-
-
 
 3
 
-
-
 4
 
-
-
 5
-
-
-
 
 3. Corroborate the experimental results with the analytical ones.
 4. Draw conclusions from the errors and deviations of the experiment.
@@ -20705,7 +20364,6 @@ conste de :
 - Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de la experiencia.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p138_f1.png]]
 <!--fig:end-->
@@ -20765,7 +20423,6 @@ OAF 2019- 139 3°
  
 Al termine dell'esperienza, dovrà consegnare una relazione scritta con carattere chiaro, composta da: - Descrizione generale dell'esperienza - Valori ottenuti nelle misurazioni, tabelle, grafici. - Fonti di errore e analisi di come influenzano il risultato finale. - Risultato sperimentale di quanto richiesto. - Conclusioni. - Commenti che desidera formulare riguardo alle difficoltà connesse allo svolgimento dell'esperienza.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p138_f1.png]]
 <!--fig:end-->
@@ -20823,7 +20480,6 @@ OAF 2019- 139 3
  
  
 At the end of the experiment, you must submit a written report in clear handwriting, comprising: - A general description of the experiment; - Values obtained from the measurements, tables, and graphs; - Sources of error and an analysis of how they affect the final result; - The experimental result for what was requested; - Conclusions; - Any comments you wish to make regarding difficulties related to carrying out the experiment.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p138_f1.png]]
@@ -20972,8 +20628,6 @@ referenciados.
 - Conclusiones. 
 - Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
-
-
 
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -21217,7 +20871,6 @@ conste de:
  
 OAF 2019- 143
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p141_f1.png]]
 <!--fig:end-->
@@ -21297,7 +20950,6 @@ Requisiti: al termine dell'esperienza, dovrà consegnare una relazione scritta c
  
 OAF 2019- 143
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p141_f1.png]]
 <!--fig:end-->
@@ -21375,7 +21027,6 @@ Requirements: At the end of the experiment, you must submit a written report in 
 
  
 OAF 2019- 143
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p141_f1.png]]
@@ -21459,7 +21110,6 @@ Tabla
  
   144 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p143_f1.png]]
 <!--fig:end-->
@@ -21492,7 +21142,6 @@ Procedimento 1- Determina il centro di massa (CM) della riga e segnalo con un fi
 
  
 144 - OAF 2019
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p143_f1.png]]
@@ -21547,8 +21196,6 @@ Procedure
 7- Repeat steps 1-6 for at least 10 different positions of the lid on the ruler.
 Table
 8- Give a value of M with its corresponding uncertainty or error.
-
-
 
   144 - OAF 2019
 
@@ -21669,7 +21316,6 @@ ARRUGANDO EL PAPEL
  
   146 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p145_f1.png]]
 <!--fig:end-->
@@ -21725,7 +21371,6 @@ TAGLIARE PIEGARE UNA ALI VERSO AVANTI E L'ALTRA VERSO INDIETRO FINO A QUESTA LIN
  
 146 - OAF 2019
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p145_f1.png]]
 <!--fig:end-->
@@ -21773,7 +21418,6 @@ Part 2: Fall Times and Number of Turns
 a) Choose among 5 different fall heights between 1 m and 2.5 m
 b) Drop the helicopter at least 20 cm above the selected height with a slight spin impulse, so as to ensure it reaches terminal velocity when passing the selected height.
 
-
 OAF 2019- 145
 c) Measure the fall time and the number of turns of the propeller for each selected height at least 10 times.
 d) Perform the statistics (mean and standard deviation) of the previous measurements.
@@ -21809,7 +21453,6 @@ OTHER BACKWARD
 UP TO THIS LINE
 MAKE A “BALL”
 BY CRUMPLING THE PAPER
-
 
   146 - OAF 2019
 
@@ -21874,7 +21517,6 @@ conclusión.
 Se evaluará la confección de las tablas y los gráficos, la forma de expresar los resultados 
 y la conclusión.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p146_f1.png]]
 <!--fig:end-->
@@ -21908,7 +21550,6 @@ Procedimento per l'attrito dinamico L'unica differenza sarà che, invece di avvi
  
 Ci si aspetta che lo studente fornisca un commento sulla validità dei propri risultati nella conclusione. Saranno valutati la preparazione delle tabelle e dei grafici, il modo in cui vengono espressi i risultati e la conclusione.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p146_f1.png]]
 <!--fig:end-->
@@ -21940,7 +21581,6 @@ In the table, list all measured and calculated values (10 < number of measuremen
 Procedure for dynamic friction The only difference will be that, instead of starting the motion from rest, the force F must maintain motion at a constant speed. A new table and a new graph will need to be prepared.
  
 The student is expected to comment on the validity of their results in the conclusion. The preparation of the tables and graphs, the manner in which the results are presented, and the conclusion will be assessed.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p146_f1.png]]
@@ -22226,8 +21866,6 @@ solución (porcentaje de glicerina en peso). Consulte al docente la temperatura
 del laboratorio y utilice la tabla de la derecha para hallar la concentración con su 
 error. Tenga en cuenta que los valores de viscosidad están en cp. 1000 cp= 1 
 Pa.s.
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Error Propagation (metodo)|Error Propagation]]
@@ -23066,7 +22704,6 @@ d) Determinar el valor de g utilizando el péndulo simple.
  
 OAF 2019- 153
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p152_f1.png]]
 <!--fig:end-->
@@ -23109,7 +22746,6 @@ d) Determinare il valore di g utilizzando il pendolo semplice.
  
 OAF 2019- 153
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p152_f1.png]]
 <!--fig:end-->
@@ -23150,7 +22786,6 @@ d) Determine the value of g using the simple pendulum.
 
  
 OAF 2019-153
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p152_f1.png]]
@@ -23641,8 +23276,6 @@ hoja de papel milimétrico de la pregunta 2c incluya sus valores calculados  
 los correspondientes valores de . Use los valores del índice de refracción n y del 
 ángulo obtenidos.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -23889,7 +23522,6 @@ Escriba un informe de la experiencia realizada que posea la siguiente informaci�
 - Conclusiones 
 - Y cualquier información que considere relevante
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p157_f1.png]]
 <!--fig:end-->
@@ -23927,7 +23559,6 @@ Esperimento 1) Con l'aiuto di una spatola, introdurre una piccola goccia in un c
  
 Redazione di una relazione: scriva una relazione sull'esperienza svolta che contenga le seguenti informazioni: - Titolo - Introduzione (breve) - Descrizione del dispositivo sperimentale (testo e disegno) - Dettagli su come sono state effettuate le misurazioni (testo e disegno) - Misure / Tabelle con le incertezze - Giustificazione delle incertezze - Grafici (ciascuno su un foglio millimetrato) - Risultati ottenuti - Commenti finali - Conclusioni - E qualsiasi informazione che ritenga rilevante
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p157_f1.png]]
 <!--fig:end-->
@@ -23948,7 +23579,6 @@ PE22. Escuela Superior de Comercio Carlos Pellegrini
 Thermal expansion in gases
 Introduction
 Thermometry is based on identifying properties of systems related to temperature, whose measurement is experimentally accessible. The operating principle of classical thermometers is that of volumetric expansion: the
-
 
 OAF 2019- 157 temperature changes produce changes in the volume of a system (or, equivalently, in the density).
 In this experiment it is proposed to study in some detail the thermal expansion of gases. Already in the 18th century Charles and Gay-Lussac stated a law of expansion for a closed system at constant pressure:
@@ -24122,8 +23752,6 @@ Sea f=log(A), donde A es una variable real con error asociado σa, el error asoc
 
  
   160 - OAF 2019
-
-
 
 **Topic:** [[Earth & Environmental Science]], [[Mathematics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]], [[Curve Fitting (metodo)|Curve Fitting]]
@@ -24601,7 +24229,6 @@ Propiedades de la función logaritmo natural (ln):
  
 La incerteza asociada a la función logaritmo natural (ln) es:
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p162_f1.png]]
 <!--fig:end-->
@@ -24647,7 +24274,6 @@ Proprietà della funzione logaritmo naturale (ln):
  
 L'incertezza associata alla funzione logaritmo naturale (ln) è:
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p162_f1.png]]
 <!--fig:end-->
@@ -24671,7 +24297,6 @@ Materials
 - Graph paper
 - Adhesive tape
 
-
   162 - OAF 2019
 - Graduated cylinder
 - Water
@@ -24683,8 +24308,6 @@ Materials
 The capacitor (Technically they are called electric condensers, capacitor comes from the anglicism -loanword from English- capacitor) was first created in 1745 by Ewald
 Georg von Kleist upon observing that electric charges were stored when connecting an electrostatic generator to the water contained in a glass jar that he held in his hands. Thus, the water and his hands acted as conductors and the glass as the dielectric. Currently we know that if we have a cylindrical capacitor with outer radius
 R, inner radius r and height L, made with an insulating material of dielectric constant (or relative permittivity) 𝜀r between its conducting plates, its capacitance is:
-
-
 
 With this idea in mind, the construction of a capacitor with the available plastic pot is proposed. For that, we will begin by characterizing the plastic pot that will be used. Since we wish to build a cylindrical capacitor, we will look for a way to measure the thickness of the plastic in that zone:
 c) Obtain a value for R (outer radius of the pot).
@@ -24700,7 +24323,6 @@ j) Assemble the capacitor as shown in the figure.
 k) Pour salt water into the pot and measure with the multimeter the capacitance between the outer metallic face and the interior.
 l) Make a table of the capacitance and the water height.
 m) Make a graph of capacitance as a function of water height n) Find a value of 𝜀r
-
 
 Fig. Diagram of the device. 
 
@@ -24956,7 +24578,6 @@ Aceleración de la gravedad:  𝑔= 9.8
 𝑚
 𝑠2
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p164_f1.png]]
 <!--fig:end-->
@@ -24999,7 +24620,6 @@ Che la pallina impatti contro la carta carbone e marchi la propria posizione sul
  
 Dati: accelerazione di gravità: 𝑔= 9.8 𝑚 𝑠2
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p164_f1.png]]
 <!--fig:end-->
@@ -25040,9 +24660,6 @@ If we solve for the flight time from equation (1) and substitute it into equatio
  
 In this way we will be able to find the value of K, which is the constant of proportionality between the square of the horizontal distance (x) traveled by the projectile and the distance (d) of its fall.
 To achieve an approximately uniform horizontal velocity at the moment the projectile exits, we will use a device such as the one in the figure – photo, where a steel ball will start from rest and travel along a curve, exiting it in a horizontal direction. Once the constant K is known, we will be able to determine said initial velocity of the shot.
-
-
-
 
 OAF 2019- 165
 Necessary elements
@@ -25276,7 +24893,6 @@ esta dependencia.
 5) Determine la pendiente, p, de la recta que mejor se ajusta a esos puntos. 
 6) Deduzca el valor del módulo de cizalladura del cobre, G.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p166_f1.png]]
 <!--fig:end-->
@@ -25318,7 +24934,6 @@ Determinazione di G. Attenzione: il filo del pendolo da costruire deve restare d
  
 168 - OAF 2019 3) Misuri il periodo T delle oscillazioni torsionali del pendolo. Ripeta il procedimento per valori di L decrescenti, fino a circa 25 cm. Presenti i suoi risultati in una tabella. Secondo l'equazione (1), ci si aspetta una dipendenza lineare tra 2 T e L. 4) Rappresenti graficamente su carta millimetrata i punti corrispondenti a questa dipendenza. 5) Determini la pendenza, p, della retta che meglio si adatta a tali punti. 6) Deduca il valore del modulo di taglio del rame, G.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p166_f1.png]]
 <!--fig:end-->
@@ -25341,13 +24956,8 @@ Objective
 The shear modulus (also called modulus of rigidity or transverse elasticity modulus) is a constant of each elastic material that characterizes the deformation undergone by the material when it is subjected to a shear stress, that is, applied in a direction tangent to the surface on which it acts.
 The main objective of this test is to determine experimentally the shear modulus of copper from measurements of the oscillation period of a torsion pendulum, formed by a cylindrical copper wire from which a metal washer is suspended (figure 1).
 
-
-
-
 OAF 2019- 167
 Materials (see figure 2)
-
-
 
 Theoretical model
 It is shown that, for small torsional deformations of the wire, the oscillation period of a torsion pendulum, T, is given by
@@ -25588,8 +25198,6 @@ b) de un objeto rectilíneo y vertical se desea obtener una imagen real 16 veces
 grande y proyectada sobre una pantalla vertical situada a 5,10 m del objeto. 
 Determinar experimentalmente la posición, la orientación y la distancia focal del 
 espejo cóncavo que permite obtener esa imagen.
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -25894,7 +25502,6 @@ apartado anterior.
  
 OAF 2019- 173
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p173_f1.png]]
 <!--fig:end-->
@@ -25961,7 +25568,6 @@ Trasformi l'espressione (1) per ottenere una dipendenza lineare tra una funzione
  
 OAF 2019- 173
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p173_f1.png]]
 <!--fig:end-->
@@ -26026,7 +25632,6 @@ Transform expression (1) to obtain a linear relationship between a function of P
 
  
 OAF 2019-173
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p173_f1.png]]
@@ -26225,7 +25830,6 @@ dos, tres, hasta llegar a las diez, midiendo la capacidad en cada caso.
 4) Obtenga experimentalmente la permisividad del vacío (𝜀𝑜), utilizando como dato 
 el área A de las placas y la constante k del papel.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p174_f1.png]]
 <!--fig:end-->
@@ -26275,7 +25879,6 @@ della lamina e la costante 𝜀𝑜= 8,85 × 10−12 𝐶2 𝑁.𝑚2
  
 PARTE B 1) Scelga una coppia di piastre parallele e dieci (10) fogli di carta (lo spessore di un foglio è già stato calcolato) e ripeta il montaggio del dispositivo secondo la Figura 2, ma questa volta inizi con un foglio di carta come dielettrico, poi con due, tre, fino ad arrivare a dieci, misurando la capacità in ogni caso. 2) Elabori una tabella C vs 1/d tenendo conto degli errori di misura. 3) Rappresenti graficamente C in funzione di 1/d e calcoli la pendenza con il suo errore. 4) Ottenga sperimentalmente la permittività del vuoto (𝜀𝑜), utilizzando come dati l'area A delle piastre e la costante k della carta.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p174_f1.png]]
 <!--fig:end-->
@@ -26315,7 +25918,6 @@ Where 𝜀𝑜= 8.85 × 10−12
 𝑑= 𝑘𝐶𝑜     (2)
 That is, k times greater than the capacitance 0 C of the identical capacitor but with vacuum between its plates. Thus, k = C /C 0 is the dielectric constant of the inserted medium and depends on the nature of the material and the temperature.
 
-
 OAF 2019- 175
 Objective
 To determine experimentally the relationship between C, A and d as established by equation (1)
@@ -26329,15 +25931,6 @@ Available elements
 
 PART A
 1) Build ten (10) parallel-plate capacitors of different areas, sticking the self-adhesive aluminum on one of the faces of the cardboard, which will constitute the "conducting plate". When you have the total of capacitors (ten pairs of plates of different area), proceed to connect them according to figure 2.
-
-
-
-
-
-
-
-
-
 
 Use a sheet of paper as dielectric and measure the different capacitances (10 ten)
 2) Prepare a table C vs A taking into account the measurement errors
@@ -27324,7 +26917,6 @@ Medición
  
 5
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p180_f1.png]]
 ![[cuadernillo_2019_p181_f2.png]]
@@ -27412,7 +27004,6 @@ Misurazione 𝑣1 = √2. 𝑔. ℎ Velocità con equazione ottenuta nel punto (
  
 5
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p180_f1.png]]
 ![[cuadernillo_2019_p181_f2.png]]
@@ -27464,7 +27055,6 @@ Rearranging and setting h = y2 – y1
 If the tank is not covered, the pressure P = P0 is considered, then expression (3)
 for the velocity is reduced as follows.
 
-
 OAF 2019- 181
 𝑣1 = √2. 𝑔. ℎ             (4) 
  
@@ -27475,7 +27065,6 @@ With these data it is possible to calculate the velocity of the liquid using a k
 
 Operating Technique
  A device like the one shown in the figure must be set up.
-
 
 First Part
 STEP 1: With a suitable measuring element, the following lengths must be taken and recorded, since all devices are different.
@@ -27492,25 +27081,16 @@ Step 4: With the height (h) recorded in step 1. And using equation (4). The theo
 Second Part
 a) Take measurements on the device (minimum 5) and record them in the following table.
 
-
   182 - OAF 2019
 Measurement
 Height (h) (cm.) Length (Y) (cm.) Length (X) (cm.)
 1
 
-
-
 2
-
-
 
 3
 
-
-
 4
-
-
 
 5 
  
@@ -27525,15 +27105,11 @@ Measurement
 𝑣1 = √2. 𝑔. ℎ   Velocity with equation obtained in item (b)
 1
 
-
 2
-
 
 3
 
-
 4
-
 
 5
 
@@ -27626,8 +27202,6 @@ que varía la velocidad de salida por el orificio.
 Realizar el gráfico de la raíz cuadrada de la altura del líquido en el depósito, en función 
 del tiempo √ℎ = f(t) y a partir del mismo obtener la ecuación que vincula estas dos 
 variables. Analizar los errores experimentales.
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -28014,7 +27588,6 @@ Paso de rosca del tornillo: d = 0,70 mm
  
 OAF 2019- 187
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p185_f1.png]]
 ![[cuadernillo_2019_p186_f2.png]]
@@ -28076,7 +27649,6 @@ Dati: accelerazione di gravità: g = 9,81 m/s²; passo della filettatura della v
  
 OAF 2019- 187
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p185_f1.png]]
 ![[cuadernillo_2019_p186_f2.png]]
@@ -28121,10 +27693,6 @@ Be careful not to bend or dent the track, since any imperfection would affect th
 - Screw the bolt into the sleeve embedded in the strip, with the hook on the same side as the track.
 - Place the aluminum stop in the groove of the track closest to the bolt, and the plastic one in the groove at the other end. These stops serve to mark the beginning and the end of the sphere's run.
 
-
-
-
-
   186 - OAF 2019 
  
  
@@ -28154,10 +27722,6 @@ Measure the descent time of the ball several times, calculate its mean value and
 Data
 Acceleration of gravity: g = 9.81 m/s2
 Screw thread pitch: d = 0.70 mm
-
-
-
-
 
 OAF 2019- 187
 
@@ -28426,7 +27990,6 @@ a
  
 OAF 2019- 189
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p187_f1.png]]
 <!--fig:end-->
@@ -28558,7 +28121,6 @@ Anexo Science Journal Scaricare e installare l'app Science Journal sui propri di
  
 OAF 2019- 189
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p187_f1.png]]
 <!--fig:end-->
@@ -28583,47 +28145,23 @@ To obtain the coefficient of restitution of a marble that collides with the floo
 Development
 A small ball that is dropped from a height h0 onto the floor will present the following trajectory (Fig. 4)
 
-
-
 Applying the principle of conservation of energy, we obtain the speed u1 of the small ball just before impacting the ground on its first bounce.
-
-
 
 And considering that an inelastic collision occurs with the ground, after the first bounce the small ball will begin to rise with a speed v1, and the coefficient of restitution cR will be:
 
-
-
-
-
-
-
-
 Equation 2
 
-
 The maximum height h1 that the small ball will reach after the first bounce will be
-
 
 Equation 1
 
 Equation 2 can be generalized to a number n of bounces, thus satisfying the following relation
-
-
-
-
 
 Equation 2
 
 where hn represents the height reached after the n-th bounce
 
 On the other hand, from a dynamic and kinematic analysis of the fall of the small ball and considering that the only force acting during its fall is weight, the time tn it takes for the small ball to fall from height hn to the floor on bounce n is
-
-
-
-
-
-
-
 
 Equation 3  
  
@@ -28657,35 +28195,13 @@ R n = g h t n n
 .2
 =
 
-
   188 - OAF 2019
 In particular, the time interval ∆t1 between the first and second bounce will be twice the time it takes for the ball to fall from height h1 to the floor (see Figure).
 Then, relating equations 1 and 2 we find that
 
-
-
-
 And it can be shown that for successive bounces the relation is
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 Applying logarithms to both terms
-
-
-
-
-
 
 Equation 4
 
@@ -28698,11 +28214,7 @@ It is proposed to obtain the coefficient of restitution, using a cell phone to r
 
 a) Construct a data table, recording the bounce number (n), the time interval between bounce n and the next (∆tn) and ln(∆tn) with their respective uncertainties
 
-
 Data: The uncertainty of the natural logarithm of a measurement a is
-
-
-
 
 b) Construct a graph representing ln (∆t) as a function of n
 c) From the graph, obtain the coefficient of restitution cR with its uncertainty 
@@ -28755,7 +28267,6 @@ R n
 =
 )
 (ln
-
 
 OAF 2019- 189
 
@@ -28849,7 +28360,6 @@ Parte D
  A partir de la ecuación 1 y de los valores obtenidos del ajuste lineal, determine la 
 Velocidad del sonido.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p190_f2.png]]
 <!--fig:end-->
@@ -28887,7 +28397,6 @@ Procedure 1) Assemblare il dispositivo della figura 2. 2) Immergere il tubo di P
  
 190 - OAF 2019 Parte A. Inserire le misurazioni in una tabella di dati. Parte B Partendo dalle grandezze misurate e dall'equazione 1, scegliere due variabili (x e y) in modo da ottenere una relazione lineare tra di esse. Tracciare un grafico delle variabili scelte. Parte C Eseguire un adattamento lineare dei punti graficati e determinare la pendenza e l'ordinata all'origine. Parte D Partendo dall'equazione 1 e dai valori ottenuti dall'adattamento lineare, determinare la velocità del suono.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p190_f2.png]]
 <!--fig:end-->
@@ -28914,9 +28423,6 @@ Figure 1, standing wave pattern in a tube with one end open and the other closed
  
 The speed of a wave can be determined as:
 
-
-
-
 Objective
 Determine the speed of sound in air.
 
@@ -28939,7 +28445,6 @@ Procedures
 7) Repeat items 3, 4, 5 and 6 for 6 different frequencies.
 v = ƒ · λ
 Equation 1
-
 
   190 - OAF 2019
 Part A.
@@ -29073,7 +28578,6 @@ Escora: inclinación del plano de crujía respecto de su posición vertical.
  
 OAF 2019- 193
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p190_f1.png]]
 ![[cuadernillo_2019_p191_f2.png]]
@@ -29133,7 +28637,6 @@ Se le parole "buque" e "flotador" vengono usate in modo intercambiabile, oltre a
  
 OAF 2019- 193
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p190_f1.png]]
 ![[cuadernillo_2019_p191_f2.png]]
@@ -29169,7 +28672,6 @@ The experiment consists of building two floats of different shapes and studying 
 
 Fig. 1: A float in an upright position, where the centerline plane, perpendicular to the waterline, contains the center of gravity G and the center of buoyancy B.
 
-
 OAF 2019- 191
 
 Fig. 2: A heeled float, where the buoyant force cuts the centerline plane at point M - metacenter -, forming a couple with the weight.
@@ -29196,8 +28698,6 @@ GZ = GM . sen θ and since the angles are small sen θ ≅ θ
 ⇒
 GZ ≅ GM . θ
 
-
-
   192 - OAF 2019
 Steps
 a) Build the float.
@@ -29214,8 +28714,6 @@ Righting: bringing the ship to its equilibrium position (centerline plane perpen
 Centerline: longitudinal vertical plane of symmetry that divides the ship in two.
 Displacement: weight of the ship / float; of equal value and opposite to the buoyancy for a floating body.
 List: inclination of the centerline plane with respect to its vertical position.
-
-
 
 OAF 2019- 193
 
@@ -29299,7 +28797,6 @@ regla.
 7- Repita los pasos 1-6 para al menos 10 posiciones distintas de la tapa en la regla.  
 8- De un valor de M con su correspondiente incertidumbre o error.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p193_f1.png]]
 <!--fig:end-->
@@ -29337,7 +28834,6 @@ Procedimento 1- Determina il centro di massa (CM) della riga e segnalo con un fi
  
 194 - OAF 2019 5- Ripeta la misurazione, ma ora con il coperchio contenente 5 cm³ di acqua, e determini D' e d'. 6- A partire dall'espressione (3) e dai valori misurati, determini la massa M della riga. 7- Ripeta i passaggi da 1 a 6 per almeno 10 posizioni diverse del coperchio sulla riga. 8- Fornisca un valore di M con la corrispondente incertezza o errore.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p193_f1.png]]
 <!--fig:end-->
@@ -29371,7 +28867,6 @@ The operating principle of a beam balance is the equilibrium of the moments of t
 
 With the requested materials, we can build our own balance, as shown in Figure 2.  To do this we use the edge of a table or a book or a piece of wood. For any option, the edge must be as straight as possible.
 
-
 Considering the ruler as a point mass, whose mass is concentrated at its center of mass, and placing a weight (cap) at one end of the ruler, for the complete system to be in equilibrium the following must hold:
 
 where M is the mass of the ruler, D the distance from the center of mass of the ruler to the fulcrum, m the mass of the cap and d the distance from the center of mass of the cap to the fulcrum. If we fill the cap with a known mass of water ma, for the system to be in equilibrium, the following must hold:
@@ -29384,7 +28879,6 @@ Procedure
 3- Place the empty lid centered on one of the marks on the ruler (for example
 1 cm) and on the edge of the table make the ruler + lid system reach equilibrium.
 4- Determine the distance D from the CM of the ruler to the center of moments (edge of the table) and the distance d from the center of mass of the lid to the center of moments.
-
 
   194 - OAF 2019
 5- Repeat the measurement, but now with the lid containing 5 cm3 of water and determine D’ and d’.
@@ -29882,7 +29376,6 @@ utilice un rango de corrientes de 50mA - 200mA.
 resistencias y conectar apropiadamente los multímetros para la medición que se 
 realice.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p197_f1.png]]
 <!--fig:end-->
@@ -29933,7 +29426,6 @@ e) Grafichi i dati ottenuti e tracci la linea di tendenza, con le sue linee di
 pendenza massima e minima. f) A partire dal grafico, ottenga un valore per , con la sua rispettiva incertezza. g) Realizzi un grafico che le permetta di misurare Is. Da esso ottenga un valore per la corrente di saturazione inversa, insieme alla corrispondente incertezza.
  
 Note - Per motivi di sicurezza e per rimanere nell'intervallo di lavoro desiderato, utilizzare un intervallo di correnti da 50 mA a 200 mA. - Assicurarsi di: collegare il diodo con la polarità corretta, non confondere le resistenze e collegare adeguatamente i multimetri per la misurazione da effettuare.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p197_f1.png]]
@@ -29988,7 +29480,6 @@ The value 𝑉𝑇 can be determined from the electron charge 𝑞= (1.6 ± 0.1)
 𝑘𝑇
 𝑞
 
-
 (3)
 
 a) With the help of the thermometer, measure the ambient temperature and obtain 𝑉𝑇 with its error.
@@ -29996,7 +29487,6 @@ a) With the help of the thermometer, measure the ambient temperature and obtain 
 Second part: Diode characteristic curve
 b) Linearize equation (2) and determine the variables to be measured.
 c) Assemble the circuit proposed in figure 1 with the given materials. Configure your source so that the output voltage is 5V.
-
 
 OAF 2019- 197
 d) Vary the resistance of the potentiometer and measure the quantities that you considered when linearizing. Present the values in an appropriate table.
@@ -30170,7 +29660,6 @@ a) Realizar las mediciones de tiempo de caída para determinar la velocidad
 promedio (recordar que se realiza a velocidad constante).  
 b) A partir del cálculo anterior determinar el valor de la viscosidad en centipoise.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p198_f1.png]]
 <!--fig:end-->
@@ -30207,7 +29696,6 @@ a) Eseguire le misurazioni del tempo di caduta per determinare la velocità
 media (ricordare che viene calcolata a velocità costante).
 b) A partire dal calcolo precedente, determinare il valore della viscosità in centipoise.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p198_f1.png]]
 <!--fig:end-->
@@ -30242,7 +29730,6 @@ Part C: use the viscometer
 a) Carry out the fall-time measurements to determine the velocity
 Average (remember that it is carried out at a constant speed).
 b) Based on the previous calculation, determine the value of viscosity in centipoise.
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p198_f1.png]]
@@ -30383,7 +29870,6 @@ b) A partir de la ecuación (*2), escribir la ecuación con la que determinará 
 c) Hacer una tabla de valores y graficar las variables que correspondan para 
 obtener g.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p199_f1.png]]
 ![[cuadernillo_2019_p200_f2.png]]
@@ -30473,7 +29959,6 @@ b) A partire dall'equazione (*2), scrivere l'equazione con cui si determinerà g
 c) Creare una tabella dei valori e tracciare i grafici delle variabili corrispondenti per
 ottenere g.
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p199_f1.png]]
 ![[cuadernillo_2019_p200_f2.png]]
@@ -30503,7 +29988,6 @@ For this purpose, the following elements are provided:
 - Stopwatch.
 - Ruler.
 
-
 OAF 2019- 199
 - Caliper.
 - Graph paper.
@@ -30516,8 +30000,6 @@ A quantity associated with the volume of liquid that passes through the cross-se
 So that:  Q =  .  V  .
  In the MKS system its units are m3/s.
 
-
-
           t
 
 On the other hand, if it is considered that the liquid flows in cross-section (1) with a velocity v1, to travel a segment of length L1, it needs a certain time t. The volume transported in that path will be:
@@ -30525,10 +30007,6 @@ V = S1 . L1
 
 So that the resulting flow rate is:
 Q =  .  S1.  L1  .      that is  Q =  S1 . v1
-
-
-
-
 
 t
 
@@ -30543,8 +30021,6 @@ Bernoulli's theorem
 In the study of fluid dynamics, Daniel Bernoulli found the fundamental relationship between pressure, velocity and height for an ideal fluid. Bernoulli's theorem shows that these variables (p, v, h) cannot be modified independently of one another, but are determined by the mechanical energy of the system.
 
 If a fluid of density  is considered that passes through a tube of variable cross-section and height, such as the one in the figure:
-
-
 
   200 - OAF 2019
 It is verified that at any point: the sum of the pressure, plus the kinetic energy per unit volume, plus the gravitational potential energy per unit volume is constant.
@@ -30702,7 +30178,6 @@ sen β
  
 OAF 2019- 203
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p201_f1.png]]
 <!--fig:end-->
@@ -30773,7 +30248,6 @@ n acqua (n terra Δn)
  
 OAF 2019- 203
 
-
 <!--fig:start-->
 ![[cuadernillo_2019_p201_f1.png]]
 <!--fig:end-->
@@ -30792,7 +30266,6 @@ PE55. Colegio San Juan el Precursor
  San Isidro, Buenos Aires.
 
 Measurement of the refractive index of water
-
 
 Materials
 To carry out the experiment, the following elements are required: rigid plastic ruler, rigid cardboard rectangle of 40 x
@@ -30832,31 +30305,9 @@ H ( H ± ΔH)
 X ( X ± ΔX)
 Angle of incidence ( α ± Δα)
 
-
-
-
-
-
-
-
-
 sin α sin β
 
  n water (n ± Δn)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 OAF 2019- 203
 
@@ -31022,7 +30473,6 @@ Notas
 que, si bien no se llevó dinero, saqueó el depósito de lentes. Según consta en la 
 denuncia, el encapuchado escapó con una bolsa llena de lentes al grito de “yo no 
 soy Galileo Galimberti”….
-
 
 <!--fig:start-->
 ![[cuadernillo_2019_p204_f1.png]]
@@ -31350,8 +30800,6 @@ Datos
 A1 = (85,5 ± 0,5) mm2 (sección mayor del conducto)  
 δ agua = 1000 kg/m3  
 g = 9,8 m/s2
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]

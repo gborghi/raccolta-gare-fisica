@@ -46,7 +46,6 @@ d) Determine the tension T in the rope (of length a) that holds the bar, immedia
 after the collision with the sphere. The local gravitational acceleration is g. Express
 the result in terms of m, g, v_0, a and $\alpha$. (3.5 marks)
 
-
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2011/Brazil-TST-2011_p1_f1.png]]
 *Sfera che colpisce barra appesa, angolo α*
@@ -78,7 +77,6 @@ la barra subito dopo la collisione. Esprimi i risultati in termini di v_0, b e $
 
 d) Determina immediatamente la tensione T nella fune (di lunghezza a) che sorregge la barra.
 dopo la collisione con la sfera. L'accelerazione di gravità locale è g. Esprimi il risultato in termini di m, g, v_0, a e $\alpha$. (3,5 punti)
-
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2011/Brazil-TST-2011_p1_f1.png]]
@@ -184,7 +182,6 @@ Obs: Vector field written in the cartesian system:
 • Divergent operator of a vector field:
 
 • Rotational operator of a vector field:
-
 
 <!--fig:start-->
 ![[_attachments/Brazil-TST-2011/Brazil-TST-2011_p3_f2.png]]

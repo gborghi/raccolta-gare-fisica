@@ -118,7 +118,6 @@ o
 maximum “safe” p.d. in dry conditions is considered to be 80 V.
 5
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p2_f1.png]]
 *Foto stazione spaziale ISS*
@@ -208,7 +207,6 @@ Data e formula.
 o
 
 (ii) La corrente necessaria per fulminare un essere umano è probabilmente di qualche milliampère. La tensione massima "sicura" in condizioni di asciutto è considerata pari a 80 V. 5
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p2_f1.png]]
@@ -307,7 +305,6 @@ by a receiver and the lowest frequency received when it is set to receive a cert
 frequency f0. If $2\Delta f$ is the bandwidth then the highest frequency received is f0+ $\Delta f$.
 6
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p5_f7.png]]
 *Due radiotelescopi interferometro solare*
@@ -353,7 +350,6 @@ Al tempo t, verso mezzogiorno. Determina il valore di $\omega$.
 (vi) Perché lo schema modificato è migliore?
 
 Nota: la larghezza di banda è definita in modo approssimativo come la differenza tra la frequenza più alta ricevuta da un ricevitore e la frequenza più bassa ricevuta quando il ricevitore è impostato per ricevere una certa frequenza f0. Se $2\Delta f$ è la larghezza di banda, allora la frequenza più alta ricevuta è f0+ $\Delta f$. 6
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p5_f7.png]]
@@ -413,7 +409,6 @@ P
 
 $\delta B$
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p6_f8.png]]
 *Galloccia con corda tensioni T1 T2*
@@ -454,7 +449,6 @@ T2 $\theta$ B R v F F 7
 P
 
 $\delta B$
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p6_f8.png]]
@@ -552,7 +546,6 @@ X
 
 THIS PAGE IS BLANK
 
-
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p7_f10.png]]
 *Elemento di filo legge Biot-Savart*
@@ -597,7 +590,6 @@ La Figura 2 mostra la vista in pianta di una parte di un prato. Il tosaerba M è
 (i) Utilizzare il risultato di (b) o altri mezzi per determinare il valore del campo magnetico, BP, in P. (ii) Trovare un'espressione per il campo magnetico relativo al campo magnetico BO, in O. (iii) Disegnare uno schizzo del valore del campo magnetico in funzione della distanza lungo l'asse Y. La direzione del campo B $\delta B$ è verso l'interno del foglio, ad angolo retto rispetto al piano del foglio $\phi$ a $\theta$ $\delta l$ I l M T S O P Dalla sorgente del segnale Alla sorgente del segnale A B D R 2a I Y X 8
 
 QUESTA PAGINA È BIANCA
-
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper3_2007_QP/BPhO_Paper3_2007_QP_p7_f10.png]]

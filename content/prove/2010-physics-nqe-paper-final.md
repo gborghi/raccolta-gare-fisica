@@ -246,7 +246,6 @@ large train’s engine is not running so it can’t push back against the small 
 (E) neither the small car nor the large train exert any force on the other. The large train is
 pushed forward simply because it is in the way of the small car.
 
-
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p4_f1.png]]
 *treno e auto su strada, spinta*
@@ -272,7 +271,6 @@ L'intensità della forza con cui il treno grande spinge all'indietro la piccola 
 Il motore del treno grande non è in funzione, quindi non può spingere all'indietro contro l'auto piccola.
 (E) Né l'auto piccola né il treno grande esercitano alcuna forza l'uno sull'altro. Il treno grande è
 Spinto in avanti semplicemente perché intralcia la piccola auto.
-
 
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p4_f1.png]]
@@ -307,7 +305,6 @@ large train’s engine is not running so it can’t push back against the small 
 (E) neither the small car nor the large train exert any force on the other. The large train is
 pushed forward simply because it is in the way of the small car.
 
-
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p4_f2.png]]
 *treno e auto su strada, velocità costante*
@@ -333,7 +330,6 @@ L'intensità della forza con cui il treno grande spinge all'indietro contro l'au
 Il motore del treno grande non è acceso, quindi non può spingere all'indietro contro l'auto piccola.
 (E) Né l'auto piccola né il treno grande esercitano alcuna forza l'uno sull'altro. Il treno grande è
 Spinto in avanti semplicemente perché intralcia la piccola auto.
-
 
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p4_f2.png]]
@@ -363,7 +359,6 @@ curved surface?
 - **D.** $\pi(r_1^2 + r_2^2)$
 - **E.** $\pi h(r_1 + r_2)$
 
-
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p5_f3.png]]
 *tronco di cono con raggi r1, r2, h*
@@ -384,7 +379,6 @@ Domanda 8: La figura sopra mostra un tronco di cono. Quale delle espressioni for
 - **C.** $\pi h(r_1^2 + r_1 r_2 + r_2^2)/3$
 - **D.** $\pi(r_1^2 + r_2^2)$
 - **E.** $\pi h(r_1 + r_2)$
-
 
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p5_f3.png]]
@@ -471,7 +465,6 @@ Which of the panels represent possible shapes of the travelling wave?
 - **D.** 4, 5 & 6
 - **E.** 1 & 4
 
-
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p6_f4.png]]
 *onda viaggiante y(x) solida e tratteggiata*
@@ -500,7 +493,6 @@ Quali dei pannelli rappresentano forme possibili dell'onda viaggiante?
 - **C.** 1, 2 & 3
 - **D.** 4, 5 & 6
 - **E.** 1 & 4
-
 
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p6_f4.png]]
@@ -651,7 +643,6 @@ bulbs?
 (d) Briefly suggest things that Charlotte and Ben could have done with the equipment they
 had to improve their results.
 
-
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p8_f6.png]]
 *tensione vs angolo tra filtri polarizzatori*
@@ -693,7 +684,6 @@ Per ogni punto dati. Le intensità che utilizzi per calcolare il rapporto di usc
 lampadine?
 (d) Suggerisci brevemente alcune cose che Charlotte e Ben avrebbero potuto fare con l'attrezzatura che loro
 Hanno dovuto migliorare i loro risultati.
-
 
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p8_f6.png]]
@@ -751,7 +741,6 @@ often long periods with no wind. Is this consistent with the above model? Explai
 the trade winds. Using the model, predict the directions of the trade winds in the
 northern and southern hemispheres.
 
-
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p10_f7.png]]
 *diagramma Terra-Sole all'equinozio*
@@ -777,7 +766,6 @@ Considerando la forza di Coriolis, che sembra agire su tutti i corpi nei sistemi
 Spesso si verificano lunghi periodi senza vento. Ciò è coerente con il modello sopra indicato? Spiega.
 (e) Subito a nord e a sud della zona delle calme equatoriali si trovano regioni con venti molto costanti, chiamate
 I venti alisei. Utilizzando il modello, prevedi le direzioni dei venti alisei nell'emisfero settentrionale e in quello meridionale.
-
 
 <!--fig:start-->
 ![[_attachments/2010-Physics-NQE-paper-FINAL/2010-Physics-NQE-paper-FINAL_p10_f7.png]]

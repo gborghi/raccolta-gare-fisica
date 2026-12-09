@@ -123,7 +123,6 @@ del motor gira a un tercio de su máxima velocidad.
 
 c) ¿Cuál es el máximo torque que puede proveer este motor?
 
-
 <!--fig:start-->
 ![[_attachments/2017_2da_prueba_preparatoria/2017_2da_prueba_preparatoria_p3_f1.png]]
 *Circuito motore DC con resistenze parallele*
@@ -148,7 +147,6 @@ Il motore gira a un terzo della sua velocità massima.
 
 c) Qual è la coppia massima che questo motore può fornire?
 
-
 <!--fig:start-->
 ![[_attachments/2017_2da_prueba_preparatoria/2017_2da_prueba_preparatoria_p3_f1.png]]
 *Circuito motore CC con resistenze in parallelo*
@@ -171,7 +169,6 @@ b) Determine what power is dissipated in each of the resistors when the shaft
 The motor's shaft rotates at one third of its maximum speed.
 
 c) What is the maximum torque that this motor can provide?
-
 
 <!--fig:start-->
 ![[_attachments/2017_2da_prueba_preparatoria/2017_2da_prueba_preparatoria_p3_f1.png]]
@@ -510,7 +507,6 @@ fondo de la misma.
 c)
 La presión mínima será la presión a una profun
 
-
 <!--fig:start-->
 ![[_attachments/2017_2da_prueba_preparatoria/2017_2da_prueba_preparatoria_p19_f4.png]]
 *Campana da sub sommersa con aria e acqua*
@@ -777,7 +773,6 @@ La soluzione non ha senso, poiché è maggiore dell'altezza della campana. Succe
 c)
 La pressione minima sarà la pressione a una profun
 
-
 <!--fig:start-->
 ![[_attachments/2017_2da_prueba_preparatoria/2017_2da_prueba_preparatoria_p19_f4.png]]
 *Campana da sub sommersa con aria e acqua*
@@ -1042,7 +1037,6 @@ By solving the quadratic equation, the possible solutions are
 The solution makes no sense since it is greater than the height of the bell. Then, the water level inside the bell rises to a height of relative to the bottom of the bell.
 c)
 The minimum pressure will be the pressure at a depth
-
 
 <!--fig:start-->
 ![[_attachments/2017_2da_prueba_preparatoria/2017_2da_prueba_preparatoria_p19_f4.png]]

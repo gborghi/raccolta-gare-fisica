@@ -1,5 +1,5 @@
 ---
-title: OII 2003 Nazionale Sperimentale
+title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OII 2003 Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/fluid-mechanics,topic/oscillations-e-waves,topic/newtonian-mechanics,argomento/meccanica,object/pipe-tube"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OII Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/fluid-mechanics,topic/oscillations-e-waves,topic/newtonian-mechanics,argomento/meccanica,object/pipe-tube"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -22,8 +22,6 @@ tags:
 **Nota.** Ogni ragazzo dispone di una provetta, di vetro o di metallo, con una scala in mm fissata lateralmente per poter misurare la profondità di immersione. La densità dell'acqua di rubinetto non è dichiarata, però i ragazzi dovrebbero conoscere che è molto vicina a $1\ \mathrm{g/cm^3}$, anche se non è acqua distillata e se non è a $4\ ^\circ\mathrm{C}$. Basandosi su questo valore possono trovare la massa della provetta e la massa delle sferette con buona approssimazione (vedi sotto).
 
 **(A1)** Il numero $n_o$ può essere determinato solo con una data incertezza, ad es. $n_o = (20 \pm 1)$ poiché la provetta si dispone sensibilmente in verticale solo per un numero di sferette elevato e disposte sempre nella stessa maniera, al suo interno (di qui l'incertezza su $n_o$). In effetti, la verticalità è tanto meglio assicurata quanto più grande è il numero delle sferette. Quando $n < n_o$ la provetta si dispone obliquamente, pur galleggiando immobile (se $n \ll n_o$ la provetta tocca le pareti del contenitore) quindi per spiegare questo nuovo tipo di equilibrio occorre fare uno schema vettoriale, basato sulla spinta di Archimede, applicata nel centro di massa del volume di liquido spostato (chiamato centro di spinta) e diretta verso l'alto, e sulla forza peso della provetta, verso il basso, le quali due forze devono essere una sulla verticale dell'altra quando la provetta sta ferma. Non è assolutamente richiesto che facciano considerazioni sulle forze quando vi sono oscillazioni, in particolare non è richiesto che parlino del metacentro (vedi A. Rostagni, pag. 272, *Meccanica e Termodinamica*, Libreria Universitaria, Padova 1957).
-
-
 
 **(A2)** La relazione sperimentale che si ottiene è sensibilmente lineare e può essere rappresentata con un'equazione del tipo $h = a + b\,n$. La struttura di questa relazione è in accordo con l'equazione teorica che si ottiene considerando l'equilibrio delle seguenti forze: spinta verso l'alto dovuta alla forza di Archimede e peso della provetta più peso delle $n$ sferette d'acciaio di massa $m$. In formule:
 
@@ -53,7 +51,6 @@ $$h = \frac{M}{\rho S} + \frac{m}{\rho S}\, n$$
 $$T = 2\pi \sqrt{\frac{M_{tot}}{K}} \qquad \text{dove} \qquad K = \rho\, g\, A$$
 
 È una misura delicata, che richiede prontezza di riflessi, soprattutto per misurare il tempo corrispondente a 2 oscillazioni. Oltre agli errori accidentali legati al cronometro, vi è l'errore sistematico legato al fatto che teoricamente si può dimostrare che il "periodo" è leggermente superiore al periodo che caratterizzerebbe il moto armonico, cioè senza smorzamento. Inoltre, se le dimensioni del contenitore sono piccole, quando la provetta affonda il livello dell'acqua cresce, viceversa quando la provetta si alza.
-
 
 <!--fig:start-->
 **p.1** — Provetta inclinata: spinta S e peso P
@@ -86,8 +83,6 @@ $$T = 2\pi \sqrt{\frac{M_{tot}}{K}} \qquad \text{dove} \qquad K = \rho\, g\, A$$
 
 **(A1)** The number $n_o$ can be determined only with a given uncertainty, e.g. $n_o = (20 \pm 1)$, since the test tube assumes a substantially vertical position only when a large number of small spheres, always arranged in the same way, are inside it (hence the uncertainty regarding $n_o$). In fact, the greater the number of small spheres, the better verticality is ensured. When $n < n_o$ the test tube assumes an oblique position, even though it floats motionless (if $n \ll n_o$ the test tube touches the walls of the container), so to explain this new type of equilibrium one must draw a vector diagram based on Archimedes' buoyant force, applied at the center of mass of the displaced volume of liquid (called the center of buoyancy) and directed upward, and on the weight of the test tube, directed downward; these two forces must be one directly above the other along the vertical when the test tube is at rest. It is by no means required that they consider the forces when oscillations occur; in particular, they are not required to discuss the metacentre (see A. Rostagni, p. 272, *Meccanica e Termodinamica*, Libreria Universitaria, Padova 1957).
 
-
-
 **(A2)** The experimental relationship obtained is substantially linear and can be represented by an equation of the form $h = a + b\,n$. The structure of this relationship is consistent with the theoretical equation obtained by considering the equilibrium of the following forces: the upward force due to Archimedes' force and the weight of the test tube plus the weight of the $n$ small steel balls of mass $m$. In formulas:
 
 $$\rho\, g\, h\, S = (M + n\,m)\, g$$
@@ -116,7 +111,6 @@ This is the relation used to make explicit the numerical coefficients $a$ and $b
 $$T = 2\pi \sqrt{\frac{M_{tot}}{K}} \qquad \text{dove} \qquad K = \rho\, g\, A$$
 
 It is a delicate measurement that requires quick reflexes, especially when measuring the time corresponding to 2 oscillations. In addition to accidental errors related to the stopwatch, there is a systematic error stemming from the fact that, in theory, it can be shown that the "period" is slightly greater than the period that would characterize simple harmonic motion—that is, motion without damping. Moreover, if the dimensions of the container are small, when the test tube sinks, the water level rises; conversely, when the test tube rises, the water level falls.
-
 
 <!--fig:start-->
 **p.1** — Inclined test tube: force S and weight P

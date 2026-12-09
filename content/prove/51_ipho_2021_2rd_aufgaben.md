@@ -92,7 +92,6 @@ Correct answer:
 51st IPhO 2021 - 2nd Round exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p3_f1.png]]
 *Orbita stella attorno al centro galattico*
@@ -108,7 +107,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2 Buco nero nella Via Lattea (problema MC) (5 punti) Il Premio Nobel per la Fisica 2020 è stato assegnato per la scoperta di un oggetto compatto di massa molto elevata al centro della nostra galassia, la Via Lattea. Molte prove indicano che questo oggetto è un buco nero. La figura accanto mostra la posizione di una stella osservata in diverse date rispetto alla posizione presunta del centro della Via Lattea. La posizione è espressa in multipli della distanza Sole-Terra, cioè in unità astronomiche con $1\ \text{au} = 1{,}50 \cdot 10^{11}\ \text{m}$. Su scale di lunghezza galattiche, la stella si trova quindi vicino al centro della Via Lattea. Per semplicità, si assuma che l'orbita della stella giaccia nel piano del disegno e che l'orbita non sia influenzata da effetti relativistici. Quale massa si può stimare dai dati per il buco nero presunto al centro della Via Lattea, espressa come multiplo della massa solare con $M_\text{Sonne} = 1{,}99 \cdot 10^{30}\ \text{kg}$? La massa del buco nero corrisponde più da vicino a . . . A . . . $1 \cdot 10^5$ masse solari. B . . . $2 \cdot 10^6$ masse solari. C . . . $4 \cdot 10^7$ masse solari. D . . . $8 \cdot 10^8$ masse solari. Scostamento / au Scostamento / au Sezione delle risposte Calcoli e spiegazioni 51ª IPhO 2021 - Esame del 2° turno Codice: Codice Calcoli e spiegazioni (continuazione) Risposta corretta: 51ª IPhO 2021 - Esame del 2° turno Codice: Codice
-
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p3_f1.png]]
@@ -208,7 +206,6 @@ Calculations and explanations
 Correct answer:
 51st IPhO 2021 - 2nd Round exam
 Code: Code
-
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p6_f2.png]]
@@ -315,7 +312,6 @@ Correct answer:
 51st IPhO 2021 - 2nd Round exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p7_f4.png]]
 *Disposizione esagonale cariche elettriche*
@@ -331,7 +327,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 5 Polvere carica (problema MC) (5 punti). Sei particelle di polvere identiche, inizialmente in quiete, con massa $m = 2{,}0 \cdot 10^{-10}\ \text{kg}$ e carica $q = 2{,}0 \cdot 10^{-12}\ \text{C}$, sono disposte nel vuoto, come illustrato nello schizzo accanto, a formare un esagono regolare di lato $a = 10\ \mu\text{m}$. Al centro dell'esagono si trova una settima particella di polvere, anch'essa inizialmente in quiete, con la stessa massa $m$ ma carica opposta $-q$. Ora le particelle vengono lasciate libere. Qual è la velocità di una delle particelle di polvere cariche positivamente rispetto alla particella di polvere carica negativamente, dopo che le particelle si sono allontanate molto l'una dall'altra? A circa $5{,}5\ \text{m s}^{-1}$ B circa $6{,}0\ \text{m s}^{-1}$ C circa $9{,}8\ \text{m s}^{-1}$ D circa $13\ \text{m s}^{-1}$ q q q q q q $-q$ a Fig. 3. Schizzo della disposizione. Le particelle esterne hanno ciascuna massa $m$ e carica $q$; la particella centrale ha analogamente massa $m$ ma carica $-q$. Sezione delle risposte Calcoli e spiegazioni Risposta corretta: 51ª IPhO 2021 - 2º turno esame Codice: Codice
-
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p7_f4.png]]
@@ -432,7 +427,6 @@ Work on the following three problems likewise in the boxes provided for them. Un
 multiple-choice problems, no answer options are given. Describe your solution method so
 that it is easy to follow but not unnecessarily long. So if, for example, you use the conservation of energy law, write this down briefly.
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p9_f5.png]]
 *Leiterschleife che cade in campo magnetico*
@@ -523,7 +517,6 @@ Result for angular velocity and direction of rotation:
 51st IPhO 2021 - 2nd Round exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p10_f7.png]]
 *Coriolisbrunnen da sopra due viste*
@@ -601,7 +594,6 @@ Calculations and explanations (continued)
 51st IPhO 2021 - 2nd Round exam
 Code: Code
 
-
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p12_f8.png]]
 *Schizzo fascio elettroni divergente*
@@ -617,7 +609,6 @@ Code: Code
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 9 Elettroni deviati (15 punti) Un fascio di elettroni di larghezza $d$ entra in un campo magnetico. Gli elettroni si muovono, come illustrato nella Figura 5, inizialmente parallelamente, con una velocità $v$. Il campo magnetico è tale che tutti gli elettroni passano per il punto A e, dopo aver attraversato il campo magnetico, il fascio prosegue nella stessa direzione ma con una larghezza aumentata fino a $2d$. A d Fascio di elettroni v 2d Fig. 5. Schizzo della traiettoria del fascio di elettroni. Progetta, nel modo più semplice possibile, una configurazione del campo magnetico che porti alla traiettoria descritta del fascio di elettroni. Puoi utilizzare campi diversi per regioni diverse. Spiega la tua configurazione e giustifica perché essa porta alla traiettoria descritta del fascio di elettroni. Assumi che gli elettroni non si influenzino a vicenda e limitati a un moto degli elettroni nel piano del disegno. Sezione delle risposte Calcoli e spiegazioni 51ª IPhO 2021 - 2º turno esame Codice: Codice Spazio per schizzi Calcoli e spiegazioni (continuazione) 51ª IPhO 2021 - 2º turno esame Codice: Codice
-
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p12_f8.png]]
@@ -770,7 +761,6 @@ Additional worksheet
 Code: Code
 Additional worksheet
 Graph
-
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2021_2Rd_Aufgaben/51_IPhO_2021_2Rd_Aufgaben_p14_f9.png]]

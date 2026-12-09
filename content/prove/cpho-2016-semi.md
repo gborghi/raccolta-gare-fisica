@@ -38,7 +38,6 @@ optically dense (sparse) medium , the reflected wave has (non-existent) half-wav
 no half-wave loss in refracted waves. Accompanied by half-wave loss, a phase mutation of $\pi$ will be generated.
 b. $\sin(x) \approx x$, when $x \ll 1$.
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p1_f1.png]]
 *Due semicilindrici plano-convessi sovrapposti perpendicolari*
@@ -58,7 +57,6 @@ Figura 1: Aspetto delle parti del cilindro. Nella Fig. 1-1, due parti cilindrich
 a. Su entrambi i lati dell'interfaccia tra i due mezzi uniformi e isotropi, il mezzo con il valore maggiore
 (piccolo) L'indice di rifrazione indica un mezzo otticamente denso (rarefatto); quando la luce viene riflessa sulla superficie di un mezzo otticamente denso (rarefatto), l'onda riflessa presenta una perdita di mezza onda (inesistente). In ogni caso, nelle onde rifratte non c'è alcuna perdita di mezza onda. In presenza di una perdita di mezza onda, verrà generata una mutazione di fase di $\pi$.
 b. $\sin(x) \approx x$, quando $x \ll 1$.
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p1_f1.png]]
@@ -98,7 +96,6 @@ It is given that the outside pressure of the tank is always the standard atmosph
 water in the temperature change process is $\kappa = 3.03 \times 10^{-4}$, the acceleration of gravity is $g = 9.80\ \text{m/s}^2$ and
 absolute zero is $-273.15\ ^\circ\text{C}$.
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p2_f2.png]]
 *Serbatoio cilindrico con colonna di osservazione laterale*
@@ -115,7 +112,6 @@ absolute zero is $-273.15\ ^\circ\text{C}$.
 
 2. (20 punti)
 Figura 2: Diagramma del serbatoio d'acqua. In una mattina all'inizio dell'autunno, la temperatura dell'aria era $4.0\ ^\circ\text{C}$. Un operaio andò ad aggiungere acqua a un serbatoio d'acqua cilindrico in acciaio inossidabile, con diametro interno di $2.00\ \text{m}$ e altezza di $2.00\ \text{m}$. Il serbatoio è un buon conduttore del calore. All'esterno del serbatoio c'è una colonna di osservazione cilindrica trasparente con diametro interno di $4.00\ \text{cm}$; il fondo della colonna è collegato al serbatoio (il collegamento è molto breve) e la parte superiore è aperta all'atmosfera, come mostrato nella figura. Dopo aver aggiunto l'acqua, l'operaio stese uno strato di pellicola leggera antievaporazione (insolubile in acqua e priva di attrito con la parete del serbatoio) sulla superficie dell'acqua, e sigillò il foro di riempimento dell'acqua sulla sommità del serbatoio. In questo momento, l'operaio può vedere, tramite la scala sulla colonna di osservazione, che l'altezza dell'acqua nel serbatoio è $1.00\ \text{m}$. (1) Dalla prima mattina a mezzogiorno, la temperatura dell'aria aumenta lentamente fino a raggiungere $24.0\ ^\circ\text{C}$. Qual è ora il livello dell'acqua nella colonna di osservazione? Si assuma che l'acqua non occupi il collegamento centrale e che l'evaporazione dell'acqua, così come la variazione di volume del serbatoio e della colonna di osservazione con la temperatura, siano trascurabili. (2) Dal momento successivo alla chiusura del serbatoio d'acqua fino a mezzogiorno, quanto lavoro ha compiuto l'aria all'interno del serbatoio e quanto calore ha assorbito? Determina la capacità termica dell'aria nel serbatoio durante questo processo. Si dà che la pressione esterna del serbatoio sia sempre la pressione atmosferica standard di $p_0 = 1.01 \times 10^5$, che la densità dell'acqua a $4.0\ ^\circ\text{C}$ sia $\rho_0 = 1.00 \times 10^3\ \text{kg/m}^3$, che il coefficiente medio di dilatazione volumica dell'acqua nel processo di variazione della temperatura sia $\kappa = 3.03 \times 10^{-4}$, che l'accelerazione di gravità sia $g = 9.80\ \text{m/s}^2$ e che lo zero assoluto sia $-273.15\ ^\circ\text{C}$.
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p2_f2.png]]
@@ -188,7 +184,6 @@ magnitude of the acceleration due to gravity is g.
 and find the maximum speed and acceleration achieved by the block.
 (2) Find the tension at the part of the rope that hangs just under b, when the vertical distance is y ($y < L$).
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p3_f3.png]]
 *Blocco bungee caduta y=0 e y con corda elastica*
@@ -205,7 +200,6 @@ and find the maximum speed and acceleration achieved by the block.
 
 4. (20 punti)
 Figura 3: Posizione del blocco quando la distanza verticale percorsa nella caduta è 0 e y Il bungee jumping è uno sport che piace ai giovani. Per studiare il processo del bungee jumping, una corda elastica uniforme di lunghezza L e massa m (quasi inestensibile quando è sottoposta solo al peso della corda stessa) viene legata al bordo b del ponte, e l'altra estremità della corda viene legata a un piccolo oggetto di massa M. Il blocco è come un bungee jumper. Si supponga che M sia molto maggiore di m, cosicché la corda elastica uniforme si allungherà in modo significativo quando verrà tirata verso il basso dal peso della corda e da quello del bungee jumper, ma rimarrà comunque entro il limite elastico. Non c'è movimento orizzontale né possibile perdita di energia durante la caduta del blocco. Il modulo dell'accelerazione di gravità è g. (1) Determinare la velocità e l'accelerazione del blocco quando il blocco è caduto verticalmente di una distanza y ($y < L$), e determinare la velocità massima e l'accelerazione massima raggiunte dal blocco. (2) Determinare la tensione nella parte della corda che pende appena sotto b, quando la distanza verticale è y ($y < L$).
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p3_f3.png]]
@@ -252,7 +246,6 @@ plastic rod is stretched.
 It is given that the perimeter of an ellipse with a longer axis a and a shorter axis b is $\pi\left(3\dfrac{a+b}{2} - \sqrt{ab}\right)$, and
 that $b \neq 0$.
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p4_f4.png]]
 *Trasduttore tensile cilindrico con spira avvolta (Fig a)*
@@ -279,7 +272,6 @@ that $b \neq 0$.
 Nella Figura a è mostrato uno schema di un trasduttore di trazione. Esso è composto da una barra cilindrica di plastica con raggio $r_2$ e da uno strato di corda avvolta strettamente che forma N spire ($N \gg 1$). La corda è morbida e isolata, ha raggio $r_1$, e la sua superficie esterna è rivestita uniformemente di grafene dello spessore t ($t \ll r_1 \ll r_2$) e della resistività $\rho$. Agli estremi del trasduttore sono aggiunti elettrodi anulari (a stretto contatto con la corda). Prima di allungare il trasduttore, la corda avvolta può essere considerata come N anelli ovali impilati l'uno accanto all'altro. L'angolo tra la superficie dell'anello ellittico e la "sezione trasversale" della barra cilindrica di plastica è $\theta$ (vedi Figura a), e la resistenza di contatto tra due spire adiacenti della corda è $R_c$. Ora allungare l'intero trasduttore lungo l'asse della barra di plastica verso entrambi gli estremi. Nei n intervalli tra gli anelli ellittici c'è esattamente un giro completo di corda. Questo giro di corda è regolato in modo da essere costituito da un anello aperto e da due brevi tratti rettilinei (paralleli all'asse della barra) collegati in serie (vedi Figura
 b). Si assuma che $\theta$, $r_1$, $r_2$, $\rho$, t rimangano invariati prima e dopo l'allungamento.
 (1) Determinare la variazione $\varepsilon$ della distanza tra gli elettrodi ad anello prima e dopo l'allungamento, nonché la variazione della resistività degli elettrodi; (2) Tra i due elettrodi ad anello del sensore viene fatta passare una corrente di intensità I. Dopo che il sensore è stato allungato e poi riportato alla lunghezza iniziale, la distanza dal punto medio O della barra di plastica, lungo l'asse della barra di plastica, è D (D è molto maggiore della lunghezza del sensore). L'intensità dell'induzione magnetica lungo la direzione assiale nel punto P (non mostrato in figura). Quando tra entrambi gli elettrodi viene fatta passare una corrente di intensità I, all'esterno della barra di plastica si genera un campo magnetico. Determinare il modulo dell'intensità dell'induzione magnetica in un punto distante D da O e situato sull'asse della barra (D è molto maggiore della lunghezza della barra, quindi D è un punto esterno alla barra), prima e dopo che la barra di plastica è stata allungata. Si dà che il perimetro di un'ellisse con asse maggiore a e asse minore b è $\pi\left(3\dfrac{a+b}{2} - \sqrt{ab}\right)$, e che $b \neq 0$.
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p4_f4.png]]
@@ -332,7 +324,6 @@ that is from the ith amplifier and have kinetic energy $E_e$ as possible can dir
 What is the minimum strength of the magnetic field to guarantee that at least some electrons with a kinetic
 energy of $E_e$ and from the ith amplifier is able to reach the $(i + 1)$th amplifier?
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p5_f7.png]]
 *Schema fotomoltiplicatore fotocatodo amplificatori anodo (Fig a)*
@@ -353,7 +344,6 @@ energy of $E_e$ and from the ith amplifier is able to reach the $(i + 1)$th ampl
 
 6. (20 punti) Un tubo fotomoltiplicatore è un dispositivo utilizzato per convertire deboli segnali luminosi in segnali elettrici amplificati
 segnali. Uno schema schematico dello stesso è mostrato nella figura a. È costituito da un fotocatodo, n amplificatori e un anodo. Ogni pila secca induce una tensione di V. Quando un fotone colpisce il fotocatodo, viene emesso un elettrone che va a impattare sul 1st Level. A ogni stadio, $\mu$ % degli elettroni emessi dal fotocatodo vengono assorbiti dal primo amplificatore, mentre il resto viene assorbito direttamente dall'anodo. Ogni elettrone assorbito dal $(i + 1)$th amplificatore farà sì che da tale amplificatore vengano emessi $\delta$ elettroni in più ($\delta > 1$). $\sigma\%$ degli elettroni emessi dal ith amplificatore vengono assorbiti dal $(i+1)$th amplificatore, mentre il resto degli elettroni viene assorbito dall'anodo. Quando tutti gli elettroni vengono assorbiti dall'anodo, l'intensità del segnale viene amplificata. È dato che la carica elettrica di un elettrone è e. (1) Trovare l'energia media di un elettrone emesso dal fotocatodo, sapendo che $\delta\sigma > 1$, $n \gg 1$; (2) Per far sì che il maggior numero possibile di elettroni provenienti dallo stadio moltiplicatore i-esimo raggiunga direttamente lo stadio moltiplicatore i+1-esimo anziché l'anodo, nei primi tubi fotomoltiplicatori si applicava un campo magnetico di intensità uniforme, perpendicolare al piano (la superficie del foglio) in cui si trova la traiettoria dell'elettrone. Si supponga che la lunghezza dello stadio di moltiplicazione sia a e che la posizione geometrica tra stadi di moltiplicazione adiacenti sia mostrata nella figura b; il potenziale tra gli stadi di moltiplicazione. Affinché il maggior numero possibile di elettroni emessi dal ith amplificatore raggiunga il $(i + 1)$th amplificatore anziché l'anodo, nel punto in cui si trova il fotocatodo viene indotto un campo magnetico uniforme perpendicolare al foglio. Si assuma che la lunghezza dell'amplificatore sia a e che gli amplificatori adiacenti siano disposti come mostrato nella figura b, e che il campo elettrico prodotto dalla differenza di tensione tra due amplificatori adiacenti sia trascurabile. Quali dovrebbero essere la direzione e l'intensità del campo magnetico uniforme affinché il maggior numero possibile di elettroni provenienti dal ith amplificatore e aventi energia cinetica $E_e$ possa raggiungere direttamente il $(i + 1)$th amplificatore? Qual è l'intensità minima del campo magnetico necessaria a garantire che almeno alcuni elettroni aventi energia cinetica $E_e$ e provenienti dal ith amplificatore riescano a raggiungere il $(i + 1)$th amplificatore?
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p5_f7.png]]
@@ -390,7 +380,6 @@ horizontal AD.
 (2) If B is a frictionless hinge such that BC can rotate about B without resistance, find the initial angular
 acceleration of both rods as well as the force exerted by the rods on one another.
 
-
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p7_f9.png]]
 *Due aste AB e BC cerniera A angolo ABC=60 gradi*
@@ -407,7 +396,6 @@ acceleration of both rods as well as the force exerted by the rods on one anothe
 
 7. (20 punti) Ci sono due aste simili, di spessore uniforme, AB e BC, di massa m e lunghezza l. C'è
 Inoltre, c'è un perno fisso in A, in modo che la barra AB possa oscillare attorno a esso senza attrito. Inizialmente, le barre sono mantenute ferme da una forza esterna applicata in C. A e C si trovano sulla linea orizzontale AD. A, B e C giacciono in un piano verticale rispetto al suolo e formano l'angolo $ABC = 60^\circ$. Successivamente, la forza esterna applicata in C viene rimossa e le barre iniziano a muoversi all'interno del piano. (1) Se entrambe le barre sono incollate rigidamente nel punto B, determinare (i) l'accelerazione angolare iniziale del sistema; (ii) la velocità angolare della barra AB attorno al punto A quando la barra AB forma un angolo di $\theta$ con l'orizzontale AD. (2) Se B è un perno privo di attrito tale che BC possa ruotare attorno a B senza resistenza, determinare l'accelerazione angolare iniziale di entrambe le barre nonché la forza che le barre esercitano l'una sull'altra.
-
 
 <!--fig:start-->
 ![[_attachments/CPhO-2016-Semi/CPhO-2016-Semi_p7_f9.png]]

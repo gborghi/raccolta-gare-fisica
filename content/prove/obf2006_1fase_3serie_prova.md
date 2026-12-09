@@ -322,7 +322,7 @@ Indicare l'alternativa che chiarisce la situazione:
 
 - **A.** La conservazione dell'energia meccanica non può essere utilizzata nel caso dei corpi che si muovono secondo il principio di Archimede.
 Le energie cinetiche e il potenziale gravitazionale del pallone possono aumentare solo perché la forza pesante ha senso opposto al movimento e fa un lavoro zero.
-Ogni corpo in ascesa aumenta la sua energia cinetica fino a che la frizione con l'aria stabilisce un movimento di velocità scalare costante. Da questo punto la forza pesante fa un lavoro zero, l'energia cinetica non aumenta più, ma l'energia potenziale gravitazionale del pallone continua ad aumentare.
+Ogni corpo in ascesa aumenta la sua energia cinetica fino a che l'attrito con l'aria stabilisce un movimento di velocità scalare costante. Da questo punto la forza pesante fa un lavoro zero, l'energia cinetica non aumenta più, ma l'energia potenziale gravitazionale del pallone continua ad aumentare.
 - **D.** Nel periodo di accelerazione, l'aumento dell'energia cinetica e del potenziale gravitazionale del pallone si verifica riducendo l'energia gravitazionale potenziale dell'aria da esso spostata.
 In realtà, quando si alza, il pallone ha la sua energia potenziale gravitazionale ridotta per avere una densità media inferiore all'aria, e la sua energia cinetica aumentata.
 

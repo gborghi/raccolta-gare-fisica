@@ -1,5 +1,5 @@
 ---
-title: Spagna 2024 · Prova 3 · Oscillatore elettromagnetico
+title: Spagna · Prova 3 · Oscillatore elettromagnetico
 tipo: prova
 tags:
   - kg/prova
@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 3 · Oscillatore elettromagnetico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/battery,object/rod,topic/circuits,topic/electromagnetic-induction,topic/oscillations-e-waves"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 3 · Oscillatore elettromagnetico — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Termodinamica,object/battery,object/rod,topic/circuits,topic/electromagnetic-induction,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

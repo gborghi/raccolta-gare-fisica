@@ -24,7 +24,6 @@ Tm
 mw
 Tw
 
-
 cVw
 cVm
 ve
@@ -40,8 +39,6 @@ S
 P
 S
 P
-
-
 
 P
 P
@@ -72,7 +69,6 @@ $\delta z1$
 $\delta z2$
 $\delta z3$
 percorsa
-
 
 (where
 ) and height of .
@@ -105,7 +101,6 @@ Tm
 mw
 Tw
 
-
 CW
 Cvm
 ve
@@ -121,8 +116,6 @@ S
 P
 S
 P
-
-
 
 P
 P
@@ -153,7 +146,6 @@ $\delta z1$
 $\delta z2$
 $\delta z3$
 route
-
 
 (where
 ) and height of .

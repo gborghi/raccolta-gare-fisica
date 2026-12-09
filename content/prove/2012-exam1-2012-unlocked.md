@@ -508,7 +508,6 @@ $T_1$ and $T_2$ in the two strings is correct?
 - **D.** $T_2$ will become zero at the end of the rotation.
 - **E.** $T_2$ first increases and then decreases.
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p5_f1.png]]
 *cerchio con corde A B O G T1 T2*
@@ -531,7 +530,6 @@ Questi fili sono collegati tra loro al centro dell'anello, nel punto O, e da que
 - **C.** $T_2$ aumenta sempre.
 - **D.** $T_2$ diventerà zero alla fine della rotazione.
 - **E.** $T_2$ prima aumenta e poi diminuisce.
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p5_f1.png]]
@@ -564,7 +562,6 @@ x (meters)
 - **D.** 4.0 m/s
 - **E.** 4.2 m/s
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p5_f2.png]]
 *grafico forza F vs posizione x*
@@ -587,7 +584,6 @@ Dimensione sull'asse x. Per x = 0, il carrello ha una velocità di $-3.0$ m/s (i
 - **C.** 3.0 m/s
 - **D.** 4.0 m/s
 - **E.** 4.2 m/s
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p5_f2.png]]
@@ -621,7 +617,6 @@ of the force is closest to:
 - **D.** 30 N
 - **E.** 38 N
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p6_f3.png]]
 *cilindro con foro eccentrico 2a/5*
@@ -644,7 +639,6 @@ Attraversandolo, pesa 65 N. Gli assi dei due cilindri sono paralleli e i loro ce
 - **C.** 15 N
 - **D.** 30 N
 - **E.** 38 N
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p6_f3.png]]
@@ -718,7 +712,6 @@ of the block.
 - **D.** $\dfrac{1}{2\pi}\sqrt{\dfrac{|k_1-k_2|}{M}}$
 - **E.** $\dfrac{1}{2\pi}\sqrt{\dfrac{k_1+k_2}{M}}$
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p6_f4.png]]
 *carrello con blocco e due molle*
@@ -741,7 +734,6 @@ Molle con costanti elastiche di forza $k_1$ e $k_2$. Il blocco può muoversi ori
 - **C.** $\dfrac{1}{2\pi}\sqrt{\dfrac{k_1 k_2}{(k_1+k_2)M}} + a$
 - **D.** $\dfrac{1}{2\pi}\sqrt{\dfrac{|k_1-k_2|}{M}}$
 - **E.** $\dfrac{1}{2\pi}\sqrt{\dfrac{k_1+k_2}{M}}$
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p6_f4.png]]
@@ -774,7 +766,6 @@ According to the data, the relationship between period T and amplitude A is best
 - **D.** $T = 3\sqrt{A}$
 - **E.** Period is independent of amplitude for oscillating systems
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p7_f5.png]]
 *grafico log-log ampiezza vs periodo*
@@ -797,7 +788,6 @@ oscillatore. log (A) log (T) Secondo i dati, la relazione tra il periodo T e l'a
 - **C.** $T = 2A + 3$
 - **D.** $T = 3\sqrt{A}$
 - **E.** Per i sistemi oscillanti, il periodo è indipendente dall'ampiezza.
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p7_f5.png]]
@@ -919,7 +909,6 @@ What is the resulting reading on the scales?
 - **D.** $M_1 = 55$ kg and $M_2 = 6$ kg.
 - **E.** $M_1 = 55$ kg and $M_2 = 2$ kg.
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p8_f6.png]]
 *bilance con blocco immerso in acqua*
@@ -942,7 +931,6 @@ Da una seconda bilancia; in origine la bilancia segnava $M_2 = 12\ \text{kg}$. L
 - **C.** $M_1 = 45$ kg e $M_2 = 10$ kg.
 - **D.** $M_1 = 55$ kg e $M_2 = 6$ kg.
 - **E.** $M_1 = 55$ kg e $M_2 = 2$ kg.
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p8_f6.png]]
@@ -976,7 +964,6 @@ The ball is placed here
 - **D.** 0.133 m
 - **E.** 0.600 m
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p8_f7.png]]
 *sistema di molle con piattaforma e palla*
@@ -999,7 +986,6 @@ Costante 75 N/m. Sulla sommità della piattaforma c'è una terza molla con costa
 - **C.** 0.100 m
 - **D.** 0.133 m
 - **E.** 0.600 m
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p8_f7.png]]
@@ -1156,7 +1142,6 @@ is correct?
 - **D.** $v_c > v_a > 4v_b$
 - **E.** $2v_a > \sqrt{2}\,v_b > v_c$
 
-
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p9_f8.png]]
 *orbite P circolare e Q ellittica*
@@ -1179,7 +1164,6 @@ Che il punto più lontano b si trovi tra 2R e 3R, e che il punto più vicino a s
 - **C.** $10v_b > v_a > v_c$
 - **D.** $v_c > v_a > 4v_b$
 - **E.** $2v_a > \sqrt{2}\,v_b > v_c$
-
 
 <!--fig:start-->
 ![[_attachments/2012 exam1-2012-unlocked/2012 exam1-2012-unlocked_p9_f8.png]]

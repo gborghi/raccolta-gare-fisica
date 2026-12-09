@@ -402,7 +402,7 @@ Ad esempio, se il cubo di ghiaccio 2 si scioglie prima e il cubo di ghiaccio 4 s
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Saltare a bungee.** Considera un sottile cerchio di raggio $1\ \mathrm{m}$, su cui si trovano quattro perle senza attrito di massa $0.1\ \mathrm{kg}$ che formano due coppie di perle collegate da bastone diametriche a rotazione centrale, non diversamente da un paio di forbici. Considerate quattro cavi "bungee" elastici, creati tagliando un singolo cavo elastico di lunghezza rilassata $5\ \mathrm{m}$ e costante di primavera $10\ \mathrm{N/m}$. Queste quattro corde elastiche, collegate perle a perle, sono rilassate ma non slaccate in equilibrio. Trova il periodo di piccole oscillazioni intorno a questo punto di equilibrio.
+**Saltare a bungee.** Considera un sottile cerchio di raggio $1\ \mathrm{m}$, su cui si trovano quattro perle senza attrito di massa $0.1\ \mathrm{kg}$ che formano due coppie di perle collegate da bastone diametriche a rotazione centrale, non diversamente da un paio di forbici. Considerate quattro cavi "bungee" elastici, creati tagliando un singolo cavo elastico di lunghezza rilassata $5\ \mathrm{m}$ e costante di molla $10\ \mathrm{N/m}$. Queste quattro corde elastiche, collegate perle a perle, sono rilassate ma non slaccate in equilibrio. Trova il periodo di piccole oscillazioni intorno a questo punto di equilibrio.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
 

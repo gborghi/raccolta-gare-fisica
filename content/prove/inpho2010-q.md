@@ -290,7 +290,7 @@ $\omega =$
 c) Indicare l'energia cinetica totale ($K$) dell'assemblaggio in termini di $m$, $g$ e $H$.
 $K =$
 
-Lasciate che una carica $Q$ sia distribuita uniformemente sullo strato. Mentre la conchiglia ruota produce un campo magnetico ($\vec{B}$) e un campo elettrico di magnitudo $E$ associato alla forza elettromotrice in conformità con la legge di induzione di Faraday. $\alpha'$ e $\omega'$ indichino rispettivamente le magnitudini di accelerazione angolare e velocità angolare di questo guscio carica rotante. Ignorare le perdite di radiazioni dovute all'accelerazione.
+Lasciate che una carica $Q$ sia distribuita uniformemente sullo strato. Mentre la guscio ruota produce un campo magnetico ($\vec{B}$) e un campo elettrico di magnitudo $E$ associato alla forza elettromotrice in conformità con la legge di induzione di Faraday. $\alpha'$ e $\omega'$ indichino rispettivamente le magnitudini di accelerazione angolare e velocità angolare di questo guscio carica rotante. Ignorare le perdite di radiazioni dovute all'accelerazione.
 
 d) Campo magnetico di stato in termini di $Q$, $\omega'$ e quantità pertinenti.
 $\vec{B} =$

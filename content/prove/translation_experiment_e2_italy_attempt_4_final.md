@@ -17,8 +17,6 @@ tags:
 
 
 
-
-
 x
 y
 $y_0$
@@ -33,7 +31,6 @@ $\chi$
 $\chi$
 Q
 $\mu\text{A}$
-
 
 1.
 2.
@@ -77,7 +74,6 @@ $-23$
 g
 2
 
-
 M
 m
 M
@@ -103,7 +99,6 @@ $x_P$
 x
 x
 
-
 $B_0$
 B
 x
@@ -119,7 +114,6 @@ M
 5.
 x
 R
-
 
 6.
 7.
@@ -171,7 +165,6 @@ $y_0$
 
 $\chi$
 
-
 $\chi$
 y0
 $\chi$
@@ -197,7 +190,6 @@ l
 A
 
 $\chi$
-
 
 Si osserva che l'oscillazione della barra di grafite è frenata dall'attrito con l'aria. Si vuole capire
 qual è la dipendenza dell'attrito dalla forma della sbarretta di grafite (diametro e lunghezza) per
@@ -248,7 +240,6 @@ $k_B$
 T
 mR
 $\tau$
-
 
 $a_n$
 S

@@ -56,7 +56,6 @@ The unit of measurement:  hours. The following information is provided:
 
 Una guida metallica è costituita da due segmenti disposti a V che formano tra loro un angolo di $2\alpha$. Tale guida giace in un piano verticale e viene fissata in modo che il vertice sia rivolto verso il basso e la bisettrice dell'angolo sia verticale, come in figura. Una particella sferica molto piccola, tale da potersi considerare puntiforme, viene poi appoggiata su una delle due guide e lasciata scorrere in assenza di attrito. Si determini il valore limite dell'angolo $\alpha_0$ che definisce la V tale che $90^\circ > \alpha > \alpha_0$ e che la particella atterri sul segmento da cui non è partita, dopo aver effettuato un urto elastico al vertice della guida.
 
-
 **Unità di misura:** $^\circ$. **Precisione richiesta:** 0.5%.
 
 <!--fig:start-->
@@ -77,7 +76,6 @@ Una guida metallica è costituita da due segmenti disposti a V che formano tra l
 **Guida angolosa**
 
 A metal guide consists of two segments arranged in V forming an angle of $2\alpha$ between them. Such a guide shall lie in a vertical plane and be fixed so that the top is facing downward and the angle of the beam is vertical, as shown in the figure. A very small spherical particle, such that it can be considered pointy, is then rested on one of the two guides and left to flow without friction. The limit value of the angle $\alpha_0$ defining the V shall be determined such that $90^\circ > \alpha > \alpha_0$ and the particle shall land on the segment from which it did not depart after a rubber impact on the top of the wheel.
-
 
 **Unità di misura:** $^\circ$. **Precisione richiesta:** 0.5%.
 

@@ -35,7 +35,6 @@ r
 Rg
 r $\geq Rg$
 
-
 =
 (
 )
@@ -54,7 +53,6 @@ $m'$
 
 (r)
 $\rho dm$
-
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Fluid Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -84,7 +82,6 @@ r
 Rg
 r $\geq Rg$
 
-
 =
 (
 )
@@ -103,7 +100,6 @@ $m'$
 
 (r)
 $\rho dm$
-
 
 **Topic:** [[Astrophysics]], [[Gravitation]], [[Fluid Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]

@@ -39,7 +39,6 @@ Aclaraciones:
 índice de refracción del agua = nagua = 1,33 
 aceleración de la gravedad = g = 10 m/s2
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p02_f2.png]]
 <!--fig:end-->
@@ -68,7 +67,6 @@ Chiarimenti:
  
 indice di rifrazione dell'acqua = nagua = 1,33 accelerazione di gravità = g = 10 m/s2
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p02_f2.png]]
 <!--fig:end-->
@@ -83,14 +81,12 @@ indice di rifrazione dell'acqua = nagua = 1,33 accelerazione di gravità = g = 1
 
 1. CAPITAL FEDERAL. BLUE AND GREEN.
 
-
 A body of mass 2 kg is dropped from point A and collides plastically with another body of mass 1 kg that is at rest (see diagram). It ascends, encountering on section BC a circular arc of radius 10 m. Then it continues its motion, where from point D onward the floor has a coefficient of static friction of 0.8 and a coefficient of kinetic friction of 0.6, and after 1 m there is a spring with one end fixed to the wall (K = 50 N/m). Calculate:
 a) The velocity of the first body before the collision
 b) The velocity after the collision
 c) After the collision has occurred, does the combination of both bodies rise from the floor or not?
 d) What is the maximum compression of the spring?
 e) If, once the spring is compressed, it remains at rest
-
 
 Notes:
 
@@ -131,8 +127,6 @@ tensión de la cuerda.
 
  
 - 3 -
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -207,8 +201,6 @@ Justificar.
 Este dibujo explica lo que pasa en el problema, ahora 
 hago un esquema y tomo m1 sist. de referencia.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -265,7 +257,6 @@ que  a = 1
 2
 ∃β  y halle la expresión de F.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p03_f1.png]]
 <!--fig:end-->
@@ -284,7 +275,6 @@ que  a = 1
  
 Un cavo ABC sostiene un corpo di peso W come mostrato nella figura. Il cavo passa sopra una puleggia fissa posta nel punto B, la quale è saldamente fissata a una parete verticale nel punto A. AB forma un angolo ∃β con la verticale, mentre la puleggia in B esercita una forza F sul cavo; tale forza forma un angolo a con l'orizzontale. Se il sistema è in equilibrio, dimostrare che a = 1 2 ∃β e trovare l'espressione di F.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p03_f1.png]]
 <!--fig:end-->
@@ -301,7 +291,6 @@ Un cavo ABC sostiene un corpo di peso W come mostrato nella figura. Il cavo pass
  
  
 An ABC wire supports a body of weight W as shown in the figure. The wire passes over a fixed pulley located at point B; the pulley is firmly attached to a vertical wall at point A. AB makes an angle ∃β with the vertical, while the pulley at B exerts a force F on the wire, and this force makes an angle a with the horizontal. If the system is in equilibrium, show that a = 1 2 ∃β and find the expression for F.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p03_f1.png]]
@@ -466,8 +455,6 @@ f) Si el choque es elástico, la velocidad de cada una después del choque.
 g) Análisis energético en ambas situaciones. 
 h) Cuanto se comprime el resorte en cada caso?
 
-
-
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -499,8 +486,6 @@ f) Se la collisione è elastica, la velocità di ciascuna dopo la collisione.
 g) Analisi energetica in entrambe le situazioni. 
 h) Quanto viene compresso il resorso in ogni caso?
 
-
-
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -530,8 +515,6 @@ d2. Dynamically and cinematically.
 (f) If the impact is elastic, the speed of each after the impact. 
 (g) Energy analysis in both situations. 
 (h) How much is the spring compressed in each case?
-
-
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -571,7 +554,6 @@ W = 200 kgρ
  
 - 5 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p04_f1.png]]
 <!--fig:end-->
@@ -609,7 +591,6 @@ W = 200 kgρ
  
 - 5 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p04_f1.png]]
 <!--fig:end-->
@@ -645,7 +626,6 @@ W = 200 kgρ
 
  
 - 5 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p04_f1.png]]
@@ -715,7 +695,6 @@ j) ¿ Cuál es la potencia media de entrada del motor si su rendimiento es del 9
  
 - 6 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p05_f1.png]]
 <!--fig:end-->
@@ -757,7 +736,6 @@ f) Quali sono l'accelerazione angolare e la velocità angolare massima del motor
  
 - 6 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p05_f1.png]]
 <!--fig:end-->
@@ -797,7 +775,6 @@ f) What are the angular acceleration and the maximum angular velocity of the mot
 
  
 - 6 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p05_f1.png]]
@@ -840,8 +817,6 @@ distancia cae del borde del plano.
  
  
 TOMAR g = 9,8 m/s2
-
-
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1032,7 +1007,6 @@ b) El ángulo b.
  
 - 7 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p06_f1.png]]
 <!--fig:end-->
@@ -1062,7 +1036,6 @@ b) L'angolo b.
  
 - 7 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p06_f1.png]]
 <!--fig:end-->
@@ -1090,7 +1063,6 @@ The system of the figure is in equilibrium, when the center wire is exactly hori
 
  
 - 7 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p06_f1.png]]
@@ -1216,8 +1188,6 @@ b) Las tensiones de las cuerdas
  
 m1= 5Kg.          m2 =½ m1          m3 = 2 m1
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1241,8 +1211,6 @@ b) Le tensioni delle corde
  
  
 m1= 5Kg. m2 =½ m1          m3 = 2 m1
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1295,7 +1263,6 @@ el viaje total.
  
 - 8 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p07_f1.png]]
 <!--fig:end-->
@@ -1324,7 +1291,6 @@ il viaggio totale.
  
 - 8 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p07_f1.png]]
 <!--fig:end-->
@@ -1351,7 +1317,6 @@ The whole trip.
 
  
 - 8 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p07_f1.png]]
@@ -1441,8 +1406,6 @@ I)-¿A qué altura puede llegar el cilindro ascendiendo hacia C?
 II)-Bajo las mismas condiciones, una esfera uniforme del mismo radio, ¿llegaría más alto o más 
 bajo que el cilindro?
 
-
-
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1500,8 +1463,6 @@ llevando en él una morsa que acaba de cazar, cuyo peso es de 200 Kg. El coefici
 estático entre el trineo y la morsa es de 0,8, y coeficiente dinámico entre el trineo y la nieve es de 0,1. 
 Calcular cuál es la máxima fuerza que puede aplicar el esquimal sin perder la morsa.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1519,8 +1480,6 @@ portando dentro una morsa appena cacciata, che pesa circa 200 kg. Il coefficient
 La stabilità tra gli scivoli e la morsa è di 0,8, e il coefficiente dinamico tra gli scivoli e la neve è di 0,1. 
 Calcolare la massima forza che l'escimalo può applicare senza perdere la morsa.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1536,8 +1495,6 @@ An Eskimo is about to push a 50 kg sled over a horizontal snow track.
 carrying a bag that he just caught, weighing 200 kg. The coefficient of friction 
 The static between sleigh and snow is 0,8, and the dynamic coefficient between sleigh and snow is 0,1. 
 Calculate the maximum force the Eskimo can apply without losing the moose.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1646,8 +1603,6 @@ uniformemente hacia arriba por el plano inclinado.
 c) La fuerza horizontal que hay que aplicar para que el cuerpo de mueva con una aceleración 
 de 0,5 m/s2 hacia abajo por el plano inclinado.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1711,7 +1666,6 @@ Un carro de masa m = 100 Kg.,se desplaza por la montaña rusa sin rozamiento.
  a)Calcular la velocidad del carro cuando pasa por los puntos A,B,y C. 
 b)Cuánto vale la fuerza normal que el riel ejerce sobre el carro,cuando pasa por el punto A.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p09_f1.png]]
 <!--fig:end-->
@@ -1733,7 +1687,6 @@ Un carro di massa m = 100 Kg., si sposta sulla montagna russa senza rottura.
 a) Calcolare la velocità del carro quando passa attraverso i punti A, B e C. 
 b) Quanto vale la forza normale che il binario esercita sul carro quando passa attraverso il punto A.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p09_f1.png]]
 <!--fig:end-->
@@ -1753,7 +1706,6 @@ A cart with a mass of m = 100 kg moves along the roller coaster with no friction
  
 a) Calculate the speed of the cart as it passes through points A, B, and C.
 b) What is the value of the normal force exerted by the rail on the cart when it passes through point A?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p09_f1.png]]
@@ -1864,8 +1816,6 @@ m1= 150Kg.
  
 m2=100kg.
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1883,8 +1833,6 @@ m1= 150Kg.
  
 m2=100kg.
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1900,8 +1848,6 @@ What is the value of P, so that the system of the figure is in equilibrium.
 m1= 150Kg. 
  
 m2=100kg.
-
-
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2044,8 +1990,6 @@ despreciar la masa de la cuerda y el roce con la polea
 mA:25Kg 
 mB:15Kg
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2068,8 +2012,6 @@ Spregiare la massa della corda e spazzare con la polla
 mA:25Kg 
 mB:15Kg
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2090,8 +2032,6 @@ uc:0.20
 Despising the mass of the rope and rubbing with the pulley 
 mA:25Kg 
 mB:15Kg
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -2656,7 +2596,6 @@ d) Cuál es el valor mínimo de la aceleración?
 e) Hallar el espacio recorrido por el móvil durante los 60 primeros segundos, suponiendo que para t=0 s 
 x=0m.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p12_f1.png]]
 <!--fig:end-->
@@ -2685,7 +2624,6 @@ d) Qual è il valore minimo dell'accelerazione?
 e) Determinare lo spazio percorso dal mobile durante i primi 60 secondi, supponendo che per t=0 s
 x=0m.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p12_f1.png]]
 <!--fig:end-->
@@ -2712,7 +2650,6 @@ c) At what instant is the velocity zero?
 d) What is the minimum value of the acceleration?
 e) Find the distance traveled by the moving body during the first 60 seconds, assuming that for t=0 s
 x=0m.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p12_f1.png]]
@@ -3004,7 +2941,6 @@ c) determinar la energía mecánica de la caja en el punto medio del tramo AB.
  
 d) indicar la/s fuerza/s que, durante el movimento de la caja, no realiza/n trabajo mecánico. Justificar.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p13_f1.png]]
 <!--fig:end-->
@@ -3036,7 +2972,6 @@ c) Determinare l'energia meccanica della cassa nel punto medio del tratto AB.
  
 d) Indicare la/delle forza/e che, durante il movimento della cassa, non compie/compiono lavoro meccanico. Giustificare.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p13_f1.png]]
 <!--fig:end-->
@@ -3066,7 +3001,6 @@ Located 3 m from the floor.
 c) Determine the mechanical energy of the box at the midpoint of segment AB.
  
 d) Indicate the force(s) that, during the movement of the box, does/do not perform mechanical work. Justify.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p13_f1.png]]
@@ -3098,8 +3032,6 @@ km de la Luna como lo indica la figura (kG = 6,67 . 10-11 N.m2/ kg2). Esquematiz
  
 b) la fuerza que debería aplicarse a un cuerpo de 50 kg, ubicado en el punto M, para que permanezca en 
 reposo.
-
-
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -3178,7 +3110,6 @@ d) el/los intervalo/s en el/los que la velocidad y la aceleración del cuerpo ti
 II) Realizar cualitativamente el gráfico de la velocidad y la aceleración del cuerpo en función del 
 tiempo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p14_f1.png]]
 <!--fig:end-->
@@ -3212,7 +3143,6 @@ d) l'intervallo o gli intervalli in cui la velocità e l'accelerazione del corpo
  
 II) Realizzare qualitativamente il grafico della velocità e dell'accelerazione del corpo in funzione del tempo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p14_f1.png]]
 <!--fig:end-->
@@ -3244,7 +3174,6 @@ reference.
 d) the interval(s) in which the velocity and the acceleration of the body have the same direction.
  
 II) Qualitatively sketch the graph of the body's velocity and acceleration as functions of time.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p14_f1.png]]
@@ -3319,8 +3248,6 @@ A trench mortar fires a projectile at an angle of 53º relative to the horizonta
 Una persona situado en lo alto de un acantilado de 100 m de altura, de un puntapié tira una piedra 
 a una velocidad de 60 m/s formando un ángulo q con la horizontal. Calcular el valor de la velocidad de 
 la piedra cuando llega al mar (presindir del rozamiento). -
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -3573,8 +3500,6 @@ c) Find the position and the time at which they intersect, and plot y as a funct
  
 Calcular la intensidad y dirección de la fuerza actuante sobre la pared en el punto B
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3589,8 +3514,6 @@ Calcular la intensidad y dirección de la fuerza actuante sobre la pared en el p
  
 Calcolare l'intensità e la direzione della forza che agisce sul muro al punto B
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3603,8 +3526,6 @@ Calcolare l'intensità e la direzione della forza che agisce sul muro al punto B
  
  
 Calculate the intensity and direction of the force acting on the wall at point B
-
-
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -3714,7 +3635,6 @@ c- Si el coeficiente de rozamiento entre el cuerpo y la superficie horizontal es
 aceleración del cuerpo sobre esta superficie horizontal, y la distancia recorrida hasta detenerse 
 totalmente.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p16_f1.png]]
 <!--fig:end-->
@@ -3739,7 +3659,6 @@ Su un piano inclinato di 30º, come mostra la figura, scivola un corpo del peso 
 - 17 -
 a- Determinare l'accelerazione a cui è sottoposto il corpo mentre scivola su tale piano inclinato. b- Se si trova in cima al piano inclinato e scivola partendo da fermo su di esso, con quale velocità raggiungerà la base del piano inclinato, se l'altezza del piano è di 6 m. c- Se il coefficiente di attrito tra il corpo e la superficie orizzontale è µ=0,2, calcolare l'accelerazione del corpo su questa superficie orizzontale e la distanza percorsa fino all'arresto completo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p16_f1.png]]
 <!--fig:end-->
@@ -3762,7 +3681,6 @@ On an inclined plane of 30º, as shown in the figure, a body weighing 300 kg sli
  
 - 17 -
 a- Determine the acceleration to which the body is subjected while it slides along said inclined plane. b- If it is at the top of the inclined plane and slides down it from rest, what speed will it have when it reaches the base of the inclined plane, if the height of the plane is 6 m? c- If the coefficient of friction between the body and the horizontal surface is µ=0.2, calculate the acceleration of the body on this horizontal surface and the distance traveled until it comes to a complete stop.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p16_f1.png]]
@@ -3809,8 +3727,6 @@ determinado momento se verifica que:
 a- Determinar el instante y la posición desde el punto A donde se produce el encuentro.- 
 b- Determinar en que posición se encuentra el móvil B, cuando el móvil A pase por la posición 
 inicial de B.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -3909,7 +3825,6 @@ b- Determinar en que sentido se moverá el sistema //
  
 Calcular la aceleración del sistema y la tensión de la cuerda.-
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p17_f1.png]]
 <!--fig:end-->
@@ -3932,7 +3847,6 @@ DATI P1 = 500 N, m2 = 10 kg, µ = 0,2 (coefficiente di attrito tra il piano e en
  
 Calcolare l'accelerazione del sistema e la tensione della corda.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p17_f1.png]]
 <!--fig:end-->
@@ -3953,7 +3867,6 @@ The figure shows a two-body system that we will designate as body [1] and body [
 DATA P1 = 500 N, m2 = 10 kg, µ = 0.2 (coefficient of friction between the plane and both bodies) a- Draw a diagram of the forces acting on each body. b- Determine the direction in which the system will move //
  
 Calculate the acceleration of the system and the tension in the rope.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p17_f1.png]]
@@ -4471,8 +4384,6 @@ b) Determinar la aceleración respecto de tierra, con que el
 cuerpo se desliza a lo largo de la superficie inclinada. 
 c) Determinar la lectura en la balanza.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4728,8 +4639,6 @@ air resistance) .
 Un martinete usado para enterrar postes pesa 100 kgρ y cae desde una altura de 2 m . Calcular la 
 energía cinética con que llega a golpear el poste.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4745,8 +4654,6 @@ energía cinética con que llega a golpear el poste.
  
 Un martiniere usato per seppellire le stelle pesa 100 kg e cade da un' altitudine di 2 metri . Calcolare la 
 energia cinetica che colpisce il palo.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -4850,7 +4757,6 @@ b) La tensión de la cuerda.
  
 - 21 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p20_f1.png]]
 <!--fig:end-->
@@ -4876,7 +4782,6 @@ b) La tensione della corda.
  
 - 21 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p20_f1.png]]
 <!--fig:end-->
@@ -4899,7 +4804,6 @@ b) The tension of the string.
 
  
 - 21 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p20_f1.png]]
@@ -5172,8 +5076,6 @@ la tensión de la cuerda y la fuerza de vínculo ejercida por la articulación.
  
 - 22 -
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5400,8 +5302,6 @@ una fuerza constante de 60 N.
  
 F = 60 N
 
-
-
 **Topic:** [[Conservation of Energy]], [[Gravitation]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5430,8 +5330,6 @@ una forza costante di 60 N.
  
  
 F = 60 N
-
-
 
 **Topic:** [[Conservation of Energy]], [[Gravitation]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -5482,7 +5380,6 @@ Calcular la h.
  
 - 23 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p22_f1.png]]
 <!--fig:end-->
@@ -5505,7 +5402,6 @@ Calcolare l'h.
  
 - 23 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p22_f1.png]]
 <!--fig:end-->
@@ -5526,7 +5422,6 @@ Calculate the h.
 
  
 - 23 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p22_f1.png]]
@@ -5738,8 +5633,6 @@ At what height above the ground will the parachutist be at that moment, given th
 La masa m1= 2 Kg., m2= 1 Kg. y la aceleración del sistema es de 1,5 m/s2 hacia la derecha, 
 calcular m3. ¿ Qué ocurriría si consideraramos un rozamiento de coeficiente M=0,12 ?
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5755,8 +5648,6 @@ calcular m3. ¿ Qué ocurriría si consideraramos un rozamiento de coeficiente M
 La massa m1 = 2 Kg, m2 = 1 Kg. e l'accelerazione del sistema è di 1,5 m/s2 verso destra,
 calcolare m3. Che cosa accadrebbe se considerassimo un rasaggio di coefficiente M = 0,12 ?
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5770,8 +5661,6 @@ calcolare m3. Che cosa accadrebbe se considerassimo un rasaggio di coefficiente 
  
 The mass m1 = 2 Kg, m2 = 1 Kg. And the acceleration of the system is 1.5 m/s2 to the right,
 calculate m3. What would happen if we considered a friction coefficient M = 0.12 ?
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -5896,8 +5785,6 @@ b- Si el sistema de frenado le provee de una aceleración de 5m/s2 y el conducto
 funcionar los frenos un “tiempo de reacción” de 0,7 s, diga si atropella al niño. 
 c- Si no se considera el “tiempo de reacción”, ¿cuál es el coeficiente de rozamiento del tramo CD
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5959,7 +5846,6 @@ a- Dibuje los diagramas de fuerzas correspondientes que indiquen las fuerzas que
 b- Calcule la tensión de la cuerda que une los bloques A y B. 
 c- ¿ Cuál es el peso del bloque C?.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p24_f1.png]]
 <!--fig:end-->
@@ -5989,7 +5875,6 @@ a- Disegnare i diagrammi delle forze corrispondenti che indicano le forze che ag
 b- Calcolare la tensione della corda che unisce i blocchi A e B. 
 c- Qual è il peso del blocco C?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p24_f1.png]]
 <!--fig:end-->
@@ -6014,7 +5899,6 @@ Blocks A and B are arranged as shown in the figure and are connected by a rope t
 Both A and B weigh 200 N, and the coefficient of kinetic friction between each block and the surface is 0.5.
  
 Block C descends at a constant speed. a- Draw the corresponding free-body diagrams showing the forces acting on A and B. b- Calculate the tension in the rope connecting blocks A and B. c- What is the weight of block C?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p24_f1.png]]
@@ -6122,7 +6006,6 @@ NOTA: Si usted determina, en a), que la esfera no completará el giro en el rulo
 iguales características en tramo CE, con velocidad 5m/seg dirigiéndose hacia el resorte, para responder 
 los puntos b) y c).
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p25_f1.png]]
 <!--fig:end-->
@@ -6160,7 +6043,6 @@ Sperimenterà la molla.
 c) Calcolare la forza che la molla applica fino a fermare la sfera.
 NOTA: Se in a) si determina che la sfera non completerà la rotazione nel rullino, si immagini un'altra sfera con le stesse caratteristiche nel tratto CE, con velocità di 5 m/s in direzione della molla, per rispondere ai punti b) e c).
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p25_f1.png]]
 <!--fig:end-->
@@ -6196,7 +6078,6 @@ Will experience the spring.
  
 c) Calculate the force exerted by the spring until the sphere comes to a stop.
 NOTE: If, in a), you determine that the sphere will not complete the turn in the roller, imagine another sphere with the same characteristics in segment CE, moving toward the spring at a speed of 5 m/s, in order to answer points b) and c).
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p25_f1.png]]
@@ -6362,8 +6243,6 @@ sumergidos a 11,4 cm en el mercurio.
  
 Calcular el peso específico del hierro.-
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6383,8 +6262,6 @@ immersi a 11,4 cm nel mercurio.
  
 Calcolare il peso specifico dell'acciaio.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6402,8 +6279,6 @@ In a container mercury (specific weight = 13.6 ρg / cm3) and water (specific we
 Submerged at 11.4 cm in mercury. 
  
 Calculate the specific weight of the iron.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -6431,8 +6306,6 @@ dAu= 19300 Kg./ m3
  
  
 dAc= 0,82 gr./ ml
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -6518,7 +6391,6 @@ ESFERA
  
 - 27 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p26_f1.png]]
 <!--fig:end-->
@@ -6551,7 +6423,6 @@ I 2 5 mR SFERA 2 =
  
 - 27 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p26_f1.png]]
 <!--fig:end-->
@@ -6583,7 +6454,6 @@ I 2 5 mR SPHERE 2 =
  
 - 27 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p26_f1.png]]
 <!--fig:end-->
@@ -6608,8 +6478,6 @@ I 2 5 mR SPHERE 2 =
 ¿Dónde debería colocar su mano para que una tabla de 1m de longitud que pesa 2 kgf y tiene una 
 pesa de 500 gf. en un extermo, se encuentre en equilibrio?
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6625,8 +6493,6 @@ pesa de 500 gf. en un extermo, se encuentre en equilibrio?
  
 Dove dovrebbe mettere la mano per una tavola di 1m di lunghezza che pesa 2 kgf e ha un
 pesa 500 gf. In un esterno, è in equilibrio?
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
@@ -7021,8 +6887,6 @@ que se detiene.
  
 El tramo AG no tiene rozamiento.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7155,7 +7019,6 @@ V = 120V
  
 - 29 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p28_f1.png]]
 <!--fig:end-->
@@ -7219,7 +7082,6 @@ V = 120V
  
 - 29 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p28_f1.png]]
 <!--fig:end-->
@@ -7281,7 +7143,6 @@ V = 120V
 
  
 - 29 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p28_f1.png]]
@@ -7375,8 +7236,6 @@ funcionamiento.
  
 3°) Cuanto vale la fuerza electromotriz de la fuente.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7463,7 +7322,6 @@ R3 = 5W
  
 - 30 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p29_f1.png]]
 <!--fig:end-->
@@ -7500,7 +7358,6 @@ R3 = 5W
  
 - 30 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p29_f1.png]]
 <!--fig:end-->
@@ -7535,7 +7392,6 @@ R3 = 5W
 
  
 - 30 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p29_f1.png]]
@@ -7615,7 +7471,6 @@ a) Calcular la resistencia equivalente del circuito de la figura entre X e Y.
 b) ¿Cual es la diferencia de potencial entre X y a, si la intensidad en la resistencia de 8W es de 0,5 
 A ?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p30_f1.png]]
 <!--fig:end-->
@@ -7637,7 +7492,6 @@ a) Calcolare la resistenza equivalente del circuito della figura tra X e Y.
 b) Qual è la differenza di potenziale tra X e a, se l'intensità nella resistenza di 8W è di 0,5 
 A ?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p30_f1.png]]
 <!--fig:end-->
@@ -7657,7 +7511,6 @@ a) Calculate the equivalent resistance of the circuit in the figure between X an
  
 b) What is the potential difference between X and a if the current through the 8W resistor is 0.5?
 A ?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p30_f1.png]]
@@ -7689,8 +7542,6 @@ a) la lectura de cada instrumento
  
 b) la potencia entregada por la fuente
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7711,8 +7562,6 @@ Trova:
 a) lettura di ogni strumento 
  
 b) la potenza fornita dalla fonte
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -7761,8 +7610,6 @@ R4= 10W.
  
 - 31 -
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7785,8 +7632,6 @@ R4= 10W.
  
 - 31 -
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7807,8 +7652,6 @@ R4= 10W.
 
  
 - 31 -
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -7900,8 +7743,6 @@ Se necesita medir una resistencia de aproximadamente 10Ω.
 Si la resistencia a medir fuera muy grande, de varios megaohms, ¿que configuración utilizaría y por 
 qué?
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7926,8 +7767,6 @@ Che configurazione di circuito utilizzerebbe?
 Se la resistenza da misurare fosse molto grande, di molti megaohms, quale configurazione avrebbe usato e per
 - Cosa?
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7951,8 +7790,6 @@ What circuit configuration would it use?
 If the measurement resistance were very large, several megaohms, what configuration would you use and by 
 - What? - What?
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7975,7 +7812,6 @@ Se proyecta un electrón (-1,6 . 10-1
 uniforme de la figura . Si el electrón pasa justamente por el borde de la lámina superior cuando sale 
 del campo, hállese la intensidad de este.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p31_f1.png]]
 <!--fig:end-->
@@ -7994,7 +7830,6 @@ del campo, hállese la intensidad de este.
  
 Se si proietta un elettrone (-1,6 . 10-1 º C) con velocità iniziale vo = 107 m/s all'interno del campo uniforme della figura, e se l'elettrone passa esattamente lungo il bordo della lamina superiore quando esce dal campo, si determini l'intensità di tale campo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p31_f1.png]]
 <!--fig:end-->
@@ -8011,7 +7846,6 @@ Se si proietta un elettrone (-1,6 . 10-1 º C) con velocità iniziale vo = 107 m
  
  
 An electron (-1.6 × 10-1 º C) is projected with an initial velocity vo = 107 m/s into the uniform field shown in the figure. If the electron passes exactly by the edge of the upper plate when it exits the field, find the magnitude of this field.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p31_f1.png]]
@@ -8047,8 +7881,6 @@ separan 20 cm, formando los hilos un determinado ángulo.
 a) Calcular el valor de dicho ángulo. 
 b) Determinar el campo eléctrico resultante 
 en el punto A del esquema.
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -8126,8 +7958,6 @@ Calcular el valor de la corriente i , i1 e i2 cuando: a) todas las llaves están
  
 b) solo L1 está cerrada.-
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8152,8 +7982,6 @@ Calcolare il valore del corrente i, i1 e i2 quando: a) tutte le chiavi sono chiu
  
 b) solo L1 è chiuso.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8176,8 +8004,6 @@ Calculate the current values i, i1 and i2 when: (a) all keys are closed.
  
  
 (b) only L1 is closed.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -8293,7 +8119,6 @@ de q = +3,2. 10-8C colocada en ese punto?
  
 - 33 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p32_f1.png]]
 <!--fig:end-->
@@ -8319,7 +8144,6 @@ Calcolare l'intensità del campo elettrico nel punto A del triangolo equilatero 
  
 - 33 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p32_f1.png]]
 <!--fig:end-->
@@ -8343,7 +8167,6 @@ Calculate the electric field strength at point A of the equilateral triangle in 
 
  
 - 33 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p32_f1.png]]
@@ -8373,8 +8196,6 @@ resistencia interna de 0,3 ohm. Encontrar la resistencia necesaria, para que un 
 uno de los condensadores paralelamente a sus láminas con una velocidad de 2.107 m/s, alcance luego 
 al segundo condensador y salga de este paralelamente a sus láminas (masa del elctrón 9,1.10-31 kg, 
 carga del electrón 1,6.10-19 C).
-
-
 
 **Topic:** [[Electrostatics]], [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -8430,8 +8251,6 @@ C) Si ahora agregamos un capacitor C de 10µF; en
 paralelo con la resistencia R3 determine su carga ( luego de un 
 tiempo suficientemente grande ).
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8453,8 +8272,6 @@ B) Determina l'energia fornita dalla fonte.
 C) Se aggiungiamo un condensatore C di 10μF,
 R3 determina il suo carico (dopo un 
 tempo sufficientemente grande).
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -8528,7 +8345,6 @@ E = 20 V
  
 - 34 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p33_f1.png]]
 <!--fig:end-->
@@ -8580,7 +8396,6 @@ E = 20 V
  
 - 34 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p33_f1.png]]
 <!--fig:end-->
@@ -8628,7 +8443,6 @@ E = 20 V
 
  
 - 34 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p33_f1.png]]
@@ -8718,8 +8532,6 @@ b) ¿Cuál es la fem. de la batería en el proceso?
 Datos útiles: 
  
 rCu = 0,017 ( W . mm2 / m )
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -8890,8 +8702,6 @@ e) La resistencia específica de R3, si la sección de la misma es 0,1mm y su lo
 f) Como conectaría las resistencias dadas para que disipen la menor cantidad de energía por 
 unidad de tiempo y cual es ese valor.
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8980,8 +8790,6 @@ f) How would you connect the given resistors so that they dissipate the least am
  
 Dada la siguiente figura, calcular R2
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8998,8 +8806,6 @@ Dada la siguiente figura, calcular R2
  
 Data la figura seguente, calcolare R2
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9014,8 +8820,6 @@ Data la figura seguente, calcolare R2
  
  
 Given the following figure, calculate R2
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -9051,7 +8855,6 @@ Kg C
 Si la presión inicial del aire era de 1014 Hpa. y la temperatura interior de 20 °C: 
 ¿ Cuáles serán los valores de la temperatura de equilibrio interior y la presión del aire al cabo de 1 hora ?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p35_f1.png]]
 <!--fig:end-->
@@ -9085,7 +8888,6 @@ Kg C
 Se la pressione iniziale dell'aria fosse di 1014 Hpa. e temperatura interna di 20 °C: 
 Quali saranno i valori della temperatura di equilibrio interno e della pressione dell ' aria dopo un' ora ?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p35_f1.png]]
 <!--fig:end-->
@@ -9107,7 +8909,6 @@ The following device is available:
 Data: Motor power: 1 HP Operating time: 1 hour η = 0.9 π = 1.5 kg. Air mass: 1 kg. Water mass: 50 liters Cv (air): 0.17 kcal. Kg C °
  
 If the initial air pressure was 1014 hPa and the indoor temperature was 20 °C, what will the values of the indoor equilibrium temperature and the air pressure be after 1 hour?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p35_f1.png]]
@@ -9212,7 +9013,6 @@ b) Cuál es la diferencia de temperatura entre las ocho de la mañana y las doce
 ºK? 
 c) Cuál es la temperatura promedio en ºC, ºF y ºK.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p36_f1.png]]
 <!--fig:end-->
@@ -9240,7 +9040,6 @@ b) Qual è la differenza di temperatura tra le otto del mattino e le dodici del 
 ºK? 
 c) Qual è la temperatura media in oC, oF e oK.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p36_f1.png]]
 <!--fig:end-->
@@ -9265,7 +9064,6 @@ a) What are the maximum and minimum temperatures in degrees Fahrenheit?
 b) What is the temperature difference between 8 a.m. and noon in °F and
 ºK?
 c) What is the average temperature in °C, °F, and K?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p36_f1.png]]
@@ -9486,7 +9284,6 @@ PeAGUA = 1 gf/cm3
  
 PeACERO = 7,8 gf/cm3
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p37_f1.png]]
 <!--fig:end-->
@@ -9517,7 +9314,6 @@ PeAGUA = 1 gf/cm3
  
 PeACERO = 7,8 gf/cm3
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p37_f1.png]]
 <!--fig:end-->
@@ -9546,7 +9342,6 @@ What thrust does a body experience when it is submerged in water?
 PeAGUA = 1 gf/cm3
  
 PeACERO = 7.8 gf/cm³
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p37_f1.png]]
@@ -9921,7 +9716,6 @@ fusión. La roca tiene una temperatura de 500°C y su calor específico es de 0,
 de hielo logra fundir, si se considera que la roca no intercambia calor con el medio durante su ascenso 
 y caída, una vez que quedó en reposo dentro del lago y entrega su energía a ese sistema?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p38_f1.png]]
 <!--fig:end-->
@@ -9940,7 +9734,6 @@ y caída, una vez que quedó en reposo dentro del lago y entrega su energía a e
  
 Un vulcano in eruzione, con H = 500 m di altezza, proietta in aria una roccia di 200 kg in modo che questa salga di h = 100 m e da lì cada in un lago che contiene un sistema acqua-ghiaccio in stato di fusione. La roccia ha una temperatura di 500°C e il suo calore specifico è di 0,3 cal/g °C. Quanto ghiaccio riesce a fondere, supponendo che la roccia non scambi calore con l'ambiente durante la salita e la caduta e che, una volta giunta a riposo all'interno del lago, ceda la propria energia a quel sistema?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p38_f1.png]]
 <!--fig:end-->
@@ -9957,7 +9750,6 @@ Un vulcano in eruzione, con H = 500 m di altezza, proietta in aria una roccia di
  
  
 An erupting volcano, with a height of H = 500 m, ejects a 200 kg rock so that it rises h = 100 m into the air and from there falls into a lake containing a water-ice system in a state of melting. The rock has a temperature of 500°C and a specific heat capacity of 0.3 cal/g °C. How much ice does it manage to melt, assuming that the rock does not exchange heat with the surroundings during its ascent and descent and that, once it comes to rest inside the lake, it transfers its energy to that system?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p38_f1.png]]
@@ -10068,8 +9860,6 @@ e_The scaled diagram.
 Teniendo en cuenta que el fondo de la pecera está espejado, continúa el camino del rayo de luz 
 hasta que vuelva a salir al aire. ¿A qué distancia del borde derecho lo hace?
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10084,8 +9874,6 @@ hasta que vuelva a salir al aire. ¿A qué distancia del borde derecho lo hace?
  
 Considerando che il fondo del pesce è spezzato, continua il percorso del raggio di luce.
 finché non ritorna in onda. A che distanza dal bordo destro lo fa?
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -10188,8 +9976,6 @@ Extraterrestrial? Explain.
 La figura muestra la marcha simétrica de un rayo en un prisma isósceles con ángulo en el vértice 
 a = 30º, dentro del prisma el rayo se propaga paralelo a la base, sabiendo además que posee un índice 
 de refracción n = 2. Encuentre el ángulo b de desviación del rayo.
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -10569,7 +10355,6 @@ rebotar contra el espejo incide contra la pared opuesta.
 a) Dibujar cualitativamente la trayectoria del rayo dentro del agua. 
 b) Calcular los ángulos de su trayectoria hasta que abandone el agua.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p40_f1.png]]
 <!--fig:end-->
@@ -10596,7 +10381,6 @@ E' un'idea che il ribasso contro lo specchio colpisca il muro opposto.
 a) Disegnare qualitativamente il percorso del raggio nell'acqua. 
 b) Calcolare gli angoli del suo percorso fino al momento in cui esso esce dall'acqua.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p40_f1.png]]
 <!--fig:end-->
@@ -10619,7 +10403,6 @@ We have a rectangular container with mirrored side walls, filled with water. We 
 A ray is made to strike the water surface at an angle of 45°. Furthermore, after bouncing off the mirror, it strikes the opposite wall.
 a) Qualitatively sketch the path of the ray within the water.
 b) Calculate the angles of its trajectory until it leaves the water.
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p40_f1.png]]
@@ -10664,7 +10447,6 @@ Suponiendo que el haz se desplaza en el plano vertical, calcular:
 2º ) La inclinación & de la hipotenusa BC respecto al eje principal de la lente. 
 3º ) La longitud z del arco que se barre en la superficie S.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p41_f1.png]]
 <!--fig:end-->
@@ -10694,7 +10476,6 @@ Il raggio riflesso spazza di conseguenza la superficie cilindrica S, avente ragg
  
 Supponendo che il fascio si sposti nel piano verticale, calcolare: 1º ) Le coordinate x ; y del vertice A del prisma rispetto alla lente. 2º ) L'inclinazione & dell'ipotenusa BC rispetto all'asse principale della lente. 3º ) La lunghezza z dell'arco che viene spazzato sulla superficie S.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p41_f1.png]]
 <!--fig:end-->
@@ -10723,7 +10504,6 @@ The reflected ray consequently sweeps across the cylindrical surface S, which ha
  
 Assuming that the beam moves in the vertical plane, calculate: 1º ) The x ; y coordinates of vertex A of the prism relative to the lens. 2º ) The inclination & of the hypotenuse BC relative to the principal axis of the lens. 3º ) The length z of the arc swept on surface S.
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p41_f1.png]]
 <!--fig:end-->
@@ -10751,8 +10531,6 @@ que la imagen del clavo se forme sobre la pantalla?
 b) ¿Cómo es la relación entre los tamaños del clavo y de su imagen en esa/ esas posición/ posiciones? 
 c) Verificar gráficamente los resultados.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10770,8 +10548,6 @@ a) In quali posizioni/posizioni deve essere collocato un obiettivo convergente a
 che l'immagine del chiodo si forma sullo schermo? 
 b) Qual è il rapporto tra le dimensioni della chioma e la sua immagine in quella/queste posizioni/posizioni? 
 c) Verificare graficamente i risultati.
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -10828,7 +10604,6 @@ que puede ver con claridad solamente objetos que están sumamente alejados.
  
 ¿Cuál es la menor distancia que posibilita a Fernando leer letras pequeñas con los anteojos de Pablo ?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p42_f1.png]]
 <!--fig:end-->
@@ -10862,7 +10637,6 @@ Può vedere chiaramente solo oggetti estremamente lontani.
  
 Qual è la distanza minima che consente a Fernando di leggere le lettere piccole con gli occhiali di Pablo?
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p42_f1.png]]
 <!--fig:end-->
@@ -10894,7 +10668,6 @@ c) Once, by chance, they swapped glasses. Pablo, wearing Fernando's glasses, not
 That can clearly see only objects that are extremely distant.
  
 What is the shortest distance that enables Fernando to read small letters with Pablo's glasses?
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p42_f1.png]]
@@ -11096,7 +10869,6 @@ Tamb = 17 ºC
  
 - 44 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p43_f1.png]]
 <!--fig:end-->
@@ -11200,7 +10972,6 @@ Tamb = 17 ºC
  
 - 44 -
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p43_f1.png]]
 <!--fig:end-->
@@ -11302,7 +11073,6 @@ Tamb = 17 ºC
 
  
 - 44 -
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p43_f1.png]]
@@ -11451,8 +11221,6 @@ la temperatura ambiente(20ºC) . Calcular el volumen del aire que queda atrapado
 Cc.agua = 1cal/g ºC 
   1 cal = 4,18 joule 
 1 atm = 1013 hp
-
-
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -11631,8 +11399,6 @@ A = 2A
  
 V = 90V
 
-
-
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -11685,8 +11451,6 @@ A = 2A
  
  
 V = 90V
-
-
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -11786,7 +11550,6 @@ c2) Si la distancia entre las placas de C3 es d
 c3) Hallar la capacidad equivalente. 
 C1 = 4 µF   C2 = 4 µF   C3 = 12µF
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p46_f1.png]]
 <!--fig:end-->
@@ -11823,7 +11586,6 @@ Trovare: • a) Fuoco della lente convergente A • b) Se i raggi della lente so
 C) Se si ha una combinazione di resistori e condensatori, uno dei quali, C3, viene utilizzato per com-
 Verificare le relazioni tra le grandezze elettriche associate ai condensatori. c1) Determinare la tensione indicata dal voltmetro digitale (con la resistenza interna considerata infinita) e calcolare la carica elettrica sulle armature. c2) Se la distanza tra le armature di C3 è d = 1 mm, determinare il campo elettrico. c3) Determinare la capacità equivalente. C1 = 4 µF C2 = 4 µF C3 = 12 µF
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p46_f1.png]]
 <!--fig:end-->
@@ -11858,7 +11620,6 @@ Find: • a) Focal point of converging lens A • b) If the radii of the lens ar
  
 C) There is a combination of resistors and capacitors, one of which, C3, is used for com-
 Test the relationships between the electrical quantities associated with the capacitors. c1) Determine the voltage indicated on the digital voltmeter (internal resistance considered infinite) and calculate the electric charge on the plates. c2) If the distance between the plates of C3 is d = 1 mm, find the electric field. c3) Find the equivalent capacitance. C1 = 4 µF, C2 = 4 µF, C3 = 12 µF
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p46_f1.png]]
@@ -12313,8 +12074,6 @@ R)
 =
 −
 4
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -13952,8 +13711,6 @@ de valores. (Ángulos sugeridos: 180°, 120°, 90°, 60° y 45° ).
 b) Halla una función matemática que relacione ambas magnitudes y aplícala como ejemplo de 
 los valores que has medido.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -15585,7 +15342,7 @@ los valores obtenidos, fuentes de errores y resultado de la experiencia.
 176. - Cordoba, Cordoba. 
  
 Determinare la costante elastica di una resorgenza, utilizzando i seguenti materiali: 
-- primavera
+- molla
 - supporto
 - pesa
 
@@ -16430,7 +16187,6 @@ I) ¿Cómo debe ser su índice con respecto del núcleo ?
  
 II) Describir y justificar el método para determinar nx
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p57_f1.png]]
 <!--fig:end-->
@@ -16464,7 +16220,6 @@ I) Come deve essere il suo indice rispetto al nucleo?
  
 II) Descrivere e giustificare il metodo per determinare nx
 
-
 <!--fig:start-->
 ![[cuadernillo_1996_p57_f1.png]]
 <!--fig:end-->
@@ -16496,7 +16251,6 @@ To measure the refractive index of the coating:
 I) How should its index be with respect to the nucleus?
  
 II) Describe and justify the method for determining nx
-
 
 <!--fig:start-->
 ![[cuadernillo_1996_p57_f1.png]]

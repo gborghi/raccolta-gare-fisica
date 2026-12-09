@@ -242,7 +242,6 @@ Stating the correct solution
 1.0
 5.0
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p5_f1.png]]
 *Force on magnet vs position x*
@@ -384,7 +383,6 @@ Stating the correct solution
 1.0
 5.0
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p7_f2.png]]
 *p-V diagram isobaric and isothermal*
@@ -400,7 +398,6 @@ Stating the correct solution
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 4 Espansione di un gas (problema a scelta multipla) (5,0 punti) Una certa quantità di gas ideale si espande da uno stato iniziale a uno stato in cui il volume è il doppio. Il gas compie più lavoro se l'espansione è isobara, cioè a pressione costante, oppure isoterma, cioè a temperatura costante? A Il gas compie più lavoro nell'espansione isobara. B Il gas compie più lavoro nell'espansione isoterma. C Il gas compie lo stesso lavoro in entrambi i casi. D Con le informazioni fornite, non si può stabilire in quale caso si compia più lavoro. Soluzione Calcoli e spiegazioni Sia $p$ la pressione e $V$ il volume del gas ideale. Il lavoro compiuto dal gas sull'ambiente circostante durante l'espansione può essere determinato come l'area sottostante la curva di stato nel diagramma $p$-$V$$^a$. La figura seguente mostra le due curve per la trasformazione di stato isobara e isoterma dallo stato iniziale, caratterizzato da pressione $p_0$ e volume $V_0$, a uno stato in cui il volume è il doppio. Isobara $V_0$ $2 V_0$ 0 $p_0$ $V$ $p$ Isoterma $V_0$ $2 V_0$ 0 $p_0$ $V$ $p$ Dai grafici si vede chiaramente che l'area delimitata dall'asse è maggiore nel caso dell'espansione isobara e che pertanto si compie più lavoro sull'ambiente circostante. Nota: Si può giungere a questo risultato anche mediante altre considerazioni equivalenti, ad esempio le seguenti. In un'espansione isoterma, la pressione diminuisce all'aumentare del volume secondo l'equazione di stato del gas ideale. Pertanto, allo stesso volume, la forza che agisce sul contorno del volume è minore che nell'espansione isobara e il lavoro compiuto è complessivamente minore. Risposta corretta: A $^a$ Per una piccola espansione $\Delta V$ del volume, il gas compie un lavoro $\Delta W = p\, \Delta V$ sull'ambiente circostante. Il lavoro totale compiuto si ottiene allora sommando, cioè integrando, tutti i contributi. Valutazione - Espansione di un gas (problema a scelta multipla) Punti Utilizzando il fatto che il lavoro compiuto corrisponde all'area sottostante la curva di stato 1,0 Indicando (ad esempio graficamente) l'area nel caso isobaro 1,0 Indicando (ad esempio graficamente) l'area nel caso isotermo 1,0 Confrontando le due aree 1,0 Indicando la soluzione corretta 1,0 5,0
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p7_f2.png]]
@@ -515,7 +512,6 @@ Computing the length ratio (5.1) or (5.5)
 Stating the correct solution
 1.0
 5.0
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p9_f3.png]]
@@ -732,7 +728,6 @@ Stating the correct solution
 1.0
 5.0
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p12_f5.png]]
 *World lines of twins from Earth (qualitative)*
@@ -944,7 +939,6 @@ Work on the following three problems also in the boxes provided for them. Unlike
 multiple-choice problems, no answer options are given. Describe your solution so
 that it is easy to follow but not unnecessarily long. So if, for example, you use the
 law of conservation of energy, state this briefly.
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p14_f7.png]]
@@ -1292,7 +1286,6 @@ Points
 Recognizing that the gravitational force plays no role
 1.0
 Using the behavior of a spring and stating
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p16_f9.png]]
@@ -1865,7 +1858,6 @@ this case given by $Z_{C\,I} = R$, which fits the observed value of the impedanc
 The impedance of the Type II circuit, on the other hand, is
 $$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R + i \left( \omega L - \dfrac{1}{\omega C} \right)} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R - i \left( \omega L - \dfrac{1}{\omega C} \right)}$$
 
-
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p25_f11.png]]
 *Impedances of three boxes vs frequency*
@@ -1889,7 +1881,6 @@ $$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 10 Intreccio di circuiti (20,0 punti). In una collezione di fisica ben ordinata ci sono tre piccole scatole, ciascuna con due morsetti elettrici. Le scatole contengono circuiti realizzati con componenti identici: resistori con valore di resistenza $R$, induttori con induttanza $L$ e condensatori con capacità $C$. Nelle scatole A e B è installato esattamente un esemplare di ciascun tipo di componente, mentre nella scatola C un resistore aggiuntivo con valore di resistenza $R$, cioè in totale quattro elementi, sono collegati tra loro. A B C Per scoprire come sono collegati i componenti nelle scatole, le scatole vengono collegate a una sorgente di tensione alternata a frequenza variabile e si determina il modulo dell'impedenza, cioè il modulo dell'impedenza complessa. I grafici seguenti mostrano il comportamento dei moduli dell'impedenza $|Z|$ delle scatole in funzione della pulsazione $\omega$ della tensione alternata. A 20 40 60 80 100 120 140 100 200 300 400 500 $\omega$ / $10^3\ \text{s}^{-1}$ $|Z|$ / $\Omega$ B 20 40 60 80 100 120 140 100 200 300 400 500 $\omega$ / $10^3\ \text{s}^{-1}$ $|Z|$ / $\Omega$ C 20 40 60 80 100 120 140 100 200 300 400 500 $\omega$ / $10^3\ \text{s}^{-1}$ $|Z|$ / $\Omega$ Fig. 10. Grafici dei moduli dell'impedenza $|Z|$ delle tre scatole in funzione della pulsazione $\omega$ della tensione alternata applicata. Si può assumere che tutti i componenti siano ideali e che gli elementi nelle scatole non siano in cortocircuito né abbiano morsetti aperti. I circuiti che differiscono solo per lo scambio dell'ordine degli elementi in un collegamento in serie o per la disposizione dei singoli rami in un collegamento in parallelo possono essere considerati equivalenti e non devono essere considerati separatamente. 10.a) Enuncia tutti gli schemi di circuito possibili e distinti per la costruzione delle tre scatole A, B e C che siano compatibili con i rispettivi comportamenti dei moduli dell'impedenza. Giustifica i tuoi circuiti e spiega perché non sono possibili altri circuiti. (11,0 punti) 10.b) Utilizzando i grafici, determina i valori $R$, $L$ e $C$. (5,0 punti) Se le scatole A e B sono collegate in serie, il modulo dell'impedenza del circuito è esattamente $2 R$ a certe pulsazioni della tensione applicata. 10.c) Determina i valori di queste pulsazioni. (4,0 punti) Soluzione 10.a) Calcoli e spiegazioni Per le resistenze complesse o le impedenze dei tre componenti considerati in funzione della pulsazione $\omega$ della tensione, vale $$Z_R = R , \quad Z_L = i \omega L , \quad Z_C = \frac{1}{i \omega C} = -\frac{i}{\omega C} .$$ (10.1) Pertanto, un resistore ohmico mostra un comportamento indipendente dalla pulsazione della tensione alternata. L'impedenza dell'induttore, d'altra parte, è una funzione lineare della frequenza angolare, mentre quella del condensatore varia in modo inversamente proporzionale. Pertanto, a basse frequenze l'induttore ha un'impedenza bassa, mentre ad alte frequenze ne ha una alta. Per il condensatore vale esattamente il contrario. Quando i componenti sono collegati, le impedenze a valori complessi si sommano secondo le regole per le resistenze note dai circuiti a corrente continua. Per il modulo dell'impedenza $|Z|$, occorre tenere conto sia della parte reale sia di quella immaginaria dell'impedenza. Casella A: per frequenze angolari molto alte e molto basse, il modulo dell'impedenza della casella A tende a un valore costante di circa 100 $\Omega$. In questi intervalli, quindi, agisce soltanto il resistore ohmico, il cui valore di resistenza viene così determinato. L'induttore e il condensatore devono essere disposti in parallelo tra loro e in serie con il resistore, in modo che, in ciascun caso, uno dei rami in parallelo sia conduttivo a frequenze angolari molto alte o molto basse e il comportamento sia determinato dal resistore. Il circuito nella casella A è così già fissato e deve corrispondere al circuito mostrato nella Figura 11. Lo scambio dell'ordine dei componenti non produce un circuito qualitativamente diverso e pertanto è considerato equivalente. A una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$, il modulo dell'impedenza della casella A diventa così grande da non poter più essere rappresentato nel grafico. Questo comportamento è coerente anche con un circuito risonante $L C$ in cui l'induttore e il condensatore sono collegati in parallelo. R L C Casella A R L C Casella B R L R C Casella C - Tipo I R L C R Casella C - Tipo II Fig. 11. Schizzo dei circuiti nelle tre caselle A, B e C, compatibile con i dati forniti. Lo scambio dell'ordine dei componenti è considerato equivalente e non viene mostrato separatamente. Casella B: per piccole frequenze angolari, il modulo dell'impedenza della casella B diventa arbitrariamente grande; per quelle grandi, aumenta approssimativamente in modo lineare con la frequenza. Pertanto, a piccole frequenze angolari domina il comportamento del condensatore, mentre a quelle grandi domina quello dell'induttore. Questo comportamento asintotico può essere ottenuto solo con un collegamento in serie dell'induttore e del condensatore, cioè con un circuito risonante in serie $L C$. Senza il resistore ohmico, a una certa frequenza, la frequenza di risonanza del circuito, l'impedenza e quindi anche il modulo dell'impedenza diventerebbero zero. Tuttavia, a una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$, osserviamo un minimo del modulo dell'impedenza della scatola B, pari a circa 100 $\Omega$. Ciò può essere spiegato solo dal fatto che la resistenza ohmmica è anch'essa disposta in serie con gli altri due componenti. Pertanto, il circuito nella scatola B deve corrispondere al circuito mostrato in 11. Lo scambio dell'ordine dei componenti non porta a un circuito qualitativamente diverso e viene quindi considerato equivalente. Scatola C Il modulo dell'impedenza della scatola C è, indipendentemente dalla frequenza angolare, pari a circa 100 $\Omega$. È noto che nella scatola sono installate due resistenze con valore di resistenza $R$, nonché un induttore con induttanza $L$ e un condensatore con capacità $C$. Innanzitutto, si può notare che nessuno degli elementi non ohmmici (condensatore e induttore) può essere installato direttamente tra i morsetti in connessione in serie o in parallelo, poiché ciò porterebbe a un modulo dell'impedenza arbitrariamente elevato o tendente a zero, rispettivamente a basse o ad alte frequenze. Analogamente, nessuna delle resistenze ohmmiche può essere installata in questo modo, poiché altrimenti il modulo dell'impedenza totale del circuito sarebbe o maggiore o minore della resistenza $R$ determinata nelle prime scatole. Pertanto, il circuito deve essere una combinazione di connessioni in parallelo e in serie dei singoli elementi. I due tipi di circuito mostrati di seguito vengono quindi presi in considerazione. Tipo I Tipo II Fig. 12. Schizzo dei due possibili tipi di circuito nella scatola C. I cerchi pieni rappresentano ciascuno uno dei componenti (resistenza, condensatore o induttore). I possibili circuiti sono ulteriormente limitati dal fatto che l'induttore e il condensatore non possono essere installati direttamente in serie o in parallelo, poiché altrimenti formerebbero circuiti risonanti non smorzati che, per certe frequenze, avrebbero moduli dell'impedenza arbitrariamente elevati (circuito risonante in parallelo) o arbitrariamente piccoli (circuito risonante in serie), il che non è compatibile con il comportamento osservato. Le due possibilità di circuito rimanenti sono schizzate nella riga inferiore della Figura 11. In effetti, entrambi i circuiti possono riprodurre il comportamento in frequenza osservato del modulo dell'impedenza, come mostrato di seguito. L'impedenza del circuito di Tipo I nella Figura 11 è, secondo le regole per le connessioni in parallelo e in serie, $$Z_{C\,I} = \frac{\dfrac{i R \omega L}{R + i \omega L} - \dfrac{i R}{\omega C}}{R - \dfrac{i}{\omega C}} = R \frac{\dfrac{2 L}{C} + i R \left( \omega L - \dfrac{1}{\omega C} \right)}{R^2 + \dfrac{L}{C} + i R \left( \omega L - \dfrac{1}{\omega C} \right)} .$$ (10.2). Per $R = \sqrt{\dfrac{L}{C}}$, questa espressione è indipendente dalla frequenza angolare. In questo caso, l'impedenza è data da $Z_{C\,I} = R$, il che è coerente con il valore osservato del modulo dell'impedenza. L'impedenza del circuito di Tipo II, d'altra parte, è $$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R + i \left( \omega L - \dfrac{1}{\omega C} \right)} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R - i \left( \omega L - \dfrac{1}{\omega C} \right)}$$
-
 
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p25_f11.png]]

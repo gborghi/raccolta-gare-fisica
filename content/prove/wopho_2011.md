@@ -89,7 +89,7 @@ A $t = 0$, un'onda acustica inizia a propagarsi in entrambe le sorgenti lontano 
 
 Ad esempio, la linea AB rappresenta un fronte d'onda che emerge dalla collisione al punto A ($x = 0$). Le onde che si propagano nelle sorgenti sinistra e destra sono indicate con le funzioni $f_l(c_l t + x)$ e $f_r(c_r t - x)$, dove $c_l$ e $c_r$ sono la velocità di propagazione delle onde nella sorgente sinistra e destra, rispettivamente. Il diagramma spazio-tempo indica che $L_l/c_l > L_r/c_r$ in questo problema. Quando il fronte d'onda di $f_r(c_r t - x)$ arriva al punto B, emerge una nuova onda riflessa, $g_r(c_r t + x)$. Lo stesso evento si verifica anche nella molla sinistra, nel punto C.
 
-Ora, nella molla destra, quando il fronte d'onda di $g_r(c_r t + x)$ arriva alla fine della primavera ($x = 0$, al punto D del diagramma), viene generata una nuova onda riflessa $h_r(c_r t - x)$. Questo fenomeno si verifica sempre quando un fronte d'onda arriva al confine; si genera una nuova onda riflessa o nuove onde riflesse e trasmesse.
+Ora, nella molla destra, quando il fronte d'onda di $g_r(c_r t + x)$ arriva alla fine della molla ($x = 0$, al punto D del diagramma), viene generata una nuova onda riflessa $h_r(c_r t - x)$. Questo fenomeno si verifica sempre quando un fronte d'onda arriva al confine; si genera una nuova onda riflessa o nuove onde riflesse e trasmesse.
 
 4. Scrivere la funzione d'onda $y(x, t)$ nelle regioni I, II, III, IV, V, VI e VII in termini di $y_0$, $f_r$, $f_l$, $g_r$, $h_r$ e $h_l$.
 
@@ -159,7 +159,7 @@ Ora consideriamo un caso in cui entrambe le sorgenti sono identiche tranne che n
 *Figura 1: *
 <!--fig:end-->
 
-2. Per questa parte viene inserita un'altra massa $m$ all'altra estremità della molla. Dopo che il fronte d'onda iniziale della collisione di massa $M$ con la molla raggiunge questa massa, quanto tempo ci vorrebbe per lasciare la molla? Calcolare anche la velocità della massa $m$ quando essa esce dalla molla. Supponiamo che le onde della primavera viaggiino più velocemente della velocità iniziale di massa $M$, ma che la primavera sia abbastanza lunga da far sì che quando la massa $m$ lascia la primavera, le onde riflesse da $m$ non siano ancora tornate a $M$.
+2. Per questa parte viene inserita un'altra massa $m$ all'altra estremità della molla. Dopo che il fronte d'onda iniziale della collisione di massa $M$ con la molla raggiunge questa massa, quanto tempo ci vorrebbe per lasciare la molla? Calcolare anche la velocità della massa $m$ quando essa esce dalla molla. Supponiamo che le onde della molla viaggiino più velocemente della velocità iniziale di massa $M$, ma che la molla sia abbastanza lunga da far sì che quando la massa $m$ lascia la molla, le onde riflesse da $m$ non siano ancora tornate a $M$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1WNfZX0xewuQymfTTkuFmfoeJHWfMXX1i/view)
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]]

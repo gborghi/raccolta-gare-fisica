@@ -259,7 +259,6 @@ true?
 - **D.** $P > f$ and $N = F_g$
 - **E.** none of these.
 
-
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p4_f1.png]]
 *blocco trainato con forze N, f, Fg*
@@ -281,7 +280,6 @@ Domanda 6 Un asino trascina una cassa di legno su un terreno piano e irregolare 
 - **C.** $P > f$ e $N < F_g$
 - **D.** $P > f$ e $N = F_g$
 - **E.** nessuna delle precedenti.
-
 
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p4_f1.png]]
@@ -650,7 +648,6 @@ $2r$
 Figure 2: Funnel for filling
 bags.
 
-
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p9_f2.png]]
 *cioccolatini sferici impilati ordinatamente*
@@ -676,7 +673,6 @@ b) Lo stesso numero di cioccolatini occupa più spazio quando sono imballati ord
 Disposti in modo casuale? Per vendere le cioccolate, la fabbrica le confeziona in sacchetti che vengono riempiti tramite imbuti come quello mostrato nella Figura 2. Mentre i sacchetti vengono riempiti, le cioccolate vengono aggiunte nella parte superiore dell'imbuto a una velocità media di 5 cioccolate al secondo, e il livello delle cioccolate nella parte superiore dell'imbuto rimane costante.
 c)
 (i) Quante buste da 30 si possono riempire al minuto attraverso ogni imbuto? (ii) Con che velocità i cioccolatini vengono espulsi dall'imbuto all'interno di una busta? (iii) Qual è la velocità media verso il basso dei cioccolatini nella parte superiore dell'imbuto? $2R$ $2r$ Figura 2: Imbuto per riempire le buste.
-
 
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p9_f2.png]]
@@ -751,7 +747,6 @@ c)
 virial theorem. You may assume that supermassive black holes are so massive that they
 account for most of the mass in the centre of a galaxy.
 
-
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p10_f4.png]]
 *velocità peculiari di stelle in galassia*
@@ -780,7 +775,6 @@ b)
 (i) Spiega, con degli schizzi, come l'effetto Doppler provochi l'allargamento delle righe di emissione dell'idrogeno alfa nelle regioni a linee larghe in rapida rotazione delle galassie. Sul diagramma a p. 8 del Quaderno delle risposte, disegna come apparirebbe il picco dell'idrogeno alfa nella Figura 4 se la sua sorgente fosse gas nella regione a linee larghe di una galassia. (ii) Di conseguenza, spiega come le osservazioni degli spettri possano essere utilizzate per misurare la dispersione di velocità delle stelle in una galassia. La maggior parte delle galassie ha buchi neri supermassicci al proprio centro; tali buchi possono essere un miliardo di volte più massicci del Sole. A volte, un evento violento legato al buco nero supermassiccio provoca variazioni in tutta la regione in rapida rotazione attorno al centro, detta regione a linee larghe; tali variazioni si manifestano qualche tempo dopo. Una tecnica chiamata mappatura per reverberazione utilizza il tempo impiegato dalla luce per attraversare la regione a linee larghe al fine di stimarne il raggio. Il tempo di percorrenza della luce $\tau$ è il tempo misurato tra l'osservazione delle variazioni nella parte anteriore e in quella posteriore della regione. La velocità della luce è $c$ e la dispersione di velocità della regione a linee larghe è $\sigma_\text{BLR}$.
 c)
 (i) Trova un'espressione per il raggio $R_\text{BLR}$ della regione a linee larghe. (ii) Stima la massa $M_\text{BH}$ di un buco nero supermassiccio utilizzando la mappatura per riverberazione e il teorema viriale. Puoi supporre che i buchi neri supermassicci siano così massicci da costituire la maggior parte della massa al centro di una galassia.
-
 
 <!--fig:start-->
 ![[_attachments/2014-asoe-physics-exam/2014-asoe-physics-exam_p10_f4.png]]

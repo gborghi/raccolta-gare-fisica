@@ -36,7 +36,6 @@ a) La distancia BC
 b) La velocidad inicial de bastón 
 c) El número de vueltas que dio el bastón
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p02_f1.png]]
 <!--fig:end-->
@@ -59,7 +58,6 @@ a) La distanza BC
 b) La velocità iniziale del bastone
 c) Il numero di giri compiuti dal bastone
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p02_f1.png]]
 <!--fig:end-->
@@ -80,7 +78,6 @@ A skier weighing 70 g kr tries to impress a group of people by performing the fo
 a) The BC distance
 b) Initial stick speed
 c) The number of turns the stick made
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p02_f1.png]]
@@ -117,7 +114,6 @@ c) Luego de un tiempo el objeto de madera sale de la cañería. Cuando está en 
 sucede? (Flota, flota-semisumergido o se hunde). Tenga en cuenta la relación entre volumen 
 sumergido del cuerpo y el volumen total del cuerpo
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p02_f1.png]]
 <!--fig:end-->
@@ -142,7 +138,6 @@ costante) esercitando una pressione costante. In A, la pressione risultante è d
 c) Dopo un po' di tempo, l'oggetto di legno esce dal tubo. Quando è in equilibrio, cosa
 Succede? (Galleggia, galleggia semisommerso o affonda). Tenga presente la relazione tra il volume immerso del corpo e il volume totale del corpo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p02_f1.png]]
 <!--fig:end-->
@@ -165,7 +160,6 @@ b) The left end of the pipe is connected to a water supply source (with flow rat
 constant) exerting constant pressure. At A, the resulting pressure is 7.106 Pa and the fluid velocity is 3.5 m/s. Under these conditions, calculate the force acting on the object.
 c) After some time, the wooden object comes out of the pipe. When it is in equilibrium, what
 What happens? (It floats, floats semi-submerged, or sinks). Take into account the relationship between the submerged volume of the body and the total volume of the body.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p02_f1.png]]
@@ -203,7 +197,6 @@ R1 = 3Ω
 R total de R2 y R3 = 2Ω 
 R2 = 4Ω
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p03_f1.png]]
 <!--fig:end-->
@@ -223,7 +216,6 @@ PT3. San Miguel, Tucumán. Azul.
  
 Se si dispone del seguente circuito (vedi figura). Se si chiude l'interruttore per 40 s e poi si apre, in base ai dati forniti calcolare la temperatura finale del piombo (si tenga presente che nel sistema acqua-piombo-rame solo R3 è in interazione; si trascura lo scambio termico con l'ambiente). Dati: volume dell'acqua 1 litro, Ce del Pb 0,031 cal/g°C, Ce del Cu 0,093 cal/g°C, To dell'acqua 20 °C, massa del Cu pari a 2,5 kg, massa del Pb pari a 2,5 kg, R1 = 3 Ω, resistenza totale di R2 e R3 = 2 Ω, R2 = 4 Ω.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p03_f1.png]]
 <!--fig:end-->
@@ -241,7 +233,6 @@ Se si dispone del seguente circuito (vedi figura). Se si chiude l'interruttore p
 PT3. San Miguel, Tucumán. Blue.
  
 The following circuit is available (see figure). The switch is closed for 40 s and then opened; based on the data, calculate the final temperature of the lead (note that the water-lead-copper system is only interacting with R3, and heat exchange with the environment is neglected). Data: water volume 1 liter, Ce of Pb 0.031 cal/g°C, Ce of Cu 0.093 cal/g°C, water To 20 °C, copper mass 2.5 kg, lead mass 2.5 kg, R1 = 3 Ω, total resistance of R2 and R3 = 2 Ω, R2 = 4 Ω.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p03_f1.png]]
@@ -303,7 +294,6 @@ g. Dibuja un voltímetro para medir V1, V4, V12 y VT.
  
 Figura A
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p04_f1.png]]
 <!--fig:end-->
@@ -341,7 +331,6 @@ e. R3 = R4 Qual è il valore di R3? i3 e i4?
 f. Calcolare il valore di V1, V2, V3, V4, V12, V34 e VT. g. Disegna un voltmetro per misurare V1, V4, V12 e VT.
  
 Figura A
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p04_f1.png]]
@@ -896,8 +885,6 @@ Conductividad térmica del aluminio: considérese KAl = 0,5 Kcu
  
 Nota: Si Ud. no pudo determinar Ty, trabaje con 150ºC para responder a los ítems d) y e).
 
-
-
 **Topic:** [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1095,7 +1082,6 @@ B
  
        E
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p08_f1.png]]
 <!--fig:end-->
@@ -1166,7 +1152,6 @@ D1
  
 E
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p08_f1.png]]
 <!--fig:end-->
@@ -1236,7 +1221,6 @@ D1
  
 E
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p08_f1.png]]
 <!--fig:end-->
@@ -1305,8 +1289,6 @@ foso:
  
 f) ¿Cuál debe ser la magnitud mínima de la fuerza del mecanismo de frenado para detener al    
 carro?
-
-
 
 **Topic:** [[Conservation of Energy]], [[Circuits]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1588,7 +1570,6 @@ b. Cuál es la potencia disipada en cada una de las resistencias de 25 Ω ?
 c. Averiguar la resistencia equivalente del circuito 
 d. ¿ Cuál es la corriente que circula por cada una de las resistencias de 25 Ω ?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p11_f1.png]]
 <!--fig:end-->
@@ -1615,7 +1596,6 @@ b. Qual è la potenza dissipata in ciascuna delle resistenze da 25 Ω?
 c. Determinare la resistenza equivalente del circuito
 d. Qual è la corrente che scorre attraverso ciascuna delle resistenze da 25 Ω?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p11_f1.png]]
 <!--fig:end-->
@@ -1640,7 +1620,6 @@ a. Calculate the f.e.m. of the battery.
 b. What is the dissipated power at each of the 25 Ω resistors ? 
 c. Find the equivalent resistance of the circuit.
 d. What is the current flowing through each of the 25 Ω resistors ?
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p11_f1.png]]
@@ -1928,7 +1907,6 @@ a) Calcular las reacciones en los puntos E y F antes de que el balde tenga agua.
 b) Suponiendo que Kompliketti vacía el balde a las 23:00 hs y quiere despertarse a las 07:00 
 hs, ¿A qué distancia de B debe colocar el balde A?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p12_f1.png]]
 <!--fig:end-->
@@ -1963,7 +1941,6 @@ a) Calcolare le reazioni nei punti E e F prima che il secchio contenga acqua.
 b) Supponendo che Kompliketti svuoti il secchio alle 23:00 e voglia svegliarsi alle 07:00
 hs, a che distanza da B deve collocare il secchio A?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p12_f1.png]]
 <!--fig:end-->
@@ -1996,7 +1973,6 @@ Considering that Kompliketti assembled the device with the following characteris
 a) Calculate the reactions at points E and F before the bucket contains any water.
 b) Assuming Kompliketti empties the bucket at 23:00 and wants to wake up at 07:00
 hs, at what distance from B should bucket A be placed?
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p12_f1.png]]
@@ -2185,8 +2161,6 @@ e) Si se suelta el vaso y éste cae hacia el suelo
  
 DATOS : g = 9,8 m/s2 - δ agua =1g/cm3
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2368,8 +2342,6 @@ Calor latente de fusión del hielo = 540 cal/g - Índice de refracción del vidr
 Índice de refracción del benceno =1,5  - Índice de refracción del hielo =1,31 - Índice de refracción del 
 aire = 1
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2450,8 +2422,6 @@ indica en la figura de este problema. Dos de los cables forman ángulos de
 θ1=60,0º y θ2=25,0º con la horizontal. Si el sistema se encuentra en equilibrio, 
 calcular las tensiones T1, T2 y T3 en los cables.
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2516,8 +2486,6 @@ L
 ρ
 ρ
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -2571,7 +2539,6 @@ a. La capacidad equivalente de la conexión.
 b. La carga total almacenada en tal 
 agrupamiento.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p16_f1.png]]
 <!--fig:end-->
@@ -2594,7 +2561,6 @@ a. La capacità equivalente della connessione.
 b. Il carico totale immagazzinato in tale
 raggruppamento.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p16_f1.png]]
 <!--fig:end-->
@@ -2615,7 +2581,6 @@ In the figure for this problem, a potential difference VAB = 200 V was applied b
 a. The equivalent capacity of the connection.
 b. The total charge stored in such
 Grouping.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p16_f1.png]]
@@ -2935,7 +2900,6 @@ e) Al final del pozo hay cuatro resortes con una constante de elasticidad K = 25
 que amortiguan la caída. Calcular cuántos metros se comprimen los resortes hasta detener el 
 ascensor.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p17_f1.png]]
 <!--fig:end-->
@@ -2972,7 +2936,6 @@ Liberamente. A metà della cavità si apre, sulla parete del pozzo dell'ascensor
 e) In fondo al pozzo ci sono quattro molle, ciascuna con una costante elastica K = 25 kN/m,
 Che attenuano la caduta. Calcolare di quanti metri si comprimono le molle fino a fermare l'ascensore.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p17_f1.png]]
 <!--fig:end-->
@@ -3007,7 +2970,6 @@ d) On reaching B, the motor breaks down and the rope snaps, allowing the elevato
 Freely. Midway in the shaft, an opening 2 metres high is provided in the wall of the elevator pit. Calculate for how long the worker can call for help when passing through the opening.
 e) At the bottom of the well, there are four springs, each with a spring constant K = 25 kN/m,
 That cushion the fall. Calculate how many metres the springs compress until the elevator comes to a stop.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p17_f1.png]]
@@ -3046,8 +3008,6 @@ vectorial de los vectores cantidad de movimiento del agua y su
 variación, en el codo, por unidad de tiempo. 
 f) Realice un diagrama de cuerpo aislado del hombre que sostiene la 
 manguera. ¿Explique fuerza debe hacer usted contra el piso para mantener la manguera horizontal?
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -3117,8 +3077,6 @@ de fuerza que aparecen entre la esfera y la lámina cuando se carga la esfera.
 d) Si la masa está en reposo y teniendo en cuenta la simetría del gráfico anterior,  calcule la fuerza 
 eléctrica que actúa sobre la masa. e) ¿Qué efecto tiene la presencia de la carga sobre el período de 
 oscilación calculado anteriormente?
-
-
 
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -3575,8 +3533,6 @@ ENTRE LAS CARGAS / A LA IZQUIERDA DE q1 / A LA DERECHA DE q2
 (tache lo que no corresponda) 
 Justifique su respuesta calculando la nueva posición del punto B.-
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3789,8 +3745,6 @@ b) Lo que pudo suceder con el automóvil en el intervalo [8,20]
 c) El automóvil ¿está quieto en algún momento? 
 d) ¿Qué distancia recorre cando se aleja del punto de partida?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3915,8 +3869,6 @@ El coeficiente de fricción cinético entre el niño y el tobogán es de µ = 0.
 Si el niño parte del reposo desde el punto más alto del tobogán a una altura de 4m sobre el suelo ¿qué 
 velocidad tiene al llegar al suelo?
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3935,8 +3887,6 @@ Il coefficiente di attrito cinetico tra il bambino e lo scivolo è di μ = 0,2.
 Se il bambino parte dal riposo dal punto più alto del toboggan a un'altezza di 4 metri sul suolo, cosa?
 velocità che ha quando arriva al suolo?
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3953,8 +3903,6 @@ A 40kg child slips down a sloping slide.
 The kinetic friction coefficient between the child and the slide is μ = 0.2. 
 If the child leaves rest from the highest point of the slide at a height of 4 meters above the ground, what?
 speed you get to the ground?
-
-
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -4077,8 +4025,6 @@ Calcule la constante elástica del resorte para que pueda llegar al punto C y pu
 d) Si se colocara en J otro resorte con igual constante elástica que el anterior, calcule la 
 compresión máxima del nuevo resorte.
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4191,8 +4137,6 @@ b) ¿A que altura a partir de la superficie libre debe practicarse otro orificio
 líquido posea igual alcance que el anterior?  
 c) ¿A que altura de la S.L. debe practicarse el orificio para que el alcance sea máximo?
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4226,8 +4170,6 @@ D
 b) A che altezza dalla superficie libera deve essere esercitato un altro foro in modo tale che il
 Il liquido ha la stessa portata di quello precedente? 
 c) A che altezza della S.L. Il foro deve essere praticato per rendere il raggiungimento massimo?
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -4753,7 +4695,6 @@ fondo? (Profundidad de 10 mts). Realice por trabajo y energía.
  
 Datos:   δagua = 1000 kg/cm3 ;  δcuerpo = 800 kg/cm3
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p25_f1.png]]
 <!--fig:end-->
@@ -4796,7 +4737,6 @@ Roccia e, al momento dell'impatto, affonda completamente e istantaneamente. Il G
  
 Dati: δacqua = 1000 kg/cm3; δcorpo = 800 kg/cm3
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p25_f1.png]]
 <!--fig:end-->
@@ -4837,7 +4777,6 @@ e) Suppose that, when it falls into the water and penetrates it, it acts as a po
 A current, and upon arrival it sinks completely and instantaneously. Does the Young Person come to a stop, or do they reach the bottom? (Depth: 10 m). Solve using work and energy.
  
 Data: δwater = 1000 kg/cm3; δbody = 800 kg/cm3
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p25_f1.png]]
@@ -5293,7 +5232,6 @@ log
 −
 =
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p28_f1.png]]
 <!--fig:end-->
@@ -5362,7 +5300,6 @@ Elemento precedente? Suggerimento: 1 impulso equivale a caricare e scaricare la 
 6) Durante l'applicazione del potenziale d'azione, il Na+ penetra nella cellula a una velocità di circa 3.10-7
 mol/m2.s Quanta potenza deve generare il sistema di trasporto attivo per dare origine a questa circolazione contro una differenza di potenziale di +30 mV? Si supponga lo stesso assone precedente, di 0,1 mm di lunghezza, ma con un diametro di 1.10-8 m e di forma cilindrica. N0= 6,023.1023 (numero di Avogadro) Ricordare: B A B A log log log − =
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p28_f1.png]]
 <!--fig:end-->
@@ -5429,7 +5366,6 @@ Previous item? Suggestion: 1 pulse is equivalent to charging and discharging the
  
 6) During the action potential, Na+ enters the cell at a rate of about 3.10-7
 mol/m²·s How much power must the active transport system generate to produce this circulation against a potential difference of +30 mV? Assume the same previous axon, 0.1 mm in length, but with a diameter of 1.10⁻⁸ m and cylindrical shape. N₀ = 6.023·10²³ (Avogadro's number) Remember: B A B A log log log − =
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p28_f1.png]]
@@ -5911,8 +5847,6 @@ Cp(aire). 1020 J/Kg.Grad
 K (tergopol):0,01 W/m.(grad) 
 K(corcho).0,04 W/m(grad)
 
-
-
 **Topic:** [[Thermodynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6152,7 +6086,6 @@ masa del electrón:  me = 9,1 . 10-31 kg
 carga del electrón: e = 1,6 . 10-19 C 
 permitividad del vacío: ε0 = 8,85 . 10-12 F/m
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p34_f2.png]]
 <!--fig:end-->
@@ -6207,7 +6140,6 @@ Luminoso se si muove ruotando a velocità costante all'interno di un rettangolo 
  
 Dati: massa dell'elettrone: me = 9,1 · 10⁻³¹ kg; carica dell'elettrone: e = 1,6 · 10⁻¹⁹ C; permittività del vuoto: ε0 = 8,85 · 10⁻¹² F/m
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p34_f2.png]]
 <!--fig:end-->
@@ -6260,7 +6192,6 @@ e. Plot (V1) against time and (V2) against time so that the point
 A luminous point moves in circles at a constant speed within a rectangle whose center is at the center of the screen and whose sides are 0.2 m in (y) and 0.1 m in (x), and it completes 1,000 revolutions per second. (Draw at least two cycles.)
  
 Data: electron mass: me = 9.1 × 10⁻³¹ kg; electron charge: e = 1.6 × 10⁻¹⁹ C; vacuum permittivity: ε0 = 8.85 × 10⁻¹² F/m
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p34_f2.png]]
@@ -6316,7 +6247,6 @@ d. Calcule a qué distancia de la pantalla se juntan los rayos.
 Datos: naire = 1  
 nagua = 1,33
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p35_f1.png]]
 <!--fig:end-->
@@ -6357,7 +6287,6 @@ d. Calcola a quale distanza dallo schermo i raggi si incontrano.
  
 Dati: naire = 1 nagua = 1,33
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p35_f1.png]]
 <!--fig:end-->
@@ -6396,7 +6325,6 @@ Then Juan places a converging lens, 1 m from the screen, with a focal length of 
 d. Calculate how far from the screen the rays meet.
  
 Data: naire = 1 nagua = 1.33
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p35_f1.png]]
@@ -6550,7 +6478,6 @@ o
 Ta: Temperatura ambiente = 15 oC 
 1 KCal/h = 4,9 W
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p36_f1.png]]
 <!--fig:end-->
@@ -6627,7 +6554,6 @@ Ka: Conduttività termica dell'aria = 0,02 C mhr KCal o
  
 Ta: Temperatura ambiente = 15 °C 1 kcal/h = 4,9 W
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p36_f1.png]]
 <!--fig:end-->
@@ -6703,7 +6629,6 @@ Ka: Thermal conductivity of air = 0.02 C mhr KCal o
  
 Ta: Ambient temperature = 15 °C; 1 kcal/h = 4.9 W
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p36_f1.png]]
 <!--fig:end-->
@@ -6751,7 +6676,6 @@ inclinado (ver figura 2).
 Figura 2: Corriendo la ola 
 d) Calcule la velocidad de salida del surfista en funcion de la altura de la ola.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p37_f1.png]]
 ![[cuadernillo_2005_p37_f2.png]]
@@ -6786,7 +6710,6 @@ Vedere un surfista entrare nell'onda è interessante, poiché l'onda e il surfis
 Figura 2: Correndo l'onda
 d) Calcoli la velocità di uscita del surfista in funzione dell'altezza dell'onda.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p37_f1.png]]
 ![[cuadernillo_2005_p37_f2.png]]
@@ -6819,7 +6742,6 @@ Watching a surfer enter the wave is interesting because the wave and the surfer 
  
 Figure 2: Riding the Wave
 d) Calculate the surfer's exit velocity as a function of the wave height.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p37_f1.png]]
@@ -6916,7 +6838,6 @@ x
  
 f) Calcule ∆f para f0 = 8 Mhz y v = 4, 25 m/s
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p38_f1.png]]
 ![[cuadernillo_2005_p38_f2.png]]
@@ -6969,7 +6890,6 @@ Nota: Potrebbe essere necessaria la seguente approssimazione per x << 1: x x x 2
  
 f) Calcoli ∆f per f0 = 8 MHz e v = 4,25 m/s
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p38_f1.png]]
 ![[cuadernillo_2005_p38_f2.png]]
@@ -6997,7 +6917,6 @@ a) Calculate the time elapsed from the emission of the ultrasound beam to the re
 The ultrasound beam must travel within the body through tissues with different propagation speeds.
 Assuming that the beam strikes a structure like the one in figure 1. Where the speed in the first medium is 1500 m/s, the speed in the second medium is 1000 m/s, d1=d2=10 cm and α=30o.
 
-
 Figure 1: Path of the beam
 
 b) Make a diagram with the path of the ray and its reflections. 
@@ -7005,22 +6924,17 @@ b) Make a diagram with the path of the ray and its reflections.
 c) Calculate the arrival time of the reflections
 Ultrasound waves are also used to measure the flow velocity of blood in the arteries. For this, the frequency shift of the waves reflected as a function of the velocity of the reflecting surface is used (Doppler effect).
 
-
 Figure 2: Measurement of the velocity of the cells. Where T is the transducer, R the red cell, d the distance between them, v the velocity of the cell and c the propagation velocity of the ultrasound
 
 d) Calculate the time elapsed from the emission of the ultrasonic beam until the reception of the echoes coming from the moving cells at times t = 0 and t = T (where T is 1/f0, frequency of the ultrasound beam).
 
 e) Show that the frequency shift picked up by the receiver is:
 
-
-
-
 c v f f
 0
 2
 =
 ∆
-
 
 Where
 ∆f: Frequency shift f0: frequency of the ultrasound beam v: velocity of the cell c: propagation velocity of the ultrasound
@@ -7035,7 +6949,6 @@ x x x
 ≈
 −
 +
-
 
 f) Calculate ∆f for f0 = 8 MHz and v = 4.25 m/s
 
@@ -7369,7 +7282,6 @@ cruzar?
 Datos: 
 MJosé = 80 kg
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p40_f1.png]]
 <!--fig:end-->
@@ -7414,7 +7326,6 @@ attraversare?
  
 Dati: MJosé = 80 kg
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p40_f1.png]]
 <!--fig:end-->
@@ -7457,7 +7368,6 @@ e) What angle must it form with the shore in order to reach point A exactly? How
 Cross?
  
 Data: MJosé = 80 kg
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p40_f1.png]]
@@ -7544,7 +7454,6 @@ Pto.eq.
 FT 
 FL
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p41_f1.png]]
 <!--fig:end-->
@@ -7587,7 +7496,6 @@ Nota: considerare il vapore acqueo come un gas ideale Dati: Caluminio = 0,22 cal
  
 Tierra Luna RT RL D Pto.eq. FT FL
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p41_f1.png]]
 <!--fig:end-->
@@ -7628,7 +7536,6 @@ Note: treat water vapor as an ideal gas. Data: Caluminium = 0.22 cal/g·°C, Cwa
  
  
 Earth Moon RT RL D Pto.eq. FT FL
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p41_f1.png]]
@@ -7697,8 +7604,6 @@ MLUNA
 = 7,34 . 1022 kg 
 RadioTIERRA  = 6370 km  
 RadioLUNA  = 1740 km
-
-
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -9255,7 +9160,6 @@ R3 = 8 Ω
 R4 = 7 Ω 
 V = 12 V
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p48_f1.png]]
 <!--fig:end-->
@@ -9283,7 +9187,6 @@ R3 = 8 Ω
 R4 = 7 Ω 
 V = 12 V
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p48_f1.png]]
 <!--fig:end-->
@@ -9309,7 +9212,6 @@ R2 = 10 Ω
 R3 = 8 Ω 
 R4 = 7 Ω 
 V = 12 V
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p48_f1.png]]
@@ -9348,8 +9250,6 @@ b) El objeto no se mueve
 c) El objeto se mueve con una velocidad uniformemente creciente 
 d) El objeto se mueve con una aceleración uniformemente creciente 
 e) El objeto se mueve a velocidad constante.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -9559,7 +9459,6 @@ c) Calcular la aceleración a la que esta sometido cada cuerpo (no hay rozamient
  
                                               Β = 50º
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p49_f1.png]]
 <!--fig:end-->
@@ -9590,7 +9489,6 @@ c) Calcolare l'accelerazione a cui è sottoposta ogni corpo (nessun ruggine).
  
                                               Β = 50º
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p49_f1.png]]
 <!--fig:end-->
@@ -9619,7 +9517,6 @@ M1 = 150 kg
 M3 = 130 kg
  
 Β = 50º
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p49_f1.png]]
@@ -9654,7 +9551,6 @@ F1:
 2. Disminuirá 
 3. Será el mismo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p50_f1.png]]
 <!--fig:end-->
@@ -9680,7 +9576,6 @@ le lampade.
 b) Se si chiude l'interruttore, la luminosità della lampada
 F1: 1. Aumenterà 2. Diminuirà 3. Sarà lo stesso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p50_f1.png]]
 <!--fig:end-->
@@ -9704,7 +9599,6 @@ the lamps.
  
 b) If the switch is turned off, the brightness of the lamp
 F1: 1. Will increase 2. Will decrease 3. Will remain the same.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p50_f1.png]]
@@ -10146,7 +10040,6 @@ e) Aceleración del sistema con las dos esferas.
 f) Indicar el tiempo t2 en el que se debe presionar el pulsador para que la tercera  esfera caiga en 
 el último  carrito
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p51_f1.png]]
 <!--fig:end-->
@@ -10201,7 +10094,6 @@ d) Velocità del sistema nell'istante in cui cade la seconda sfera.
 e) Accelerazione del sistema con le due sfere.
 f) Indicare il tempo t2 in cui si deve premere il pulsante affinché la terza sfera cada sull'ultimo carrello.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p51_f1.png]]
 <!--fig:end-->
@@ -10254,7 +10146,6 @@ In the following cart.
 d) The speed of the system at the instant when the second sphere falls.
 e) Acceleration of the system with the two spheres.
 f) Indicate the time t2 at which the push-button must be pressed so that the third sphere falls into the last cart.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p51_f1.png]]
@@ -10323,7 +10214,6 @@ G
 8 metros 
 PISO
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p52_f1.png]]
 <!--fig:end-->
@@ -10370,7 +10260,6 @@ f) Determinare la distanza che separa le sfere G e C quando arrivano al paviment
  
 D E B A F H G 8 metri PIANO
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p52_f1.png]]
 <!--fig:end-->
@@ -10415,7 +10304,6 @@ f) Find the distance between spheres G and C when they reach the floor. g) The e
  
  
 D E B A F H G 8 meters FLOOR
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p52_f1.png]]
@@ -10482,8 +10370,6 @@ inmersión y hasta que  llega al fondo.
 f) Para rescatar al cuerpo del  fondo lo ato a un globo lleno de aire ( ver esquema). 
 Determinar el mínimo volumen de dicho globo, despreciando el peso del material y el 
 hilo.
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -10630,7 +10516,6 @@ c) ¿ Cuál es calor específico de la sustancia entre A-B y entre C-D?
 d)  Si ahora el recipiente pierde por radiación y convección el 10% de la energía ¿ en cuánto 
 tiempo alcanzará la temperatura de 230ºC, si la potencia del calentador es de 80W?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p53_f1.png]]
 <!--fig:end-->
@@ -10667,7 +10552,6 @@ c) Qual è il calore specifico della sostanza tra A-B e tra C-D?
 d) Se ora il recipiente perde per radiazione e convezione il 10% dell'energia, di quanto
 Il tempo necessario per raggiungere la temperatura di 230º °C, se la potenza del riscaldatore è di 80 W?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p53_f1.png]]
 <!--fig:end-->
@@ -10703,7 +10587,6 @@ c) What is the specific heat of the substance between A-B and between C-D?
 d) If now the container loses 10% of the energy by radiation and convection, by how much
 How long will it take to reach a temperature of 230º°C if the heater power is 80 W?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p53_f1.png]]
 <!--fig:end-->
@@ -10731,8 +10614,6 @@ horizontal sin fricción. Una fuerza horizontal F= 30 N puede aplicarse ya sea a
 muestra la figura. a)¿ En cuál de los dos casos el insecto tiene mayor oportunidad de sobrevivir? b) La 
 aceleración es la misma en ambos casos? 
 Justificar las respuestas numéricamente.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -10865,7 +10746,6 @@ Mp
 Ms 
 Esquema A
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p54_f1.png]]
 <!--fig:end-->
@@ -10894,7 +10774,6 @@ c. Considerando che il sughero è appena uscito
 completamente dell'acqua, altezza massima raggiunta da esso. Spiegare quale valore di velocità iniziale si assume per la salita e giustificare.
  
 Mp Ms Mp Ms Schema A
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p54_f1.png]]
@@ -11028,7 +10907,6 @@ R7 = 16 Ω
                                             
 Esquema B
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p55_f1.png]]
 <!--fig:end-->
@@ -11056,7 +10934,6 @@ R1 = 2 Ω R2 = 20 Ω R3 = 1 Ω R4 = 5 Ω R5 = 10 Ω R6 = 10 Ω R7 = 16 Ω
                                             
 Schema B
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p55_f1.png]]
 <!--fig:end-->
@@ -11082,7 +10959,6 @@ R1 = 2 Ω R2 = 20 Ω R3 = 1 Ω R4 = 5 Ω R5 = 10 Ω R6 = 10 Ω R7 = 16 Ω
  
                                             
 Scheme B
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p55_f1.png]]
@@ -11392,7 +11268,6 @@ a) ¿ Cuál será su energía potencial inicial?
 b) ¿ Qué ángulo alcanzará al llegar al punto M? 
 c) ¿ Cuál será el período de este péndulo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p56_f1.png]]
 <!--fig:end-->
@@ -11415,7 +11290,6 @@ a) Quale sarà la sua energia potenziale iniziale?
 b) Che angolo raggiungerà quando arriverà nel punto M?
 c) Quale sarà il periodo di questo pendolo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p56_f1.png]]
 <!--fig:end-->
@@ -11436,7 +11310,6 @@ A pendulum 1 m long is initially held at an angle of 20 º to the vertical. When
 a) What will its initial potential energy be?
 b) What angle will it reach when it arrives at point M?
 c) What will the period of this pendulum be?
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p56_f1.png]]
@@ -11472,7 +11345,6 @@ e) Calcular la aceleración si el coeficiente de rozamiento es ahora µ = 0,1
 f) ¿Cuánto debe valer el coeficiente de rozamiento para que los cuerpos se muevan con velocidad 
 constante?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p57_f1.png]]
 <!--fig:end-->
@@ -11499,7 +11371,6 @@ movimento?
 e) Calcolare l'accelerazione se il coefficiente di attrito è ora µ = 0,1
 f) Quanto deve valere il coefficiente di attrito affinché i corpi si muovano a velocità costante?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p57_f1.png]]
 <!--fig:end-->
@@ -11524,7 +11395,6 @@ d) If the planes were rough, would the meaning of the  change?
 Movement?
 e) Calculate the acceleration if the coefficient of friction is now µ = 0.1
 f) What value must the coefficient of friction have for the bodies to move at a constant speed?
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p57_f1.png]]
@@ -11556,7 +11426,6 @@ a) El calor específico del estaño sólido y su calor latente de fusión.
  
 b) ¿cuál es el estado del estaño cuando se le han entregado 3000cal?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p58_f1.png]]
 <!--fig:end-->
@@ -11582,7 +11451,6 @@ a) Il calore specifico della stagno solido e il suo calore latente di fusione.
  
 b) qual è lo stato della stacca quando è stata consegnata 3000 cal?
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p58_f1.png]]
 <!--fig:end-->
@@ -11605,7 +11473,6 @@ a) The specific heat of solid tin and its latent heat of fusion.
  
  
 b) What is the state of the tin when 3000 cal have been supplied to it?
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p58_f1.png]]
@@ -11643,8 +11510,6 @@ b) Ïdem a), SOLUCIÓN ANALÍTICA.
  
  
 Pruebas Experimentales
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -11699,8 +11564,6 @@ The image, is it straight or inverted?
  
  
 The following is the list of the types of tests:
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -12993,7 +12856,6 @@ iv. Determinar la intersección con el eje horizontal.
 v. El valor obtenido en iv. debe ser igual a  2.f. A partir de este hecho, calcular otro valor para f. 
 Explicar, si es posible,  cuál de los dos valores de f  puede ser más preciso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p65_f1.png]]
 ![[cuadernillo_2005_p65_f2.png]]
@@ -13063,7 +12925,6 @@ iv. Determinare l'intersezione con l'asse orizzontale.
  
 v. Il valore ottenuto in iv. deve essere uguale a 2.f. A partire da questo fatto, calcolare un altro valore per f. Spiegare, se possibile, quale dei due valori di f possa essere più preciso.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p65_f1.png]]
 ![[cuadernillo_2005_p65_f2.png]]
@@ -13091,13 +12952,7 @@ c. Procedure i. Place the lens in the holder in a vertical position (use modelin
 
 ii. Measure the distance w, in cm, between the two vertical threads as shown in Fig.1.1. Use the horizontal thread as a guide. Record the value of w: w = ………..…….
 
-
-
-
 iii. Place the two screens at a distance (d) of 55.0 cm and the holder with the lens between the screens as shown in Fig.1.2.
-
-
-
 
 iv. Move the lens between the two screens until a magnified image of the two vertical threads is observed on the white screen. Measure the width of the distance w1, (in cm) between the images of the two threads: w1 = …………………..
 
@@ -13106,7 +12961,6 @@ w w
 M
 1
 =
-
 
 M = …………
 
@@ -15014,7 +14868,6 @@ el cálculo que corrobore tu respuesta.
  
 10) Di que tipo de imagen se forma.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p76_f1.png]]
 <!--fig:end-->
@@ -15152,7 +15005,6 @@ il calcolo che confermi la tua risposta.
  
 10) Di che tipo di immagine si forma.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p76_f1.png]]
 <!--fig:end-->
@@ -15288,7 +15140,6 @@ Geometrically, the equation: Y Y´ X X´ A = =
 The calculation that corroborates your answer.
  
 10) State what type of image is formed.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p76_f1.png]]
@@ -16031,7 +15882,6 @@ tope.
 • Conecte el cable entre el conector y el electroiman. 
 • Utilize la perilla debajo del display par variar la frecuencia de salida.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p80_f2.png]]
 ![[cuadernillo_2005_p81_f3.png]]
@@ -16146,7 +15996,6 @@ Figura 1: Generatore di funzioni Un generatore di funzioni è un apparecchio ele
  
 • Verificare che la manopola indicata in nero nello schema 1 sia girata in senso orario fino in fondo. • Collegare il cavo tra il connettore e l'elettromagnete. • Utilizzare la manopola sotto il display per variare la frequenza di uscita.
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p80_f2.png]]
 ![[cuadernillo_2005_p81_f3.png]]
@@ -16259,7 +16108,6 @@ Figure 1: Function Generator A Function Generator is an electronic device that p
  
  
 • Verify that the knob indicated in black in Diagram 1 is turned fully clockwise. • Connect the cable between the connector and the solenoid. • Use the knob below the display to vary the output frequency.
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p80_f2.png]]
@@ -16861,7 +16709,6 @@ I0 y k. Asuma que la masa utilizada en cada esfera es de 20 g.
 e) Analice las limitaciones de su experimentación y concluya sobre la validez de la fórmula 
 sugerida por la teoría
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p86_f1.png]]
 <!--fig:end-->
@@ -16904,7 +16751,6 @@ I0 y k. Si assuma che la massa utilizzata in ciascuna sfera sia di 20 g.
 e) Analizzi le limitazioni della propria sperimentazione e tragga una conclusione sulla validità della formula
 suggerita dalla teoria
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p86_f1.png]]
 <!--fig:end-->
@@ -16945,7 +16791,6 @@ I0 y k. Assume that the mass used in each sphere is 20 g.
  
 e) Analyze the limitations of your experimentation and draw a conclusion regarding the validity of the formula.
 suggested by the theory
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p86_f1.png]]
@@ -17286,7 +17131,6 @@ d) Confeccionar dos gráficos, uno para  la esfera B de mayor masa y otro para l
 representen  la variación de la  Energía potencial y cinética en función de la altura de caída ( desde H= 
 Hb hasta que llega al piso ).
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p88_f1.png]]
 <!--fig:end-->
@@ -17344,7 +17188,6 @@ c) Ripetere l'esperienza con (MA > MB) e trarre delle conclusioni.
 d) Preparare due grafici, uno per la sfera B di massa maggiore e l'altro per quella di massa minore, che
 Rappresentano la variazione dell'energia potenziale e cinetica in funzione dell'altezza di caduta (da H=Hb fino a quando non si raggiunge il pavimento).
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p88_f1.png]]
 <!--fig:end-->
@@ -17400,7 +17243,6 @@ c) Repeat the experiment with (MA > MB) and draw conclusions.
  
 d) Prepare two graphs, one for sphere B, which has the greater mass, and one for the one with the lesser mass, which
 They represent the variation of potential and kinetic energy as a function of the fall height (from H = Hb until it reaches the floor).
-
 
 <!--fig:start-->
 ![[cuadernillo_2005_p88_f1.png]]
@@ -17717,7 +17559,6 @@ S = π x r 2
  
 ESQUEMA C
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p92_f1.png]]
 ![[cuadernillo_2005_p92_f2.png]]
@@ -17838,7 +17679,6 @@ S x (tb-tc)
  
 SCHEMA C
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p92_f1.png]]
 ![[cuadernillo_2005_p92_f2.png]]
@@ -17883,8 +17723,6 @@ When a body in a fluid state comes into contact with a solid surface whose tempe
 
 Where:
    h = Convection coefficient
-
-
 
   ∆S = Contact surface
   ∆Q = Amount of heat transferred
@@ -17933,10 +17771,6 @@ Applying the antilogarithm to both sides, operating mathematically, we can arriv
 ∆Q                               ∆Q
 ---- = hap x S x  (t -ta) = ------
 ∆ζ                                ∆ζ    ζ1
-
-
-
-
 
 Materials to Use: 
  
@@ -18393,7 +18227,6 @@ t1-2 = h1-2 / Vmedia 1-2 =
 v. Cálculo de la aceleración “g” de la gravedad 
 g = ∆V / ∆t = (V2-V1) / t1-2 =
 
-
 <!--fig:start-->
 ![[cuadernillo_2005_p94_f1.png]]
 ![[cuadernillo_2005_p95_f3.png]]
@@ -18475,12 +18308,6 @@ Ingrandimento proiezione 1
 A1 = dv1p /dv1
 Ingrandimento proiezione 2
 A2 = dv2p / dv2
-
-
-
-
-
-
 
 diametro reale del getto tratto superiore d1 = d1p / A1 = tratto inferiore d2 = d2p / A2 =
 
@@ -18578,10 +18405,6 @@ Projection 1 increase
 A1 = dv1p /dv1
 Projection 2 increase
 A2 = dv2p / dv2
-
-
-
-
 
 actual diameter of the jet upper section d1 = d1p / A1 = lower section d2 = d2p / A2 =
 

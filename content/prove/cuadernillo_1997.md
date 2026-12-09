@@ -46,8 +46,6 @@ el movimiento del centro de masa del sistema rueda-hormiga.
 g) Desde un sistema de referencia fijo al centro de masa, describa el movimiento de la hormiga y 
 del centro de la rueda, en cada una de las etapas indicadas anteriormente.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -121,7 +119,6 @@ latente de vaporización del agua en función de la temperatura (figuras 3 y 4).
 - Considere el vapor de agua como un gas ideal.
 - La constante de los gases ideales es R = 0,0821 atm litro / (0K mol).
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p03_f1.png]]
 ![[cuadernillo_1997_p04_f2.png]]
@@ -143,7 +140,6 @@ La locomotiva è a 40 km/h?
 b) Se il calore di combustione del carbone (quantità di calorie rilasciate dalla combustione di un
 grammo di carbone) è di 15000 cal/g; quanta carbonella consumerà la caldaia in un'ora di viaggio nelle condizioni indicate in precedenza? Suggerimenti: - Consultare i grafici della temperatura di ebollizione dell'acqua in funzione della pressione e del calore latente di vaporizzazione dell'acqua in funzione della temperatura (figure 3 e 4). - Considerare il vapore acqueo come un gas ideale. - La costante dei gas ideali è R = 0,0821 atm litro / (0K mol).
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p03_f1.png]]
 ![[cuadernillo_1997_p04_f2.png]]
@@ -163,7 +159,6 @@ a) What mass of water will the boiler consume in one hour of travel if the cruis
 Is the locomotive at 40 km/h?
 b) If the heat of combustion of coal (the number of calories released by the combustion of a
 gram of coal) is 15,000 cal/g; how much coal will the boiler consume in one hour of travel under the conditions indicated above? Suggestions: - Consult the graphs of the boiling temperature of water as a function of pressure and of the latent heat of vaporization of water as a function of temperature (Figures 3 and 4). - Treat water vapor as an ideal gas. - The ideal gas constant is R = 0.0821 atm·L/(K·mol).
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p03_f1.png]]
@@ -369,7 +364,6 @@ rojo
 INSTANCIAS LOCALES.
 PROBLEMAS TEÓRICOS. LUGAR Y CATEGORÍA.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p08_f1.png]]
 <!--fig:end-->
@@ -402,7 +396,6 @@ ATTENZIONE: non collegare la sorgente alla rete (220 V) finché non si sono impo
 
 Istanze locali. Problemi teorici. Luogo e categoria.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p08_f1.png]]
 <!--fig:end-->
@@ -433,7 +426,6 @@ Resistivity ρ of the metal sheet material, together with its corresponding erro
 ATTENTION: Do not connect the power supply to the mains (220 V) until you have set the voltmeter and ammeter to the appropriate ranges. x Power supply Ammeter Voltmeter Black Red
 
 Local Instances. Theoretical Problems. Place and Category.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p08_f1.png]]
@@ -793,8 +785,6 @@ deseado.
 Considerar: 1 at = 10000 kgr/m2
 1kcal = 4187 Joule = 427 kgrm.
 
-
-
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -866,8 +856,6 @@ Coeficientes de rozamiento bloque-plano inc.:
 µdinámico = 0,1
 Aceleración de la gravedad: g = 10m/s2
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -926,8 +914,6 @@ d) Suponiendo que en el punto A hay un segundo espejo (fig. 2) que hace que el r
 llegue al punto D, indique el camino que sigue el rayo luego de incidir sobre D (realizar todos los 
 cálculos necesarios para justificar).
 Dato: C0 = 300.000 km/seg
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -1000,8 +986,6 @@ potencia máxima.
 Datos:
 Variación de la resistencia con la temperatura R = R0(1 + α (tf - t0))
 α = Coeficiente de temperatura = 4 x 10-4°C-1
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -1085,8 +1069,6 @@ Calcular:
 10°) El tiempo que tarda M2 en volver a pasar por su posición inicial (cayendo) desde el 
 momento en que se cortó K1.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1149,8 +1131,6 @@ Calcular:
 9°) Frecuencia sonora aparente para el observador cuando la sirena está a 1,5 m alejándose de la 
 posición A.
 10°) Idem anterior pero acercándose.
-
-
 
 **Topic:** [[Oscillations & Waves]], [[Geometric Optics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -1235,8 +1215,6 @@ agregar los 25 g. de hielo.
 9°) La temperatura final luego de agregar los 200 g de hielo y dar tiempo suficiente.
 10°) Si quedase hielo, qué masa y temperatura tendría?.
 
-
-
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1292,8 +1270,6 @@ d) energías potenciales - tiempos.
 e) energías cinéticas - tiempos.
 f) energías mecánicas - tiempos.
 (NOTA: todo desde que la bolita ingresa a la parte inferior del plano hasta que se detiene).
-
-
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -1355,8 +1331,6 @@ a) Durante  cuanto tiempo debe  circular la corriente  para que la masa inicial 
 transforme en mitad agua mitad vapor.
 b) Calcular cual será el estado final del sistema si la corriente circula durante la mitad del tiempo 
 calculado anteriormente.
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -1629,7 +1603,6 @@ hacerlo?  ¿Por qué?
 4) ¿A qué distancia esta puede estar el objeto más lejano que Juan puede ver con claridad sin 
 anteojos?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p18_f1.png]]
 <!--fig:end-->
@@ -1646,7 +1619,6 @@ anteojos?
 18. CITTÀ DI BUENOS AIRES. VERDE.
 Un occhio normale forma sulla retina l'immagine di un oggetto situato all'infinito quando è a riposo, e viene definito emetrope. Se l'immagine dell'oggetto all'infinito non si trova sulla retina, l'occhio è ametrope. Le due forme più semplici di ametropia sono la miopia e l'ipermetropia, che sono rappresentate nella figura. Gli occhiali di Juan sono costituiti da una combinazione di 2 lenti: una convergente con fuoco pari a 2 m e una divergente con fuoco pari a 40 cm; possiamo considerare nulla la distanza tra le due lenti. 1) Dimostri che, quando si hanno due lenti combinate come negli occhiali di Juan, queste possono essere sostituite da una lente equivalente con distanza focale: 1/fe = 1/fl + 1/f2. 2) Quali sono le caratteristiche dell'occhio di Juan? Giustifichi. 3) Se Juan volesse dare fuoco a un foglio di carta usando i suoi occhiali e i raggi solari, potrebbe farlo? Perché? 4) A che distanza può trovarsi l'oggetto più lontano che Juan riesce a vedere nitidamente senza occhiali?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p18_f1.png]]
 <!--fig:end-->
@@ -1661,7 +1633,6 @@ Un occhio normale forma sulla retina l'immagine di un oggetto situato all'infini
 
 18. CITY OF BUENOS AIRES. GREEN.
 A normal eye, when at rest, forms an image on the retina of an object situated at infinity, and is called emmetropic. If the image of the object at infinity is not on the retina, the eye is ametropic. The two simplest forms of ametropia are myopia and hyperopia, which are shown in the figure. Juan's spectacles consist of a combination of two lenses: one converging lens with a focal length of 2 m and one diverging lens with a focal length of 40 cm; we can consider the distance between them to be zero. 1) Prove that when two lenses are combined as in Juan's spectacles, they can be replaced by an equivalent lens with focal length given by: 1/fe = 1/fl + 1/f2. 2) What are the characteristics of Juan's eye? Justify. 3) If Juan wanted to set fire to a piece of paper using his spectacles and sunlight, could he do so? Why? 4) At what distance can the farthest object that Juan can see clearly without his spectacles be located?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p18_f1.png]]
@@ -1711,7 +1682,6 @@ g = 9,8 m/s2
 Fe de erratas (aclarados durante la prueba).
 Entre f) y g): "patines de acero" debe ser "patines de hierro"
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p18_f1.png]]
 <!--fig:end-->
@@ -1736,7 +1706,6 @@ f) Qual è l'intervallo di altezze affinché lo slittino colpisca il bersaglio?
 
 Il secondo giorno, il rivestimento antisfregamento del tratto AB si è staccato. Anche Emiliano è partito da A, utilizzando tutti i pattini d'acciaio. g) Calcolare la velocità nel punto B. Il terzo giorno, uno dei pattini posteriori si è rotto, quindi uso pattini di ferro davanti e di alluminio dietro. h) Calcolare la velocità nel punto B. Dati: g = 9,8 m/s2; µ ferro-pista = 0,3; µ alluminio-pista = 0,5. Errata corrige (chiariti durante la prova). Tra f) e g): "pattini d'acciaio" deve essere "pattini di ferro".
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p18_f1.png]]
 <!--fig:end-->
@@ -1759,7 +1728,6 @@ e) Does the sled go through the target? (Crashing into the sign or going over it
 f) What is the range of heights for the sled to land in the target?
 
 On the second day, the anti-friction coating came off the AB section. Emiliano also set off from A, using all the steel runners. g) Calculate the velocity at point B. On the third day, one of the rear runners broke, so I use iron runners at the front and aluminum runners at the rear. h) Calculate the velocity at point B. Data: g = 9.8 m/s², µ iron–track = 0.3, µ aluminum–track = 0.5. Errata (clarified during the test). Between f) and g): "steel runners" should be "iron runners".
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p18_f1.png]]
@@ -1809,8 +1777,6 @@ Calor latente de fusión del hielo = 540 cal/g
 Índice de refracción del aire = 1
 Fe de erratas (aclarados durante la prueba).
 Varias veces: "agua" debe ser "benceno"
-
-
 
 **Topic:** [[Geometric Optics]], [[Newtonian Mechanics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -1888,8 +1854,6 @@ densidad del aire = 1,3 g/dm3
 Fe de erratas (aclarados durante la prueba).
 Al principio: "el grande inflado con helio y el chico con neón" debe ser "el grande inflado con 
 neón y el chico con helio"
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Circuits]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -1981,8 +1945,6 @@ Datos:
 nagua = 1,33
 naire = 1
 g = 9,8 m/s2
-
-
 
 **Topic:** [[Geometric Optics]], [[Fluid Mechanics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -2133,8 +2095,6 @@ Temperatura: 15°C
 Densidad del aire: 1,225 kg/m3
 Se cumple:
 
-
-
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2222,8 +2182,6 @@ g) Una vez que el protón deja el campo eléctrico se encuentra con un campo mag
 perpendicular a la trayectoria descripta de valor B= 0.5 Tesla, justificar el tipo de trayectoria con 
 que continúa el protón y, manteniendo el mismo sistema de referencia utilizado anteriormente, la 
 posición en t2=6,558.10-8 segundos, contando desde que ingresa al campo magnético.
-
-
 
 **Topic:** [[Magnetism]], [[Conservation of Momentum]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -2510,7 +2468,6 @@ barranca abajo por una pendiente hasta quedar detenido contra una piedra.  Ahora
 de ese lugar antes de que vuelva Don Matías, para lo cual montó la siguiente combinación de 
 máquinas simples.  ¿Podrá moverlo con su peso?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p25_f1.png]]
 <!--fig:end-->
@@ -2527,7 +2484,6 @@ máquinas simples.  ¿Podrá moverlo con su peso?
 29. CASEROS, BUENOS AIRES. AZUL.
 Raimundo è un bambino tanto birichino quanto intelligente. Mentre giocava a guidare la vecchia auto del irascibile vecchio Matías, senza volerlo ha tirato il freno a mano con una tale sfortuna che l'auto è rotolata giù per un pendio fino a fermarsi contro una pietra. Ora deve togliere l'auto da quel posto prima che torni Don Matías; a tal fine ha montato la seguente combinazione di macchine semplici. Riuscirà a spostarla con il proprio peso?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p25_f1.png]]
 <!--fig:end-->
@@ -2542,7 +2498,6 @@ Raimundo è un bambino tanto birichino quanto intelligente. Mentre giocava a gui
 
 29. CASEROS, BUENOS AIRES. AZUL.
 Raimundo is a boy as mischievous as he is clever. While playing at driving the irascible old Matías's old car, he accidentally released the handbrake—and so unluckily so that the car rolled down a slope into the ravine until it came to a stop against a rock. Now he must get the car out of that spot before Don Matías comes back; to that end, he has set up the following combination of simple machines. Will he be able to move it with his weight?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p25_f1.png]]
@@ -2645,7 +2600,6 @@ El centro de la cara superior del cubo de corcho coincide con el centro de la
 pileta.
 Radio de la pileta = 0,80 m.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p26_f2.png]]
 <!--fig:end-->
@@ -2669,7 +2623,6 @@ Determinare quale sia la sua energia cinetica quando passa per il punto A.
 d) Quale forza motrice dovrà essere applicata per sollevare il cubo?
 DATI UTILI Accelerazione di gravità = 10 m/s2 Angolo che la rana forma con l'orizzontale durante il salto = 35° Massa del sughero = 0,220 kg. Il centro della faccia superiore del cubo di sughero coincide con il centro della piscina. Raggio della piscina = 0,80 m.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p26_f2.png]]
 <!--fig:end-->
@@ -2691,7 +2644,6 @@ c) the maximum height reached by the frog and checking whether it lands inside o
 Determine what its kinetic energy is when it passes through point A.
 d) What driving force must be applied to lift the cube?
 USEFUL DATA Acceleration due to gravity = 10 m/s² Angle that the frog makes with the horizontal when jumping = 35° Mass of the cork = 0.220 kg. The center of the top face of the cork cube coincides with the center of the pool. Radius of the pool = 0.80 m.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p26_f2.png]]
@@ -2734,8 +2686,6 @@ cada transformación del ciclo; el calor, trabajo y variación de energía inter
 del ciclo.
 Suponer un ciclo ideal.
 
-
-
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2767,8 +2717,6 @@ La pressione in A, la temperatura in D, in C e in B; il calore, il lavoro e la v
 La produzione di energia e la produzione di energia interna sono determinati da una variazione del ciclo di lavoro.
 del ciclo.
 Suppone un ciclo ideale.
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[Ideal Gas Law (metodo)|Ideal Gas Law]]
@@ -2901,7 +2849,6 @@ R = 50 Ω
 R = 100 Ω
 R = 200 Ω
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p27_f1.png]]
 <!--fig:end-->
@@ -2922,7 +2869,6 @@ R = 50 Ω
 R = 100 Ω
 R = 200 Ω
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p27_f1.png]]
 <!--fig:end-->
@@ -2941,7 +2887,6 @@ current of o.5 A . Calculate the current to flow through R3 when the switch is c
 R = 50 Ω
 R = 100 Ω
 R = 200 Ω
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p27_f1.png]]
@@ -3247,8 +3192,6 @@ representa en la figura.Hallar la suma de los momentos de dichas fuerzas, con re
 a) Al punto A
 b) Al punto C
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3264,8 +3207,6 @@ Raccontare la somma dei momenti di tali forze, rispetto a.
 a) Al punto A
 b) Al punto C
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3279,8 +3220,6 @@ About a square of 2 m. The forces of 2.65, 4.3 and 9 kgf. are applied on the sid
 The sum of the moments of these forces, with respect to.
 (a) In point A
 (b) In point C
-
-
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -3630,7 +3569,6 @@ Dos lentes convergentes idénticas de distancias focales f = f‘ = 15 cm están
 distancia de 6cm.  Un objeto está situado a una distancia de 10 cm de la primera lente.  Encuentre la 
 posición de la imagen final.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p30_f1.png]]
 <!--fig:end-->
@@ -3648,7 +3586,6 @@ posición de la imagen final.
 50. RAUCH, BUENOS AIRES. AZUL.
 Due lenti convergenti identiche, con distanze focali f = f' = 15 cm, sono separate da una distanza di 6 cm. Un oggetto è situato a una distanza di 10 cm dalla prima lente. Determina la posizione dell'immagine finale.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p30_f1.png]]
 <!--fig:end-->
@@ -3664,7 +3601,6 @@ Due lenti convergenti identiche, con distanze focali f = f' = 15 cm, sono separa
 
 50. RAUCH, BUENOS AIRES. AZUL.
 Two identical converging lenses with focal lengths f = f' = 15 cm are separated by a distance of 6 cm. An object is located 10 cm from the first lens. Find the position of the final image.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p30_f1.png]]
@@ -3689,7 +3625,6 @@ Two identical converging lenses with focal lengths f = f' = 15 cm are separated 
 En la figura se muestra un circuito que contiene 5 resistores conectados a una batería de 12V. 
 Halle la caída de potencial en el resistor de 5Ω.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p30_f1.png]]
 <!--fig:end-->
@@ -3707,7 +3642,6 @@ Halle la caída de potencial en el resistor de 5Ω.
 La figura mostra un circuito contenente 5 resistori collegati a una batteria da 12 V. 
 Trova il potenziale di caduta nella resistenza di 5Ω.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p30_f1.png]]
 <!--fig:end-->
@@ -3723,7 +3657,6 @@ Trova il potenziale di caduta nella resistenza di 5Ω.
 51. RAUCH, good weather. Blue.
 The figure shows a circuit containing 5 resistors connected to a 12V battery. 
 Find the potential drop in the 5Ω resistor.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p30_f1.png]]
@@ -3848,8 +3781,6 @@ convergente.
 Dar las características de la imagen final, aclarando la altura exacta de la misma.
 Resuelve gráfica y analíticamente.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3867,8 +3798,6 @@ convergente.
 Fornire le caratteristiche dell'immagine finale, chiarendo l'eccatta altezza della stessa.
 Risolve graficamente e analiticamente.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3884,8 +3813,6 @@ Determine the image obtained from a 2 cm high object located 20 cm from the lens
 convergent.
 Give the characteristics of the final image, clarifying the exact height of the same.
 It solves graphically and analytically.
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -4402,7 +4329,6 @@ c) La resistencia equivalente en cada rama (Ra, Rb, Rc).
 d) La resistencia total de la instalación (Re)
 e) El consumo de energía en 1 h de funcionamiento en Kw/h.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p33_f1.png]]
 <!--fig:end-->
@@ -4424,7 +4350,6 @@ c) La resistenza equivalente in ciascun ramo (Ra, Rb, Rc).
 d) La resistenza totale dell'impianto (Re)
 e) Il consumo energetico in 1 h di funzionamento in kW/h.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p33_f1.png]]
 <!--fig:end-->
@@ -4444,7 +4369,6 @@ b) The total installed power (Pt).
 c) The equivalent resistance in each branch (Ra, Rb, Rc).
 d) The total resistance of the installation (Re)
 e) Energy consumption in kWh over 1 hour of operation.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p33_f1.png]]
@@ -4596,7 +4520,6 @@ a) Puede despreciarse la masa del clavito.
 b) La superficie con rozamiento llega exactamente hasta el comienzo del resorte.
 2) Calcular la cantidad de calor disipada por rozamiento en función de los mismos parámetros.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p34_f1.png]]
 <!--fig:end-->
@@ -4615,7 +4538,6 @@ Il dispositivo della figura consiste in un pendolo semplice di lunghezza L, dal 
 a) Si può trascurare la massa del chiodino.
 b) La superficie con attrito arriva esattamente fino all'inizio della molla.
 2) Calcolare la quantità di calore dissipata per attrito in funzione degli stessi parametri.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p34_f1.png]]
@@ -4714,7 +4636,6 @@ Podemos ayudar en los cálculos a este ingenioso alumno y determinar a ) la velo
 transfiere la esfera a la masa, b ) la aceleración que actúa sobre el bloque, c ) el coeficiente de 
 rozamiento cinético.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p35_f1.png]]
 <!--fig:end-->
@@ -4731,7 +4652,6 @@ rozamiento cinético.
 70. MAR DEL PLATA, BUENOS AIRES. BLU E VERDE.
 Uno studente, durante una prova di laboratorio, monta il seguente dispositivo per misurare il coefficiente di attrito cinetico tra il blocco e il tavolo. La sfera è vincolata a una corda tesa; il sistema funziona come un pendolo e la sfera si sposta fino a urtare la massa. Nell'esperimento si suppone che la forza di attrito rimanga costante. Quando la sfera urta il blocco, si verifica un urto perfettamente elastico e il blocco si sposta, con il suo centro di gravità che percorre 1,2 m dal punto iniziale fino a fermarsi. Possiamo aiutare questo ingegnoso studente nei calcoli e determinare: a) la velocità iniziale che la sfera trasferisce alla massa, b) l'accelerazione che agisce sul blocco, c) il coefficiente di attrito cinetico.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p35_f1.png]]
 <!--fig:end-->
@@ -4746,7 +4666,6 @@ Uno studente, durante una prova di laboratorio, monta il seguente dispositivo pe
 
 70. MAR DEL PLATA, BUENOS AIRES. BLUE AND GREEN.
 In a laboratory experiment, a student sets up the following apparatus to measure the coefficient of kinetic friction between the block and the table. The sphere is attached to a taut string, so the system acts as a pendulum; the sphere moves until it collides with the mass. In the experiment, the frictional force is assumed to remain constant. When the sphere strikes the block, a perfectly elastic collision occurs, and the block moves, with its center of gravity traveling 1.2 m from the initial point until it comes to a stop. We can assist this ingenious student with the calculations and determine a) the initial velocity that the sphere imparts to the mass, b) the acceleration acting on the block, and c) the coefficient of kinetic friction.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p35_f1.png]]
@@ -4778,7 +4697,6 @@ c ) ¿Qué potencia máxima entrega la fuente?
 d ) ¿Qué modificaciones debe realizar en el circuito, si la batería se reemplaza por otra de 24 V, 
 para que todo funcione normalmente?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p35_f1.png]]
 <!--fig:end-->
@@ -4795,7 +4713,6 @@ para que todo funcione normalmente?
 71. MAR DEL PLATA, BUENOS AIRES. BLU E VERDE.
 Se si dispone di un circuito come quello mostrato per azionare alcune lampade L e motori M per una dimostrazione tecnologica. La batteria V è da 12 V; L1 è una lampada che funziona a 12 V e 0,2 A, L2 è un'altra lampada da 12 V e 0,3 A, M1 è un motore a corrente continua che funziona a 12 V e 120 mA, e M2 è un altro motore che funziona a 6 V e 250 mA. Si consideri trascurabile la resistenza del fusibile. a) Determini il valore della resistenza R1. b) Qual è la corrente massima che circola nel fusibile collocato in questo circuito? c) Qual è la potenza massima fornita dalla sorgente? d) Quali modifiche deve apportare al circuito, se la batteria viene sostituita con un'altra da 24 V, affinché tutto funzioni normalmente?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p35_f1.png]]
 <!--fig:end-->
@@ -4810,7 +4727,6 @@ Se si dispone di un circuito come quello mostrato per azionare alcune lampade L 
 
 71. MAR DEL PLATA, BUENOS AIRES. BLUE AND GREEN.
 A circuit such as the one shown is available to operate some lamps L and motors M for a technological demonstration. The battery V is 12 V; L1 is a lamp operating at 12 V and 0.2 A; L2 is another lamp at 12 V and 0.3 A; M1 is a DC motor operating at 12 V and 120 mA; and M2 is another motor operating at 6 V and 250 mA. Consider the fuse resistance to be negligible. a) Determine the value of the resistance R1. b) What is the maximum current flowing through the fuse in this circuit? c) What is the maximum power delivered by the source? d) What modifications must be made to the circuit if the battery is replaced by another one rated at 24 V, so that everything works normally?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p35_f1.png]]
@@ -4977,8 +4893,6 @@ q e = 1,6 . 10-19 C ,
 me = 9,1 . 10 –31 kg ,
 g = 10 m/s2 .
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4997,8 +4911,6 @@ b) il campo elettrico esistente al punto in cui l'elettrone è stato collocato.
 q e = 1,6 . 10-19 C ,
 me = 9,1 . 10 –31 kg ,
 g = 10 m/s2 .
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -5035,8 +4947,6 @@ rozamiento, a un segundo bloque de masa m2 = 30 kg suspendido verticalmente como
 figura.
 a) ¿Cuál es la aceleración de cada cuerpo?
 b) ¿Cuál es la tensión de la cuerda?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -5186,8 +5096,6 @@ c) El ángulo formado por la componente PN→ con el desplazamiento del carrito 
 Calcula:
 a) El trabajo realizado por la componente P→ 
 b) El trabajo total realizado sobre el carrito.
-
-
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -5412,8 +5320,6 @@ Despreciando las fuerzas de rozamiento, calcular desde que altura deberá caer u
 del reposo para alcanzar una energía cinética equivalente a la que posee cuando su velocidad es de 
 72 Km/h.
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5428,8 +5334,6 @@ Sotto il risparmio delle forze di ruggine, calcolare da che altezza deve cadere 
 La velocità di un'energia cinetica è pari a quella che ha quando la sua velocità è di
 72 Km/h.
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5442,8 +5346,6 @@ La velocità di un'energia cinetica è pari a quella che ha quando la sua veloci
 Depreciating the friction forces, calculate from what height a sled should fall, starting from 
 The resting energy is the kinetic energy equivalent to that which it possesses when its speed is 
 72 Km/h.
-
-
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -5522,7 +5424,6 @@ a) Cuál es la intensidad de corriente que circula al cerrar el circuito?.
 b) Qué indican los voltímetros en ambos resistores ?.
 c) Cuál es el valor de la resistencia equivalente en el circuito ?.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p39_f1.png]]
 <!--fig:end-->
@@ -5544,7 +5445,6 @@ a) Qual è l'intensità di corrente che circola quando si chiude il circuito?
 b) Che cosa indicano i voltometri su entrambi i resistori?
 c) Qual è il valore della resistenza equivalente nel circuito ?.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p39_f1.png]]
 <!--fig:end-->
@@ -5564,7 +5464,6 @@ It's a six-volt battery.
 
 (b) What do the voltmeters on both resistors indicate?
 (c) What is the value of the equivalent resistance in the circuit ?.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p39_f1.png]]
@@ -5643,7 +5542,6 @@ La tabla homogénea mostrada en la figura pesa 30 Nw.  Calcular el módulo de la
 actuantes en cada una de las cuerdas si el peso del objeto es de 100 Kg→ y las cuerdas tienen peso 
 despreciable .La longitud de la tabla  L=10m.   .
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p39_f1.png]]
 <!--fig:end-->
@@ -5660,7 +5558,6 @@ despreciable .La longitud de la tabla  L=10m.   .
 87. CITTÀ DI CORRIENTES, CORRIENTES. VERDE.
 La tavola omogenea mostrata nella figura pesa 30 Nw. Calcolare il modulo delle forze agenti su ciascuna delle corde se il peso dell'oggetto è di 100 Kg→ e le corde hanno un peso trascurabile. La lunghezza della tavola è L=10 m.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p39_f1.png]]
 <!--fig:end-->
@@ -5675,7 +5572,6 @@ La tavola omogenea mostrata nella figura pesa 30 Nw. Calcolare il modulo delle f
 
 87. CITY OF CORRIENTES, CORRIENTES. GREEN.
 The homogeneous plank shown in the figure weighs 30 Nw. Calculate the magnitude of the forces acting on each of the ropes if the weight of the object is 100 kg and the ropes are negligible in weight. The length of the plank is L = 10 m.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p39_f1.png]]
@@ -5705,7 +5601,6 @@ del amperímetro.
 
 1cal= 4,186 Joule
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p40_f1.png]]
 <!--fig:end-->
@@ -5724,7 +5619,6 @@ Il circuito della figura rappresenta una teiera elettrica (B) collegata a una ba
 
 1 cal = 4,186 joule
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p40_f1.png]]
 <!--fig:end-->
@@ -5741,7 +5635,6 @@ Il circuito della figura rappresenta una teiera elettrica (B) collegata a una ba
 The circuit in the figure represents an electric kettle (B) connected to a 120-volt battery through the 10-ohm resistor R2, given that the ammeter reads 2 amperes. How long does it take for 0.5 liters of water in the kettle, initially at a temperature of 4º°C, to come to a boil? The efficiency of the kettle's heating element is 76%, and the resistances of the battery and the ammeter are neglected.
 
 1 cal = 4.186 joules
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p40_f1.png]]
@@ -5767,7 +5660,6 @@ suspendidos de un punto común.  Si se da a las bolas cantidades iguales de carg
 forma un ángulo de 4º con la vertical. a) Dibuje un diagrama que muestre todas lasfuerzas ejercidas 
 sobre cada bola. b) Halle el valor de la carga de cada una.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p41_f1.png]]
 <!--fig:end-->
@@ -5784,7 +5676,6 @@ sobre cada bola. b) Halle el valor de la carga de cada una.
 89. SAN SALVADOR, JUJUY. BLU E VERDE.
 Due piccole sfere da 10 g ciascuna sono sostenute da fili di seta lunghi 1 m, sospesi da un punto comune. Se alle sfere vengono fornite quantità uguali di carica negativa, ciascun filo forma un angolo di 4º con la verticale. a) Disegni un diagramma che mostri tutte le forze agenti su ciascuna sfera. b) Determini il valore della carica di ciascuna sfera.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p41_f1.png]]
 <!--fig:end-->
@@ -5799,7 +5690,6 @@ Due piccole sfere da 10 g ciascuna sono sostenute da fili di seta lunghi 1 m, so
 
 89. SAN SALVADOR, JUJUY. BLUE AND GREEN.
 Two small balls, each weighing 10 g, are attached to silk threads 1 m long, suspended from a common point. If equal amounts of negative charge are given to the balls, each thread makes an angle of 4º with the vertical. a) Draw a diagram showing all the forces acting on each ball. b) Find the magnitude of the charge on each ball.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p41_f1.png]]
@@ -6127,7 +6017,6 @@ Calcule: A) la fuerza electrostática producida en Qp por la presencia de Q1 ( F
 B) la fuerza (Fp-2). C) la fuerza (Fp-3). D) la fuerza resultante (F R). E) Ubique cada una de las 
 fuerzas en el gráfico.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p41_f1.png]]
 <!--fig:end-->
@@ -6146,7 +6035,6 @@ Se si collocano tre cariche puntiformi Q1, Q2 e Q3 nei vertici di un triangolo e
 B) la forza (Fp-2). C) la forza (Fp-3). D) la forza risultante (F R). E) Ubica ciascuna delle
 forze nel grafico.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p41_f1.png]]
 <!--fig:end-->
@@ -6163,7 +6051,6 @@ forze nel grafico.
 Three point charges Q1, Q2, and Q3 are placed at the vertices of an equilateral triangle, and a test charge Qp: -1 coulomb, as shown in the figure. Data: Q1: 2 coulombs, Q2: 7 coulombs, Q3: -4 coulombs, L: 0.5 meters. Calculate: A) the electrostatic force exerted on Qp by the presence of Q1 (Fp-4).
 B) the force (Fp-2). C) the force (Fp-3). D) the resultant force (F R). E) Locate each of the
 Forces in the graph.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p41_f1.png]]
@@ -6187,7 +6074,6 @@ Forces in the graph.
 Calcule: a) la resistencia total del siguiente circuito.
 B) la intensidad entre los puntos a y b del circuito siendo V: 110 volts
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p42_f1.png]]
 <!--fig:end-->
@@ -6205,7 +6091,6 @@ B) la intensidad entre los puntos a y b del circuito siendo V: 110 volts
 Calcolare: a) la resistenza totale del circuito successivo.
 B) l'intensità tra i punti a e b del circuito V: 110 volts
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p42_f1.png]]
 <!--fig:end-->
@@ -6221,7 +6106,6 @@ B) l'intensità tra i punti a e b del circuito V: 110 volts
 97. RANCUL, LA PAMPA. GREEN.
 Calculate: a) the total resistance of the following circuit.
 B) the current between points a and b of the circuit, with V: 110 volts
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p42_f1.png]]
@@ -6352,7 +6236,6 @@ f) What is its flight time? g) Produce a qualitative graph of the mobile's traje
 Un rayo luminoso atraviesa un prisma de índice de refracción 1,5 y ángulo de refringencia de 
 45º.Dicho rayo incide en un ángulo de 30º.Calcular el ángulo de desviación del rayo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p42_f1.png]]
 <!--fig:end-->
@@ -6370,7 +6253,6 @@ Un rayo luminoso atraviesa un prisma de índice de refracción 1,5 y ángulo de 
 Un raggio luminoso attraversa un prisma di indice di refraczione 1,5 e un angolo di refraczione di 
 45°.Questo raggio incide su un angolo di 30°.Calcolare l'angolo di deviazione del raggio.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p42_f1.png]]
 <!--fig:end-->
@@ -6385,7 +6267,6 @@ Un raggio luminoso attraversa un prisma di indice di refraczione 1,5 e un angolo
 
 100. Realicó, La Pampa. Blue and Green.
 A ray of light passes through a prism with a refractive index of 1.5 and a refracting angle of 45º. This ray is incident at an angle of 30º. Calculate the deviation angle of the ray.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p42_f1.png]]
@@ -6414,7 +6295,6 @@ paralelo; c) La diferencia de potencial en los bornes de la asociación en paral
 bornes de la resistencia de 0,3Ω;d)La tensión en los bornes de la batería mientras entrega 
 corriente
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p43_f1.png]]
 <!--fig:end-->
@@ -6433,7 +6313,6 @@ Una batteria con f.e.m. di 24 V e resistenza interna di 0,7 Ω viene collegata i
 a)
 L'intensità di corrente nel circuito; b) L'intensità di corrente in ciascuna delle rami in parallelo; c) La differenza di potenziale ai morsetti dell'associazione in parallelo e ai morsetti della resistenza di 0,3 Ω; d) La tensione ai morsetti della batteria mentre eroga corrente
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p43_f1.png]]
 <!--fig:end-->
@@ -6450,7 +6329,6 @@ L'intensità di corrente nel circuito; b) L'intensità di corrente in ciascuna d
 A battery with an emf of 24 V and an internal resistance of 0.7 Ω is connected to 3 coils, each with a resistance of 15 Ω, in parallel, and to a resistor of 0.3 Ω in series with the foregoing assembly. Calculate:
 a)
 The current intensity in the circuit; b) The current in each of the parallel branches; c) The potential difference across the terminals of the parallel combination and across the terminals of the 0.3 Ω resistor; d) The voltage across the terminals of the battery while it is supplying current
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p43_f1.png]]
@@ -6478,7 +6356,6 @@ Determinar:
 - El tiempo de encuentro y la distancia recorrida por cada auto.
 - La posición del auto A, cuando el B pasa por el punto donde estaba A en el instante inicial.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p43_f1.png]]
 <!--fig:end-->
@@ -6500,7 +6377,6 @@ Determinare:
 - Il tempo di incontro e la distanza percorsa da ogni auto.
 - La posizione della macchina A, quando la B passa dal punto in cui A era all'istante iniziale.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p43_f1.png]]
 <!--fig:end-->
@@ -6520,7 +6396,6 @@ Two cars (which we identify as A and B) are moving along a road with speeds of
 Determine:
 - Meeting time and distance traveled by each car.
 - The position of car A, when B passes through the point where A was at the initial instant.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p43_f1.png]]
@@ -6714,7 +6589,6 @@ calcular: 1) el coeficiente de rozamiento entre el plano y el cuerpo 1.
 2) la tensión en la cuerda.
 3) Hacer un esquema de las interacciones en cada cuerpo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p44_f1.png]]
 <!--fig:end-->
@@ -6731,7 +6605,6 @@ calcular: 1) el coeficiente de rozamiento entre el plano y el cuerpo 1.
 106. GENERAL PICO, LA PAMPA. AZUL.
 Nel disegno si osservano due corpi di masse m1 e m2 uniti da una fune inestensibile, che passa sopra una puleggia priva di attrito. Sapendo che il sistema si muove in senso orario con un'accelerazione a=2,26 m/s², calcolare: 1) il coefficiente di attrito tra il piano e il corpo 1. 2) la tensione nella fune. 3) Disegnare uno schema delle interazioni su ciascun corpo.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p44_f1.png]]
 <!--fig:end-->
@@ -6746,7 +6619,6 @@ Nel disegno si osservano due corpi di masse m1 e m2 uniti da una fune inestensib
 
 106. GENERAL PICO, LA PAMPA. AZUL.
 In the diagram, two bodies with masses m1 and m2 are shown, connected by an inextensible rope that passes over a frictionless pulley. Given that the system moves clockwise with an acceleration of a = 2.26 m/s², calculate: 1) the coefficient of friction between the plane and body 1; 2) the tension in the rope; 3) a diagram showing the forces acting on each body.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p44_f1.png]]
@@ -6879,7 +6751,6 @@ a) En que sentido se moverá el sistema?
 b) Cual es la aceleración de los bloques?
 c) Cual es la tensión de la cuerda?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p45_f1.png]]
 <!--fig:end-->
@@ -6900,7 +6771,6 @@ a) In che senso il sistema si muoverà?
 b) Qual è l'accelerazione dei blocchi?
 c) Qual è la tensione della corda?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p45_f1.png]]
 <!--fig:end-->
@@ -6919,7 +6789,6 @@ unwrought flat, as shown in figure:
 (a) In what sense will the system move?
 (b) What is the acceleration of the blocks?
 (c) What is the tension of the rope?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p45_f1.png]]
@@ -6946,7 +6815,6 @@ a)La distancia mas corta en que puede acelerar para evitar que la caja se corra
 b)Si el camión necesita acelerar para alcanzar esa velocidad en 120 metros y se sujeta para ello 
 la caja al camión con una cuerda, cual es la tensión de esta.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p45_f1.png]]
 <!--fig:end-->
@@ -6966,7 +6834,6 @@ a) La distanza minima in cui può accelerare per evitare che la scatola si spost
 b) Se il camion deve accelerare per raggiungere quella velocità in 120 metri e per farlo viene trattenuto
 Lega la cassa al camion con una corda: qual è la tensione di questa?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p45_f1.png]]
 <!--fig:end-->
@@ -6984,7 +6851,6 @@ The trailer in the figure must travel at a speed of 90 km/h if the coefficient o
 a) The shortest distance over which it can accelerate to prevent the box from sliding
 b) If the truck needs to accelerate to reach that speed over 120 meters and is secured for that purpose
 The box is attached to the truck with a rope—what is the tension in it?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p45_f1.png]]
@@ -7117,7 +6983,6 @@ de las baterías se han despreciado.
 A) Determínese la corriente del circuito.
 B) ¿Cuál es la potencia perdida en cada resistencia?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p46_f1.png]]
 <!--fig:end-->
@@ -7137,7 +7002,6 @@ Le batterie sono state disprezzate.
 A) Determina il corrente del circuito.
 B) Qual è la potenza persa in ogni resistenza?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p46_f1.png]]
 <!--fig:end-->
@@ -7155,7 +7019,6 @@ The circuit of a mesh contains two resistors and two sources of fem . Internal r
 The batteries have been scorned.
 (A) Determine the current of the circuit.
 B) What is the power lost in each resistance?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p46_f1.png]]
@@ -7179,8 +7042,6 @@ B) What is the power lost in each resistance?
 Suponga que un espejo esférico cóncavo tiene una distancia focal de 10 cm.  Encuentre la 
 posición de la imagen para una distancia objeto de A) 25 cm.  B) 10 cm.  C) 5 cm.  En cada caso 
 describa la imagen.
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -7293,7 +7154,6 @@ Constantes físicas
 - R = 8,31441 l . at / ºK . mol
 - G = 6,672 . 10-11 N . m2 / kg2
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p47_f1.png]]
 <!--fig:end-->
@@ -7310,7 +7170,6 @@ Constantes físicas
 116. CIUDAD DE MENDOZA, MENDOZA. AZUL.
 In un fornello elettrico le resistenze sono uguali e sono collegate secondo la combinazione rappresentata nella figura. Questa combinazione viene collegata alla rete nei punti 1 e 2 e, dopo un certo tempo, fa bollire 500 g d'acqua. Quanta acqua si può far bollire nello stesso intervallo di tempo se la combinazione delle resistenze del fornello elettrico viene collegata alla rete nei punti 1 e 3? La temperatura iniziale dell'acqua è la stessa in entrambi i casi. Si trascurano le perdite termiche. Costanti fisiche: g = 9,8 m/s², CeH2O = 1 cal/g·°C, 1 cal = 4,186 J, R = 8,31441 l·at/°K·mol, G = 6,672·10⁻¹¹ N·m²/kg².
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p47_f1.png]]
 <!--fig:end-->
@@ -7325,7 +7184,6 @@ In un fornello elettrico le resistenze sono uguali e sono collegate secondo la c
 
 116. CITY OF MENDOZA, MENDOZA. BLUE.
 In an electric hotplate, the resistors are equal and are connected according to the combination shown in the figure. This combination is connected to the mains at points 1 and 2, causing 500 g of water to boil after a certain time. How much water can be boiled in the same amount of time if the combination of the resistors in the electric hotplate is connected to the mains at points 1 and 3? The initial temperature of the water is the same in both cases. Thermal losses are neglected. Physical constants: g = 9.8 m/s², CeH2O = 1 cal/g·°C, 1 cal = 4.186 J, R = 8.31441 l·at/°K·mol, G = 6.672 × 10⁻¹¹ N·m²/kg²
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p47_f1.png]]
@@ -7458,8 +7316,6 @@ a = 2 m/s2.
 Aplicando las reglas de Kirchoff.
 Determínense las corrientes I1, I2, e I3 en el circuito de la figura:
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7472,8 +7328,6 @@ Determínense las corrientes I1, I2, e I3 en el circuito de la figura:
 119. Giunini, menzogna. - Verdi.
 Applicando le regole di Kirchoff.
 Determina i correnti I1, I2 e I3 nel circuito della figura:
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -7507,8 +7361,6 @@ es 1,3; rodeados de aire, como lo indica la figura.
 Calcular el ángulo con que debe incidir el rayo en la cara AB para que emerja rasante a la cara 
 superior CD.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7524,8 +7376,6 @@ Dato un gioco di vetro, il cui indice di refraczione è di 1,5 e di acqua, il cu
 1,3; circondati da aria, come indicato nella figura.
 Calcolare l'angolo con cui il raggio deve incidere sul viso AB per far emergere rasante sul viso 
 superiore CD.
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]]
@@ -7593,8 +7443,6 @@ Presión atmosférica
 Pa = 1 Atmosférica
 Aceleración de la gravedad
 9,8 m/seg2
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -7699,8 +7547,6 @@ sin importancia de temperatura (*).
 Diámetro de sección de los alambres
 10 mm
 (*) Valores alterados para la resolución del problema.
-
-
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -7907,7 +7753,6 @@ Presión atmosférica
 Pa = 1 Atmosférica
 Aceleración de la gravedad
 9,8 m/seg2
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p51_f1.png]]
@@ -8470,7 +8315,6 @@ aterrizar del otro lado ¿
 
 b) ¿ Cuál es el coeficiente de rozamiento entre el terreno y las cubiertas de la camioneta ¿
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p55_f1.png]]
 <!--fig:end-->
@@ -8491,7 +8335,6 @@ atterrare dall'altra parte?
 
 b) Qual è il coefficiente di attrito tra il terreno e i pneumatici del furgone?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p55_f1.png]]
 <!--fig:end-->
@@ -8510,7 +8353,6 @@ a) What is the minimum centripetal acceleration that the pickup truck must have 
 Land on the other side?
 
 b) What is the coefficient of friction between the ground and the truck's tires?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p55_f1.png]]
@@ -8551,7 +8393,6 @@ instrumentos en la conexión elegida ¿
 c) Explica por qué la resistencia interna del voltímetro y la del amperímetro tienen valores tan 
 dispares.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p55_f1.png]]
 <!--fig:end-->
@@ -8575,7 +8416,6 @@ Strumenti nella connessione scelta ¿ ¿ Di quanto percentualmente varia la cadu
 c) Spiega perché la resistenza interna del voltmetro e quella dell'amperometro hanno valori così
 disparati.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p55_f1.png]]
 <!--fig:end-->
@@ -8597,7 +8437,6 @@ b) By what percentage does the current through resistor R vary due to the presen
 Instruments in the selected connection?? By what percentage does the voltage drop across resistor R vary due to the presence of the instruments in the selected connection??
 c) Explain why the internal resistance of the voltmeter and that of the ammeter have such  values.
 disparate.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p55_f1.png]]
@@ -8800,7 +8639,6 @@ c) ¿Cuánto marcará A1 cuando las tres llaves están cerradas?
 R3 = 5 Ω
 R4 = 1 Ω
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p57_f1.png]]
 <!--fig:end-->
@@ -8823,7 +8661,6 @@ Ora, con S1 e S2 chiusi e S3 tenuta aperta, il voltmetro V indica che la differe
 c) Quanto indicherà A1 quando tutte e tre le chiavi sono chiuse?
 R3 = 5 Ω R4 = 1 Ω
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p57_f1.png]]
 <!--fig:end-->
@@ -8844,7 +8681,6 @@ b) Decide to replace R2 with another resistor, R3, of unknown value, and finds t
 Now, with S1 and S2 closed and S3 kept open, the voltmeter V indicates that the potential difference is zero. What is the value of R5?
 c) What will A1 read when all three valves are closed?
 R3 = 5 Ω R4 = 1 Ω
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p57_f1.png]]
@@ -8950,7 +8786,6 @@ amperímetro.
 b) Cuál es la lectura del amperímetro.
 c) Qué cantidad de calor disipa la resistencia R3 en 10 segundos.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p58_f1.png]]
 <!--fig:end-->
@@ -8971,7 +8806,6 @@ amperometro.
 b) Qual è la lettura dell'amperometro?
 c) Quanta quantità di calore dissipa la resistenza R3 in 10 secondi.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p58_f1.png]]
 <!--fig:end-->
@@ -8990,7 +8824,6 @@ a) The equivalent resistance. Neglect the internal resistance of the cells and o
 ammeter.
 b) What is the ammeter reading?
 c) What quantity of heat is dissipated by resistor R3 in 10 seconds?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p58_f1.png]]
@@ -9083,7 +8916,6 @@ c) Determina el valor del trabajo mecánico necesario para trasladar la bolilla 
 hasta el punto C? Fundamenta tu respuesta.
 d) Calcular el valor de la velocidad inicial, v0, con que es lanzada la bolilla.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p59_f1.png]]
 <!--fig:end-->
@@ -9105,7 +8937,6 @@ c) Determina il valore del lavoro meccanico necessario per spostare la biglia da
 Fino al punto C? Motiva la tua risposta.
 d) Calcolare il valore della velocità iniziale, v0, con cui viene lanciata la biglia.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p59_f1.png]]
 <!--fig:end-->
@@ -9125,7 +8956,6 @@ b) In which of them is the mechanical energy greater? Why?
 c) Determine the value of the mechanical work required to move the ball from point A
 Up to point C? Justify your answer.
 d) Calculate the value of the initial velocity, v0, with which the ball is launched.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p59_f1.png]]
@@ -9154,7 +8984,6 @@ b) Si se conecta un amperímetro en el conductor que pasa por el punto A y simul
 conecta un voltímetro en el conductor que pasa por el punto B, ¿qué valor de intensidad de corriente 
 y de diferencia de potencial indicarán en sus respectivas escalas?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p59_f1.png]]
 <!--fig:end-->
@@ -9175,7 +9004,6 @@ Dimostra la tua affermazione.
 b) Se si collega un amperometro al conduttore che passa per il punto A e simultaneamente si
 Collega un voltmetro al conduttore che passa per il punto B: quale valore di intensità di corrente e quale valore di differenza di potenziale indicheranno sulle rispettive scale?
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p59_f1.png]]
 <!--fig:end-->
@@ -9194,7 +9022,6 @@ a) If the current intensity IT is greater when the circuit is opened at point A 
 Demonstrate your claim.
 b) If an ammeter is connected in the conductor that passes through point A and simultaneously a
 Connect a voltmeter to the conductor that passes through point B—what values of current and potential difference will it indicate on its respective scales?
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p59_f1.png]]
@@ -9300,7 +9127,6 @@ V0
 =
 4. A partir de las mediciones determinar la incerteza en v0
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p60_f1.png]]
 <!--fig:end-->
@@ -9323,7 +9149,6 @@ con un certo angolo β
 # carta bianca liscia
 Supponendo che non ci sia attrito: 1. Tracciare l'asse verticale con la pallina. 2. Determinare β con la sua incertezza. Specificare il metodo utilizzato. 3. Verificare le leggi del moto a partire dai valori di X e Y misurati dalla traccia, sapendo che ) tg X Y ( 2 sen . g cos x V0 β − α β = 4. A partire dalle misurazioni, determinare l'incertezza su v0.
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p60_f1.png]]
 <!--fig:end-->
@@ -9344,7 +9169,6 @@ at a certain angle β
 # carbon paper
 # smooth white paper
 Assuming there is no friction: 1. Draw the vertical axis using the small ball. 2. Determine β with its uncertainty. Specify the method used. 3. Verify the laws of motion from the X and Y values measured by the trace, knowing that V0 = g (2 sen β − α) cos β / tg(X,Y). 4. Based on the measurements, determine the uncertainty in v0.
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p60_f1.png]]
@@ -9625,7 +9449,6 @@ cables para conexiones
 1 diodo
 NOTA: Recuerda que las especificaciones recién se piden en el punto c).
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p61_f1.png]]
 <!--fig:end-->
@@ -9648,7 +9471,6 @@ b) Realizzare il circuito formato da detti elementi.
 c) Fornire le caratteristiche specifiche di ciascun elemento presente all'interno della scatola.
 Materiali: 1 scatola nera con tre morsetti: rosso, celeste e nero. 1 alimentatore a corrente continua, 2 multimetri, cavi per i collegamenti, 1 resistore da 115 kΩ, 1 resistore da 10 kΩ, 1 resistore da 1 MΩ, 1 condensatore da 47 µF, 1 diodo. NOTA: Ricorda che le specifiche vengono richieste solo al punto c).
 
-
 <!--fig:start-->
 ![[cuadernillo_1997_p61_f1.png]]
 <!--fig:end-->
@@ -9669,7 +9491,6 @@ Measurements taken.
 b) Form the circuit constituted by said elements.
 c) Provide the specific characteristics of each element inside the box.
 Materials: 1 black box with three terminals: red, light blue, and black. 1 DC power supply, 2 multimeters, connection cables, 1 115 kΩ resistor, 1 10 kΩ resistor, 1 1 MΩ resistor, 1 47 µF capacitor, 1 diode. NOTE: Remember that the specifications are only requested in point c).
-
 
 <!--fig:start-->
 ![[cuadernillo_1997_p61_f1.png]]

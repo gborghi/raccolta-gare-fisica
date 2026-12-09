@@ -155,8 +155,6 @@ b) I fotoelettroni emergono da $C$ con griglie $G1$ e $G2$, che hanno aperture, 
 *Figure 3.3 e 3.4 — tracce di tensione $V$ in funzione del tempo $t/\mu\text{s}$ osservate sul CRO.*
 <!--fig:end-->
 
-
-
 c) Il monitor della fotoemissione fra $C$ e il display finale della griglia $G2$ è determinato solamente dal potenziale sulla griglia. Quando $G1$ e $G2$ sono a $+1{,}00\ \text{V}$:
   - (i) Disegnare un grafico del campo elettrico $V$, contro la distanza $x$, lungo il tubo da $C$ fino all'estremità di $G2$.
   - (ii) Disegnare l'energia cinetica di un fotoelettrone fra $G1$ e $G2$.
@@ -194,8 +192,6 @@ b) The photoelectrons emerge from $C$ with grids $G1$ and $G2$, which have apert
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p5_f3.png]]
 *Figures 3.3 and 3.4 — $V$ stress traces as a function of time $t/\mu\text{s}$ observed on the CRO.*
 <!--fig:end-->
-
-
 
 c) The photoemission monitor between $C$ and the final grid display $G2$ is determined solely by the potential on the grid. When $G1$ and $G2$ are at $+1{,}00\ \text{V}$:
 - (i) Draw a graph of the electric field $V$ versus distance $x$ along the tube from $C$ to the end of $G2$.
@@ -458,7 +454,6 @@ c) Un radiotelescopio ha due antenne a $50\ \text{m}$ apart su una linea est-ove
 *Figura 8.2 — ampiezza/intensità $I$ del segnale ricevuto in funzione del tempo $t$.*
 <!--fig:end-->
 
-
 d) Un impulso è un evento di neutroni stellari adiacenti che cambiano l'indice di rifrazione fra punti adiacenti. Come si può rilevare otticamente tale nube? Quando una nube di neutroni adiacenti passa di fronte alla stella, l'indice di rifrazione cambia. Come può un osservatore rilevare tale nube?
 
 **Topic:** [[Wave Optics]], [[Astrophysics]]
@@ -490,7 +485,6 @@ c) A radio telescope has two antennas $50\ \text{m}$ apart on an east-west line.
 ![[_attachments/BPhO_Paper2_2003_QP/BPhO_Paper2_2003_QP_p10_f2.png]]
 *Figure 8.2 — amplitude/intensity $I$ of the received signal as a function of time $t$.*
 <!--fig:end-->
-
 
 d) A pulse is an event involving adjacent stellar neutrons that change the refractive index between adjacent points. How can such a cloud be detected optically? When a cloud of adjacent neutrons passes in front of the star, the refractive index changes. How can an observer detect such a cloud?
 

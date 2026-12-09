@@ -234,7 +234,6 @@ Due palle identiche $A$ e $B$, ciascuna di massa $m$, sono unite da una molla pr
 *Figura 4.1 — palle $A$ e $B$ (massa $m$) collegate da una molla, palla $C$ (massa $M$) in arrivo con velocità $V_0$*
 <!--fig:end-->
 
-
 a)
 - (i) Scrivere le equazioni di energia e quantità di moto per l'urto in cui, immediatamente dopo l'impatto, le velocità delle palle sono $V_A$, $V_B$ e $V_C$ nella direzione di $V_0$.
 - (ii) Verificare, sostituendo nelle equazioni, che ci sono due soluzioni:
@@ -261,7 +260,6 @@ Two identical balls $A$ and $B$, each of mass $m$, are connected by a massless s
 ![[_attachments/BPhO_Paper2_2006_QP/BPhO_Paper2_2006_QP_p8_f5.png]]
 *Figure 4.1 — balls $A$ and $B$ (mass $m$) connected by a spring, ball $C$ (mass $M$) approaching with velocity $V_0$*
 <!--fig:end-->
-
 
 a)
 - (i) Write the energy and momentum equations for the collision in which, immediately after the impact, the velocities of the balls are $V_A$, $V_B$, and $V_C$ in the direction of $V_0$.

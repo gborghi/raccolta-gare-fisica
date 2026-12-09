@@ -111,7 +111,6 @@ Si la energía total de cuerpo sigue siendo $30\ \text{J}$, pero ahora entre $x 
 una fuerza de rozamiento tal que el cuerpo pierde energía a razón de $2\ \text{J/m}$:
 e) ¿Cuál es el punto de retorno del cuerpo?
 
-
 <!--fig:start-->
 ![[_attachments/2017_1ra_prueba_preparatoria/2017_1ra_prueba_preparatoria_p3_f1.png]]
 *energia potenziale V(x) vs posizione*
@@ -145,7 +144,6 @@ d) Passando per $x = 10\ \text{m}$, il corpo perde improvvisamente $9\ \text{J}$
 Giustifichi il moto che il corpo compirà. Se l'energia totale del corpo rimane $30\ \text{J}$, ma ora tra $x = 0\ \text{m}$ e $x = 20\ \text{m}$ esiste una forza di attrito tale che il corpo perde energia al tasso di $2\ \text{J/m}$:
 e) Qual è il punto di ritorno del corpo?
 
-
 <!--fig:start-->
 ![[_attachments/2017_1ra_prueba_preparatoria/2017_1ra_prueba_preparatoria_p3_f1.png]]
 *energia potenziale V(x) in funzione della posizione*
@@ -177,7 +175,6 @@ This position is a turning point.
 d) When passing through $x = 10\ \text{m}$, the body suddenly loses $9\ \text{J}$ of energy. Describe
 and justify the motion that the body will undergo. If the total energy of the body remains $30\ \text{J}$, but now, between $x = 0\ \text{m}$ and $x = 20\ \text{m}$, there is a frictional force such that the body loses energy at a rate of $2\ \text{J/m}$:
 e) What is the body's point of return?
-
 
 <!--fig:start-->
 ![[_attachments/2017_1ra_prueba_preparatoria/2017_1ra_prueba_preparatoria_p3_f1.png]]
@@ -550,7 +547,6 @@ Cuerpo C
 
 b) Cuerpos
 
-
 <!--fig:start-->
 ![[_attachments/2017_1ra_prueba_preparatoria/2017_1ra_prueba_preparatoria_p4_f2.png]]
 *sistema carrucole corpi A B C*
@@ -850,7 +846,6 @@ Corpo B
 
 b) Corpi
 
-
 <!--fig:start-->
 ![[_attachments/2017_1ra_prueba_preparatoria/2017_1ra_prueba_preparatoria_p4_f2.png]]
 *sistema di pulegge corpi A B C*
@@ -1148,7 +1143,6 @@ Body B
 : Tension of string 2 over C. : Weight of C.
 
 b) Bodies
-
 
 <!--fig:start-->
 ![[_attachments/2017_1ra_prueba_preparatoria/2017_1ra_prueba_preparatoria_p4_f2.png]]

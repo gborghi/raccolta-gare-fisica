@@ -477,7 +477,6 @@ Consider a proton $p$, initially at rest, that is struck by a photon $\gamma$ wi
 
 Una palla da tennis e una palla da biliardo scendono su una guida come in figura. La guida ha altezza $h = 2\ \mathrm{m}$ e nel suo punto più basso è orizzontale, a una altezza $h$ rispetto al pavimento. Si assuma che l'attrito fra la guida e le due sfere sia sufficiente a permettere a entrambe di rotolare senza strisciare. Le due sfere toccano il suolo in punti diversi: quanto vale la distanza tra di essi?
 
-
 **Unità di misura:** m. **Precisione richiesta:** 30.0%.
 
 <!--fig:start-->
@@ -498,7 +497,6 @@ Una palla da tennis e una palla da biliardo scendono su una guida come in figura
 **Rolling on the wheel**
 
 A tennis ball and a pool ball come down on a guide as shown. The height of the wheel is $h = 2\ \mathrm{m}$ and at its lowest point it is horizontal, at a height $h$ from the floor. The friction between the handlebar and the two spheres is assumed to be sufficient to allow both to roll without cracking. The two spheres touch the ground at different points: what is the distance between them?
-
 
 The following is the list of the measurement units: The following information is provided:
 

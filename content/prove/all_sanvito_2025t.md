@@ -93,7 +93,6 @@ The following is the list of the measurement units: The following information is
 
 Cinque resistori sono collegati tra loro in modo da costituire gli spigoli di un tetraedro come in figura, dove $R_1 = 1\ \Omega$, $R_2 = 2\ \Omega$ e $R_3 = 3\ \Omega$. Se agli estremi di $R_1$ viene collegato un generatore da $10\ \text{V}$ in serie con un amperometro, quanto vale la corrente misurata da quest'ultimo?
 
-
 *Unità di misura:* A. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -114,7 +113,6 @@ Cinque resistori sono collegati tra loro in modo da costituire gli spigoli di un
 **Very strong tetrahedron**
 
 Five resistors are connected to each other to form the tips of a tetrahedron as shown in Figure 1, where $R_1 = 1\ \Omega$, $R_2 = 2\ \Omega$ and $R_3 = 3\ \Omega$. If at the ends of $R_1$ a serial $10\ \text{V}$ generator is connected with an ampere, what is the current measured by the ampere?
-
 
 The following is the list of the measurement units: The following information is provided:
 
@@ -141,7 +139,6 @@ The following is the list of the measurement units: The following information is
 **Gioco di rimbalzi**
 
 Antonio vuole lanciare una palla di gomma a Bruno, che abita tre piani sotto di lui. Quindi decide di sfruttare la parete del palazzo accanto, parallela a quella del suo palazzo e distante $4.3\ \text{m}$ da essa. La configurazione è schematizzata in figura, dove la finestra $A$ è quella di Antonio, mentre la finestra $B$ è quella di Bruno. Le finestre sono alte $120\ \text{cm}$ e le quote dei davanzali di $A$ e $B$ differiscono di $8.35\ \text{m}$. Tenendo conto che sulla parete di fronte è presente una terza finestra $C$, anch'essa aperta, posta $2.75\ \text{m}$ più in basso di $A$ e di uguali dimensioni, quanto vale il minimo valore del modulo della velocità di lancio per cui la palla riesce a entrare in casa di Bruno? La palla deve essere lanciata dal davanzale della finestra e in direzione orizzontale. Gli urti con le pareti si possono considerare perfettamente elastici.
-
 
 *Unità di misura:* m/s. *Precisione richiesta:* 0.5%.
 
@@ -234,7 +231,6 @@ The following is the list of the measurement units: The following information is
 
 Un cilindro di raggio di base $r$ viene posto su due blocchi cubici identici di lato $l$ e massa $m$, a distanza $d = r$ l'uno dall'altro, come illustrato in figura. Tra i cubi e il pavimento c'è attrito, mentre il cilindro non risente di alcun attrito. Con sorpresa, si nota che il sistema rimane in equilibrio qualsiasi sia la massa $M$ del cilindro. Qual è il minimo valore del coefficiente di attrito statico tra i cubi e il pavimento che rende possibile ciò?
 
-
 *Unità di misura:* adimensionale. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -281,7 +277,6 @@ A cylinder with base radius $r$ is placed on two identical cubic blocks with sid
 
 In figura è illustrata una schematizzazione della *fontana di Erone*, dispositivo ideato dal famoso inventore alessandrino attorno al II secolo d.C. Il vano posto in alto è aperto superiormente e comunica con quello inferiore tramite due sottili condotti verticali, di sezioni trascurabili rispetto a quelle dei contenitori. Le distanze tra le estremità inferiori dei condotti e il fondo del vano inferiore sono molto piccole in confronto alle altezze indicate in figura. Le regioni indicate con $A$, $B$ e $C$ contengono acqua, mentre $D$ contiene aria a pressione leggermente maggiore di quella atmosferica. In un certo momento, le altezze schematizzate in figura valgono $h_1 = 38.5\ \text{cm}$, $h_2 = 3.3\ \text{cm}$ e $h_3 = 12.7\ \text{cm}$ e, nei condotti verticali, la velocità di salita risulta inferiore del $7\%$ rispetto alla velocità di discesa. Trascurando gli effetti dovuti alla viscosità dell'acqua, quanto vale l'altezza $h$ del getto d'acqua in quel momento?
 
-
 *Unità di misura:* m. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -302,7 +297,6 @@ In figura è illustrata una schematizzazione della *fontana di Erone*, dispositi
 **Hero's Fountain**
 
 The figure illustrates a schematic representation of *Hero's Fountain*, a device devised by the famous Alexandrian inventor around the 2nd century AD. The chamber located at the top is open at the top and communicates with the lower chamber via two narrow vertical conduits whose cross-sections are negligible compared with those of the containers. The distances between the lower ends of the conduits and the bottom of the lower chamber are very small compared with the heights indicated in the figure. The regions marked $A$, $B$, and $C$ contain water, whereas $D$ contains air at a pressure slightly greater than atmospheric pressure. At a certain moment, the heights shown schematically in the figure are $h_1 = 38.5\ \text{cm}$, $h_2 = 3.3\ \text{cm}$, and $h_3 = 12.7\ \text{cm}$, and in the vertical conduits the upward velocity is $7\%$ lower than the downward velocity. Ignoring the effects due to the viscosity of water, what is the value of the height $h$ of the water jet at that moment?
-
 
 *Unit of measurement:* m. *Required precision:* 0.5%.
 
@@ -459,7 +453,6 @@ The following is the list of the measurement units: The following information is
 
 In un dato sistema di riferimento inerziale, due particelle relativistiche si muovono di moto rettilineo uniforme. La prima ha velocità $0.43\,c$, dove $c$ è la velocità della luce, diretta come l'asse $y$, mentre la seconda si muove a velocità $0.27\,c$ lungo una direzione inclinata di $\phi = 42°$ rispetto alla prima, come schematizzato in figura. Che velocità dovrebbe avere un osservatore $O'$, in moto lungo l'asse $x$, affinché possa vedere le due particelle muoversi su rette parallele tra di loro? Fornire la risposta in unità della velocità della luce $c$.
 
-
 *Unità di misura:* adimensionale. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -480,7 +473,6 @@ In un dato sistema di riferimento inerziale, due particelle relativistiche si mu
 Everyone in a line
 
 In a given inertial reference frame, two relativistic particles move with uniform rectilinear motion. The first has a velocity of $0.43\,c$, where $c$ is the speed of light and the velocity is directed along the $y$ axis, while the second moves with a velocity of $0.27\,c$ along a direction inclined by $\phi = 42°$ relative to that of the first, as schematically shown in the figure. What velocity should an observer $O'$, moving along the $x$ axis, have in order to be able to see the two particles moving along lines parallel to each other? Provide the answer in units of the speed of light $c$.
-
 
 *Unit of measurement:* dimensionless. *Required precision:* 0.5%.
 
@@ -508,7 +500,6 @@ In a given inertial reference frame, two relativistic particles move with unifor
 
 Dal bocchettone di un pozzo artesiano, avente apertura circolare di raggio $7.5\ \text{mm}$, fuoriesce un flusso d'acqua di portata di $5.4\ \text{l/min}$. Vogliamo porre sotto il rubinetto una rete a maglie quadrate, di lato $6\ \text{mm}$, che non disturbi il flusso dell'acqua, come schematizzato in figura. Assumendo trascurabili la resistenza dell'aria e la viscosità dell'acqua, quanto vale la minima distanza verticale che deve esserci tra la bocca del rubinetto e la griglia?
 
-
 *Unità di misura:* m. *Precisione richiesta:* 0.5%.
 
 <!--fig:start-->
@@ -533,7 +524,6 @@ Dal bocchettone di un pozzo artesiano, avente apertura circolare di raggio $7.5\
 In the area of San Vito
 
 From the mouth of an artesian well, which has a circular opening of radius $7.5\ \text{mm}$, a flow of water with a discharge rate of $5.4\ \text{l/min}$ emerges. We want to place a square-mesh screen, with side length $6\ \text{mm}$, under the tap in such a way that it does not disturb the water flow, as schematically shown in the figure. Assuming that air resistance and water viscosity are negligible, what is the minimum vertical distance that must exist between the tap outlet and the grid?
-
 
 *Unit of measurement:* m. *Required precision:* 0.5%.
 

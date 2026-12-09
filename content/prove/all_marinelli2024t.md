@@ -56,7 +56,6 @@ Unit of measurement: C. Accuracy required: 100.0%.
 
 Un disco di pietra di massa $5.0\,\text{kg}$ e raggio $20\,\text{cm}$ presenta due piccoli pezzi di piombo di massa $20\,\text{g}$ ciascuno, in posizioni diametralmente opposte sulla superficie laterale, come in figura. Il disco, con i piombini solidali, sta ruotando attorno al suo asse con una velocità angolare di $10\,\text{rad/s}$. Se ad un certo istante i piombini si staccano improvvisamente, quale sarà la successiva velocità angolare del solo disco?
 
-
 Unità di misura: rad/s. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -177,7 +176,6 @@ The unit of measurement: J/K. Precision required: 0.5%.
 
 Una sfera cava uniforme ha raggio esterno $R=50\,\text{mm}$, raggio interno $R_{int}=40\,\text{mm}$ e massa $m=500\,\text{g}$, come in figura. Essa rotola senza strisciare lungo un piano inclinato di lunghezza $l=100\,\text{cm}$ e dislivello fra le estremità $h=28\,\text{cm}$; la sfera parte da ferma dall'estremità superiore del piano inclinato. Quale velocità raggiunge alla fine del piano inclinato?
 
-
 Unità di misura: m/s. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -198,7 +196,6 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 The following table shows the number of samples taken:
 
 A uniform hollow sphere has an outer radius $R=50\,\text{mm}$, an inner radius $R_{int}=40\,\text{mm}$ and a mass $m=500\,\text{g}$, as shown in Figure 1. It rolls without cracking along an inclined plane of length $l=100\,\text{cm}$ and height between the ends $h=28\,\text{cm}$; the sphere starts from the upper end of the inclined plane. What speed does it reach at the end of the inclined plane?
-
 
 The following shall be added: Precision required: 0.5%.
 
@@ -226,7 +223,6 @@ The following shall be added: Precision required: 0.5%.
 
 Un corpo di massa $m=40\,\text{g}$ viene sospeso mediante una fune inestensibile, la quale è appoggiata su una puleggia e arrotolata, all'altra estremità, attorno ad un cilindro di massa $M=4.0\,\text{kg}$ e raggio $r=4.0\,\text{cm}$, come in figura. Il cilindro è omogeneo e poggia con una faccia su di un piano orizzontale, sul quale è libero di traslare e ruotare senza attrito. Le masse della fune e della puleggia sono trascurabili. Determinare l'accelerazione del corpo sospeso.
 
-
 Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -244,10 +240,7 @@ Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 
 <div class="qlang-split" data-lang="en"></div>
 
-The following information is provided for in the Annex to this Regulation:
-
 A mass body $m=40\,\text{g}$ is suspended by an inextensible rope, which is supported on a cleaning and rolled, at the other end, around a cylinder of mass $M=4.0\,\text{kg}$ and radius $r=4.0\,\text{cm}$, as shown in Figure 1. The cylinder is homogeneous and rests with one face on a horizontal plane, on which it is free to move and rotate without friction. The mass of rope and cleaning is negligible. Determine the acceleration of the suspended body.
-
 
 The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 
@@ -275,7 +268,6 @@ The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 
 Due moli di gas perfetto biatomico sono usate in una macchina termica per compiere il ciclo termodinamico rappresentato nel diagramma $T-S$ in figura. Si calcoli il rendimento di questo ciclo, sapendo che $T_1=\tfrac{1}{2}T_2=400\,\text{K}$, $S_1=\tfrac{1}{2}S_2=300\,\text{J/K}$.
 
-
 Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -296,7 +288,6 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 Improbable Transformation
 
 Two moles of diatomic ideal gas are used in a heat engine to undergo the thermodynamic cycle shown in diagram $T-S$ in the figure. Calculate the efficiency of this cycle, given that $T_1=\tfrac{1}{2}T_2=400\,\text{K}$, $S_1=\tfrac{1}{2}S_2=300\,\text{J/K}$.
-
 
 Unit of measurement: dimensionless. Required precision: 0.5%.
 
@@ -361,7 +352,6 @@ Unit of measurement: m. Precision required: 0.5%.
 
 Un semicilindro di vetro, avente raggio $r=5.0\,\text{cm}$ e indice di rifrazione $n=1.52$, è appoggiato con una delle sue facce semicircolari su un piano. Il centro della faccia è incernierato ad un punto del piano e non può muoversi; tuttavia, il semicilindro è libero di ruotare di qualunque angolo attorno al proprio asse, come in figura. Un raggio laser, radente al piano, viene puntato verso il centro della faccia. Ruotando il semicilindro, il raggio uscente da esso cambia direzione. Si osserva tuttavia che, comunque si orienti il semicilindro, la direzione del raggio uscente non è mai contenuta all'interno di un certo angolo $\beta$ con vertice nell'asse. Quanto vale $\beta$?
 
-
 Unità di misura: °. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -382,7 +372,6 @@ Unità di misura: °. Precisione richiesta: 0.5%.
 Glass semicylinder
 
 A glass semicylinder with radius $r=5.0\,\text{cm}$ and refractive index $n=1.52$ rests with one of its semicircular faces on a plane. The center of the face is hinged to a point on the plane and cannot move; however, the semicylinder is free to rotate through any angle about its own axis, as shown in the figure. A laser beam, grazing the plane, is directed toward the center of the face. By rotating the semicylinder, the direction of the beam emerging from it changes. It is observed, however, that regardless of how the semicylinder is oriented, the direction of the emerging beam is never contained within a certain angle $\beta$ having its vertex at the axis. What is the value of $\beta$?
-
 
 Unit of measurement: °. Required precision: 0.5%.
 
@@ -410,7 +399,6 @@ Unit of measurement: °. Required precision: 0.5%.
 
 Ognuno dei tre strati del sistema in figura trasmette il $70\%$ della luce incidente, ne riflette il $20\%$ e ne assorbe il $10\%$. Questo comportamento non dipende dalla direzione di provenienza del raggio incidente. Quanta percentuale di luce riesce a passare attraverso tutti e tre gli strati? Si risponda con la percentuale, ovvero un numero reale compreso fra $0$ e $100$.
 
-
 Unità di misura: %. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -435,7 +423,6 @@ Unità di misura: %. Precisione richiesta: 0.5%.
 Multiple windows
 
 Each of the three layers of the system shown in the figure transmits the $70\%$ of the incident light, reflects the $20\%$ thereof, and absorbs the $10\%$ thereof. This behavior does not depend on the direction from which the incident ray comes. What percentage of the light manages to pass through all three layers? Answer with the percentage, that is, a real number between $0$ and $100$.
-
 
 Unit of measurement: %. Required precision: 0.5%.
 

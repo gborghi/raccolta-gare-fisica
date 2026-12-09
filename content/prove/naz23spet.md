@@ -1,5 +1,5 @@
 ---
-title: OII 2023 Nazionale Sperimentale
+title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
@@ -9,7 +9,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="OII 2023 Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/circuits,topic/geometric-optics,topic/electromagnetism,argomento/elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="OII Nazionale Sperimentale — Problema 1" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/multi,topic/circuits,topic/geometric-optics,topic/electromagnetism,argomento/elettromagnetismo,object/resistor"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -251,7 +251,7 @@ Q.1 [40 pts] By adjusting the potentiometer, take measurements of the current i 
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="OII 2023 Nazionale Sperimentale — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="OII Nazionale Sperimentale — Problema 2" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -295,7 +295,7 @@ Q.2 [72 pts] Design and describe a protocol suitable for verifying the validity 
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="OII 2023 Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="OII Nazionale Sperimentale — Problema 3" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -338,7 +338,7 @@ The LED.
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="OII 2023 Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="OII Nazionale Sperimentale — Problema 4" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -373,7 +373,7 @@ Q.4 [12 pts] For each value of P calculated earlier, calculate the corresponding
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="OII 2023 Nazionale Sperimentale — Problema 5" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="OII Nazionale Sperimentale — Problema 5" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
@@ -406,7 +406,7 @@ Q.5 [34 pts] Construct a graph to verify whether the empirical equation $\Phi$ =
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="OII 2023 Nazionale Sperimentale — Problema 6" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="OII Nazionale Sperimentale — Problema 6" data-tags="nazione/italia,tipo-gara/individuale,livello/nazionale,difficolta/4,multidisciplina/bi,topic/circuits,topic/geometric-optics,argomento/elettromagnetismo,object/resistor"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 

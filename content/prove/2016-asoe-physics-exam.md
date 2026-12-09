@@ -285,7 +285,6 @@ which of the five graphs below (labelled a. to e. beneath each graph) correctly
 gives the mechanical energy $E_\text{mech}$ of the Earth-ball system as a function of
 the altitude y of the ball?
 
-
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p4_f1.png]]
 *cinque grafici energia-altitudine per palla*
@@ -301,7 +300,6 @@ the altitude y of the ball?
 <div class="qlang-split" data-lang="it"></div>
 
 Domanda 7 Una palla viene tenuta a un'altezza H sopra il pavimento, come illustrato nello schema a destra. Poi viene lasciata andare e cade sul pavimento. Se si può trascurare la resistenza dell'aria, quale dei cinque grafici sottostanti (contrassegnati con a.–e. sotto ciascun grafico) rappresenta correttamente l'energia meccanica $E_\text{mech}$ del sistema Terra-palla in funzione dell'altitudine y della palla?
-
 
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p4_f1.png]]
@@ -638,7 +636,6 @@ e) Joshua decides to practice a different turn. He skis down the same hill and t
 skis by $45^\circ$ and then keeps them pointing in the same direction. Draw a diagram of his path on
 p. 7 of the answer booklet. Please point out any important features of the path.
 
-
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p9_f2.png]]
 *Emily scende pendio con schema snowplow*
@@ -664,7 +661,6 @@ d) Joshua scia giù per il pendio con gli sci rivolti verso valle e all'improvvi
 Stanno indicando in direzione trasversale al pendio. (i) Disegna uno schema che mostri il percorso di Joshua dopo che ha girato gli sci, sullo schema a p. 7 del libretto delle risposte. (ii) Spiega brevemente il tuo ragionamento. Nota: un altro schema potrebbe aiutare la tua spiegazione.
 e) Joshua decide di provare una virata diversa. Scia giù per lo stesso pendio e poi gira improvvisamente il suo
 Sci per mezzo di $45^\circ$ e poi li mantiene orientati nella stessa direzione. Disegna uno schema del suo percorso a p. 7 del libretto delle risposte. Indica, per favore, le caratteristiche importanti del percorso.
-
 
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p9_f2.png]]
@@ -706,7 +702,6 @@ f) The graphed data points do not lie exactly on the line of best fit. Suggest t
 why this may be so and give a detailed but concise explanation of the reasons for your suggestions
 in the allocated space on p. 9 of the answer booklet.
 
-
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p10_f3.png]]
 *fotografia metronomo con scala tempi*
@@ -730,7 +725,6 @@ I punti non sono riportati correttamente sul grafico. (i) Completa il grafico ag
 d) Calcola la pendenza del grafico e spiega quali informazioni essa fornisce sul metronomo.
 e) Qual è il tempo più basso a cui si potrebbe impostare il metronomo? Spiega il tuo ragionamento.
 f) I punti dati rappresentati nel grafico non giacciono esattamente sulla retta di miglior adattamento. Suggerisci le ragioni più probabili per cui ciò può verificarsi e fornisci, nello spazio assegnato a p. 9 del libretto delle risposte, una spiegazione dettagliata ma concisa delle ragioni alla base dei tuoi suggerimenti.
-
 
 <!--fig:start-->
 ![[_attachments/2016-asoe-physics-exam/2016-asoe-physics-exam_p10_f3.png]]

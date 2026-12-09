@@ -101,8 +101,6 @@ c) Repitió la experiencia esperando el tiempo calculado en el punto b) y midió
 d) A partir de los valores de $R$ medidos en el punto anterior, calcule ahora el tiempo exacto que hay que esperar para elevar la temperatura del agua de 20°C a 80°C, suponiendo que en cada momento la temperatura del agua es igual a la temperatura de la resistencia del calentador.
 DATOS: La densidad del agua se puede suponer constante con la temperatura e igual a 1 g/cm$^3$; 1 cal = 4.2 J.
 
-
-
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -120,8 +118,6 @@ b) Grande fu la sorpresa quando dopo il tempo calcolato verificò che la tempera
 c) Ripeti l'esperienza aspettando il tempo calcolato al punto b) e misura la temperatura dell'acqua ottenendo di nuovo un valore inferiore a 80°C. Poiché aveva già osservato cambiamenti nella resistenza del riscaldatore con la temperatura, decise di effettuare un maggior numero di misurazioni, a parti di 20°C, aumentando la temperatura in piccoli salti e ottenne che la resistenza variava con la temperatura secondo la legge mostrata nel grafico. In questo stesso grafico, rappresenta i valori della resistenza a temperatura, utilizzati nei punti a) e b).
 d) Sulla base dei valori di $R$ misurati nel punto precedente, calcola ora il tempo preciso da aspettare per elevare la temperatura dell'acqua da 20°C a 80°C, supponendo che ogni momento la temperatura dell'acqua sia uguale alla temperatura della resistenza del riscaldatore.
 DATI: La densità dell'acqua può essere presunta costante con la temperatura ed è pari a 1 g/cm$^3$; 1 cal = 4.2 J.
-
-
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Curve Fitting (metodo)|Curve Fitting]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -369,8 +365,6 @@ A stone weighing 20 Gr. is thrown with a sling (gomera). If the elastic force of
 
 El sistema mostrado se compone de una prensa hidráulica, con las secciones dadas, y una palanca, con la longitud de brazos indicada respecto al punto de apoyo. ¿Qué fuerza se debe aplicar en el extremo A de la figura para equilibrar el cuerpo de 800 kgf? ¿Cuál es el sentido de la fuerza aplicada en A? (figura, secciones 100 cm$^2$ y 16 cm$^2$, brazos 0,5 m y 2 m)
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -383,8 +377,6 @@ El sistema mostrado se compone de una prensa hidráulica, con las secciones dada
 **Local 3 - Mar del Plata (Prensa idraulica e leva)**
 
 Il sistema mostrato è composto da una stampa idraulica, con le sezioni indicate, e da una leva, con la lunghezza degli bracci indicata rispetto al punto di supporto. Qual è la forza da applicare all'estremità A della figura per bilanciare il corpo di 800 kgf? Qual è il senso della forza applicata a A? (figura, sezioni 100 cm$^2$ e 16 cm$^2$, braccia 0,5 m e 2 m)
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Rigid Body Statics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -525,7 +517,6 @@ HALLAR:
 1) la aceleración del sistema
 2) la tensión en la cuerda (figura, angulos 30° y 60°)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p07_f1.png]]
 <!--fig:end-->
@@ -543,7 +534,6 @@ HALLAR:
 
 I corpi 1 e 2, di masse 20 kg e 10 kg, sono uniti da una fune inestensibile sul piano inclinato della figura. Il coefficiente di attrito cinetico tra i corpi e il piano è 0,3. Una forza di 700 N viene applicata al corpo 1 in direzione parallela al piano, come mostrato nella figura. DETERMINARE: 1) l'accelerazione del sistema; 2) la tensione nella fune (figura, angoli 30° e 60°)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p07_f1.png]]
 <!--fig:end-->
@@ -559,7 +549,6 @@ I corpi 1 e 2, di masse 20 kg e 10 kg, sono uniti da una fune inestensibile sul 
 **Local 6 - General Pico (Two-body rope on an inclined plane)**
 
 Bodies 1 and 2, with masses of 20 kg and 10 kg, are connected by an inextensible rope on the inclined plane shown in the figure. The kinetic friction coefficient between the bodies and the plane is 0.3. A force of 700 N is applied to body 1 in a direction parallel to the plane, as shown in the figure. FIND: 1) the acceleration of the system; 2) the tension in the rope (figure, angles 30° and 60°)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p07_f1.png]]
@@ -586,7 +575,6 @@ Si en todas las superficies el coeficiente de rozamiento es 0,1 y se desprecia l
 a) La velocidad con que llega a comenzar a ascender por el plano.
 b) La distancia R que alcanza.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p07_f1.png]]
 <!--fig:end-->
@@ -607,7 +595,6 @@ Se su tutte le superfici il coefficiente di ruggine è 0,1 e si disprezza la fri
 a) La velocità con cui si inizia a salire per piano.
 b) La distanza raggiunta R.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p07_f1.png]]
 <!--fig:end-->
@@ -625,7 +612,6 @@ b) La distanza raggiunta R.
 A body with a mass of 1 kg is at rest on a horizontal surface, compressing a spring with a constant of 1000 N/m by 0.1 m. At that moment, it is 2.1 m from the base of the inclined plane of 37°, which has a slope and a height of 2 m. When the body is released, it moves along the horizontal surface, ascends the inclined plane, and falls behind it at a distance R from the vertical wall. If the coefficient of friction is 0.1 on all surfaces and air friction is neglected, calculate:
 a) The speed at which it begins to ascend along the plane.
 b) The distance R it reaches.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p07_f1.png]]
@@ -748,7 +734,6 @@ The driver of a vehicle traveling at 108 km/h sees a fallen tree on the road 100
 
 Para el sistema de la figura obtener una expresion para calcular la aceleración de cada una de las masas y las tensiones de las cuerdas. (figura: m1, m2, m3). NOTA: Se considera que los hilos son inextensibles y que la masa de las poleas es despreciable.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p08_f1.png]]
 <!--fig:end-->
@@ -766,7 +751,6 @@ Para el sistema de la figura obtener una expresion para calcular la aceleración
 
 Per il sistema della figura ottenere un'espressione per calcolare l'accelerazione di ciascuna delle masse e le tensioni delle corde. (Figura: m1, m2, m3). NOTA: I fili sono considerati estensibili e la massa delle pollice è disprezzabile.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p08_f1.png]]
 <!--fig:end-->
@@ -782,7 +766,6 @@ Per il sistema della figura ottenere un'espressione per calcolare l'accelerazion
 **Local 10 - Florida (Pulley System, Acceleration)**
 
 For the system shown in the figure, derive an expression for calculating the acceleration of each mass and the tensions in the ropes. (Figure: m1, m2, m3). NOTE: The strings are assumed to be inextensible, and the mass of the pulleys is considered negligible.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p08_f1.png]]
@@ -896,7 +879,6 @@ Pablo hangs a 2 kg block from the ceiling of the elevator, and from the bottom o
 
 Sobre una barra de peso despreciable y 100 cm de longitud actuan las cinco fuerzas representadas en la figura. Hallar gráfica y analíticamente la equilibrante del sistema y su punto de aplicación. (figura con fuerzas, 60 cm)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
 <!--fig:end-->
@@ -914,7 +896,6 @@ Sobre una barra de peso despreciable y 100 cm de longitud actuan las cinco fuerz
 
 Su una barra di peso sconsiderato e di 100 cm di lunghezza agiscono le cinque forze rappresentate nella figura. Trovare graficamente e analiticamente l'equilibrio del sistema e il suo punto di applicazione. (figura con forze, 60 cm)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
 <!--fig:end-->
@@ -930,7 +911,6 @@ Su una barra di peso sconsiderato e di 100 cm di lunghezza agiscono le cinque fo
 **Local 13 - Dolores (Five Forces, Balance)**
 
 On a weightless bar 100 cm long, the five forces shown in the figure act. Find, graphically and analytically, the resultant force of the system and its point of application. (figure showing forces, 60 cm)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
@@ -954,7 +934,6 @@ On a weightless bar 100 cm long, the five forces shown in the figure act. Find, 
 
 De acuerdo al gráfico, calcular la incógnita. (figura: gráfico v/t, V(0)=? hasta V(8)=20 m/s)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
 <!--fig:end-->
@@ -971,7 +950,6 @@ De acuerdo al gráfico, calcular la incógnita. (figura: gráfico v/t, V(0)=? ha
 **Local 14 - San Nicolas (Grafico, ritrovare incognita)**
 
 Secondo il grafico, calcolare l'incognito. (Figura: grafico v/t, V(0)=? fino a V(8)=20 m/s)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
@@ -1012,7 +990,6 @@ b) Luego que pase por E con esa velocidad, se encuentra con el bloque B que esta
 - Con qué velocidad se moverán luego de engancharse.
 - Qué longitud se comprimirá el resorte. (figura. Datos: m1=8kg; m2=4kg; CE=1m; coef m=0,4; x=1m; g=9,8 m/s$^2$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
 <!--fig:end-->
@@ -1033,7 +1010,6 @@ a) Considerare quale altezza deve essere abbassata per far passare il blocco A a
 b) Dopo aver attraversato E a questa velocità, si trova con il blocco B che era in riposo, e si accolgono per dirigere insieme verso la molla di costante elastica di K=1800 N.m. Determinare:
 - A che velocità si muoveranno dopo l'attacco?
 - Quanto si comprimerà la molla. (Figura. Dati: m1=8kg; m2=4kg; CE=1m; coef m=0,4; x=1m; g=9,8 m/s$^2$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p10_f1.png]]
@@ -1165,7 +1141,6 @@ b).- Cuánto vale la velocidad inicial del movimiento?
 c) Se le informa que el cuerpo tarda 4s en llegar al suelo. ¿Desde que altura cayó?
 d)Para el mismo movimiento, si la altura fuese la tercera parte de la anterior. ¿Qué tiempo tardaría en recorrerla?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p11_f1.png]]
 <!--fig:end-->
@@ -1187,7 +1162,6 @@ b).- Quanto vale la velocità iniziale del moto?
 c) Le informa che il corpo impiega 4 s per raggiungere il suolo. Da quale altezza è caduto?
 d) Per lo stesso movimento, se l'altezza fosse un terzo di quella precedente, quanto tempo ci vorrebbe per percorrerla?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p11_f1.png]]
 <!--fig:end-->
@@ -1207,7 +1181,6 @@ a).- Which of the two graphs is correct?
 b).- What is the initial velocity of the motion?
 c) You are informed that the body takes 4 s to reach the ground. From what height did it fall?
 d) For the same motion, if the height were one third of the previous one, how long would it take to cover it?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p11_f1.png]]
@@ -1237,7 +1210,6 @@ En el gráfico de la figura se representa un sector de una montaña rusa. Sobre 
 5) La energía cinética en el punto D.
 6) Si el móvil llega al punto E. (figura: 30 m/s, 4 kg, alturas en m)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p11_f1.png]]
 <!--fig:end-->
@@ -1260,7 +1232,6 @@ Il grafico della figura rappresenta un settore di una montagna russa. Sulla base
 4) L'energia totale al punto C.
 5) L'energia cinetica al punto D.
 6) Se il cellulare arriva al punto E. (figura: 30 m/s, 4 kg, altezza in m)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p11_f1.png]]
@@ -1401,7 +1372,6 @@ b) La velocidad de la bala en el espacio en la mesa.
 c) La energía disipada en forma de calor en el momento del choque.
 $g=10$ m/s$^2$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p12_f1.png]]
 <!--fig:end-->
@@ -1422,7 +1392,6 @@ a) La velocità della palla nel lasciare la tavola.
 b) La velocità della pallottola nello spazio sul tavolo.
 c) L'energia dissipata in forma di calore al momento della collisione.
 $g=10$ m/s$^2$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p12_f1.png]]
@@ -1878,8 +1847,6 @@ Calcular:
 5) Velocidad final
 6) El tiempo en recorrer los 10 m. (figura, $\mu=0.2$, 30°)
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2213,7 +2180,6 @@ b) ¿Cuál es la distancia recorrida en cada segmento?
 c) ¿ En qué pto. hay mayor velocidad?
 d) Realizar las gráficas espacio-tiempo, para los segmentos DE, EF y FG. (figura: grafico v-t)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p15_f1.png]]
 <!--fig:end-->
@@ -2234,7 +2200,6 @@ a) Che tipo di movimento descrive ogni segmento? - Perché?
 b) Qual è la distanza percorsa in ogni segmento?
 c) In che modo. - C'è una velocità maggiore?
 d) realizzare i grafici spaziotempo per i segmenti DE, EF e FG. (Figura: grafico v-t)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p15_f1.png]]
@@ -2324,7 +2289,6 @@ A force parallel to the floor is applied to a 50 kg block. The coefficient of ki
 
 ¿Cuánto pesa el cuerpo que esta sobre el plano inclinado? Esquema (no a escala). (figura con poleas, 6m, 8m, 4m, P, 2P, mu=0,2)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p16_f1.png]]
 <!--fig:end-->
@@ -2342,7 +2306,6 @@ A force parallel to the floor is applied to a 50 kg block. The coefficient of ki
 
 Quanto pesa il corpo che sta sul piano inclinato? Schema (non a scala). (figura con pollice, 6m, 8m, 4m, P, 2P, mu=0,2)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p16_f1.png]]
 <!--fig:end-->
@@ -2358,7 +2321,6 @@ Quanto pesa il corpo che sta sul piano inclinato? Schema (non a scala). (figura 
 **Local 40 - Caseros (Inclined plane, diagram)**
 
 How much does the body on the inclined plane weigh? Diagram (not to scale). (Figure with pulleys, 6 m, 8 m, 4 m, P, 2P, μ = 0.2)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p16_f1.png]]
@@ -2666,8 +2628,6 @@ a) En que sentido se moverá el sistema?
 b) Cual es la aceleración de los bloques?
 c) Cual es la tensión de la cuerda? (Datos: $\mathbf{g}_L=1,66$ m/s$^2$, $\mathbf{g}_T=9,8$ m/s$^2$; figura 100 kg, 30 kg, 30°, 53°)
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2683,8 +2643,6 @@ Due blocchi sono uniti da una piccola polea e riposano su piani senza ruggine, c
 a) In che senso il sistema si muoverà?
 b) Qual è l'accelerazione dei blocchi?
 c) Qual è la tensione della corda? (Dati: $\mathbf{g}_L=1,66$ m/s$^2$, $\mathbf{g}_T=9,8$ m/s$^2$; figura 100 kg, 30 kg, 30°, 53°)
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -3087,8 +3045,6 @@ The distance between the center of the planet Jupiter and one of its moons is 27
 Desde un cierto punto A se lanza un proyectil con $V=100$ m/seg y ángulo de tiro de 30°. Desde un punto B, ubicado en la misma recta horizontal que A, y distante 700 m de éste, se lanza verticalmente hacia arriba, con $V=60$ m/seg un antiproyectil.
 ¿ En qué instante se debe disparar el antiproyectil para que al ascender, choque con el proyectil ?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3102,8 +3058,6 @@ Desde un cierto punto A se lanza un proyectil con $V=100$ m/seg y ángulo de tir
 
 Da un certo punto A viene lanciato un proiettile con $V=100$ m/seg e angolo di lancio di 30°. Da un punto B, situato nello stesso retto orizzontale di A, e distante 700 m da esso, viene lanciato verticalmente verso l'alto, con $V=60$ m/seg un antiproiettile.
 A che punto deve essere sparo il proiettile per fargli colpire il proiettile?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -3137,8 +3091,6 @@ El remolque de la figura debe viajar a una velocidad de 90 km/hora, si el coefic
 a)La distancia mínima que debe acelerar para evitar que la caja se corra
 b)Si el camión recorre el gran puente y se sujeta para ella la caja al camión con una cuerda, cuál es la tensión de esta. (figura camion)
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3153,8 +3105,6 @@ b)Si el camión recorre el gran puente y se sujeta para ella la caja al camión 
 Il rimorchio della figura deve viaggiare a una velocità di 90 km/h, se il coefficiente di rottura statica ($\mu$) tra il rimorchio e la cassa è di 0,15; determinare:
 a) La distanza minima da accelerare per evitare che la cassa corra
 b) Se il camion attraversa il ponte grande e la cassa è attaccata al camion con una corda, qual è la tensione del ponte. (Figura camion)
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -3248,8 +3198,6 @@ e) Time taken to cover the distance $\overline{AB}$. (inclined-plane diagram, $v
 
 En la resistencia $R_1$ del circuito de la figura se disipan 23,9 calorías en cada segundo. Calcular las lecturas de los voltímetros y el amperímetro. (figura: $\varepsilon_1=4A$, $\varepsilon_2=2$, $\varepsilon_3=8$, $\varepsilon_4=10\Omega$)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3263,8 +3211,6 @@ En la resistencia $R_1$ del circuito de la figura se disipan 23,9 calorías en c
 
 La resistenza $R_1$ del circuito della figura consente di dissipare 23,9 calorie al secondo. Calcolare le letture dei voltometri e dell'ampimetro. (Figura: $\varepsilon_1=4A$, $\varepsilon_2=2$, $\varepsilon_3=8$, $\varepsilon_4=10\Omega$)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3276,8 +3222,6 @@ La resistenza $R_1$ del circuito della figura consente di dissipare 23,9 calorie
 **Local 58 - Resistencia (Circuito, calorias, voltimetros)**
 
 In the $R_1$ resistance of the figure circuit, 23,9 calories are dissipated per second. Calculate the readings of the voltometers and the ampere. (figura: $\varepsilon_1=4A$, $\varepsilon_2=2$, $\varepsilon_3=8$, $\varepsilon_4=10\Omega$)
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -3301,8 +3245,6 @@ a) Realice un diagrama del cuerpo libre donde analice las fuerzas que participan
 b) Plantee las ecuaciones de equilibrio.
 c) Calcule la carga de c/u de estos cuerpos.
 d) ¿Cuál será la posición y signo de una tercera carga, de igual magnitud a las anteriores, de modo que provoque que la péndulo quede en posición vertical ?. (figura, 5 cm, L=8 cm)
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -3471,7 +3413,6 @@ A- La carga del condensador equivalente.
 B- La carga de cada condensador.
 C- La diferencia de potencial en cada condensador. (figura circuito $C_1$, $C_2$, R)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p22_f1.png]]
 <!--fig:end-->
@@ -3492,7 +3433,6 @@ A- Il carico del condensatore equivalente.
 B. Il carico di ogni condensatore.
 C- La differenza di potenziale in ogni condensatore. (circuito $C_1$, $C_2$, R)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p22_f1.png]]
 <!--fig:end-->
@@ -3508,7 +3448,6 @@ C- La differenza di potenziale in ogni condensatore. (circuito $C_1$, $C_2$, R)
 **Local 62 - Rojas (Capacitor Circuit)**
 
 According to the circuit in the figure, where $C_1=2$ x 10$^{-6}$ F, $C_2=600$ µF, $V=1,2$ x 10$^3$ volts. Determine: A- The charge on the equivalent capacitor. B- The charge on each capacitor. C- The potential difference across each capacitor. (circuit figure $C_1$, $C_2$, R)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p22_f1.png]]
@@ -3535,7 +3474,6 @@ a) intensidad de la corriente que circula por el circuito.
 b) valor de la R. de carga.
 c) potencia consumida por los cables. (figura: $R$ cables=2$\Omega$, $E=12$V, $R_c$, $P_c=16$ W)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p22_f1.png]]
 <!--fig:end-->
@@ -3556,7 +3494,6 @@ a) intensità del corrente che circola nel circuito.
 b) valore della R. di carico.
 c) potenza consumata dai cavi. (Figura: $R$ cavi=2$\Omega$, $E=12$V, $R_c$, $P_c=16$ W)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p22_f1.png]]
 <!--fig:end-->
@@ -3575,7 +3512,6 @@ A 12 V battery (with internal resistance R) supplies power via cables having a r
 a) current intensity flowing through the circuit.
 b) value of the load R.
 c) Power consumed by the cables. (figure: $R$ cables=2$\Omega$, $E=12$V, $R_c$, $P_c=16$ W)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p22_f1.png]]
@@ -3854,8 +3790,6 @@ $E_1=10$ V  $E_2=2$ V ($r_1=r_2=1W$)
 
 Dada la siguiente figura, calcular $R_3$. (figura: 600V, $R_1=1\Omega$, $R_2=2\alpha$, $R_3=$?, $E=30$A)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -3880,8 +3814,6 @@ Data la seguente figura, calcolare $R_3$. (figura: 600V, $R_1=1\Omega$, $R_2=2\a
 **Local 69 - Rojas (Hallar R3)**
 
 Given the following figure, calculate $R_3$. (figura: 600V, $R_1=1\Omega$, $R_2=2\alpha$, $R_3=$?, $E=30$A)
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -4015,8 +3947,6 @@ Once the circuit has been assembled, how would you proceed to achieve the propos
 EN EL CIRCUITO DADO DETERMINAR LOS VALORES DE :
 1- $V_3$-$R_2$-$R_5$-$V_2$-$R_3$-$V_5$-$R_1$-$R_t$-e. (figura circuito con valores $V_{ab}=V_1$, etc.)
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -4030,8 +3960,6 @@ EN EL CIRCUITO DADO DETERMINAR LOS VALORES DE :
 
 Nel circolo dato per determinare i valori di:
 1- $V_3$-$R_2$-$R_5$-$V_2$-$R_3$-$V_5$-$R_1$-$R_t$-e. (Figura di circuito con valori $V_{ab}=V_1$, ecc.)
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -4109,7 +4037,6 @@ Posteriormente se observa que el electron llega al extremo opuesto de la placa i
 A)Calcular el campo eléctrico entre las placas
 B)En que punto de una pantalla fluorescente colocada a 12 cm impactara el electron despues de abandonar las placas (se desprecian los efectos de borde). (figura, 3 cm, 2 cm, $V_0$, 6 cm, 12 cm)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p25_f1.png]]
 <!--fig:end-->
@@ -4129,7 +4056,6 @@ Tra due piastre piane e parallele cariche con cariche uguali e di segno opposto 
 A) Calcolare il campo elettrico tra le placche
 B) In quale punto di uno schermo fluorescente posto a 12 cm l'elettrone impatterà dopo aver lasciato le placche (si trascurano gli effetti di bordo). (figura, 3 cm, 2 cm, $V_0$, 6 cm, 12 cm)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p25_f1.png]]
 <!--fig:end-->
@@ -4147,7 +4073,6 @@ B) In quale punto di uno schermo fluorescente posto a 12 cm l'elettrone impatter
 Between two flat, parallel plates charged with equal and opposite charges, there is a uniform electric field. An electron is launched from the left end of the negative plate with an initial velocity Vo, as shown in the figure. Subsequently, it is observed that the electron reaches the opposite end of the lower plate in a time interval of $15\cdot10^{-9}$ s.
 A) Calculate the electric field between the plates
 B) At what point on a fluorescent screen placed 12 cm away will the electron strike after leaving the plates (edge effects are neglected)? (figure, 3 cm, 2 cm, $V_0$, 6 cm, 12 cm)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p25_f1.png]]
@@ -4226,7 +4151,6 @@ b. El calor desprendido por cada lado del circuito en 30 seg.
 c. La potencia que disipa cada resistencia.
 d. La energia que consume el circuito en KW-h. (figura: 27V/R i+1Ω, 12Ω, 2.5Ω, 3.5Ω, 26Ω)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p26_f1.png]]
 <!--fig:end-->
@@ -4247,7 +4171,6 @@ b. Il calore scaricato da ogni lato del circuito in 30 secondi.
 c. La potenza che dissipa ogni resistenza.
 d. L'energia che il circuito consuma in KW-h. (Figura: 27V/R i+1Ω, 12Ω, 2.5Ω, 3.5Ω, 26Ω)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p26_f1.png]]
 <!--fig:end-->
@@ -4266,7 +4189,6 @@ A 27-volt battery with an internal resistance of 1 W powers the resistive circui
 b. The heat released by each side of the circuit in 30 s.
 c. The power dissipated by each resistor.
 d. The energy consumed by the circuit in kWh. (figure: 27V/R i+1Ω, 12Ω, 2.5Ω, 3.5Ω, 26Ω)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p26_f1.png]]
@@ -4347,7 +4269,6 @@ b)El trabajo realizado por el sistema.
 c)El incremento de energia interna.
 d)La temperatura final del sistema. (figura cilindro-piston-resorte, Q1)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p26_f1.png]]
 <!--fig:end-->
@@ -4369,7 +4290,6 @@ b) Il lavoro svolto dal sistema.
 c) L'aumento dell'energia interna.
 d) La temperatura finale del sistema. (figura cilindro-pistone-molla, Q1)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p26_f1.png]]
 <!--fig:end-->
@@ -4389,7 +4309,6 @@ a) The energy accumulated by the spring
 b) The work done by the system.
 c) The increase in internal energy.
 d) The final temperature of the system. (cylinder-piston-spring diagram, Q1)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p26_f1.png]]
@@ -4872,7 +4791,6 @@ Consider a glass plate with a refractive index of 1.5. At what angle of incidenc
 Un pescador estaba nadando tranquilamente en su piscina cuando de pronto apareció un físico que envió un rayo de luz que entró por la pared izquierda, rebotó en el fondo con un ángulo de 45° en la mitad de la pecera y salió por la derecha.
 Continúe las preguntas al pescador. Datos: $n_{aire}=1,5$, $n_{agua}=1,33$, $c=300000$ km/s. (figura pecera, 1 cm, 20 cm, 1 cm)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p29_f1.png]]
 <!--fig:end-->
@@ -4891,7 +4809,6 @@ Continúe las preguntas al pescador. Datos: $n_{aire}=1,5$, $n_{agua}=1,33$, $c=
 Un pescatore stava nuotando tranquillamente nella sua piscina quando improvvisamente un fisico si è presentato che ha inviato un raggio di luce che è entrato attraverso il muro sinistro, rimbalzato in fondo con un angolo di 45° nella metà della pesca e è uscito dalla destra.
 Continua a fare domande al pescatore. Dati: $n_{aire}=1,5$, $n_{agua}=1,33$, $c=300000$ km/s. (figura di pesce, 1 cm, 20 cm, 1 cm)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p29_f1.png]]
 <!--fig:end-->
@@ -4907,7 +4824,6 @@ Continua a fare domande al pescatore. Dati: $n_{aire}=1,5$, $n_{agua}=1,33$, $c=
 **Local 88 - Capital Federal (Fisherman, fish tank, refraction)**
 
 A fisherman was swimming peacefully in his pool when suddenly a physicist appeared and sent a beam of light that entered through the left wall, bounced off the bottom at an angle of 45° in the middle of the fishbowl, and exited on the right. Continue asking the fisherman questions. Data: $n_{aire}=1,5$, $n_{agua}=1,33$, $c=300000$ km/s. (fishbowl figure, 1 cm, 20 cm, 1 cm)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p29_f1.png]]
@@ -4992,7 +4908,6 @@ f) Graph.
 
 Dado un juego de vidrio, cuyo índice de refracción es de 1,5 y de agua, cuyo índice de refracción es 1,3, rodeados de aire, como lo indica la figura. Calcular el ángulo con que debe incidir el rayo en la cara AB para que emerja paralelo a la cara superior CD. (figura B,C,D, vidrio, agua, aire)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p30_f1.png]]
 <!--fig:end-->
@@ -5009,7 +4924,6 @@ Dado un juego de vidrio, cuyo índice de refracción es de 1,5 y de agua, cuyo �
 **Local 90 - D.F. Sermiente (Visro e acqua, angolo di incidenza)**
 
 Dato un gioco di vetro, il cui indice di refraczione è di 1,5 e di acqua, il cui indice di refraczione è di 1,3, circondati da aria, come indica la figura. Calcolare l'angolo con cui il raggio deve incidere sulla faccia AB per emergere parallelo alla faccia superiore del CD. (Figura B, C, D, vetro, acqua, aria)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p30_f1.png]]
@@ -5134,7 +5048,6 @@ OSCAR, WHO IS 1.80 M TALL, LOOKS VERTICALLY DOWN FROM THE AIR AT THE BOTTOM OF A
 Una pequeña lámpara está instalada en la parte central del fondo de una piscina, cuya profundidad es de 2,0 m. Un disco de madera, de radio R, flota en la superficie del agua como se indica en la figura del enunciado.
 ¿Cuál debe ser el menor valor de R para que la lámpara no pueda ser vista por un observador que se halla fuera del agua, cualquiera sea la posición de dicho observador? ($n_{agua}=1,33$) (figura piscina, R)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p30_f1.png]]
 <!--fig:end-->
@@ -5154,7 +5067,6 @@ Una pequeña lámpara está instalada en la parte central del fondo de una pisci
 Una piccola lampada è installata nella parte centrale del fondo di una piscina, la cui profondità è di 2,0 m. Un disco di legno, di radio R, galleggia sulla superficie dell'acqua come indicato nella figura della frase.
 Qual è il minimo valore di R per impedire che la lampada sia visibile da un osservatore fuori dall'acqua, qualunque sia la posizione di tale osservatore? ($n_{agua}=1,33$) (figura piscina, R)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p30_f1.png]]
 <!--fig:end-->
@@ -5171,7 +5083,6 @@ Qual è il minimo valore di R per impedire che la lampada sia visibile da un oss
 **Local 93 - Gualeguaychú (Pool lamp, floating disc)**
 
 A small lamp is installed in the central part of the bottom of a swimming pool whose depth is 2.0 m. A wooden disk of radius R floats on the water surface as indicated in the figure in the statement. What must be the smallest value of R for the lamp not to be visible to an observer who is outside the water, regardless of the observer's position? ($n_{agua}=1,33$) (figure: swimming pool, R)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p30_f1.png]]
@@ -5296,7 +5207,6 @@ c) Calcular el ángulo (respecto de la horizontal) que deberá poseer el espejo 
 d) Calcular el tiempo que marcará el cronómetro.
 e) Indicar el trayecto completo del rayo. (figura: 50 cm, 5 cm, $n=1,5$, 40 cm, Eje, Espejo, Laser; Espacio $C=300000$ Km/s)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p31_f1.png]]
 <!--fig:end-->
@@ -5320,7 +5230,6 @@ c) Calcolare l'angolo (rispetto all'orizzonte) che lo specchio deve avere per fa
 d) Calcolare il tempo che il cronometro segnerà.
 (e) Indicare il percorso completo del raggio. (Figura: 50 cm, 5 cm, $n=1,5$, 40 cm, Asso, Specchio, Laser; Spazio $C=300000$ Km/s)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1995_p31_f1.png]]
 <!--fig:end-->
@@ -5341,7 +5250,6 @@ b) Indicate the path the ray will follow inside the prism. Justify.
 c) Calculate the angle (relative to the horizontal) that the mirror must have so that the ray returns to the same point from which it originated.
 d) Calculate the time that the stopwatch will indicate.
 e) Indicate the complete path of the ray. (figure: 50 cm, 5 cm, $n=1,5$, 40 cm, Axis, Mirror, Laser; Space $C=300000$ Km/s)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1995_p31_f1.png]]
@@ -5613,8 +5521,6 @@ Pasos previos requeridos:
 - Determinar la constante elástica de cada resorte.
 - Sabiendo que: $T=\frac{T(m)}{\sqrt{k}}$, donde T es el periodo de la oscilación, k es la constante elástica del resorte, m es la masa que oscila, encontrar explícitamente la dependencia del periodo con la masa.
 
-
-
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5630,8 +5536,6 @@ Trovare la costante elastica equivalente del sistema che viene presentata nella 
 Passi precedenti richiesti:
 - Determinare la costante elastica di ogni molla.
 - Sapendo che: $T=\frac{T(m)}{\sqrt{k}}$, dove T è il periodo di oscillazione, k è la costante elastica della resorsa, m è la massa che oscilla, trovare esplicitamente la dipendenza del periodo dalla massa.
-
-
 
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]

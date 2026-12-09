@@ -43,7 +43,6 @@ En la situación anterior (poleas de masa $M = 2\ \text{kg}$), se reemplaza la s
 
 h) Calcule el estiramiento del resorte cuando el sistema está en equilibrio.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Momentum]]
@@ -83,7 +82,6 @@ In precedenza (pullea di massa $M = 2\ \text{kg}$), sostituire la corda che sost
 
 h) Calcolare il tratto della molla quando il sistema è in equilibrio.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Momentum]]
@@ -122,7 +120,6 @@ In the previous situation (mass pulleys $M = 2\ \text{kg}$), the rope holding th
 
 (h) Calculate the spring stretch when the system is in balance.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]], [[Conservation of Momentum]]
@@ -151,7 +148,6 @@ c) Encuentre una expresión para la fuerza $F_x$ que se debe aplicar para lograr
 
 $$F_x = \frac{1}{x}\left[(m_c + m_b)\,g\,L_1 - \frac{1}{2}\,m_b\,g\,L\right]$$
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
@@ -175,7 +171,6 @@ c) Trova un'espressione per la forza $F_x$ da applicare per ottenere una situazi
 
 $$F_x = \frac{1}{x}\left[(m_c + m_b)\,g\,L_1 - \frac{1}{2}\,m_b\,g\,L\right]$$
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Rigid Body Statics]]
@@ -197,7 +192,6 @@ Consider a rigid bar of $L = 4\ \text{m}$ length and mass $m_b = 20\ \text{kg}$,
 (c) Find an expression for the force $F_x$ to be applied to achieve a "horizontal" equilibrium situation, based on the distance $x$ between the force application point (some point between A and B) and the support point:
 
 $$F_x = \frac{1}{x}\left[(m_c + m_b)\,g\,L_1 - \frac{1}{2}\,m_b\,g\,L\right]$$
-
 
 ---
 
@@ -227,7 +221,6 @@ c) Calcule los intervalos de tiempo que transcurren entre el choque entre partí
 
 *Dato:* la velocidad de $m_1$ justo antes del choque es $v_0 = \sqrt{2gh}$, dirigida horizontalmente. El extremo de la rampa está a altura $H$ sobre el suelo.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -251,7 +244,6 @@ c) Calcolare gli intervalli di tempo tra il colpo tra particelle e i loro rispet
 
 *Data:* la velocità di $m_1$ appena prima dello scontro è $v_0 = \sqrt{2gh}$, orientata orizzontalmente. L'estremità del rampo è a $H$ di altezza sul suolo.
 
-
 ---
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]], [[Conservation of Energy]]
@@ -273,7 +265,6 @@ A point particle of mass $m_1$ falls down a ramp from a height $h$ and impacts a
 (c) Calculate the time intervals between the impact between particles and their respective impacts on the ground.
 
 *Date:* the speed of $m_1$ just before the impact is $v_0 = \sqrt{2gh}$, oriented horizontally. The end of the ramp is $H$ above the ground.
-
 
 ---
 

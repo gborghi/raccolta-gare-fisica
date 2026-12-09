@@ -25,7 +25,6 @@ field B perpendicular to the plane of the rods and the rails. Masses of the both
 Initially, a speed v was given to the right rod. Find the distance between the rods after a long time.
 Figure 1: Problem 1
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p1_f1.png]]
 *due aste conduttive su rotaie in campo B*
@@ -41,7 +40,6 @@ Figure 1: Problem 1
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 1. Ci sono due aste conduttrici di lunghezza l e resistenza R, inizialmente ferme su due rotaie parallele prive di attrito. Inizialmente, tra le aste c'è una distanza d. Esiste inoltre un campo magnetico B perpendicolare al piano delle aste e delle rotaie. Le masse di entrambe le aste sono uguali a m. Inizialmente, all'asta destra è stata impressa una velocità v. Determinare la distanza tra le aste dopo molto tempo. Figura 1: Problema 1
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p1_f1.png]]
@@ -66,7 +64,6 @@ Problem 2. There’s an athlete at point S. He can run on the ground with v and 
 twice less. Find the minimal time for going from point S to F. Picture is symmetric. Give your answer
 in terms of $\alpha$, h, L, and v.
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p2_f2.png]]
 *percorso atleta dal punto S a F*
@@ -82,7 +79,6 @@ in terms of $\alpha$, h, L, and v.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2. C'è un atleta nel punto S. Può correre sul terreno con velocità v e nuotare sull'acqua con una velocità pari alla metà. Determina il tempo minimo per andare dal punto S al punto F. L'immagine è simmetrica. Esprimi la risposta in termini di $\alpha$, h, L e v.
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p2_f2.png]]
@@ -141,7 +137,6 @@ an isochore (2, 3), a polytropic process (3, 4), and an isobar (4, 1). The molar
 polytropic process is C = 0.5R. Minimal temperature of the gas during the whole cycle is Tmin = 300 K.
 Find the efficiency of this cycle.
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p2_f3.png]]
 *ciclo termodinamico gas ideale p-V*
@@ -157,7 +152,6 @@ Find the efficiency of this cycle.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 4. Un gas ideale di una mole subisce un certo processo. Il processo è costituito da un'isoterma (1, 2), da un'isocora (2, 3), da un processo politroppo (3, 4) e da un'isobara (4, 1). La capacità termica molare del gas durante il processo politroppo è C = 0,5R. La temperatura minima del gas durante l'intero ciclo è Tmin = 300 K. Determinare l'efficienza di questo ciclo.
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p2_f3.png]]
@@ -188,7 +182,6 @@ Figure 3: Problem 4
 Figure 4: Problem 5
 2
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p2_f4.png]]
 *anello carico e semi-asta con densità λ*
@@ -204,7 +197,6 @@ Figure 4: Problem 5
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 5. C'è un anello di raggio R con una carica uniforme q. C'è inoltre una sbarra seminfinita con densità lineare di carica $\lambda$ e lunghezza l. L'estremità iniziale della sbarra si trova al centro dell'anello. Determinare la forza di interazione mutua tra i corpi. 1 Olimpiade di Fisica dell'Azerbaigian 2020 Figura 2: Problema 2 Figura 3: Problema 4 Figura 4: Problema 5 2
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020/AzPhO-2020_p2_f4.png]]

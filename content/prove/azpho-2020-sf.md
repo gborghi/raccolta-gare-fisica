@@ -24,7 +24,6 @@ Find the charge of the conductor. Let $\varepsilon_1 = \varepsilon_2 = 100\ \tex
 internal resistance of the voltage sources.
 Figure 1: Problem 1
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p1_f1.png]]
 *circuito con sorgenti e condensatore*
@@ -40,7 +39,6 @@ Figure 1: Problem 1
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 1: determina la carica del conduttore. Siano $\varepsilon_1 = \varepsilon_2 = 100\ \text{V}$, $\varepsilon = 60\ \text{V}$, $R_1 = 100\ \Omega$, $R_2 = 300\ \Omega$ e $C = 1\ \text{mF}$. Si trascuri la resistenza interna delle sorgenti di tensione. Figura 1: Problema 1
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p1_f1.png]]
@@ -67,7 +65,6 @@ The coordinates of 1, 2, 3, 4 are given on the diagram. The efficiency of 1st cy
 $\eta_2$. Find $\dfrac{\eta_1}{\eta_2}$ .
 Figure 2: Problem 2
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p2_f2.png]]
 *diagramma P-V ciclo termodinamico*
@@ -87,7 +84,6 @@ C'è un mole di gas ideale monoatomico e un motore termico. Il motore termico ha
 Le coordinate di 1, 2, 3, 4 sono indicate sul diagramma. L'efficienza del primo ciclo è $\eta_1$ e l'efficienza del secondo ciclo è
 $\eta_2$. Trova $\dfrac{\eta_1}{\eta_2}$ .
 Figura 2: Problema 2
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p2_f2.png]]
@@ -113,7 +109,6 @@ There is a thin ring made of nonconducting material with radius $R$. This ring h
 the Electric field $\vec{E}$ at the center of the ring.
 Figure 3: Problem 3
 
-
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p2_f3.png]]
 *anello carico densità lambda cos phi*
@@ -129,7 +124,6 @@ Figure 3: Problem 3
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 3 C'è un anello sottile fatto di materiale non conduttore con raggio $R$. Questo anello ha una densità di carica data da $\lambda = \lambda_0 \cos\phi$. Determina il campo elettrico $\vec{E}$ al centro dell'anello. Figura 3: Problema 3
-
 
 <!--fig:start-->
 ![[_attachments/AzPhO-2020-SF/AzPhO-2020-SF_p2_f3.png]]

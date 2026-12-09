@@ -159,7 +159,6 @@ hasta un cierto valor limitado por la fuerza aerodinámica.
 suponiendo un ángulo de descenso constante de $9^\circ$, ¿cuál será esa velocidad límite?
 (1 punto)
 
-
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p1_f1.png]]
 *Profilo altimetrico tappa ciclistica*
@@ -227,7 +226,6 @@ $$\frac{dx}{dt} = v(t) = v_0 e^{-\beta t},$$
 dove $\beta$ è un parametro con dimensione inversa del tempo.iii 8. Determina il valore minimo di $v_0$ necessario affinché il corridore che occupa la seconda posizione ottenga la vittoria di tappa. (1,5 punti) 9. Applicazione numerica: Supponiamo $V = 16$ km/h, $L = 4$ km, $T = 36$ s e $\beta = 4\ \text{h}^{-1}$. (0,25 punti)
 
 Al termine della tappa, il nostro ciclista inizia a scendere da La Covatilla senza pedalare, in direzione dell'hotel di Béjar. Durante la lunga discesa si rende conto che la sua velocità aumenta fino a raggiungere un certo valore limitato dalla forza aerodinamica. 10. Trascurando la forza di attrito con l'asfalto, ovvero la forza di rotolamento $F_r$, e supponendo un angolo di discesa costante pari a $9^\circ$, quale sarà tale velocità limite? (1 punto)
-
 
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p1_f1.png]]
@@ -438,7 +436,6 @@ $q = 1.60 \times 10^{-19}$ C
 $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$
 $t = 20\ ^\circ\text{C}$ (o bien: $T = 293$ K)
 
-
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f3.png]]
 *Simbolo circuitale diodo Ánodo-Cátodo*
@@ -498,7 +495,6 @@ ascisse]. (0,5 punti) 5. Determina la pendenza, $p$, della retta che meglio si a
 
 Dati: $q = 1.60 \times 10^{-19}$ C $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$ $t = 20\ ^\circ\text{C}$ (oppure: $T = 293$ K)
 
-
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f3.png]]
 *Simbolo circuitale diodo Anodo-Catodo*
@@ -556,7 +552,6 @@ Center: Course:
 abscissas]. (0.5 points) 5. Determine the slope, $p$, of the line that best fits the experimental points. (0.5 points) 6. Since the slope of the line must equal the slope of expression (3), equate the two and find the ideality factor, $\eta$, of the diode. (1 point)
 
 Data: $q = 1.60 \times 10^{-19}$ C $k = 1.38 \times 10^{-23}\ \text{J}\cdot\text{K}^{-1}$ $t = 20\ ^\circ\text{C}$ (or: $T = 293$ K)
-
 
 <!--fig:start-->
 ![[_attachments/2021 enunciados_2021/2021 enunciados_2021_p5_f3.png]]

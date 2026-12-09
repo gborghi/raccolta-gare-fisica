@@ -776,7 +776,7 @@ What is the oscillation frequency (natural frequency) of the system shown below,
 
 **Problema 16  Double spring pendulum**
 
-In each of the two spring pendulums shown, a body of mass $m$ oscillates without friction. Tuttavia, le costanti di primavera $D_1$ e $D_2$ delle due Hookean springs sono diverse. Come risultato, i corpi oscillavano a diverse frequenze $f_1$ e $f_2$ dopo essere stati spostati.
+In each of the two spring pendulums shown, a body of mass $m$ oscillates without friction. Tuttavia, le costanti di molla $D_1$ e $D_2$ delle due Hookean springs sono diverse. Come risultato, i corpi oscillavano a diverse frequenze $f_1$ e $f_2$ dopo essere stati spostati.
 
 $$f_1 = 1{,}2\,\text{Hz}, \quad f_2 = 1{,}6\,\text{Hz}$$
 
@@ -2748,7 +2748,7 @@ What are the values of the exponents $\alpha$, $\beta$, and $\gamma$?
 
 Sebbene un'épace strata di ghiaccio rifletta una grande parte dell'incidente di luce solare sulla luna di Saturno Enceladus, la sonda spaziale Cassini è stata in grado di fotografare fonti d'acqua diverse centinaia di chilometri di altezza sulla sua superficie. La luna ottiene l'energia necessaria per questo dalle forze del marea.
 
-Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$. Il potere di riscaldamento sperimentato dal corpo può essere espresso come:
+Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$. La potenza di riscaldamento sperimentato dal corpo può essere espresso come:
 
 $$P \approx \frac{21}{100}\, r^5\, e^2\, G^\alpha\, M_P^\beta\, a^\gamma$$
 

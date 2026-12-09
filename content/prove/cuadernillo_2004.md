@@ -170,7 +170,6 @@ Vidrio
 Vidrio 
 Espejo plano
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p02_f1.png]]
 <!--fig:end-->
@@ -198,7 +197,6 @@ c) Qual è lo spostamento del raggio incidente sulla parete del vetro?
 d) Qual è la deviazione dopo aver attraversato il prisma?
 DATI: vetro: 1,5 acqua: 1,33 Acqua Vetro Vetro Specchio piano
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p02_f1.png]]
 <!--fig:end-->
@@ -224,7 +222,6 @@ b) Calculate the angle at which the ray must strike so that it becomes tangent t
 c) What is the displacement of the incident ray at the glass wall?
 d) What is the deviation after passing through the prism?
 DATA: nglass: 1.5 nwater: 1.33 Water Glass Glass Plane mirror
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p02_f1.png]]
@@ -259,7 +256,6 @@ a) ¿A qué altura h se separa de la superficie del casquete, si desliza desde e
 b) ¿Con qué velocidad despega? 
 c) ¿A qué distancia de la base del iglú cae y con qué velocidad?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p03_f1.png]]
 <!--fig:end-->
@@ -288,7 +284,6 @@ a) A che altezza h si separa dalla superficie del cappotto se si scivola dal rip
 b) A che velocità parte? 
 c) A che distanza dalla base dell'iglio cade e a che velocità?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p03_f1.png]]
 <!--fig:end-->
@@ -315,7 +310,6 @@ to get it back.
  
 (b) At what speed does it take off? 
 (c) How far from the base of the igloo does it fall and at what speed?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p03_f1.png]]
@@ -842,7 +836,6 @@ dirigida al punto mas lejos cuando ésta
 se encuentra a  0,30 m del suelo?.  
 Contador digital y expulsor
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p05_f1.png]]
 <!--fig:end-->
@@ -870,7 +863,6 @@ c- Qual è la forza che la sbarra esercita sulla massa al secondo di inizio del 
  
 d-Supponiamo che una persona si trovi a 8 metri dal punto più lontano. Quale deve essere la velocità che questa deve avere per raggiungere la massa diretta verso il punto più lontano quando questa si trova a 0,30 m dal suolo? Contatore digitale ed espulsore
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p05_f1.png]]
 <!--fig:end-->
@@ -896,7 +888,6 @@ b- After how much time from the start of the motion is the release of the mass t
 c- What is the force exerted by the rod on the mass at the second second after the motion begins?
  
 d-Suppose a person is 8 meters from the farthest point. What speed must this person have in order to catch up with the mass heading toward the farthest point when that mass is 0.30 m above the ground? Digital counter and ejector
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p05_f1.png]]
@@ -1004,7 +995,6 @@ m
   Cp
  = 5,18 KJ /kg.K   δ = 2 g/cm3
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p06_f1.png]]
 <!--fig:end-->
@@ -1037,7 +1027,6 @@ e- Qual è la temperatura finale raggiunta dalla sostanza quando le è stato app
  
 Dati: Yo=0,5 m, a=0,25 m, b=2 m, c=1,70 m, σ=22,7 m Ω, 1 Cp=5,18 kJ/kg·K, δ=2 g/cm³
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p06_f1.png]]
 <!--fig:end-->
@@ -1068,7 +1057,6 @@ d- Calculate the maximum value of the magnetic field that the physicist can meas
 e- What is the final temperature reached by the substance when the maximum voltage was applied to it for 2 seconds? Assuming it was at 25 degrees Celsius.
  
 Data: Yo=0.5 m, a=0.25 m, b=2 m, c=1.70 m, σ=22.7 mΩ, 1 Cp=5.18 kJ/kg·K, δ=2 g/cm³
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p06_f1.png]]
@@ -1126,7 +1114,6 @@ resorte para que llegue a los 10 m sin velocidad?
 Suponemos que el laser  tiene  volumen y masa despreciable frente a la masa total involucrada. 
 Despreciamos también la masa del recinto.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p07_f1.png]]
 <!--fig:end-->
@@ -1162,7 +1149,6 @@ e- Se ora supponiamo che esista una forza di attrito (µ = 0,1), quale deve esse
  
 Supponiamo che il laser abbia un volume e una massa trascurabili rispetto alla massa totale coinvolta. Trascuriamo inoltre la massa dell'ambiente.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p07_f1.png]]
 <!--fig:end-->
@@ -1196,7 +1182,6 @@ d- Calculate the acceleration imparted to the enclosure by the device if the wat
 e- If we now assume that there is a frictional force (µ = 0.1), what should the spring constant be for it to reach 10 m with zero velocity?
  
 We assume that the laser has a volume and a mass that are negligible compared with the total mass involved. We also neglect the mass of the enclosure.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p07_f1.png]]
@@ -1470,8 +1455,6 @@ Equivalencias: 1 L = 1 dm3 = 1x10-3 m3.
 Una batería típica de 12 volts tiene una vida media nominal de 60 ampere-horas, lo que significa que 
 puede suministrar una corriente de 60 amperes durante una hora, 30 amperes durante 2 horas, etc.
 
-
-
 **Topic:** [[Geometric Optics]], [[Thermodynamics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1654,7 +1637,6 @@ Datos:
 e- = 1,6x10-19 C 
 Volumen de la esfera: 4/3 π r3
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p11_f1.png]]
 <!--fig:end-->
@@ -1696,7 +1678,6 @@ Velocità che possiede quando è sottoposto all'azione della gravità: quale sar
  
 Dati: e- = 1,6x10-19 C Volume della sfera: 4/3 π r3
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p11_f1.png]]
 <!--fig:end-->
@@ -1736,7 +1717,6 @@ e) Suppose a drop of 2.8x10^-14 N acquires a terminal velocity that is 3/2 of th
 the speed it has when it is under the action of gravity—what will the electric force acting on it be if its displacement is downward? What will the electric force be if its displacement is upward? If the distance between the plates is doubled without changing the voltage, how does the terminal speed vary in each case (ascending and descending)?
  
 Data: e- = 1.6×10⁻¹⁹ C; Volume of the sphere: 4/3 π r³
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p11_f1.png]]
@@ -2143,7 +2123,6 @@ V
 π
 =
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p14_f1.png]]
 <!--fig:end-->
@@ -2216,7 +2195,6 @@ Resistività del rame: m c ⋅ Ω ⋅ = −8 10 7,1 ρ
 Indice di rifrazione dell'acqua: 33 ,1 = a n
  
 Volume di una sfera 3 3 4 r V π =
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p14_f1.png]]
@@ -2451,7 +2429,6 @@ s
 m
 g =
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p15_f1.png]]
 ![[cuadernillo_2004_p15_f2.png]]
@@ -2515,7 +2492,6 @@ Aiuto: cerca un punto in cui sia possibile applicare la conservazione del moment
  
 Dati: 2 8,9 s m g =
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p15_f1.png]]
 ![[cuadernillo_2004_p15_f2.png]]
@@ -2577,7 +2553,6 @@ viii) Calculate the angular velocity after lifting the legs.
 Help: Look for a point where you can apply conservation of angular momentum.
  
 Data: 2 8.9 s m g =
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p15_f1.png]]
@@ -2708,7 +2683,6 @@ g. ¿Cuánto debe valer el campo eléctrico en el nuevo sistema de referencia E�
  para que se 
 cumpla la transformada de Galileo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p16_f1.png]]
 <!--fig:end-->
@@ -2762,7 +2736,6 @@ f. Verifichi che, se i campi E v e B v non cambiano nel nuovo sistema di riferim
  
 g. Quanto deve valere il campo elettrico nel nuovo sistema di riferimento E′v affinché sia soddisfatta la trasformazione di Galileo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p16_f1.png]]
 <!--fig:end-->
@@ -2814,7 +2787,6 @@ The load situation described in d can be analyzed using a system fixed to the lo
 f. Check that if the fields E v and B v do not change in the new reference frame, the Galilean transformation is not valid.
  
 g. What should the electric field be in the new reference system E′v in order for the Galilean transformation to hold?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p16_f1.png]]
@@ -2961,7 +2933,6 @@ Aceleración de la gravedad = 9,8
 s
 m
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p17_f1.png]]
 ![[cuadernillo_2004_p18_f2.png]]
@@ -3036,7 +3007,6 @@ Figura 2. Evoluzione nel tempo della velocità del carrello quando la forza F ce
 
 Dati: • Densità dell'acqua = 1000 kg/m³ • Accelerazione di gravità = 9,8 m/s²
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p17_f1.png]]
 ![[cuadernillo_2004_p18_f2.png]]
@@ -3109,7 +3079,6 @@ f. Find the speed at which the water level in cart 1 falls at the instant when c
 Figure 2. Time evolution of the cart's speed when the force F ceases to act Figure 3. Cart 1, filled with water, is connected to a second cart via a pipe 1 m long
 
 Data: • Density of water = 1000 kg/m³ • Acceleration due to gravity = 9.8 m/s²
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p17_f1.png]]
@@ -3273,7 +3242,6 @@ destructiva. B. Utilización de una lente
 convergente y una pantalla en la distancia 
 focal de la misma.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p19_f1.png]]
 ![[cuadernillo_2004_p20_f2.png]]
@@ -3380,7 +3348,6 @@ attraverso le fessure, con una sottile lamina di mica (n=1,58). Osserva, dunque,
  
 Fig. 4 A. Interferenza costruttiva e distruttiva. B. Utilizzo di una lente convergente e di uno schermo alla distanza focale della lente.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p19_f1.png]]
 ![[cuadernillo_2004_p20_f2.png]]
@@ -3411,46 +3378,6 @@ b. Using the graph of the refractive index n as a function of wavelength λ figu
 c. Assuming that the refractive index of air were n=1 and the speed of light c=3.108 m/s,
 what are the values of frequency, propagation speed and wavelength of the red and violet rays inside the prism?
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fig 1. Flint glass prism i =50º
 δr
 δv
@@ -3458,12 +3385,7 @@ White light incident normal normal
 α=60º
 ∆δ
 
-
-
-
-
 Fig 2 Refractive index n as a function of wavelength λ
-
 
 Excited by the results obtained, for having managed to separate the colors of the rainbow, the future Bachelor of Physics tries to isolate a green light ray in the hope of verifying the wave behavior of light in his own room.
 First, he takes volume II of the Physics book written by Serway that he had been given for his participation in the OAF and reviews the topic of interference, noting the conditions for it to occur:
@@ -3481,26 +3403,6 @@ If the separation D between the screen where the interference pattern is observe
 d. Show that constructive interference occurs when d. sen θ = m λ  with m=0,1,2, ...
 And find the expression that relates a and (the distance from the nth maximum to the central one) as a function of d, D, m and λ.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fig 3. Diagram of the double-slit experiment and intensity pattern obtained.
 
 Since the student's room is small, he fears that the distance D was not large enough, so he places a converging lens with a focal length of 20 cm in front of the wall he uses as a screen (Figure 4).
@@ -3512,12 +3414,6 @@ If our young friend measures, with a caliper, the distance between the central m
 e. What could you suggest to the boy so that he improves the precision in the calculation of the wavelength?
 
 d. Finally, the student covers one of the slits with a thin sheet of mica (n=1.58). He then observes that the central maximum of the "screen" is occupied by what was the seventh bright fringe; what is the thickness of the mica?
-
-
-
-
-
-
 
 Fig 4 A. Constructive and destructive interference. B. Use of a converging lens and a screen at its focal length.
 
@@ -3556,8 +3452,6 @@ recipiente.
 c )  La cantidad de vueltas por segundo del rodillo de radio r = 10 cm. 
 d ) Grafique el vector velocidad en el punto de la trayectoria, antes de ingresar al embudo, donde la 
 misma es máxima
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -3628,7 +3522,6 @@ c ) Encuentre la velocidad de la masa sobre la superficie d un instante antes de
 d ) ¿Cuál es el período de oscilación del péndulo formado? 
 e ) Determine la aceleración centrípeta que posee el sistema de masas cuando oscila.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p22_f1.png]]
 <!--fig:end-->
@@ -3652,7 +3545,6 @@ Un corpo di massa m = 500 g viene lasciato cadere da un'altezza H lungo una ramp
  
 a) Quanto vale la forza che il piano esercita sulla massa? b) Calcoli la distanza s percorsa dal blocco lungo il piano. c) Determini la velocità della massa sulla superficie un istante prima dell'urto. d) Qual è il periodo di oscillazione del pendolo formato? e) Determini l'accelerazione centripeta posseduta dal sistema di masse quando oscilla.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p22_f1.png]]
 <!--fig:end-->
@@ -3674,7 +3566,6 @@ A body with mass m = 500 g is released from a height H along a frictionless ramp
  
  
 a) What is the magnitude of the force exerted by the plane on the mass? b) Calculate the distance s traveled by the block along the plane. c) Find the velocity of the mass on the surface d an instant before the collision. d) What is the period of oscillation of the pendulum formed? e) Determine the centripetal acceleration of the mass system when it oscillates.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p22_f1.png]]
@@ -3944,8 +3835,6 @@ disposición y dimensiones según se muestra en la figura.
 λCu = 387 W/(m K) 
 λPb = 35 W(m K)
 
-
-
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -4065,7 +3954,6 @@ al igualar la presión con la atmosférica el buzo no ascienda?
 Datos: 
 Densidad del vidrio: 2,7 g/cm3    Densidad del agua: 1 g/cm3    Presion Atm: 101300 Pa
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p24_f1.png]]
 <!--fig:end-->
@@ -4106,7 +3994,6 @@ scenda?
 Una volta che il sommergibile raggiunge il fondo del recipiente maggiore, si riduce la pressione di quest'ultimo finché il sommergibile non risale. 6) Se il recipiente maggiore contiene 50 cm di acqua, a quale pressione il sommergibile inizia a risalire? 7) Quale dovrebbe essere l'altezza dell'acqua nel recipiente maggiore affinché, con il sommergibile sul fondo, quando la pressione si uguaglia a quella atmosferica, il sommergibile non risalga?
  
 Dati: Densità del vetro: 2,7 g/cm³ Densità dell'acqua: 1 g/cm³ Pressione atmosferica: 101300 Pa
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p24_f1.png]]
@@ -4216,7 +4103,6 @@ bicicletas se encuentran.
  
 ¿cuál será la distancia recorrida por la mosca?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p26_f2.png]]
 ![[cuadernillo_2004_p26_f3.png]]
@@ -4269,7 +4155,6 @@ Quando due biciclette che viaggiano a 10 km/h si trovano a 20 km di distanza, un
  
 Quale sarà la distanza percorsa dalla mosca?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p26_f2.png]]
 ![[cuadernillo_2004_p26_f3.png]]
@@ -4320,7 +4205,6 @@ Question E (December 1999)
 When two bicycles traveling at 10 km/h are 20 km apart, a bee starts flying at a speed of 30 km/h from one bicycle to the other and back again until the bicycles meet.
  
 What will be the distance traveled by the fly?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p26_f2.png]]
@@ -4403,7 +4287,6 @@ G = 6.67 × 10-11 m3 kg-1 s-2
  
 Radio de la tierra = 6,4 x 106 m
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p27_f1.png]]
 <!--fig:end-->
@@ -4463,7 +4346,6 @@ Massa della Terra = 6 x 10^24 kg G = 6,67 × 10^-11 m^3 kg^-1 s^-2
  
 Raggio terrestre = 6,4 x 106 m
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p27_f1.png]]
 <!--fig:end-->
@@ -4521,7 +4403,6 @@ Mass of the Earth = 6 x 10^24 kg G = 6.67 × 10^-11 m³ kg^-1 s^-2
  
  
 Earth's radius = 6.4 x 10^6 m
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p27_f1.png]]
@@ -4870,7 +4751,6 @@ que el bloque se detiene?.
 9) Determina el impulso con el que el bloque B reacciona después de la colisión. 
 10) Determina la aceleración adquirida por la esfera.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p28_f1.png]]
 ![[cuadernillo_2004_p29_f2.png]]
@@ -4991,7 +4871,6 @@ A h Figura (2) B mA = 5 kg. mB = 2 kg.
 
 Risolvi analiticamente i seguenti punti: 6) Qual è il modulo e il verso della velocità del blocco B dopo l'urto? 7) Qual è il valore dell'energia cinetica del sistema dopo la collisione tra questi corpi? 8) Se il blocco B ha applicato alla sfera A una forza F = 15 N, quanto tempo è trascorso fino a quando il blocco si ferma? 9) Determina l'impulso con cui il blocco B reagisce dopo la collisione. 10) Determina l'accelerazione acquisita dalla sfera.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p28_f1.png]]
 ![[cuadernillo_2004_p29_f2.png]]
@@ -5111,7 +4990,6 @@ A h Figure (2) B mA = 5 kg. mB = 2 kg.
 
 Solve the following items analytically: 6) What are the magnitude and direction of the velocity of block B after the collision? 7) What is the value of the kinetic energy of the system after the collision between these bodies? 8) If block B applied a force F = 15 N to sphere A, how much time elapsed until the block comes to a stop? 9) Determine the impulse with which block B reacts after the collision. 10) Determine the acceleration acquired by the sphere.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p28_f1.png]]
 ![[cuadernillo_2004_p29_f2.png]]
@@ -5159,7 +5037,6 @@ d) ¿Cuál es el peso de la caja del recipiente B?.
 e) Suponiendo que en el primer recipiente un cubo de hierro de 12,8 cm de arista está flotando 
 con una cara horizontal. Determina la porción del cubo que emerge en la superficie líquida.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p30_f1.png]]
 <!--fig:end-->
@@ -5190,7 +5067,6 @@ d) Qual è il peso della scatola del recipiente B?
 e) Supponendo che nel primo recipiente stia galleggiando un cubo di ferro con spigolo di 12,8 cm
 Con una faccia orizzontale. Determina la porzione del cubo che emerge sulla superficie del liquido.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p30_f1.png]]
 <!--fig:end-->
@@ -5219,7 +5095,6 @@ c) What material is the cylinder made of?
 d) What is the weight of the container box B?
 e) Assuming that in the first container, an iron cube with an edge length of 12.8 cm is floating
 With a horizontal face. Determine the portion of the cube that emerges at the liquid surface.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p30_f1.png]]
@@ -5839,8 +5714,6 @@ c) Calor disipado en dicha resistencia en 10 minutos, si se supone que transform
 d) Costo de la energía consumida por todo el circuito en 60 días, si se supone un funcionamiento 
 de 2 horas diarias. (tener en cuenta: 500 kw.h cuestan $ 100).
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5908,8 +5781,6 @@ b) Si el coeficiente de rozamiento cinético fuera 0,25 y la longitud del recorr
 llegar hasta la posición D? (Suponer constante N=0,5 Peso) 
 c) Explicar qué cambiaría en las respuestas anteriores si sobre el carrito se sube una gorda de  
 100 kg.
-
-
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -5990,7 +5861,6 @@ la rampa.
 d) Esquematizar las fuerzas que actúan sobre el cuerpo y calcular el trabajo que realiza cada una 
 de las fuerzas y el trabajo neto realizado por las mismas.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p34_f1.png]]
 <!--fig:end-->
@@ -6068,8 +5938,6 @@ c) ¿a qué distancia de la base del edificio cae el cuerpo?
 d) ¿con qué velocidad habría que lanzarlo para que el mismo alcance una distancia dos veces 
 mayor?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6139,7 +6007,6 @@ a) S1 está cerrada
 b) S2 está cerrada 
 c) S1 y S2 están cerradas
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p35_f1.png]]
 <!--fig:end-->
@@ -6162,7 +6029,6 @@ a) S1 è chiusa
 b) S2 è chiusa
 c) S1 e S2 sono chiuse
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p35_f1.png]]
 <!--fig:end-->
@@ -6183,7 +6049,6 @@ In the circuit shown in the figure, determine what value will be read on the amm
 a) S1 is closed
 b) S2 is closed
 c) S1 and S2 are closed
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p35_f1.png]]
@@ -6328,8 +6193,6 @@ b) Tres cargas puntuales +q1, -q2 y +q3 están espaciadas a lo largo de una rect
 fig. Si los valores de q1 y q2 son iguales, cuál habrá de ser el valor de q3 para la fuerza neta sobre q1 sea 
 cero?
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6400,8 +6263,6 @@ la cuerda formará con la vertical cuando la masa
 suspendida alcance el punto más alto, bajo la 
 alacena? Desprecie los efectos de la fricción.
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6456,8 +6317,6 @@ La balanza B indica 2,5kg y la balanza C indica 7,5kg. Determinar:
 a) El peso específico del líquido 
 b) La indicación de cada balanza en caso de que el bloque fuera retirado del líquido.
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6511,8 +6370,6 @@ PT45. San Salvador de Jujuy. Azul y Verde.
 La resistencia entre los puntos a y b ( la resistencia equivalente del circuito) se reduce a la mitad de su 
 valor original cuando el interruptor S se cierra. Determinar el valor de R
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6528,8 +6385,6 @@ PT45. San Salvatore di Jujuy. Blu e verde.
 La resistenza tra i punti a e b (resistenza equivalente del circuito) viene ridotta a metà del suo 
 valore originale quando si chiude il interruttore S. Determinare il valore di R
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6543,8 +6398,6 @@ The following shall be added to the list of the following:
 PT45. San Salvador de Jujuy. He was a great man. Blue and Green. 
 The resistance between points a and b (the equivalent resistance of the circuit) is reduced to half its 
 the original value when the S switch is closed. Determine the value of R
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -6789,8 +6642,6 @@ g = 10 m / s2
  
 1 cal = 4,182 J
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7005,8 +6856,6 @@ al ingeniero lo pasan a buscar para llevarlo a su casa (recordar que su auto est
 ¡Qué mala suerte la de Malapata! ¡No!. 
 Recordar que 1 cal = 4,182 J.
 
-
-
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7111,8 +6960,6 @@ justo cuando Bond llegara al agua.
 c) Con qué velocidad debe ser disparado su asiento para lograr caer dentro de la boca de 
 desagote? 
 d) ¿Qué aceleración deberá tener el submarino para rescatarlo?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -7341,8 +7188,6 @@ c) Cuantos metros a partir de C debía recorrer Juan sobre la nieve hasta llegar
  
 Datos: M Juan = 80 kg
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7429,8 +7274,6 @@ e) Repita el punto c) considerando que entre el bloque y la pendiente hay un coe
 µ=0,8. 
 Datos g=9,8m/s2.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -7472,8 +7315,6 @@ d) Quanto tempo è passato dal momento in cui il blocco si è sciolto al momento
 e) Ripetere il punto c) considerando che tra il blocco e la pendenza c' è un coefficiente di rottura 
 µ=0,8. 
 Dati g = 9,8 m/s2.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -7715,7 +7556,6 @@ e)
 Datos: MCoyote = 60 kg  
 |g| = 9,82 m / s2
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p42_f1.png]]
 <!--fig:end-->
@@ -7750,7 +7590,6 @@ e)
 Quanto tempo impiega il Coyote a cadere e a che distanza dalla base del precipizio cade? Dati: MCoyote = 60 kg
 |g| = 9,82 m / s2
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p42_f1.png]]
 <!--fig:end-->
@@ -7783,7 +7622,6 @@ The height of the cliff is 125 m.
 e) 
 How long does it take the Coyote to fall, and how far from the base of the cliff does he fall? Data: MCoyote = 60 kg
 |g| = 9,82 m / s2
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p42_f1.png]]
@@ -7949,7 +7787,6 @@ cuánto tiempo representa?
 Datos:    
 |g| = 9,82 m / s2 δagua = 1 g / cm3
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p43_f1.png]]
 <!--fig:end-->
@@ -7982,7 +7819,6 @@ Quanto tempo rappresenta?
 Dati:
 |g| = 9,82 m/s² δacqua = 1 g/cm³
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p43_f1.png]]
 <!--fig:end-->
@@ -8013,7 +7849,6 @@ How much time does it represent?
  
 Data:
 |g| = 9.82 m/s² δwater = 1 g/cm³
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p43_f1.png]]
@@ -8127,8 +7962,6 @@ b) ¿Hasta qué altura de la pista regresa la masa de 0,5 Kg después del impact
 c) ¿A qué distancia del fondo de la mesa cae la masa de 1 Kg, si la mesa tiene  2 m de altura? 
 d) ¿A qué distancia del fondo de la mesa cae finalmente la masa de 0,5 Kg ?
 
-
-
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -8218,7 +8051,6 @@ M2 = 1 Kg
 h1 = 2,5 m 
 h2 = 2 m
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p44_f1.png]]
 <!--fig:end-->
@@ -8250,7 +8082,6 @@ P V B C A D 3P0 P0 V0 3V0 h1
   
 X M1 M2 M1 = 0,5 kg M2 = 1 kg h1 = 2,5 m h2 = 2 m
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p44_f1.png]]
 <!--fig:end-->
@@ -8280,7 +8111,6 @@ Work done per cycle when 1 mol of gas is at an initial temperature of 0 °C.
 P V B C A D 3P0 P0 V0 3V0 h1
   
 X M1 M2 M1 = 0.5 kg M2 = 1 kg h1 = 2.5 m h2 = 2 m
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p44_f1.png]]
@@ -8320,7 +8150,6 @@ f. La aceleración que adquiere el bloque al deslizarse por el plano inclinado s
 Densidad del granito = 2,7 g/cm3           AB = 1,0 m              AO = 40 cm 
 kresorte = 20 N/cm
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p45_f1.png]]
 <!--fig:end-->
@@ -8350,7 +8179,6 @@ f. L'accelerazione che il blocco acquisisce scivolando lungo il piano inclinato 
  
 Densità del granito = 2,7 g/cm³ AB = 1,0 m AO = 40 cm kresorte = 20 N/cm
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p45_f1.png]]
 <!--fig:end-->
@@ -8378,7 +8206,6 @@ e. Calculate the extension of the spring in the dynamometer.
 f. The acceleration acquired by the block as it slides down the inclined plane if the rope is cut.
  
 Density of granite = 2.7 g/cm³ AB = 1.0 m AO = 40 cm kresorte = 20 N/cm
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p45_f1.png]]
@@ -8684,7 +8511,6 @@ b) Blve
 c) Blv 
 d) Bev
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p46_f1.png]]
 ![[cuadernillo_2004_p47_f3.png]]
@@ -8865,7 +8691,6 @@ b) Blve
 c) Blv
 d) Bev
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p46_f1.png]]
 ![[cuadernillo_2004_p47_f3.png]]
@@ -9045,7 +8870,6 @@ b) Blve
 c) Blv
 d) Bev
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p46_f1.png]]
 ![[cuadernillo_2004_p47_f3.png]]
@@ -9146,8 +8970,6 @@ PT68. La Matanza, Buenos Aires. Azul y Verde.
 ¿Qué distancia debe haber sobre el eje horizontal entre el cañón y el tanque en el instante de disparo 
 para que el proyectil impacte en el tanque? (usar g= 10m/s2)
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9164,8 +8986,6 @@ PT68. La Matanza, Buenos Aires. Blu e verde.
 Qual è la distanza che deve essere sull'asse orizzontale tra il cannone e il carro al momento del fuoco?
 Per far colpire il missile sul serbatoio? (usare g= 10m/s2)
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9180,8 +9000,6 @@ PT68. The killing, Buenos Aires. Blue and Green.
  
 What distance must be on the horizontal axis between the gun and the tank at the time of firing?
 So the projectile hits the tank? (use g= 10m/s2)
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -9332,8 +9150,6 @@ calcular:
 a) Las velocidades del cuerpo en B y C 
 b) Si en D se detiene ¿Qué tipo de movimiento posee en CD y cuál es su aceleración?
 
-
-
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -9399,7 +9215,6 @@ e) Confeccionar un gráfico v = f(t) del trineo desde (A) hasta (B) si para ese 
 f) Si en otra variante de este problema se invierte el sentido de disparo del cañón, ¿ Cuál sería la 
 máxima velocidad que podría alcanzar el trineo, disparando bolas de nieve, (sin rozamiento)?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p50_f1.png]]
 <!--fig:end-->
@@ -9427,7 +9242,6 @@ d) Nel punto C il cannone smette di funzionare: che distanza percorrerà prima d
 e) Costruire un grafico v = f(t) dello slittino da (A) a (B), se per quel tratto ha impiegato 5 s.
 f) Se in un'altra variante di questo problema si inverte il verso di sparo del cannone, quale sarebbe la velocità massima che potrebbe raggiungere lo slittino lanciando palle di neve (senza attrito)?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p50_f1.png]]
 <!--fig:end-->
@@ -9453,7 +9267,6 @@ c) If he shot 8 balls upon reaching C, what speed does he have at that instant?
 d) At point C, the cannon stops working—what distance will it travel before coming to a stop?
 e) Draw a v = f(t) graph for the sled from (A) to (B), given that it took 5 s to cover that section.
 f) If, in another variant of this problem, the firing direction of the cannon is reversed, what would be the maximum speed the sled could attain when firing snowballs (with no friction)?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p50_f1.png]]
@@ -9488,8 +9301,6 @@ funcione como se indicó, si la masa de la cuerda es despreciable y el material 
 δ (aire) = 1,3 g/dm3  
  
 δ ( H2 ) = 0,09 g/dm3
-
-
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -9563,8 +9374,6 @@ d) Determinar la intensidad de F
 e) Hallar la tensión que soporta la cuerda que arrastra el último vagón, cuando está viajando con 
 velocidad constante. 
 f) Hallar la tensión que soporta la cuerda que arrastra el último vagón cuando está actuando F
-
-
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -9817,7 +9626,6 @@ del agua?
 3) Suponiendo que el río se encontraba al mismo nivel en todos sus puntos. ¿Cuánto 
 variaba la presión del flujo de agua al pasar por el puente?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p53_f1.png]]
 <!--fig:end-->
@@ -9849,7 +9657,6 @@ c) Una delle barche ormeggiate sulla costa del mare aveva un volume di 4 m³ e u
 1000 N. Quanti seguaci del Capitano potevano salire a bordo affinché non si immergesse per più del 25%, se ciascuno pesa in media 900 N?
 d) Un torrente che attraversava l'isola, con una portata di 400 m³/s, nella sua parte più larga aveva
 una sezione di 80 m². 1) Qual è la rapidità dell'acqua in quel punto del percorso? 2) Passando sotto un ponte, la sua sezione diminuisce di 30 m². Qual è, lì, la velocità dell'acqua? 3) Supponendo che il fiume fosse allo stesso livello in tutti i suoi punti, di quanto variava la pressione del flusso d'acqua passando sotto il ponte?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p53_f1.png]]
@@ -9971,7 +9778,6 @@ que están a 25ºC, si todo el calor pasa directamente al líquido?
  
 3) ¿Cuál es el valor de la resistencia del calentador?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p54_f1.png]]
 <!--fig:end-->
@@ -10035,7 +9841,6 @@ che si trovano a 25ºC, se tutto il calore passa direttamente nel liquido?
  
 3) Qual è il valore della resistenza del riscaldatore?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p54_f1.png]]
 <!--fig:end-->
@@ -10098,7 +9903,6 @@ Which are at 25ºC, if all the heat goes directly into the liquid?
  
 3) What is the value of the heater's resistance?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p54_f1.png]]
 <!--fig:end-->
@@ -10152,7 +9956,6 @@ que:
  
 c) Determine el índice de refracción del cristalino.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p55_f1.png]]
 <!--fig:end-->
@@ -10181,7 +9984,6 @@ Occhio: lo vedrebbe? Se consideriamo il cristallino dell'occhio umano come una l
  
 c) Determina l'indice di rifrazione del cristallino.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p55_f1.png]]
 <!--fig:end-->
@@ -10208,7 +10010,6 @@ b) At what apparent distance—measured from the front of the
 Eye—would you see it? If we consider the lens of the human eye to be a biconvex lens with equal radii of curvature on both sides, where the fluid surrounding it—both in the aqueous humor and in the vitreous humor—has a refractive index of 1.33, and where the focal length of the lens can change during the eye's accommodation process under the action of the ciliary muscles, then when the focal length is 6.0 cm, the radii of curvature measure 6.3 mm. Under these considerations, you are requested to:
  
 c) Determine the refractive index of the lens.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p55_f1.png]]
@@ -10633,8 +10434,6 @@ m
 mm2
 Ω
 
-
-
 **Topic:** [[Circuits]], [[Thermodynamics]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10728,7 +10527,6 @@ para el observador cuando la
 sirena está a 1,5 m 
 acercándose a la posición A.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p57_f1.png]]
 <!--fig:end-->
@@ -10748,7 +10546,6 @@ PT83. San Miguel de Tucumán. Azul.
  
 Una molla di lunghezza sufficientemente grande viene sospesa a un supporto elevato e all'estremità della molla viene appesa una sirena di massa M = 0,2 kg, che suona. A causa di questo carico, la molla si allunga di 2 m raggiungendo la posizione di equilibrio A. Mediante una forza verticale verso il basso, la molla viene allungata di altri 2 m e poi lasciata libera, oscillando senza attrito all'interno del suo intervallo elastico. La posizione A coincide con un punto sull'asse principale di uno specchio convesso, di raggio di curvatura R = 1 m, situato a 10 dal vertice dello specchio, nel quale si riflettono le oscillazioni della sirena. Nel punto A, l'orecchio di un osservatore percepisce il suono della sirena, la cui frequenza è µs = 15000 Hz quando la sirena era ferma. Utilizzando g = 10 m/s² e assumendo che la velocità del suono nell'aria in quelle condizioni sia Vs = 330 m/s. Calcolare: 1) La K della molla. 2) L'energia cinetica massima della massa in oscillazione. 3) La frequenza di oscillazione. 4) L'energia cinetica a 0,25 s dal passaggio della sirena per A in senso ascendente. 5) L'altezza dell'immagine all'ampiezza di oscillazione. 6) La velocità massima dell'immagine. 7) L'accelerazione massima dell'immagine. 8) Il periodo di oscillazione dell'immagine. 9) La frequenza sonora apparente per l'osservatore quando la sirena si trova a 1,5 m di distanza, allontanandosi dalla posizione A. 10) La frequenza sonora apparente per l'osservatore quando la sirena si trova a 1,5 m di distanza, avvicinandosi alla posizione A.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p57_f1.png]]
 <!--fig:end-->
@@ -10766,7 +10563,6 @@ Spring-loaded siren with convex mirror (Doppler)
 PT83. San Miguel de Tucumán. Blue.
  
 A spring of sufficiently great length is suspended from an elevated support, and a siren with mass M = 0.2 kg is hung from its end; the siren sounds. Due to this load, the spring stretches by 2 m and reaches equilibrium position A. By applying a downward vertical force, the spring is stretched an additional 2 m and then released; it oscillates without friction within its elastic range. Position A coincides with a point on the principal axis of a convex mirror with radius of curvature R = 1 m, located 10 m from the vertex of the mirror; the oscillations of the siren are reflected at this point. At point A, an observer's ear hears the sound of the siren, whose frequency was µs = 15000 Hz when the siren was at rest. Using g = 10 m/s² and taking the speed of sound in air under these conditions as Vs = 330 m/s, calculate: 1) The spring constant K. 2) The maximum kinetic energy of the oscillating mass. 3) The oscillation frequency. 4) The kinetic energy 0.25 s after the siren has passed through A moving upward. 5) The height of the image at the amplitude of oscillation. 6) The maximum speed of the image. 7) The maximum acceleration of the image. 8) The period of oscillation of the image. 9) The apparent sound frequency for the observer when the siren is 1.5 m away from position A, moving away. 10) The apparent sound frequency for the observer when the siren is 1.5 m from position A, moving toward it.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p57_f1.png]]
@@ -10839,7 +10635,6 @@ cilindro, manteniendo todo el sistema a la temperatura de trabajo constante, ¿c
 puede desplazarse el pistón hacia arriba tal que al liberarlo, con el mercurio, queden 
 en reposo?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p58_f1.png]]
 <!--fig:end-->
@@ -10866,7 +10661,6 @@ Supponendo che siano trascorsi 15 min e che non vi sia attrito tra il pistone e 
  
 Dove Y è noto come modulo di Young, e R è il raggio del pistone non deformato. Supponendo che il gas all'interno del cilindro si comporti come un gas ideale, e mantenendo l'intero sistema a temperatura di lavoro costante: 4) Calcoli il tempo necessario, a partire dal momento in cui è stata depositata la prima goccia, affinché il contatto si chiuda e consenta il passaggio della corrente. 5) Calcoli la pressione del gas quando il circuito si chiude. 6) Supponendo che all'inizio 1 litro di gas fosse perfettamente sigillato nel cilindro, mantenendo l'intero sistema a temperatura di lavoro costante, di quanto può spostarsi il pistone verso l'alto in modo che, una volta rilasciato, insieme al mercurio, rimangano in quiete?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p58_f1.png]]
 <!--fig:end-->
@@ -10891,7 +10685,6 @@ Assuming that 15 min have elapsed and that there is no friction between the pist
  
  
 Where Y is known as Young's modulus, and R is the radius of the undeformed piston. Assuming that the gas inside the cylinder behaves as an ideal gas and that the entire system is maintained at a constant operating temperature: 4) Calculate the time required, from the moment the first drop is deposited, for the contact to close and allow current to flow. 5) Calculate the gas pressure when the circuit is closed. 6) Assuming that initially 1 liter of gas was perfectly sealed inside the cylinder and that the entire system is maintained at a constant operating temperature, how far can the piston move upward such that, when it is released, it and the mercury come to rest?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p58_f1.png]]
@@ -10928,8 +10721,6 @@ eléctrico, cuyo rendimiento es del 80%, su resistencia es de 22Ω y está alim
 5) ¿Cuánto de energía eléctrica ha consumido el calefactor? 
 6) ¿Si el costo del kw-h es de 6,234 ctvos, cuánto dinero gastó para calentar el agua? 
 7) ¿Qué intensidad de corriente circula por la resistencia del calefactor?
-
-
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
@@ -11179,7 +10970,6 @@ Supongamos ahora que solo el 90% del calor desarrollado por el calentador se uti
 temperatura. 
 e) Calcular el tiempo que demorará en alcanzar los 100º C
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p60_f1.png]]
 <!--fig:end-->
@@ -11210,7 +11000,6 @@ d) Se lo scaldabagno è progettato per essere collegato a 220 V, quale deve esse
 Supponiamo ora che solo il 90% del calore prodotto dal riscaldatore venga utilizzato per innalzare la temperatura.
 e) Calcolare il tempo che impiegherà per raggiungere i 100º C
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p60_f1.png]]
 <!--fig:end-->
@@ -11239,7 +11028,6 @@ c) What should the power of this kettle be?
 d) If the heater is designed to be connected to 220 V, what should the value of its resistance be?
 Let us now assume that only 90% of the heat generated by the heater is used to raise the temperature.
 e) Calculate the time it will take to reach 100º C
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p60_f1.png]]
@@ -11281,7 +11069,6 @@ tocará la pista? (CD)
 Datos:   AB = 80 mts 
              BC =   6 mts
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p61_f1.png]]
 <!--fig:end-->
@@ -11312,7 +11099,6 @@ Al decollo dalla rampa, Vc = 144 km/h; a quale distanza, misurata orizzontalment
  
 Dati: AB = 80 m, BC = 6 m
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p61_f1.png]]
 <!--fig:end-->
@@ -11341,7 +11127,6 @@ At takeoff from the ramp, Vc = 144 km/h; at what horizontal distance from C will
  
  
 Data: AB = 80 m, BC = 6 m
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p61_f1.png]]
@@ -11511,8 +11296,6 @@ elegiría? ¿Por qué?
  
 
 Pruebas Experimentales
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -11952,7 +11735,6 @@ determinación de los mismos.
 3-Discute sobre la validez del modelo utilizado y 
 los inconvenientes que crees que el mismo   tenga.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p65_f1.png]]
 <!--fig:end-->
@@ -11976,7 +11758,6 @@ In fisica sappiamo che non si lavora sulla "realtà" del mondo naturale, ma si l
 una semplificazione del mondo naturale a partire da una serie di ipotesi che saranno gli elementi di partenza che
 sosterranno l'applicazione dei principi fisici che lo governano. Una delle intenzioni che attraversano il lavoro sperimentale è analizzare il divario tra la realtà e il modello che cerca di rappresentare o spiegare, alla luce di progetti sperimentali e del trattamento degli errori che ciò comporta implicitamente.
 
-
 Parte 1 Trovare un modello fisico
 
  Se prendiamo due cannucce e due cotton fioc (di quelli che usiamo per pulirci le orecchie) e collochiamo un cotton fioc (A) all'estremità di una cannuccia e l'altro cotton fioc (B) all'estremità opposta dell'altra cannuccia (figura), poi uniamo le cannucce e soffiamo attraverso di esse riuscendo a espellere i cotton fioc come mostra la figura.
@@ -11994,7 +11775,6 @@ e la massima distanza che volerà il cotton fioc sarà:
 
 d= Vx.
 g h.2
-
 
 Ricavando Vx abbiamo:
 
@@ -12034,7 +11814,6 @@ Introduction:
 In physics we know that we do not work on the "reality" of the natural world but rather we work on
 "a model" that emerges from that reality. In this way a model can be understood as a simplification of the natural world based on a series of hypotheses that will be the starting elements that will support the application of the physical principles that govern it. One of the intentions that run through experimental work is to analyze the gap between reality and the model that attempts to represent or explain it, in the light of experimental designs and the treatment of errors that this implicitly entails.
 
-
 Part 1 Finding a physical model
 
  If we take two straws and two cotton swabs (of the kind we use to clean our ears) and place one cotton swab (A) at the end of one straw and the other cotton swab (B) at the opposite end of the other straw (figure) then we bring the straws together and blow through them, achieving the expulsion of the cotton swabs as shown in the figure.
@@ -12052,7 +11831,6 @@ and the maximum distance the cotton swab will fly will be:
 
 d= Vx.
 g h.2
-
 
 Solving for Vx we have:
 
@@ -12130,7 +11908,6 @@ Datos
 g = 9,8 m/s2 
 mesfera= (130±1) mg
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p66_f1.png]]
 <!--fig:end-->
@@ -12163,7 +11940,6 @@ Osservazioni: non si deve toccare la U rovesciata con la mano, poiché qualsiasi
  
 Dati g = 9,8 m/s², mesfera = (130±1) mg
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p66_f1.png]]
 <!--fig:end-->
@@ -12187,7 +11963,6 @@ The horizontal steel wire works as a very sensitive dynamometer that you must fi
 2L
 F
 T =
-
 
 where F is the force necessary to pull out the inverted U and L is the length of the base of the U.
 
@@ -12417,7 +12192,6 @@ ix)
 Calcule H(d) a partir del gráfico anterior para algún d y verifique con el primer 
 gráfico de H(d)
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p67_f1.png]]
 <!--fig:end-->
@@ -12482,7 +12256,6 @@ Per calcolare L, si misura la resistenza del solenoide e l'impedenza a una deter
  
 vi) Misuri R con il multimetro. vii) Utilizzando la sorgente da 6 V 50 Hz con la resistenza da 100 ohm in serie e i due multimetri, misuri Z per diversi d. viii) Utilizzando le misurazioni, tracci a mano un grafico approssimativo di L(d). ix) Calcoli H(d) a partire dal grafico precedente per un certo d e verifichi con il primo grafico di H(d).
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p67_f1.png]]
 <!--fig:end-->
@@ -12545,7 +12318,6 @@ To calculate L, measure the resistance of the solenoid and the impedance at a gi
  
  
 vi) Measure R with the multimeter. vii) Using the 6 V 50 Hz source with the 100 ohm resistor in series and the two multimeters, measure Z for different d. viii) Using the measurements, draw an approximate graph (freehand) of L(d). ix) Calculate H(d) from the previous graph for some d and verify with the first graph of H(d).
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p67_f1.png]]
@@ -13079,7 +12851,6 @@ Arme un circuito en paralelo. Repita los pasos 1. 2.
 Determine la corriente que circula por cada resistencia. Mida y registre ese valor. 
 ¿Qué ley se aplica? ¿Concuerdan con el valor de esa ley?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p71_f1.png]]
 <!--fig:end-->
@@ -13105,7 +12876,6 @@ Requisito: • Potrà utilizzare solo gli elementi forniti: matita, carta e calc
  
 Procedura proposta: Parte I: 1. Registrare il valore delle resistenze disponibili. 2. Registrare il valore della sorgente di alimentazione. 3. Costruire un circuito in serie con gli elementi necessari. 4. Selezionare il multimetro nella portata di intensità di corrente necessaria. 5. Determinare la corrente totale che scorre attraverso le resistenze. Misurare e registrare tale valore. 6. Determinare la caduta di tensione su ciascuna resistenza. Misurare e registrare tale valore. 7. Quale legge si applica? I valori concordano con il valore previsto da tale legge? Parte II: Montare un circuito in parallelo. Ripetere i passaggi 1 e 2. Determinare la corrente che scorre attraverso ciascuna resistenza. Misurare e registrare tale valore. Quale legge si applica? I valori concordano con il valore previsto da tale legge?
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p71_f1.png]]
 <!--fig:end-->
@@ -13129,7 +12899,6 @@ List of materials: Circuit board, Multimeter, Jumper wires, Resistors of differe
 Requirement: • You may only use the provided materials: pencil, paper, and calculator • At the end of the experiment, you must submit a report consisting of: 1. Statement of the problem 2. Experimental method used 3. Values obtained from the measurements taken 4. Sources of error 5. Experimental result for what was requested 6. Comments you wish to make regarding the conduct of the experiment
  
 Proposed Procedure: Part I: 1. Record the values of the resistors available. 2. Record the value of the power supply. 3. Build a series circuit with the necessary components. 4. Set the multimeter to the range for the required current. 5. Determine the total current flowing through the resistors. Measure and record that value. 6. Determine the voltage drop across each resistor. Measure and record that value. 7. Which law applies? Do they agree with the value given by that law? Part II: Assemble a parallel circuit. Repeat steps 1 and 2. Determine the current flowing through each resistor. Measure and record that value. Which law applies? Do they agree with the value given by that law?
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p71_f1.png]]
@@ -13519,7 +13288,6 @@ i) ¿Cuál crees que fue el papel de la resistencia del aire en este experimento
 j) Escribe todos los planteamientos que consideres pueden aportar a una mejor 
 resolución de este examen.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p73_f1.png]]
 ![[cuadernillo_2004_p74_f2.png]]
@@ -13606,7 +13374,6 @@ realizzate in precedenza. Calcola l'errore percentuale. Commenta le cause per cu
 d) Calcola il valore della velocità orizzontale e verticale della sfera.
 e) Calcola la velocità con cui la sfera tocca il suolo.
 f) La gittata è la distanza orizzontale percorsa dalla sfera. Scrivi: L'equazione per calcolare la gittata: Calcola la gittata per questa situazione: Previsione della gittata: g) Confronta la gittata reale della sfera con la tua previsione. Commenta le cause per cui non ottieni esattamente la misura calcolata analiticamente. h) Quale può essere la causa per cui la sfera non colpisce il bersaglio? i) Secondo te, qual è stato il ruolo della resistenza dell'aria in questo esperimento? j) Scrivi tutte le considerazioni che ritieni possano contribuire a una migliore risoluzione di questo esame.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p73_f1.png]]
@@ -14270,8 +14037,6 @@ a.
 indicando el posible error en las mediciones y en el resultado final del calor. 
 6- Presenta un informe detallando lo que hiciste y los resultados que obtuviste
 
-
-
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -14488,7 +14253,6 @@ d5 = 7,4 mm ± 0,1 mm
 - 
 d6 = 8,0 mm ± 0,1 mm
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p79_f1.png]]
 <!--fig:end-->
@@ -14517,7 +14281,6 @@ Ma se osserviamo il disegno, vediamo che: ) 2 ( 2 1 equazione x D r − =
  
 Pertanto, possiamo sostituire r1 dell'equazione 2 nell'equazione 1 e isolare la nostra incognita, che è n. Ciò significa che, se misuriamo con il righello il diametro dell'asta (d), il diametro del recipiente (D) e la distanza tra i bordi dell'asta e del recipiente (x), potremo determinare l'indice di rifrazione del liquido utilizzato, che in questo caso è l'acqua. Per una maggiore precisione, i diametri delle aste cilindriche sono stati misurati con un calibro e si sono ottenuti i valori indicati alla fine del foglio. Obiettivo dell'esperienza: determinare l'indice di rifrazione (n) dell'acqua sfruttando le proprietà della rifrazione della luce in un recipiente cilindrico. Elementi disponibili: per svolgere questa esperienza si dispone di: un bicchiere cilindrico trasparente; un insieme di 6 aste cilindriche di diametri diversi; un'asta di legno e una clip per sostenere le aste; un righello millimetrato; acqua. Requisiti: ti si chiede di sostituire r1 dell'equazione 2 nell'equazione 1 e di isolare l'indice di rifrazione n, al fine di trovare l'espressione che ti permetta di determinarlo. Determinare l'indice di rifrazione dell'acqua, con il corrispondente errore associato. Al termine dell'esperienza si dovrà consegnare una relazione in cui siano riportati: • formulazione del problema; • metodo sperimentale utilizzato; • risultati ottenuti e valutazione dell'errore associato; • discussione e commenti. Dati: diametri delle aste cilindriche: d1 = 3,3 mm ± 0,1 mm; d2 = 4,2 mm ± 0,1 mm; d3 = 5,2 mm ± 0,1 mm; d4 = 5,9 mm ± 0,1 mm; d5 = 7,4 mm ± 0,1 mm; d6 = 8,0 mm ± 0,1 mm.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p79_f1.png]]
 <!--fig:end-->
@@ -14544,7 +14307,6 @@ If we group the terms containing η in the second member and factor out the comm
 But if we look at the drawing, we see that: ) 2 ( 2 1 equation x D r − =
  
 Therefore, we can substitute r1 from equation 2 into equation 1 and solve for our unknown, which is n. This means that if we measure with a ruler the diameter of the rod (d), the diameter of the container (D), and the distance between the edges of the rod and the container (x), we will be able to determine the refractive index of the liquid used, which in this case is water. For greater accuracy, the diameters of the cylindrical rods were measured with a caliper, and the values indicated at the end of the sheet were obtained. Objective of the experiment: To determine the refractive index (n) of water by exploiting the properties of light refraction in a cylindrical container. Available materials: To carry out this experiment, the following are available: a transparent cylindrical glass; a set of 6 cylindrical rods of different diameters; a wooden rod and a clip for holding the rods; a millimeter ruler; water. Requirements: You are asked to substitute r1 from equation 2 into equation 1 and solve for the refractive index n in order to find the expression that will allow you to determine it. Determine the refractive index of water, together with its corresponding associated error. At the end of the experiment, a report must be submitted containing: • Statement of the problem. • Experimental method used. • Results obtained and evaluation of the associated error. • Discussion and comments. Data: Diameters of the cylindrical rods: d1 = 3.3 mm ± 0.1 mm, d2 = 4.2 mm ± 0.1 mm, d3 = 5.2 mm ± 0.1 mm, d4 = 5.9 mm ± 0.1 mm, d5 = 7.4 mm ± 0.1 mm, d6 = 8.0 mm ± 0.1 mm
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p79_f1.png]]
@@ -14902,7 +14664,6 @@ Escriba un informe de la experiencia realizada que posea la siguiente informaci�
 • Conclusiones  
 Y cualquier otra información que considere relevante.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p81_f1.png]]
 <!--fig:end-->
@@ -14933,7 +14694,6 @@ Istruzioni Parte 1: Costruzione di una bilancia. 1) Fai passare 3 fili attravers
 1) Traccia sul foglio millimetrato la densità della soluzione (in grammi/cm³) in funzione della
 concentrazione della soluzione (grammi di zucchero / grammi di soluzione), indicando l'errore sperimentale di ogni misurazione. 2) Individui in quali intervalli la curva è lineare e calcoli le pendenze corrispondenti. 3) Stimi l'errore delle pendenze. Parte 7: Redazione di una relazione. Scriva una relazione sull'esperimento svolto che contenga le seguenti informazioni: • Titolo • Introduzione (descrivendo brevemente i principi fisici coinvolti) • Descrizione dettagliata del dispositivo sperimentale (con schema) • Descrizione dettagliata di come è stata effettuata ogni misurazione • Misure / Tabelle • Grafici • Calcoli • Calcoli degli errori • Commenti finali • Conclusioni E qualsiasi altra informazione che ritenga rilevante.
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p81_f1.png]]
 <!--fig:end-->
@@ -14962,7 +14722,6 @@ Instructions Part 1: Construction of a balance. 1) Pass 3 threads through the st
 
 1) Plot on the graph paper the density of the solution (in grams/cm³) as a function of the
 Concentration of the solution (grams of sugar / grams of solution), indicating the experimental error for each measurement. 2) Determine the intervals over which the curve is linear and calculate the corresponding slopes. 3) Estimate the error in the slopes. Part 7: Preparing a report. Write a report on the experiment carried out that includes the following information: • Title • Introduction (briefly describing the physical principles involved) • Detailed description of the experimental setup (with a diagram) • A detailed description of how each measurement was performed • Measurements / Tables • Graphs • Calculations • Error calculations • Final remarks • Conclusions And any other information you consider relevant.
-
 
 <!--fig:start-->
 ![[cuadernillo_2004_p81_f1.png]]
@@ -15815,7 +15574,6 @@ m
  
 27-30´
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p87_f1.png]]
 <!--fig:end-->
@@ -15958,7 +15716,6 @@ Tabella 2 Int. t (°C) m Q 0-3'
  
 27-30´
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p87_f1.png]]
 <!--fig:end-->
@@ -16100,7 +15857,6 @@ Table 2 Int. t (°C) m Q 0-3'
  
 27-30´
 
-
 <!--fig:start-->
 ![[cuadernillo_2004_p87_f1.png]]
 <!--fig:end-->
@@ -16203,8 +15959,6 @@ presione lentamente el émbolo de la jeringa hasta lograr que caigan gotas en fo
 cuenta: los procedimientos empleados, dificultades encontradas, supuestos realizados, los 
 errores de medición, cuáles influyen más y toda otra consideración que crea necesario 
 agregar al informe.
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]

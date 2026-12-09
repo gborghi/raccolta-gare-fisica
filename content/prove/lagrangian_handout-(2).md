@@ -174,33 +174,6 @@ Il raggio laser forma un angolo di $\varphi$ con una linea radiale nel punto $P$
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="F=ma — Quesito 6" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,topic/newtonian-mechanics"></span>
-
-<div class="qlang-switch" data-default="en"></div>
-
-
-
-**Problem 5** (1984 IPhO). Problem 2.
-
-**Topic:** [[Newtonian Mechanics]]
-**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
-
-
-<div class="qlang-split" data-lang="it"></div>
-
-**Problema 5** (IPhO 1984). Problema 2.
-
-**Topic:** [[Newtonian Mechanics]]
-**Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Differential Equations (metodo)|Differential Equations]]
-**Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
-**Objects:** —
-**Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
-
-
-
 <span class="atom-split" id="q07" data-atom="q07" data-title="F=ma — Quesito 7" data-tags="kg/prova,paese/USA,comp/F=ma,cluster/Meccanica,object/cylinder,object/block,object/inclined-plane,topic/rotational-dynamics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>

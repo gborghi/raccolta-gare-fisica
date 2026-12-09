@@ -379,7 +379,7 @@ Un veicolo spaziale orbita la Terra in una traiettoria circolare a 1000 km di al
 
 I - Gli occupanti del veicolo sono in un ambiente in cui non esiste un campo gravitazionale, che si può vedere nelle immagini televisive che li mostrano galleggiando all'interno del veicolo.
 II  Per quanto minore sia la riduzione della sua velocità, il veicolo entrerà immediatamente in una traiettoria accentuatamente spirale terminando con un caduto sulla Terra.
-III - Poiché l'effetto della frizione a questa altitudine è praticamente insignificante, i motori del veicolo possono rimanere disattivati per mantenere costante la rotta circolare.
+III - Poiché l'effetto dell'attrito a questa altitudine è praticamente insignificante, i motori del veicolo possono rimanere disattivati per mantenere costante la rotta circolare.
 
 Si può affermare che è corretto:
 

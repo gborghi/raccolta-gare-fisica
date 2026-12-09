@@ -1,5 +1,5 @@
 ---
-title: Spagna 2018 · Prova 1 · Scalextric
+title: Spagna · Prova 1 · Scalextric
 tipo: prova
 tags:
   - kg/prova
@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2018 · Prova 1 · Scalextric — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/cart,object/resistor,object/battery,object/spring,object/galvanometer,topic/circuits,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 1 · Scalextric — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Elettromagnetismo,object/cart,object/resistor,object/battery,object/spring,object/galvanometer,topic/circuits,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

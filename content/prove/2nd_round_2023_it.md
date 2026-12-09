@@ -21,7 +21,6 @@ tags:
 
 1. Il filtro verde viene sostituito da un filtro blu.
 
-
 <!--fig:start-->
 ![[_attachments/2nd_round_2023_it/2nd_round_2023_it_p6_f6.png]]
 *Circuito quattro resistori P Q R S*
@@ -41,7 +40,6 @@ tags:
 <div class="qlang-split" data-lang="en"></div>
 
 1. The green filter is replaced by a blue filter.
-
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2023_it/2nd_round_2023_it_p6_f6.png]]

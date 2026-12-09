@@ -634,7 +634,7 @@ A charged spherical capacitor consists of two concentric spherical shells of rad
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un condensatore sferica carico è costituito da due conchiglie concentriche sferiche di radii $a$ e $b$ ($b > a$). La metà dell'energia elettrica immagazzinata di questo sistema si trova in una regione sferica di raggio $r$ se
+Un condensatore sferica carico è costituito da due gusci concentriche sferiche di radii $a$ e $b$ ($b > a$). La metà dell'energia elettrica immagazzinata di questo sistema si trova in una regione sferica di raggio $r$ se
 
 - (a) $r = \sqrt{ab}$
 - (b) $r = \dfrac{a + b}{2}$

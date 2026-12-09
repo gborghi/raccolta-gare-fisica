@@ -245,7 +245,6 @@ Unit of measurement: m/s. Required precision: 0.5%.
 
 Il circuito mostrato in figura è immerso in un campo magnetico omogeneo di modulo $2.2\,\text{T}$, costante e perpendicolare al circuito, con verso entrante nel foglio. La sbarretta conduttrice AB, di massa $100\,\text{g}$ e lunghezza $1\,\text{m}$, inizialmente in quiete, è libera di scivolare senza attrito sotto l'azione del proprio peso. La capacità del condensatore è $C=0.6\,\text{F}$. Trascurando le resistenze circuitali e la resistenza dell'aria, quanto vale il modulo dell'accelerazione con cui la sbarretta cade?
 
-
 Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -266,7 +265,6 @@ Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 The following table summarizes the results of the studies:
 
 The circuit shown in the figure is immersed in a uniform magnetic field of the shape $2.2\,\text{T}$, constant and perpendicular to the circuit, with a direction of entry into the sheet. The AB conductor bar, of mass $100\,\text{g}$ and length $1\,\text{m}$, initially at rest, is free to slide without friction under the action of its weight. The capacitor capacity is $C=0.6\,\text{F}$. If we ignore the circuit resistance and the air resistance, what is the value of the acceleration module with which the barrel falls?
-
 
 The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 
@@ -294,7 +292,6 @@ The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 
 Un blocco di massa $1.2\,\text{kg}$ scende lungo una rampa di massa $2.4\,\text{kg}$, che è libera di muoversi lungo un tavolo orizzontale come in figura. Nel sistema non è presente alcuna forma di attrito. All'inizio il blocco e la rampa sono fermi; durante la discesa, il centro di massa del blocco si sposta di $90\,\text{cm}$ verso il basso. La rampa è sagomata in modo da essere tangente al piano nella sua parte più bassa, facendo sì che la velocità del blocco sia orizzontale quando arriva in fondo. Quanto vale la velocità finale del blocco?
 
-
 Unità di misura: m/s. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -315,7 +312,6 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 **Missed plans**
 
 A mass block $1.2\,\text{kg}$ descends along a mass ramp $2.4\,\text{kg}$, which is free to move along a horizontal table as shown in Figure 1. There is no friction in the system. At the beginning the block and ramp are stationary; during descent, the block's centre of mass moves $90\,\text{cm}$ downwards. The ramp is shaped to be tangent to the plane at its lowest part, making the block's speed horizontal when it reaches the bottom. What's the final speed of the block?
-
 
 The following shall be added: Precision required: 0.5%.
 
@@ -343,7 +339,6 @@ The following shall be added: Precision required: 0.5%.
 
 Una sfera omogenea di raggio $3.7\,\text{cm}$ rotola senza strisciare lungo un piano orizzontale ed entra in una pista circolare di raggio $26\,\text{cm}$, come mostrato in figura. Calcola la velocità minima iniziale del centro di massa della sfera utile a farle raggiungere il punto più alto della pista.
 
-
 Unità di misura: m/s. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -364,7 +359,6 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 The death cycle
 
 A homogeneous sphere of $3.7\,\text{cm}$ radius rolls without slipping along a horizontal plane and enters a circular track of $26\,\text{cm}$ radius, as shown in Figure 1. Calculate the initial minimum velocity of the centre of mass of the ball to reach the highest point of the track.
-
 
 The following shall be added: Precision required: 0.5%.
 
@@ -466,7 +460,6 @@ Unit of measurement: m. Precision required: 0.5%.
 
 Due griglie metalliche, alle quali è applicata una d.d.p costante $V_1-V_2=8\times10^3\,\text{V}$, definiscono due regioni di spazio A e B, come mostrato in figura. Nella regione B è presente un campo magnetico perpendicolare al piano del foglio, diretto nel verso uscente. In un punto P della prima griglia viene immesso un protone con velocità $1\times10^6\,\text{m/s}$ diretta perpendicolarmente alle due griglie. Il protone attraversa la regione A, entra nella regione B e ritorna nella regione A, giungendo nel punto Q, distante $5\,\text{cm}$ da P. Quanto vale il modulo del campo magnetico presente nella regione B?
 
-
 Unità di misura: T. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -487,7 +480,6 @@ Unità di misura: T. Precisione richiesta: 0.5%.
 **Magnetic field charges**
 
 Two metal grids, to which a constant d.d.p $V_1-V_2=8\times10^3\,\text{V}$ is applied, define two regions of space A and B, as shown in Figure 1. In Region B, a magnetic field is perpendicular to the plane of the sheet, facing outward. At a point P of the first grid a proton with a speed $1\times10^6\,\text{m/s}$ directed perpendicular to the two grids is inserted. The proton passes through region A, enters region B and returns to region A, reaching the point Q, $5\,\text{cm}$ away from P. What is the magnetic field module in region B?
-
 
 The unit of measurement: T. Precision required: 0.5%.
 

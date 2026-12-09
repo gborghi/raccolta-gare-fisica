@@ -34,7 +34,6 @@ d) Proponga una modificacion en el dispositivo de la figura (variando posiciones
 
 Datos: $n_1 = 1.6$; $n_2 = 1.4$; $e = 3$ cm; $\alpha = 30^\circ$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p02_f1.png]]
 <!--fig:end-->
@@ -63,7 +62,6 @@ d) Proporre una modifica del dispositivo della figura (variegando le posizioni d
 
 Data: $n_1 = 1.6$; $n_2 = 1.4$; $e = 3$ cm; $\alpha = 30^\circ$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p02_f1.png]]
 <!--fig:end-->
@@ -90,7 +88,6 @@ Both plates are of the same thickness and their respective refractive indices $n
 (d) Propose a modification of the device of the figure (variating the positions of the plates, removing parts, etc.) so that, with the time interval measured by the clock and the thickness of one of the plates, it can determine its refractive index.
 
 Datos: $n_1 = 1.6$; $n_2 = 1.4$; $e = 3$ cm; $\alpha = 30^\circ$.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p02_f1.png]]
@@ -173,7 +170,6 @@ Suponiendo que el aire dentro del inflador se comporte como gas ideal y la tempe
 Datos numericos: aceleracion de la gravedad $g = 9.80\ m/s^2$; 1 atmosfera = 760 mm de mercurio; densidad del mercurio: $13600\ kg/m^3$.
 (Datos figura: diametro = 5 cm; 40 cm; 6 cm; 1 cm; contactos electricos; gotero; valvula.)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p03_f1.png]]
 <!--fig:end-->
@@ -198,7 +194,6 @@ Supponendo che l'aria all'interno dell'inflatore si comporti come gas ideale e l
 Dati numerici: accelerazione gravitazionale $g = 9.80\ m/s^2$; 1 atmosfera = 760 mm di mercurio; densità del mercurio: $13600\ kg/m^3$.
 (Dati figurativi: diametro = 5 cm; 40 cm; 6 cm; 1 cm; contatti elettrici; goccia; valvola.)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p03_f1.png]]
 <!--fig:end-->
@@ -221,7 +216,6 @@ A drip adds a drop of mercury every two seconds into the space between the embol
 Assuming that the air inside the inflator behaves as an ideal gas and the temperature remains constant, calculate the maximum droplet size so that contact does not close before 20000seconds (5h 33m 20seconds) have elapsed since the first droplet is deposited.
 Datos numericos: aceleracion de la gravedad $g = 9.80\ m/s^2$; 1 atmosfera = 760 mm de mercurio; densidad del mercurio: $13600\ kg/m^3$.
 (Figure data: diameter = 5 cm; 40 cm; 6 cm; 1 cm; electrical contacts; leakage; valve.)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p03_f1.png]]
@@ -409,8 +403,6 @@ Determine the volume of an irregular body. It has a graduated container, a scale
 Calcular la intensidad y direccion de las fuerzas actuantes sobre la pared en los puntos A y B. (figura)
 (Datos figura: 60 cm vertical; 80 cm horizontal; 20 cm; peso 5000 lt.)
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -427,8 +419,6 @@ Calcular la intensidad y direccion de las fuerzas actuantes sobre la pared en lo
 Calcolare l'intensità e la direzione delle forze che agiscono sul muro nei punti A e B. (Figura)
 (Figura dati: 60 cm verticale; 80 cm orizzontale; 20 cm; peso 5000 lit..)
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -443,8 +433,6 @@ Calcolare l'intensità e la direzione delle forze che agiscono sul muro nei punt
 
 Calculate the intensity and direction of the forces acting on the wall at points A and B. (Figure)
 (Figure data: 60 cm vertical; 80 cm horizontal; 20 cm weight 5000 l)
-
-
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -559,7 +547,6 @@ l) El L en los tres sistemas
 m) La Ec; Ep y Em desarrollada y contenida por ambos cuerpos.
 n) Los CV; HP; Kwh y watt empleados. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p06_f1.png]]
 <!--fig:end-->
@@ -586,7 +573,6 @@ d) Le masse del cubo e della sfera
 e) I pesi specifici di entrambi i corpi
 f) I pesi di ciascuno di quei corpi iii) Se i 3/4 del volume della sfera vengono riempiti con acqua distillata. Calcoli: g) La massa della sfera e del liquido h) Il volume del liquido i) Il volume libero rimanente iv) Se entrambi i corpi, per tre minuti, hanno un moto uniformemente accelerato, essendo $Vo = 120\ m/seg$ e la $a = 3\ m/seg^2$, calcoli: j) La Vf e lo spazio percorso k) La F nei tre sistemi l) La L nei tre sistemi m) La Ec, la Ep e l'Em sviluppate e contenute da entrambi i corpi. n) I CV, gli HP, i kWh e i watt impiegati. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p06_f1.png]]
 <!--fig:end-->
@@ -611,7 +597,6 @@ ii) Given that $\delta$ is a cube $= 20\ g/cm^3$ and $\delta$ is a sphere $= 15\
 d) The masses of the cube and the sphere
 e) The specific weights of both bodies
 f) The weights of each of those bodies iii) If three-quarters of the volume of the sphere is filled with distilled water. Calculate: g) The mass of the sphere and of the liquid h) The volume of the liquid i) The remaining free volume iv) If both bodies undergo uniformly accelerated motion for three minutes, with $Vo = 120\ m/seg$ and $a = 3\ m/seg^2$, calculate: j) The Vf and the distance traveled k) The F in the three systems l) The L in the three systems m) The Ec, Ep, and Em developed and contained by both bodies. n) The CV, HP, Kwh, and watts used. (figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p06_f1.png]]
@@ -924,7 +909,6 @@ Para el sistema de cuerpos de la figura, calcular su aceleracion y la tension en
 $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figura)
 (Datos figura: m2 arriba; m1 a la izquierda con $60^\circ$; m3 a la derecha con $30^\circ$; angulo superior $15^\circ$.)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p07_f1.png]]
 <!--fig:end-->
@@ -944,7 +928,6 @@ $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figura)
 
 Per il sistema di corpi della figura, calcolare la loro accelerazione e la tensione in ciascuna fune, supponendo trascurabili gli attriti. Ripetere il problema se tra ciascuno dei corpi e il pavimento esiste un coefficiente di attrito $\mu = 0.1$. $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figura) (Dati della figura: m2 in alto; m1 a sinistra con $60^\circ$; m3 a destra con $30^\circ$; angolo superiore $15^\circ$.)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p07_f1.png]]
 <!--fig:end-->
@@ -962,7 +945,6 @@ Per il sistema di corpi della figura, calcolare la loro accelerazione e la tensi
 10. Capital Federal.
 
 For the system of bodies shown in the figure, calculate their acceleration and the tension in each rope, assuming friction is negligible. Repeat the problem if there is a coefficient of friction $\mu = 0.1$ between each of the bodies and the floor. $m1 = 60$ kg; $m2 = 40$ kg; $m3 = 20$ kg. (figure) (Figure data: m2 above; m1 on the left with $60^\circ$; m3 on the right with $30^\circ$; upper angle $15^\circ$.)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p07_f1.png]]
@@ -1246,7 +1228,6 @@ Two moves move with uniformly accelerated motion. One of them has an initial spe
 La figura, muestra un movil que resbala por un alambre. (figura) a) de que magnitud debe ser la $H_1$ si la cuenta, partiendo del reposo en A, va a tener una rapidez de 200 cm/seg., en el punto B. b) cual sera la rapidez en el punto C. c) suponer ahora que la particula tiene una masa de 15 gramos y se detiene en el punto C. La longitud del alambre desde A hasta C es de 200 cm., y la rapidez en A es de 250 cm/seg. d) de que magnitud es la fuerza de rozamiento poromedio que se opone al movimiento de la cuerda?
 (Datos figura: A arriba; B abajo; C; $H_1$ y $\frac{1}{2}H_1$.)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p09_f1.png]]
 <!--fig:end-->
@@ -1267,7 +1248,6 @@ La figura, muestra un movil que resbala por un alambre. (figura) a) de que magni
 La figura mostra un'auto che scivola attraverso un filo. (Figura) a) di quale magnitudo deve essere la $H_1$ se il conto, partendo dal riposo in A, avrà una velocità di 200 cm/sec., al punto B. b) quale sarà la velocità al punto C. c) supporre ora che la particella abbia una massa di 15 grammi e si ferma al punto C. La lunghezza del filo da A a C è di 200 cm, e la velocità in A è di 250 cm/sec. d) di che magnitudo è la forza di rottura media che si oppone al movimento della corda?
 (Dati in figura: A sopra; B sotto; C; $H_1$ e $\frac{1}{2}H_1$.)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p09_f1.png]]
 <!--fig:end-->
@@ -1286,7 +1266,6 @@ La figura mostra un'auto che scivola attraverso un filo. (Figura) a) di quale ma
 
 The figure shows a mobile slipping through a wire. (Figure) (a) of what magnitude $H_1$ should be if the count, starting from rest in A, is going to have a speed of 200 cm/s, at point B. (b) what will be the speed in point C. (c) assume now that the particle has a mass of 15 grams and stops at point C. The length of the wire from A to C is 200 cm, and the speed in A is 250 cm/sec. (d) the average friction force opposing the rope movement is of what magnitude?
 (Dates shown: A above; B below; C; $H_1$ and $\frac{1}{2}H_1$.)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p09_f1.png]]
@@ -1434,8 +1413,6 @@ Determinar:
 3. Que aceleracion uniforme debe adquirir B para atrapar el objeto?
 4. Cual es la velocidad del objeto en modulo y direccion en el instante en que lo atrapa B?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1457,8 +1434,6 @@ Determinare:
 3. Che velocità uniforme deve acquisire B per catturare l'oggetto?
 4. Qual è la velocità dell'oggetto in modulo e direzione all'istante in cui lo cattura B?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1478,8 +1453,6 @@ Determine:
 2. How long does it take the object to move from A to B?
 3. What uniform acceleration must B acquire to catch the object?
 4. What is the velocity of the object in modulo and direction the moment B catches it?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -1682,8 +1655,6 @@ k) Hallar el espacio recorrido por el movil durante los 8 primeros segundos.
 l) Que sucedio en los puntos: A-B-C-D-E-F-G-H-I-J? Justifique su respuesta.
 Escala: 1 cm = 5 segundos; 1 cm = 20 m/seg
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1731,8 +1702,6 @@ Given the following graph, calculate: (figure, graph e-t with points A,B,C,D,E,F
 (k) Find the space travelled by the mobile for the first 8 seconds.
 (l) What happened at the points: A-B-C-D-E-F-G-H-I-J? Justify your answer.
 The scale: 1 cm = 5 seconds; 1 cm = 20 m/sec
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -2255,7 +2224,6 @@ A) Dinamometro horizontal con 50 Kg colgando de cada extremo por sendas poleas.
 B) Dinamometro horizontal sobre mesa con bloque de 20 Kg y, por una polea, 50 Kg colgando.
 C) Dinamometro suspendido del techo, sosteniendo en agua un cilindro de aluminio ($\phi = 0.10$ m diametro; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; sumergido 0.15 m).
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p13_f1.png]]
 ![[Cuadernillo_1992_p14_f2.png]]
@@ -2280,7 +2248,6 @@ A) Dinamometro orizzontale con 50 kg appesi a ciascuna estremità tramite rispet
 B) Dinamometro orizzontale montato su un tavolo, con un blocco da 20 kg e, tramite una puleggia, 50 kg appesi.
 C) Dinamometro sospeso dal soffitto, che sostiene in acqua un cilindro di alluminio (diametro $\phi = 0.10$ m; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; immerso per 0,15 m).
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p13_f1.png]]
 ![[Cuadernillo_1992_p14_f2.png]]
@@ -2303,7 +2270,6 @@ For each of the following cases, calculate the value that the dynamometer would 
 A) Horizontal dynamometer with 50 kg hanging from each end via separate pulleys.
 B) Horizontal dynamometer on a table, with a 20 kg block and, via a pulley, 50 kg hanging.
 C) A dynamometer suspended from the ceiling, holding an aluminum cylinder in water ($\phi = 0.10$ m in diameter; $\delta_{AL} = 2.7\ gr/cm^3$; $\delta_{agua} = 1\ gr/cm^3$; submerged 0.15 m).
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p13_f1.png]]
@@ -2332,7 +2298,6 @@ C) A dynamometer suspended from the ceiling, holding an aluminum cylinder in wat
 Un hombre de altura h se aleja de un farol suspendido a una altura H. Moviendose rectilineamente con velocidad v constante. Calcular la velocidad con que se mueve el extremo de la sombra del hombre (ver figura).
 Datos: $v = 1$ (m/s); $h = (1.8$ m); $H = (3.8$ M).
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p14_f1.png]]
 <!--fig:end-->
@@ -2354,7 +2319,6 @@ Datos: $v = 1$ (m/s); $h = (1.8$ m); $H = (3.8$ M).
 Un uomo di altezza H si allontana da un faro appeso a altezza H. Si muove rettamente a velocità v costante. Calcolare la velocità con cui si muove l'estremità dell'ombra dell'uomo (vedi figura).
 I dati: $v = 1$ (m/s); $h = (1.8$ m; $H = (3.8$ M.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p14_f1.png]]
 <!--fig:end-->
@@ -2374,7 +2338,6 @@ I dati: $v = 1$ (m/s); $h = (1.8$ m; $H = (3.8$ M.
 
 A man of h height moves away from a lighthouse suspended at an h height. Moving straight at constant v velocity. Calculate the speed at which the end of the shadow of man moves (see figure).
 Datos: $v = 1$ (m/s); $h = (1.8$ m); $H = (3.8$ M).
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p14_f1.png]]
@@ -2457,8 +2420,6 @@ b) At what maximum speed can it rotate without slipping?
 Una particula desliza por una via que tiene sus extremos levantados y una parte central plana, como se muestra en la figura. (figura) La parte plana tiene longitud "l". Las porciones curvas de la via no tienen rozamiento. Para la parte plana, el coeficiente de rozamiento dinamico es "$\mu$". La particula se suelta en un punto "A" que se encuentra a una altura "h" sobre la parte plana de la via, y luego de recorrer una distancia "X" sobre la parte plana, choca plasticamente con otra particula de igual masa. En donde quedaran las particulas finalmente en reposo? Halle la expresion general de la solucion y los valores numericos si $l = 2$ m, $h = 1.5$ m, $X = 1.5$ m, $\mu = 0.2$, $g = 9.8\ m/s^2$.
 Cuanto deberia ser "X" si se quiere que las particulas se detengan en el punto "D"? (justo donde termina la parte plana)
 
-
-
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2475,8 +2436,6 @@ Cuanto deberia ser "X" si se quiere que las particulas se detengan en el punto "
 Una particella scivola per un percorso che ha le estremità alzate e una parte centrale piana, come mostra la figura. (Figura) La parte piana ha una lunghezza "l". Le porzioni curve della via non hanno rottura. Per la parte piana, il coefficiente di rottura dinamico è "$\mu$". La particella si rilascia in un punto "A" che si trova ad un'altezza "h" sulla parte piana del via, e dopo aver percorso una distanza "X" sulla parte piana, colpisce plasticamente con un'altra particella di uguale massa. Dove restano le particelle finalmente a riposo? Trova l'espressione generale della soluzione e i valori numerici se $l = 2$ m, $h = 1.5$ m, $X = 1.5$ m, $\mu = 0.2$, $g = 9.8\ m/s^2$.
 Quanto dovrebbe essere "X" se si vuole che le particelle si fermano al punto "D"? (quasi dove finisce la parte piatta)
 
-
-
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2491,8 +2450,6 @@ Quanto dovrebbe essere "X" se si vuole che le particelle si fermano al punto "D"
 
 A particle slides along a path that has its upper ends and a flat central part, as shown in the figure. (Figure) The flat part has a length "l". Curved portions of the track have no rust. For the flat part, the dynamic friction coefficient is '$\mu$'. The particle is released at a point "A" that is at a height "h" above the flat part of the path, and after traveling a distance "X" over the flat part, it clashes plastically with another particle of equal mass. Where would the particles finally rest? Find the general expression of the solution and numerical values if $l = 2$ m, $h = 1.5$ m, $X = 1.5$ m, $\mu = 0.2$, $g = 9.8\ m/s^2$.
 How much should "X" be if you want the particles to stop at the "D" point? (Just where the flat ends)
-
-
 
 **Topic:** [[Conservation of Energy]], [[Conservation of Momentum]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -2570,8 +2527,6 @@ b) Cual debe ser la velocidad del camion para que esto suceda?
 c) Cual es la distancia que recorre el camion?
 d) Cual es la velocidad con que cae el paquete sobre el camion?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -2608,8 +2563,6 @@ The figure shows an aircraft flying at 490 m. With a speed of 370 km/h, over a r
 (b) What speed must the truck be at for this to happen?
 (c) What is the distance travelled by the truck?
 (d) How fast does the package fall on the truck?
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -2689,7 +2642,6 @@ c) At what speed is the passenger walking?
 
 Una varilla de masa M y longitud L puede girar libremente sobre uno de sus extremos (Fig.). En esas condiciones se la deja caer desde un angulo que forma $30^\circ$ con la horizontal. Hallar las Reacciones (horizontal y vertical) del punto A, en la posicion final (horizontal). (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p16_f1.png]]
 <!--fig:end-->
@@ -2709,7 +2661,6 @@ Una varilla de masa M y longitud L puede girar libremente sobre uno de sus extre
 
 Una barra di massa M e lunghezza L può girare liberamente su uno dei suoi estremi (Fig.). In queste condizioni si lascia cadere da un angolo che forma $30^\circ$ con l'orizzontale. Trovare le reazioni (orizzontali e verticali) del punto A, nella posizione finale (orizzontale). (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p16_f1.png]]
 <!--fig:end-->
@@ -2727,7 +2678,6 @@ Una barra di massa M e lunghezza L può girare liberamente su uno dei suoi estre
 39. Federal capital.
 
 A rod of mass M and length L can spin freely over one of its ends (Fig.). Under these conditions it is dropped from an angle forming $30^\circ$ with the horizontal. Find the Reactions (horizontal and vertical) of point A, in the final position (horizontal). (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p16_f1.png]]
@@ -2756,7 +2706,6 @@ a) Para que el cuerpo no caiga al llegar al punto A
 b) Para que al pasar por el punto B su velocidad sea de 10 m/s
 c) Calcular los valores anteriores para una radio de 1 m.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p16_f1.png]]
 <!--fig:end-->
@@ -2779,7 +2728,6 @@ a) Affinché il corpo non cada quando raggiunge il punto A
 b) Affinché, passando per il punto B, la sua velocità sia di 10 m/s
 c) Calcolare i valori precedenti per un raggio di 1 m.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p16_f1.png]]
 <!--fig:end-->
@@ -2800,7 +2748,6 @@ Find the height from which body C must be dropped (Fig.) in the following cases:
 a) So that the body does not fall when it reaches point A
 b) So that, when passing through point B, its speed is 10 m/s
 c) Calculate the above values for a radius of 1 m.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p16_f1.png]]
@@ -2826,7 +2773,6 @@ c) Calculate the above values for a radius of 1 m.
 
 La particula de la figura de masa = 10 g esta unida al extremo de un hilo y recorre una trayectoria circular de radio $r_0 = 20$ cm sobre una mesa horizontal, sin rozamiento. (figura) El hilo pasa por un orificio de la mesa, y al comenzar su otro extremo se halla fijo. a) Si se tira ahora del hilo de modo que disminuye el radio de la orbita circular a $r = 5$ cm, cual sera la velocidad angular si valia $\omega_0 = 5$ 1/seg al comenzar a tirar del hilo? b) Cual es el trabajo realizado cuando se tira muy lentamente del hilo (de modo que la velocidad radial sea despreciable) haciendo que el radio de la orbita pase de $r_0$ a $r_0/2$?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p17_f1.png]]
 <!--fig:end-->
@@ -2846,7 +2792,6 @@ La particula de la figura de masa = 10 g esta unida al extremo de un hilo y reco
 
 La particella della figura di massa = 10 g è legata all'estremità di un filo e percorre un percorso circolare di radio $r_0 = 20$ cm su una tavola orizzontale, senza ruggine. (Figura) Il filo passa attraverso un foro del tavolo, e iniziando l'altro lato è fisso. a) Se il filo viene tirato ora in modo da ridurre il raggio di orbita circolare a $r = 5$ cm, quale sarà la velocità angolare se vale $\omega_0 = 5$ 1/sec al momento di iniziare il tiro del filo? b) Qual è il lavoro svolto quando si tira molto lentamente dal filo (in modo che la velocità radial sia scarsa) facendo passare il raggio orbitale da $r_0$ a $r_0/2$?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p17_f1.png]]
 <!--fig:end-->
@@ -2864,7 +2809,6 @@ La particella della figura di massa = 10 g è legata all'estremità di un filo e
 41. Federal capital.
 
 The particle of the mass figure = 10 g is attached to the end of a thread and follows a circular path of $r_0 = 20$ cm radius over a horizontal table, without friction. (Figure) The thread goes through a hole in the table, and when you start, the other end is fixed. (a) If the wire is now pulled down so that the radius of the circular orbit is reduced to $r = 5$ cm, what will be the angular velocity if it is $\omega_0 = 5$ 1/second when the wire is pulled? (b) What is the work done when pulling the wire very slowly (so that the radial velocity is negligible) by moving the radius of the orbit from $r_0$ to $r_0/2$?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p17_f1.png]]
@@ -2939,7 +2883,6 @@ What time after 4 o'clock does the position of the clock and the minute needle m
 
 Una cucaracha de masa $m = 2$ g corre en sentido antihorario alrededor del borde de un disco que gira alrededor de un eje vertical, en el sentido horario. El disco tiene un radio de $R = 20$ cm y un momento de inercia $I = 20.000\ g.cm^2$. Su velocidad es $\omega_0 = 6$ (1/seg). La velocidad de la cucaracha con relacion al suelo es $v = 1$ m/seg. La cucaracha encuentra una miga de pan y se detiene. Determinar la velocidad angular del disco despues de detenerse la cucaracha. (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p17_f1.png]]
 <!--fig:end-->
@@ -2960,7 +2903,6 @@ Una cucaracha de masa $m = 2$ g corre en sentido antihorario alrededor del borde
 
 Una scarafaggio di massa $m = 2$ g corre in senso antiorario intorno al bordo di un disco che ruota attorno ad un asse verticale, in senso orario. Il disco ha un raggio di $R = 20$ cm e un momento di inerzia $I = 20.000\ g.cm^2$. La sua velocità è $\omega_0 = 6$ (1/seg). La velocità della scarafaggio rispetto al suolo è $v = 1$ m/sec. La scarafaggio trova un pezzo di pane e si ferma. Determinare la velocità angolare del disco dopo che la scarafaggio si è fermata. (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p17_f1.png]]
 <!--fig:end-->
@@ -2979,7 +2921,6 @@ Una scarafaggio di massa $m = 2$ g corre in senso antiorario intorno al bordo di
 43. Federal capital.
 
 A mass cockroach $m = 2$ g runs counterclockwise around the edge of a disk that rotates around a vertical axis, clockwise. The disc has a radius of $R = 20$ cm and an inertia moment $I = 20.000\ g.cm^2$. Its speed is $\omega_0 = 6$ (1/second). The ground-related speed of the cockroach is $v = 1$ m/sec. The cockroach finds a slice of bread and stops. Determine the angular velocity of the disc after the cockroach stops. (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p17_f1.png]]
@@ -3214,7 +3155,6 @@ Determine the centrifugal force, angular velocity and tangential velocity of a m
 
 Observando los graficos de velocidad y posicion en funcion del tiempo, indicar a que tipo de movimiento corresponden. En caso de que alguno sea acelerado, indicar si la aceleracion es >0 o <0. (figura, grafico v-t con rectas 1,2,3 y grafico x-t con curvas 4 (parabola),5,6)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p18_f1.png]]
 <!--fig:end-->
@@ -3234,7 +3174,6 @@ Observando los graficos de velocidad y posicion en funcion del tiempo, indicar a
 
 osservando i grafici di velocità e posizione in funzione del tempo, indicare a quale tipo di movimento corrispondono. Se uno è accelerato, indicare se l'accelerazione è >0 o <0. (figura, grafico v-t con rettitudini 1,2,3 e grafico x-t con curve 4 (parabola),5,6)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p18_f1.png]]
 <!--fig:end-->
@@ -3252,7 +3191,6 @@ osservando i grafici di velocità e posizione in funzione del tempo, indicare a 
 48. The city of Mar del Plata, Buenos Aires.
 
 By looking at the speed and position graphs in time function, indicate what type of movement they correspond to. If any acceleration is achieved, indicate whether the acceleration is >0 or <0. (Figure, graph v-t with rectangles 1,2,3 and graph x-t with curves 4 (parabola),5,6)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p18_f1.png]]
@@ -3278,7 +3216,6 @@ By looking at the speed and position graphs in time function, indicate what type
 
 Un bloque de masa 200 g descansa sobre otro de masa 800 g. El conjunto es arrastrado a velocidad constante sobre una superficie horizontal no pulida por un bloque de masa 200 g suspendido como muestra la figura (a). Se separa el primer bloque de 200 g y se une al bloque suspendido como en la figura (b). Cual sera ahora la aceleracion del sistema? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p19_f1.png]]
 <!--fig:end-->
@@ -3298,7 +3235,6 @@ Un bloque de masa 200 g descansa sobre otro de masa 800 g. El conjunto es arrast
 
 Un blocco di massa di 200 g si posa su un altro di massa di 800 g. L'insieme è trascinato a velocità costante su una superficie orizzontale non lucidata da un blocco di massa di 200 g sospeso come mostrato nella figura (a). Separare il primo blocco di 200 g e unire il blocco sospeso come in figura (b). Qual è l'accelerazione del sistema? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p19_f1.png]]
 <!--fig:end-->
@@ -3316,7 +3252,6 @@ Un blocco di massa di 200 g si posa su un altro di massa di 800 g. L'insieme è 
 49. Lomas from Zamora, Buenos Aires.
 
 A block of 200 g rests on another block of 800 g. The assembly is dragged at a constant speed over an unpolished horizontal surface by a 200 g block of mass suspended as shown in Figure (a). The first 200 g block is separated and attached to the suspended block as shown in Figure (b). What will the acceleration of the system be now? (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p19_f1.png]]
@@ -3342,7 +3277,6 @@ A block of 200 g rests on another block of 800 g. The assembly is dragged at a c
 
 Una bola de billar recibe un golpe con un taco como se muestra en la figura 2. La linea de accion del impulso aplicado es horizontal y pasa por el centro de la bola. Se conocen la velocidad inicial "$V_0$" de la bola, su radio "R", su masa "M", y el coeficiente de rozamiento entre la bola y la mesa. Cuanto avanzara la bola antes de dejar de resbalar sobre la mesa? Que velocidad tendra el centro de masa de la bola, y que velocidad angular, en el instante que deja de resbalar? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p19_f1.png]]
 <!--fig:end-->
@@ -3362,7 +3296,6 @@ Una bola de billar recibe un golpe con un taco como se muestra en la figura 2. L
 
 Una palla da biliardo riceve un colpo con un pugno come mostrato nella figura 2. La linea di azione della pulsa applicata è orizzontale e passa attraverso il centro della palla. Si conoscono la velocità iniziale "$V_0$" della palla, il suo raggio "R", la sua massa "M", e il coefficiente di ruggine tra la palla e la tavola. Quanto tempo fa la palla prima di smettere di scivolare sul tavolo? Che velocità avrà il centro di massa della palla, e che velocità angolare, nel momento in cui smette di scivolare? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p19_f1.png]]
 <!--fig:end-->
@@ -3380,7 +3313,6 @@ Una palla da biliardo riceve un colpo con un pugno come mostrato nella figura 2.
 50. Federal capital.
 
 A billiard ball receives a kick with a bat as shown in Figure 2. The action line of the applied impulse is horizontal and passes through the centre of the ball. The initial speed "$V_0$" of the ball, its radius "R", its mass "M", and the coefficient of friction between the ball and the table are known. How far forward would the ball go before it stopped sliding on the table? What speed will the center of mass of the ball have, and what angular speed, the instant it stops sliding? (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p19_f1.png]]
@@ -3459,7 +3391,6 @@ a) La tension de la cuerda.
 b) El valor de la masa suspendida.
 c) La fuerza normal que ejerce el riel sobre el carrito.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p20_f1.png]]
 <!--fig:end-->
@@ -3483,7 +3414,6 @@ a) La tensione della corda.
 b) Il valore della massa sospesa.
 c) La forza normale esercitata dal binario sul carrello.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p20_f1.png]]
 <!--fig:end-->
@@ -3504,7 +3434,6 @@ There is an inclined rail 30 at 30° to the horizontal, on which a cart of mass 
 a) The tension of the string.
 b) The value of the suspended mass.
 c) The normal force exerted by the rail on the cart.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p20_f1.png]]
@@ -3539,7 +3468,7 @@ Se aplica una fuerza de 1 Newton, para desplazar 10 cm. de la posicion de equili
 
 <div class="qlang-split" data-lang="it"></div>
 
-**53. Formosa - Massa a primavera oscilante**
+**53. Formosa - Massa a molla oscilante**
 
 53. - È bellissimo.
 
@@ -3712,7 +3641,6 @@ Un tanque esta lleno de agua hasta una altura "H". Tiene un orificio en una de s
 (a) Encontrar la distancia "X" a partir del pie de la pared del cual el chorro llega al piso.
 (b) Podria hacerse un orificio a otra profundidad de manera que este segundo chorro tuviera el mismo alcance? Si es asi, a que profundidad?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p21_f1.png]]
 <!--fig:end-->
@@ -3734,7 +3662,6 @@ Un serbatoio è pieno di acqua fino a un'altezza "H". Ha un orificio in una dell
 (a) Trovare la distanza "X" dal piede del muro dal quale il jet arriva al pavimento.
 (b) Si potrebbe fare un foro ad un'altra profondità in modo che questo secondo jet abbia la stessa portata? Se è così, a che profondità?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p21_f1.png]]
 <!--fig:end-->
@@ -3754,7 +3681,6 @@ Un serbatoio è pieno di acqua fino a un'altezza "H". Ha un orificio in una dell
 A tank is filled with water to a height of "H". It has a hole in one of its walls at a depth of "h" below the water surface, as shown in the figure. (Figure)
 (a) Find the distance "X" from the foot of the wall from which the jet reaches the floor.
 (b) Could a hole be made at another depth so that this second jet had the same range? If so, how deep?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p21_f1.png]]
@@ -3783,7 +3709,6 @@ gasolina........$7\ N/dm^3$.
 Glicerina......$12.4\ N/dm^3$.
 mercurio.......$136\ N/dm^3$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p21_f1.png]]
 <!--fig:end-->
@@ -3803,7 +3728,6 @@ mercurio.......$136\ N/dm^3$.
 
 Un corpo metallico collegato a una molla con costante $k = 50$ N/m produce un accorciamento di 8 cm quando viene immerso nell'olio ($\rho = 9\ N/dm^3$.). Quando detto corpo viene immerso in una soluzione sconosciuta, la molla si accorcia di 11 cm. Identifichi la soluzione in base alla tabella allegata. (figura) benzina........$7\ N/dm^3$. Glicerina......$12.4\ N/dm^3$. mercurio.......$136\ N/dm^3$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p21_f1.png]]
 <!--fig:end-->
@@ -3821,7 +3745,6 @@ Un corpo metallico collegato a una molla con costante $k = 50$ N/m produce un ac
 57. Rio Segundo, Cordoba.
 
 A metal body attached to a spring with a constant of $k = 50$ N/m undergoes a shortening of 8 cm when immersed in oil ($\rho = 9\ N/dm^3$.). When this body is immersed in an unknown solution, the spring shortens by 11 cm. Identify the solution according to the attached table. (figure) gasoline........$7\ N/dm^3$. Glycerin......$12.4\ N/dm^3$. Mercury.......$136\ N/dm^3$.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p21_f1.png]]
@@ -4009,7 +3932,6 @@ f) Fza. ascencional
 g) Tension de la cuerda sobre A
 h) Peso del cuerpo A
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p22_f1.png]]
 <!--fig:end-->
@@ -4035,7 +3957,6 @@ d) $\delta_{aire}$ in queste condizioni
 e) Spinta dell'aria sul globo
 f) Forza ascensionale g) Tensione della fune su A h) Peso del corpo A
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p22_f1.png]]
 <!--fig:end-->
@@ -4059,7 +3980,6 @@ c) Total weight of Globe + Cords
 d) $\delta_{aire}$ under these conditions
 e) Air push on the Globe
 f) Ascending force g) Tension in the rope at A h) Weight of body A
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p22_f1.png]]
@@ -4085,7 +4005,6 @@ f) Ascending force g) Tension in the rope at A h) Weight of body A
 
 Para el medidor de la fig. el cociente entre las areas $S_1$ y $S_2$ es 10 y la diferencia de altura entre los piezometros es de 20 cm., el liquido es agua. Calcule $V_1$ y $V_2$? (figura, $\Delta h$, $S_1$, $S_2$, $V_1$, $V_2$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p22_f1.png]]
 <!--fig:end-->
@@ -4105,7 +4024,6 @@ Para el medidor de la fig. el cociente entre las areas $S_1$ y $S_2$ es 10 y la 
 
 Per il misuratore di figa. il coefficiente tra le aree $S_1$ e $S_2$ è 10 e la differenza di altezza tra i piezometri è di 20 cm. il liquido è acqua. Calcolare $V_1$ e $V_2$? (Figura, $\Delta h$, $S_1$, $S_2$, $V_1$, $V_2$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p22_f1.png]]
 <!--fig:end-->
@@ -4123,7 +4041,6 @@ Per il misuratore di figa. il coefficiente tra le aree $S_1$ e $S_2$ è 10 e la 
 62. Jump in.
 
 For the fig gauge. The ratio between the areas $S_1$ and $S_2$ is 10 and the height difference between the piezometers is 20 cm. The liquid is water. Calculate $V_1$ and $V_2$? (figura, $\Delta h$, $S_1$, $S_2$, $V_1$, $V_2$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p22_f1.png]]
@@ -4303,7 +4220,6 @@ What volume do 96 grams of oxygen occupy at $30^\circ$C and a pressure of 1 atmo
 Un cubo de metal (calor especifico = 0.031 kcal/kg$^\circ$C y coeficiente de dilatacion lineal = $29 \times 10^{-4}\ 1/^\circ$C) de 15.0 cm. de lado y 3 kg de masa posee en su interior un gas sometido a una presion de 1.5 atm. Dicho cubo se encuentra sumergido en 10.1 de agua a $5^\circ$C; si se agregaran al mismo 50 l. de agua a $90^\circ$C, cual es la presion final que adquiere el gas encerrado en el cubo de metal? (figura)
 Considere nulo el calor especifico del gas y el recipiente exterior perfectamente aislado.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p23_f1.png]]
 <!--fig:end-->
@@ -4324,7 +4240,6 @@ Considere nulo el calor especifico del gas y el recipiente exterior perfectament
 Un cubo di metallo (calore specifico = 0,031 kcal/kg$^\circ$C e coefficiente di dilatazione lineare = $29 \times 10^{-4}\ 1/^\circ$C) di 15,0 cm. di lato e di 3 kg di massa, ha dentro un gas sottoposto a una pressione di 1,5 atm. Tale cubo è immerso in 10,1 metri di acqua a $5^\circ$C; se sono stati aggiunti 50 l. di acqua a $90^\circ$C, qual è la pressione finale che acquista il gas rinchiuso nel cubo di metallo? (Figura)
 Considerare nullo il calore specifico del gas e il recipiente esterno perfettamente isolato.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p23_f1.png]]
 <!--fig:end-->
@@ -4342,7 +4257,6 @@ Considerare nullo il calore specifico del gas e il recipiente esterno perfettame
 66. Rio Segundo, Cordoba.
 
 A metal cube (specific heat = 0.031 kcal/kg$^\circ$C and linear expansion coefficient = $29 \times 10^{-4}\ 1/^\circ$C), 15.0 cm on a side and with a mass of 3 kg, contains a gas inside it that is under a pressure of 1.5 atm. This cube is immersed in 10.1 of water at $5^\circ$C; if 50 L of water at $90^\circ$C were added to it, what would be the final pressure of the gas confined within the metal cube? (figure) Assume the specific heat of the gas is zero and that the external container is perfectly insulated.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p23_f1.png]]
@@ -4584,7 +4498,6 @@ Nota: la energia cinetica del sistema mecanico es: $Ec = \frac{1}{2}MV_y^2 - \fr
 Vy la velocidad segun el eje y K: constante del resorte.
 La energia cinetica mecanica del sistema electrico es: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p24_f1.png]]
 <!--fig:end-->
@@ -4604,7 +4517,6 @@ La energia cinetica mecanica del sistema electrico es: $E = \frac{1}{2}MI^2 - \f
 
 Osservando la figura, una sfera di massa M sospesa in un liquido viscoso mediante una molla a spirale: la lunghezza della molla quando M è in quiete è L0, l'allungamento della molla quando M è in quiete è Y0, e lo spostamento rispetto alla posizione di equilibrio è Y'. Si supponga che l'unico effetto prodotto dal liquido sia una resistenza viscosa $F = -a.V_Y$, essendo a) il coefficiente di attrito. Dimostrare che il sistema meccanico è equivalente al sistema elettrico della figura data. (figura) Nota: l'energia cinetica del sistema meccanico è: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$ Vy la velocità secondo l'asse y K: costante della molla. L'energia cinetica meccanica del sistema elettrico è: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p24_f1.png]]
 <!--fig:end-->
@@ -4622,7 +4534,6 @@ Osservando la figura, una sfera di massa M sospesa in un liquido viscoso mediant
 71. Formosa.
 
 Observing the figure, a sphere of mass M is suspended in a viscous liquid by means of a helical spring; when M is at rest, the length of the spring is L0, the extension of the spring when M is at rest is Y0, and the displacement relative to the equilibrium position is Y'. Assume that the only effect produced by the liquid is a viscous resistance $F = -a.V_Y$, where a) is the coefficient of friction. Prove that the mechanical system is equivalent to the electrical system shown in the given figure. (figure) Note: the kinetic energy of the mechanical system is: $Ec = \frac{1}{2}MV_y^2 - \frac{1}{2}K(Y+Yo) + M.g.Y$ Vy, where Vy is the velocity along the y-axis, and K is the spring constant. The mechanical kinetic energy of the electrical system is: $E = \frac{1}{2}MI^2 - \frac{1}{2}\frac{I^2}{C} + E.I$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p24_f1.png]]
@@ -4756,7 +4667,6 @@ Termometro
 2. Calcule analiticamente el valor del calor especifico del material.
 3. Describa de manera clara el procedimiento escogido (marco teorico y experimental) y evalue el error del resultado, teninedo en cuenta que el $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p25_f1.png]]
 <!--fig:end-->
@@ -4776,7 +4686,6 @@ Termometro
 
 OGGETTO: Determinare sperimentalmente il calore specifico di una sostanza. MATERIALI: Recipiente di polistirolo espanso con coperchio, un corpo di massa nota, due becher, becco Bunsen, provetta graduata, termometro. 1. Montare un dispositivo come indicato nella figura. (figura) 2. Calcolare analiticamente il valore del calore specifico del materiale. 3. Descrivere chiaramente la procedura scelta (quadro teorico ed esperimentale) e valutare l'errore del risultato, tenendo conto che il $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p25_f1.png]]
 <!--fig:end-->
@@ -4794,7 +4703,6 @@ OGGETTO: Determinare sperimentalmente il calore specifico di una sostanza. MATER
 74. Neuquen (experimental).
 
 SUBJECT: To experimentally determine the specific heat of a substance. MATERIALS: Styrofoam container with a lid, a body of known mass, two beakers, a Bunsen burner, a graduated cylinder, a thermometer. 1. Assemble a setup as shown in the figure. (figure) 2. Calculate analytically the value of the specific heat of the material. 3. Clearly describe the chosen procedure (theoretical and experimental framework) and evaluate the error in the result, bearing in mind that the $Ce_{Pb} = 0.31$ cal/g.$^\circ$C
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p25_f1.png]]
@@ -5046,7 +4954,6 @@ Cual sera la indicacion de $V_1$ y $A_1$ cuando: (figura, A = 2 A con interrupto
 a) el interruptor esta abierto
 b) el interruptor esta cerrado
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p26_f1.png]]
 <!--fig:end-->
@@ -5068,7 +4975,6 @@ Quale sarà l'indicazione di $V_1$ e $A_1$ quando: (figura, A = 2 A con l'interr
 a) l'interruttore è aperto
 b) l'interruttore è chiuso
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p26_f1.png]]
 <!--fig:end-->
@@ -5088,7 +4994,6 @@ b) l'interruttore è chiuso
 What will the indication of $V_1$ and $A_1$ be when: (figure, A = 2 A with the switch closed; resistors $2\ \Omega$, $4\ \Omega$, $12\ \Omega$, $1\ \Omega$)
 a) The switch is open.
 b) The switch is closed
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p26_f1.png]]
@@ -5163,7 +5068,6 @@ The vertices of an equilateral triangle of 60 cm on the side are equal electric 
 
 En el esquema de la figura establecer valores de las corrientes que circulan por cada resistencia. (figura, fuentes 10V y 5V; resistencias $0.3\ \Omega$, $0.6\ \Omega$, $0.8\ \Omega$, $1\ \Omega$, $0.6\ \Omega$; corrientes $I_1$, $I_2$, $I_3$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p27_f1.png]]
 <!--fig:end-->
@@ -5183,7 +5087,6 @@ En el esquema de la figura establecer valores de las corrientes que circulan por
 
 Nel schema della figura, stabilire valori delle correnti che circolano per ogni resistenza. (Figura, fonti 10V e 5V; resistenze $0.3\ \Omega$, $0.6\ \Omega$, $0.8\ \Omega$, $1\ \Omega$, $0.6\ \Omega$; correnti $I_1$, $I_2$, $I_3$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p27_f1.png]]
 <!--fig:end-->
@@ -5201,7 +5104,6 @@ Nel schema della figura, stabilire valori delle correnti che circolano per ogni 
 81. I'm from Navarro, Buenos Aires.
 
 In the diagram of the figure set values of the currents circulating for each resistance. (Figure, 10V and 5V sources; resistances $0.3\ \Omega$, $0.6\ \Omega$, $0.8\ \Omega$, $1\ \Omega$, $0.6\ \Omega$; currents $I_1$, $I_2$, $I_3$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p27_f1.png]]
@@ -5278,7 +5180,6 @@ Calcule para el circuito de la figura: (figura, fuente 12V; resistencias $1\ \Om
 A)- El valor que indica cada instrumento (amperimetro y voltimetro).
 A)- La potencia desarrollada sobre la resistencia de $8\ \Omega$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p27_f1.png]]
 <!--fig:end-->
@@ -5300,7 +5201,6 @@ Calcolare per il circuito della figura: (figura, sorgente 12V; resistenze $1\ \O
 A) Il valore indicato da ogni strumento (amperiometro e voltímetro).
 A) - Potenza sviluppata sulla resistenza di $8\ \Omega$.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p27_f1.png]]
 <!--fig:end-->
@@ -5320,7 +5220,6 @@ A) - Potenza sviluppata sulla resistenza di $8\ \Omega$.
 Calculate for the circuit of the figure: (figure, 12V source; resistance $1\ \Omega$, $6\ \Omega$, $12\ \Omega$, $8\ \Omega$, $4\ \Omega$; amperometer A and voltmeter V)
 (a) The value indicated by each instrument (ampere and voltmeter).
 A) - The power developed over the resistance of $8\ \Omega$.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p27_f1.png]]
@@ -5347,8 +5246,6 @@ A) - The power developed over the resistance of $8\ \Omega$.
 Calcular la intensidad del campo electrico en el punto A del triangulo equilatero de la figura. (figura) Que fuerza actuaria sobre una carga de $q = +3.2 \cdot 10^{-8}$ Coul. colocada en ese punto? Cuanto deberia valer $Q_2$ para que el campo electrico tenga la direccion del lado que une $Q_1$ con $Q_3$? Cual el de la fuerza que actuaria sobre q colocada en A en ese caso?
 $Q_1 = +4.5 \cdot 10^{-5}$ Coul; $Q_3 = -2.4 \cdot 10^{-5}$ Coul; $Q_2 = +3.6 \cdot 10^{-5}$ Coul; $l = 3$ m; angulo en A $= 90^\circ$.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5365,8 +5262,6 @@ $Q_1 = +4.5 \cdot 10^{-5}$ Coul; $Q_3 = -2.4 \cdot 10^{-5}$ Coul; $Q_2 = +3.6 \c
 Calcolare l'intensità del campo elettrico al punto A del triangolo equile della figura. (Figura) Che forza attuale su un carico di $q = +3.2 \cdot 10^{-8}$ Coul. - Si', e' posto in quel punto? Quanto dovrebbe valere $Q_2$ per rendere il campo elettrico con il lato che collega $Q_1$ a $Q_3$? Qual è la forza che agisce su q posto su A in quel caso?
 $Q_1 = +4.5 \cdot 10^{-5}$ Coul; $Q_3 = -2.4 \cdot 10^{-5}$ Coul; $Q_2 = +3.6 \cdot 10^{-5}$ Coul; $l = 3$ m; angolo in A $= 90^\circ$.
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5381,8 +5276,6 @@ $Q_1 = +4.5 \cdot 10^{-5}$ Coul; $Q_3 = -2.4 \cdot 10^{-5}$ Coul; $Q_2 = +3.6 \c
 
 Calculate the electric field intensity at point A of the equilateral triangle in the figure. (Figure) What actuarial force on a load of $q = +3.2 \cdot 10^{-8}$ Coul. placed at that point? What should $Q_2$ be worth for the electric field to have the address of the side joining $Q_1$ to $Q_3$? Which of the forces would act on q placed on A in that case?
 $Q_1 = +4.5 \cdot 10^{-5}$ Coul; $Q_3 = -2.4 \cdot 10^{-5}$ Coul; $Q_2 = +3.6 \cdot 10^{-5}$ Coul; $l = 3$ m; angulo en A $= 90^\circ$.
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -5405,8 +5298,6 @@ $Q_1 = +4.5 \cdot 10^{-5}$ Coul; $Q_3 = -2.4 \cdot 10^{-5}$ Coul; $Q_2 = +3.6 \c
 Calcular el valor y el signo de la carga $q_3$ para que la carga $q_2$ quede en equilibrio. Hay algun otro punto del eje en el cual el campo electrico se anula con la $q_3$ incluida en el sistema?
 $q_1 = 100$ nC; $q_2 = -5\ \mu$C; $q_3 = ?$ (figura, $q_1$ a 3 cm de $q_2$, $q_3$ a 8 cm de $q_2$)
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5423,8 +5314,6 @@ $q_1 = 100$ nC; $q_2 = -5\ \mu$C; $q_3 = ?$ (figura, $q_1$ a 3 cm de $q_2$, $q_3
 Calcolare il valore e il segno della carica $q_3$ per mantenere in equilibrio la carica $q_2$. C'è un altro punto dell'asse in cui il campo elettrico viene annullato con la $q_3$ inserita nel sistema?
 $q_1 = 100$ nC; $q_2 = -5\ \mu$C; $q_3 = ?$ (figura, $q_1$ a 3 cm da $q_2$, $q_3$ a 8 cm da $q_2$)
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5439,8 +5328,6 @@ $q_1 = 100$ nC; $q_2 = -5\ \mu$C; $q_3 = ?$ (figura, $q_1$ a 3 cm da $q_2$, $q_3
 
 Calculate the value and sign of the charge $q_3$ so that the charge $q_2$ is in balance. Is there any other point on the axis where the electric field is cancelled with the $q_3$ included in the system?
 $q_1 = 100$ nC; $q_2 = -5\ \mu$C; $q_3 = ?$ (figura, $q_1$ a 3 cm de $q_2$, $q_3$ a 8 cm de $q_2$)
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -5511,8 +5398,6 @@ The potential difference between two points in an electric field separated by 75
 
 Encontrar las ecuaciones horarias y de trayectoria para una particula de masa m y carga q que se introduce en una region donde hay un campo electrico tal como lo dispone la figura. (figura, velocidad $V_0$ con angulo $\theta$, campo entre placas + y -)
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5528,8 +5413,6 @@ Encontrar las ecuaciones horarias y de trayectoria para una particula de masa m 
 
 Trovare le equazioni orarie e di percorso per una particella di massa m e carica q che si inserisce in una regione in cui c'è un campo elettrico come disegnato nella figura. (figura, velocità $V_0$ con angolo $\theta$, campo tra le schede + e -)
 
-
-
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -5543,8 +5426,6 @@ Trovare le equazioni orarie e di percorso per una particella di massa m e carica
 87. Jump in.
 
 Find the time and trajectory equations for a particle of mass m and charge q that is introduced into a region where there is an electric field as set out in the figure. (Figure, speed $V_0$ with angle $\theta$, field between plates + and -)
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -5769,7 +5650,6 @@ A variable resistance R is connected through a potential difference V that remai
 Se tiene una carga $Q_1$ rotando alrededor de otra carga $-Q_2$, con un radio $r = 1$m. Si se coloca un tubo como el de la figura, de modo que $Q_1$ penetre en el y quede aislada del efecto de $Q_2$, con que velocidad saldra $Q_1$ del tubo? (figura)
 $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$m
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p29_f1.png]]
 <!--fig:end-->
@@ -5789,7 +5669,6 @@ $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ
 
 Se si tiene una carica $Q_1$ ruotando attorno a un'altra carica $-Q_2$, con un raggio di $r = 1$ m. Se si colloca un tubo come quello della figura, in modo che $Q_1$ vi penetri e rimanga isolata dall'effetto di $Q_2$, con quale velocità $Q_1$ uscirà dal tubo? (figura) $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$ m
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p29_f1.png]]
 <!--fig:end-->
@@ -5807,7 +5686,6 @@ Se si tiene una carica $Q_1$ ruotando attorno a un'altra carica $-Q_2$, con un r
 92. Jump.
 
 A charge $Q_1$ is rotating around another charge $-Q_2$, with a radius of $r = 1$ m. If a tube like the one in the figure is placed so that $Q_1$ penetrates into it and is isolated from the effect of $Q_2$, at what speed will $Q_1$ emerge from the tube? (figure) $Q_1 = 2 \cdot 10^{-4}$ c; $Q_2 = -2 \cdot 10^{-4}$ c; $\Delta V = 12000$ v; $MQ_1 = 1 \cdot 10^{-3}$ kg.; $l = 2$ m
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p29_f1.png]]
@@ -5833,7 +5711,6 @@ A charge $Q_1$ is rotating around another charge $-Q_2$, with a radius of $r = 1
 
 Calcular la resistencia equivalente a las siguientes asociaciones, si $R_1 = 12$ ohm; $R_2 = 20$ ohm; $R_3 = 30$ ohm; $R_4 = 10$ ohm (figura, configuraciones a), b), c))
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p30_f1.png]]
 <!--fig:end-->
@@ -5853,7 +5730,6 @@ Calcular la resistencia equivalente a las siguientes asociaciones, si $R_1 = 12$
 
 Calcolare la resistenza equivalente alle seguenti associazioni, se $R_1 = 12$ ohm; $R_2 = 20$ ohm; $R_3 = 30$ ohm; $R_4 = 10$ ohm (figura, configurazioni a), b), c))
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p30_f1.png]]
 <!--fig:end-->
@@ -5871,7 +5747,6 @@ Calcolare la resistenza equivalente alle seguenti associazioni, se $R_1 = 12$ oh
 93. Mendoza, please.
 
 Calculate the resistance equivalent to the following associations, if $R_1 = 12$ ohm; $R_2 = 20$ ohm; $R_3 = 30$ ohm; $R_4 = 10$ ohm (figure, configurations a), b), c))
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p30_f1.png]]
@@ -5902,7 +5777,6 @@ c) la diferencia de potencial entre los puntos a y b, b y c, d y e.
 d) la potencia entregada por la fuente
 $\varepsilon = 12$ V; $r = 0.1\ \Omega$; $R_1 = 5\ \Omega$; $R_2 = 15\ \Omega$; $R_3 = 15\ \Omega$; $R_4 = 15\ \Omega$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p30_f1.png]]
 <!--fig:end-->
@@ -5927,7 +5801,6 @@ c) la differenza di potenziale tra i punti a e b, b e c, d ed e.
 d) la potenza fornita dalla sorgente
 $\varepsilon = 12$ V; $r = 0.1\ \Omega$; $R_1 = 5\ \Omega$; $R_2 = 15\ \Omega$; $R_3 = 15\ \Omega$; $R_4 = 15\ \Omega$
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p30_f1.png]]
 <!--fig:end-->
@@ -5950,7 +5823,6 @@ b) the current intensity flowing through resistors $R_1$ and $R_3$
 c) the potential difference between points a and b, b and c, d and e.
 d) the power delivered by the source
 $\varepsilon = 12$ V; $r = 0.1\ \Omega$; $R_1 = 5\ \Omega$; $R_2 = 15\ \Omega$; $R_3 = 15\ \Omega$; $R_4 = 15\ \Omega$
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p30_f1.png]]
@@ -6037,7 +5909,6 @@ c) Realice la medicion. Se comprueba la $\Sigma I = 0$?
 d) Realice las mediciones necesarias para comprobar que la sumatoria ($\Sigma$) de fuerzas electromotrices es igual a la sumatoria de caidas de tension.
 e) Ennumere las posibles causas de error de las mediciones anteriores.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
 <!--fig:end-->
@@ -6062,7 +5933,6 @@ c) Esegua la misurazione. Verifica la $\Sigma I = 0$?
 d) Effettui le misurazioni necessarie per verificare che la somma ($\Sigma$) delle forze elettromotrici sia uguale alla somma delle cadute di tensione.
 e) Elenchi le possibili cause di errore delle misurazioni precedenti.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
 <!--fig:end-->
@@ -6085,7 +5955,6 @@ b) How would you measure the incoming and outgoing currents at the nodes?
 c) Perform the measurement. Is the $\Sigma I = 0$ checked?
 d) Perform the necessary measurements to verify that the sum ($\Sigma$) of electromotive forces is equal to the sum of voltage drops.
 e) List the possible causes of error in the preceding measurements.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
@@ -6113,7 +5982,6 @@ Una fuente de 56 V esta aplicada a una asociacion de tres resistencias producien
 b) Dispone de una bateria, de una resistencia o resistor, de un voltimetro y de un amperimetro. Que circuito montaria para determinar el valor de la resistencia?
 Una vez armado el circuito, como procederia para lograr el objetivo propuesto?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
 <!--fig:end-->
@@ -6135,7 +6003,6 @@ Una sorgente di 56 V è applicata a un'associazione di tre resistenze, producend
 b) Dispone di una batteria, di una resistenza o resistor, di un voltmetro e di un amperometro. Quale circuito monterebbe per determinare il valore della resistenza?
 Una volta montato il circuito, come procederesti per raggiungere l'obiettivo proposto?
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
 <!--fig:end-->
@@ -6155,7 +6022,6 @@ Una volta montato il circuito, come procederesti per raggiungere l'obiettivo pro
 A 56 V source is applied to a three-resistance combination producing a 20A current. Calculate the value of the resistance $R_2$. (figura, $R_1 = 1\ \Omega$, $R_3 = 2\ \Omega$, $i = 20$ A)
 (b) It has a battery, a resistor or resistor, a voltmeter and an ampere meter. What circuit to determine the value of the resistance?
 Once the circuit is set up, how would it proceed to achieve the proposed goal?
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p31_f1.png]]
@@ -6182,7 +6048,6 @@ Once the circuit is set up, how would it proceed to achieve the proposed goal?
 Dos condensadores identicos se conectan como muestra la figura. Una capa de dielectrico se introduce entre las placas de uno de los condensadores, mientras la bateria esta conectada. (figura)
 Describir que ocurre con la carga, la capacitancia, y la diferencia de potencial de cada condensador. Fundamentar la respuesta.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
 <!--fig:end-->
@@ -6203,7 +6068,6 @@ Describir que ocurre con la carga, la capacitancia, y la diferencia de potencial
 Due condensatori identici si connettono come mostra la figura. Un strato di dielettrico viene inserito tra le plache di uno dei condensatori, mentre la batteria è collegata. (Figura)
 Descrivere ciò che accade con la carica, la capacità e la differenza di potenziale di ogni condensatore. Fondare la risposta.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
 <!--fig:end-->
@@ -6221,7 +6085,6 @@ Descrivere ciò che accade con la carica, la capacità e la differenza di potenz
 98. Cinco Saltos, Rio Negro.
 
 Two identical capacitors are connected as shown in the figure. A layer of dielectric is inserted between the plates of one of the capacitors while the battery is connected. (figure) Describe what happens to the charge, the capacitance, and the potential difference of each capacitor. Justify the answer.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
@@ -6296,7 +6159,6 @@ Two small identical conducting spheres carrying charges $q_1$ and $q_2$, respect
 
 En el circuito de la fig. son $R_1 = 24$ ohm, $R_2 = 30$ ohm, $R_3 = 20$ ohm, $R_4 = 20$ ohm, $r_1 = 3$ ohm, $r_2 = 2$ ohm, $r_3 = 1$ ohm, $E_1 = 40$ V, $E_2 = 30$ V, $E_3 = 20$ V. Calcule I, diferencia de potencia entre B y F? (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
 <!--fig:end-->
@@ -6316,7 +6178,6 @@ En el circuito de la fig. son $R_1 = 24$ ohm, $R_2 = 30$ ohm, $R_3 = 20$ ohm, $R
 
 - Nel circuito della figa. son $R_1 = 24$ ohm, $R_2 = 30$ ohm, $R_3 = 20$ ohm, $R_4 = 20$ ohm, $r_1 = 3$ ohm, $r_2 = 2$ ohm, $r_3 = 1$ ohm, $E_1 = 40$ V, $E_2 = 30$ V, $E_3 = 20$ V. Calcola I, differenza di potenza tra B e F? (Figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
 <!--fig:end-->
@@ -6334,7 +6195,6 @@ En el circuito de la fig. son $R_1 = 24$ ohm, $R_2 = 30$ ohm, $R_3 = 20$ ohm, $R
 100. Jump in.
 
 In the fig circuit. son $R_1 = 24$ ohm, $R_2 = 30$ ohm, $R_3 = 20$ ohm, $R_4 = 20$ ohm, $r_1 = 3$ ohm, $r_2 = 2$ ohm, $r_3 = 1$ ohm, $E_1 = 40$ V, $E_2 = 30$ V, $E_3 = 20$ V. Calculate I, power difference between B and F? (Figure)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
@@ -6360,7 +6220,6 @@ In the fig circuit. son $R_1 = 24$ ohm, $R_2 = 30$ ohm, $R_3 = 20$ ohm, $R_4 = 2
 
 Un circuito serie formado por un condensador de $40\ \Omega$ de capacitancia, una resistencia de $50\ \Omega$ y una bobina de $30\ \Omega$ de resistencia y $90\ \Omega$ de inductancia. Calcular: a) La intensidad de la corriente en el circuito. b) La diferencia de potencial o caida de tension en los bornes de cada componente. c) Factor de potencia. d) La potencia absorbida por el circuito. (figura, $x_c$, $R_1$, $x_L$, $R_2$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
 <!--fig:end-->
@@ -6380,7 +6239,6 @@ Un circuito serie formado por un condensador de $40\ \Omega$ de capacitancia, un
 
 Un circuito in serie costituito da un condensatore $40\ \Omega$ di capacità, una resistenza $50\ \Omega$ e una bobina $30\ \Omega$ di resistenza e $90\ \Omega$ di induttanza. Calcolare: a) L'intensità del corrente nel circuito. b) La differenza di potenziale o di caduta di tensione nei terminali di ciascun componente. c) fattore di potenza. d) Potenza assorbita dal circuito. (Figura, $x_c$, $R_1$, $x_L$, $R_2$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
 <!--fig:end-->
@@ -6398,7 +6256,6 @@ Un circuito in serie costituito da un condensatore $40\ \Omega$ di capacità, un
 101. Federal capital.
 
 A series circuit consisting of a capacitance $40\ \Omega$ capacitor, resistance $50\ \Omega$ and a resistance $30\ \Omega$ coil and inductance $90\ \Omega$. Calculation: (a) The current intensity in the circuit. (b) The difference in potential or voltage drop at the terminals of each component. (c) Power factor. (d) The power absorbed by the circuit. (figura, $x_c$, $R_1$, $x_L$, $R_2$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p32_f1.png]]
@@ -6424,7 +6281,6 @@ A series circuit consisting of a capacitance $40\ \Omega$ capacitor, resistance 
 
 En el circuito, calcular la intensidad que circula por cada resistencia, la caida de tension en c/u y la potencia disipada. Datos: $\varepsilon = 12$[V] $R_1 = 4$ [$\Omega$] $R_2 = 6$[$\Omega$] $R_3 = 3$ [$\Omega$] (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
@@ -6444,7 +6300,6 @@ En el circuito, calcular la intensidad que circula por cada resistencia, la caid
 
 Nel circuito, calcolare l'intensità che circola per ogni resistenza, la caduta di tensione a c/u e la potenza dissipata. Data: $\varepsilon = 12$[V] $R_1 = 4$ [$\Omega$] $R_2 = 6$[$\Omega$] $R_3 = 3$ [$\Omega$] (figura)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
@@ -6462,7 +6317,6 @@ Nel circuito, calcolare l'intensità che circola per ogni resistenza, la caduta 
 102. Gualeguaychu, between the rivers.
 
 In the circuit, calculate the intensity circulating for each resistance, the voltage drop in c/u and the power dissipated. Datos: $\varepsilon = 12$[V] $R_1 = 4$ [$\Omega$] $R_2 = 6$[$\Omega$] $R_3 = 3$ [$\Omega$] (figura)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
@@ -6540,7 +6394,6 @@ a) Calculese la resistencia equivalente del circuito de la figura entre x e y.
 b) Cual es la diferencia de potencial entre x y a, si la intensidad en la resistencia de $8\ \Omega$ es 0.5 A?
 c) Calcular la energia consumida en la resistencia de $6\ \Omega$ durante una hora bajo las condiciones del punto b.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
@@ -6563,7 +6416,6 @@ a) Calcolare la resistenza equivalente del circuito della figura tra x e y.
 b) Qual è la differenza di potenziale tra x e a, se l'intensità nella resistenza di $8\ \Omega$ è 0,5 A?
 c) Calcolare l'energia consumata nella resistenza di $6\ \Omega$ per un'ora nelle condizioni del punto b.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
@@ -6584,7 +6436,6 @@ c) Calcolare l'energia consumata nella resistenza di $6\ \Omega$ per un'ora nell
 a) Calculate the equivalent resistance of the circuit in the figure between x and y.
 b) What is the potential difference between x and a if the current through the $8\ \Omega$ resistor is 0.5 A?
 c) Calculate the energy consumed in the $6\ \Omega$ resistor over one hour under the conditions of point b.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
@@ -6614,7 +6465,6 @@ a. Las dos llaves (L1 y L2) estan abiertas.
 b. Una de las llaves esta cerrada y la otra abierta.
 c. Las dos llaves estan cerradas.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
@@ -6638,7 +6488,6 @@ a. Le due chiavi (L1 e L2) sono aperte.
 b. Una chiave è chiusa e l'altra aperta.
 c. Le due chiavi sono chiuse.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
 <!--fig:end-->
@@ -6659,7 +6508,6 @@ c. Le due chiavi sono chiuse.
 a. The two switches (L1 and L2) are open.
 b. One of the keys is closed and the other is open.
 c. Both valves are closed.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p33_f1.png]]
@@ -6835,8 +6683,6 @@ b) Applicare le formule precedenti al problema seguente: un galvanometro di resi
 
 Se tienen dos pendulos en cuyos extremos estan dos masas magneticas iguales cuya magnitud individual se desea calcular. El peso de cada una es de 98000 dinas, la longitud del hilo es de 20 cm y el angulo formado $\alpha = 30^\circ$.
 
-
-
 **Topic:** [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6852,8 +6698,6 @@ Se tienen dos pendulos en cuyos extremos estan dos masas magneticas iguales cuya
 
 Si hanno due pendoli che hanno due masse magnetiche uguali alle loro estremità, la cui magnitudine individuale si desidera calcolare. Il peso di ciascuna è di 98000 dinas, la lunghezza del filo è di 20 cm e l'angolo formato $\alpha = 30^\circ$.
 
-
-
 **Topic:** [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6867,8 +6711,6 @@ Si hanno due pendoli che hanno due masse magnetiche uguali alle loro estremità,
 109. Commodore Rivadavia, Chubut.
 
 You have two pendulums whose ends are two equal magnetic masses whose individual magnitude you want to calculate. The weight of each is 98000 dinas, the length of the thread is 20 cm and the angle formed $\alpha = 30^\circ$.
-
-
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -7212,7 +7054,6 @@ A concave spherical mirror has a radius $r = 30$ cm. The image of a 5 cm long pi
 
 Un rayo de luz incide normalmente sobre la cara ab de un prisma de cristal de indice de refraccion $n_c = 1.52$, como se marca en la figura. Considerando que el prisma esta sumergido en agua ($n_a = 1.33$). Cual es el valor maximo del angulo $\alpha$ para que el rayo sea reflejado totalmente en la cara ac? Justifique la respuesta. (figura, prisma con vertices a, b, c y angulo $\alpha$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p36_f1.png]]
 <!--fig:end-->
@@ -7232,7 +7073,6 @@ Un rayo de luz incide normalmente sobre la cara ab de un prisma de cristal de in
 
 Un raggio di luce colpisce normalmente la faccia ab di un prisma di cristallo di indice di refraczione $n_c = 1.52$, come indicato nella figura. Considerando che il prisma è immerso in acqua ($n_a = 1.33$). Qual è il massimo valore dell'angolo $\alpha$ per che il raggio sia completamente riflesso sulla faccia ac? giustifica la risposta. (figura, prisma con vertici a, b, c e angolo $\alpha$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p36_f1.png]]
 <!--fig:end-->
@@ -7250,7 +7090,6 @@ Un raggio di luce colpisce normalmente la faccia ab di un prisma di cristallo di
 116. Neuquén.
 
 A ray of light strikes the face ab of a crystal prism with refractive index $n_c = 1.52$ normally, as indicated in the figure. Assuming the prism is immersed in water ($n_a = 1.33$), what is the maximum value of the angle $\alpha$ for which the ray undergoes total internal reflection at face ac? Justify the answer. (figure: prism with vertices a, b, c and angle $\alpha$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p36_f1.png]]
@@ -7385,7 +7224,6 @@ Un haz paralelo de luz monocromatica entra en cada una de las cajas mostradas po
 a) Indique lo que puede haber en cada caja, para producir los efectos indicados. Especifique con la mayor precision posible no solo el o los elementos que los producen sino tambien su ubicacion. Si es posible, estime valores (medidas, parametros fisicos que los caracterizan, etc.).
 b) Para cada caso, justifique que su eleccion es correcta, siguiendo la marcha del haz de luz dentro de la caja y haciendo todos los calculos que considere necesarios.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p37_f1.png]]
 <!--fig:end-->
@@ -7407,7 +7245,6 @@ Un fascio parallelo di luce monocromatica entra in ciascuna delle scatole mostra
 a) Indicare ciò che può essere contenuto in ciascuna scatola per produrre gli effetti indicati. Especifica con la massima precisione possibile non solo gli elementi che li producono ma anche la loro posizione. Se possibile, stima i valori (misure, parametri fisici che li caratterizzano, ecc.).
 b) Per ogni caso, giustifica che la sua scelta è corretta, seguendo il movimento del fascio di luce all'interno della scatola e facendo tutti i calcoli che ritiene necessari.
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p37_f1.png]]
 <!--fig:end-->
@@ -7427,7 +7264,6 @@ b) Per ogni caso, giustifica che la sua scelta è corretta, seguendo il moviment
 A parallel monochrome beam of light enters each of the boxes shown by the figure, on the left. (Figure) The simple arrow and the double arrow over the beam that emerges, show the corresponding edges of the beam that enters.
 (a) Indicate what may be in each box to produce the indicated effects. Specify with the greatest possible accuracy not only the elements that produce them but also their location. If possible, estimate values (measures, physical parameters that characterize them, etc.).
 (b) In each case, justify that your choice is correct by following the path of the beam of light inside the box and by making any calculations you deem necessary.
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p37_f1.png]]
@@ -7551,7 +7387,6 @@ A straight-line, vertical illuminated object is intended to have a real image 16
 
 Teniendo en cuenta la figura dibujar la trayectoria del haz de laser y calcular el angulo con que sale del medio A. (figura, laser incidiendo a $30^\circ$, medio con $n = 1.33$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p37_f1.png]]
 <!--fig:end-->
@@ -7571,7 +7406,6 @@ Teniendo en cuenta la figura dibujar la trayectoria del haz de laser y calcular 
 
 Considerando la figura, disegnare il percorso del fascio laser e calcolare l'angolo con cui esce dal mezzo A. (figura, laser incidere su $30^\circ$, medio con $n = 1.33$)
 
-
 <!--fig:start-->
 ![[Cuadernillo_1992_p37_f1.png]]
 <!--fig:end-->
@@ -7589,7 +7423,6 @@ Considerando la figura, disegnare il percorso del fascio laser e calcolare l'ang
 122. Jump in.
 
 Taking into account the figure draw the trajectory of the laser beam and calculate the angle with which it exits the medium A. (Figure, laser inciding on $30^\circ$, medium with $n = 1.33$)
-
 
 <!--fig:start-->
 ![[Cuadernillo_1992_p37_f1.png]]

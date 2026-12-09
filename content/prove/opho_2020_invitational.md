@@ -47,7 +47,7 @@ It is a well known party trick that by pulling the tablecloth very quickly and s
 
 È un noto trucco di festa che, tirando il tappietto molto rapidamente e improvvisamente, i piatti sopra il tavolo possono rimanere quasi in posizione.
 
-**(a) (2 pt)** Inizia con una tavola circolare $D = 1\ \text{m}$ di diametro con una piastra molto piatta e piccola (e non dimensionata per il momento) al centro. Quanto veloce deve tirare il tovaglio per far rimanere il piatto sul tavolo? Supponiamo che il coefficiente di attrito statico sia $\mu_s = 0.5$ e la frizione cinetica sia $\mu_k = 0.3$ (per qualsiasi contatto con il tappieto) e che il tappieto accelera istantaneamente. Il tappietto non si appende sopra il tavolo.
+**(a) (2 pt)** Inizia con una tavola circolare $D = 1\ \text{m}$ di diametro con una piastra molto piatta e piccola (e non dimensionata per il momento) al centro. Quanto veloce deve tirare il tovaglio per far rimanere il piatto sul tavolo? Supponiamo che il coefficiente di attrito statico sia $\mu_s = 0.5$ e l'attrito cinetica sia $\mu_k = 0.3$ (per qualsiasi contatto con il tappieto) e che il tappieto accelera istantaneamente. Il tappietto non si appende sopra il tavolo.
 
 I Mythbusters hanno provato a replicare lo stesso trucco con un gigantesco tovaglio e una moto. Simplificheremo l'esperimento supponendo che la tabella sia stata impostata solo con piastre posizionate $d = 0.5\ \text{m}$ a distanza tra loro e da entrambe le estremità. Supponendo un tavolo lungo $\ell = 7\ \text{m}$, a che velocità deve viaggiare la moto per poter eseguire con successo questo esperimento? La massa del tessuto e delle lastre è insignificante rispetto alla massa della moto. Supponiamo che siano piccoli piatti e che il tovaglio non sia sopra il tavolo.
 
@@ -156,7 +156,7 @@ Un filo infinito con corrente $I$ ha un raggio $a$. Il filo è costituito da un 
 
 **(a) (4 pts)** Dopo un lungo periodo di tempo, determinare la temperatura $T(r)$ a una distanza $r$ dal centro del filo. Supponiamo che la corrente nel filo sia distribuita uniformemente.
 
-**(b) (4 pts)** Ora, la superficie esterna del filo è mantenuta ad un potenziale di $-V$, dove $V$ è positivo. Il filo è circondato da una conchiglia cilindrica infinita con raggio $b > a$ che è a terra. In qualche modo, un elettrone è in grado di sfuggire dal filo. Supponiamo che sia in riposo proprio mentre scappa. Si può trascurare la radiazione dell'elettrone.
+**(b) (4 pts)** Ora, la superficie esterna del filo è mantenuta ad un potenziale di $-V$, dove $V$ è positivo. Il filo è circondato da un guscio cilindrica infinita con raggio $b > a$ che è a terra. In qualche modo, un elettrone è in grado di sfuggire dal filo. Supponiamo che sia in riposo proprio mentre scappa. Si può trascurare la radiazione dell'elettrone.
 
 Disegna un grafico qualitativo del percorso fisico che l'elettrone percorre, insieme a un diagramma del filo.
 

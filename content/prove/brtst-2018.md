@@ -28,7 +28,6 @@ of time.
 - **C.** Sketch a graph of the voltage of the voltmeter as a function of time.
 Figure 1: Problem 1
 
-
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p1_f1.png]]
 *bacchetta conduttrice su binari con voltmetro*
@@ -49,7 +48,6 @@ di tempo.
 - **B.** A che ora raggiungerà $V_\text{max}$ e $V_\text{min}$? Qual è il valore di questa tensione?
 - **C.** Disegna un grafico della tensione indicata dal voltmetro in funzione del tempo.
 Figura 1: Problema 1
-
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p1_f1.png]]
@@ -137,7 +135,6 @@ neither its angular position around it nor the focal length.
 the point where the rays parallel to the optical
 axis that come from the infinity should meet.
 
-
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p3_f2.png]]
 *ellisse con fuochi F1 F2 oggetto immagine*
@@ -156,7 +153,6 @@ Problema 3. La figura mostra un oggetto di forma ellittica con fuochi F1 e F2 co
 - **A.** Traccia delle linee nell'immagine per individuare il piano che contiene la lente. Indicalo con un segmento.
 - **B.** Indicare il punto focale immagine della lente, cioè
 Il punto in cui dovrebbero concorrere i raggi paralleli all'asse ottico provenienti dall'infinito.
-
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p3_f2.png]]
@@ -190,7 +186,6 @@ equilibrium position.
 (b) Determine the values of $n$ and $K$ assuming that $g = 10\ \text{m/s}^2$ and $m = 10\ \text{g}$.
 Figure 3: Problem 4
 
-
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p3_f3.png]]
 *magnete A sospeso su filo con magnete B*
@@ -210,7 +205,6 @@ Problema 4. Un magnete molto piccolo A, di massa $m$, è sospeso orizzontalmente
 posizione di equilibrio.
 (b) Determina i valori di $n$ e $K$ supponendo che $g = 10\ \text{m/s}^2$ e $m = 10\ \text{g}$.
 Figura 3: Problema 4
-
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p3_f3.png]]
@@ -243,7 +237,6 @@ gravitational ones. Answer:
 - **D.** What would the bead’s movement be like if the circular thread did not exist?
 Figure 4: Problem 5
 
-
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p4_f4.png]]
 *perla su filo circolare con dipolo elettrico*
@@ -264,7 +257,6 @@ Problema 5. Una piccola perla conduttiva di massa $m$ e carica $Q$ può scorrere
 - **C.** In quale punto del cerchio il grano raggiungerà di nuovo la velocità nulla dopo essere stato rilasciato?
 - **D.** Come sarebbe il movimento della perla se il filo circolare non esistesse?
 Figura 4: Problema 5
-
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p4_f4.png]]
@@ -323,7 +315,6 @@ the coefficient that depends on the ratio between the radii of the filament. Ans
 And with this result, how can we verify the value of the work function of the filament?
 Figure 5: Problem 6
 
-
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p5_f5.png]]
 *circuito emissione termioncia filamento*
@@ -352,7 +343,6 @@ Dove $J_C$ è la densità di corrente raccolta dall'anodo, $V$ è la differenza 
 - **C.** Traccia il grafico lineare della tensione in funzione della corrente termoionica osservata sui misuratori del collettore. Come possiamo verificare se le dipendenze di questi parametri sono corrette?
 - **D.** In che altro modo possiamo determinare la temperatura del filamento utilizzando i dati ottenuti in questo lavoro?
 E con questo risultato, come possiamo verificare il valore della funzione lavoro del filamento? Figura 5: Problema 6
-
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p5_f5.png]]
@@ -400,7 +390,6 @@ minimum current in the electrometer?
 (e) Sketch the current versus voltage curve for an emission spectrum, and discuss what kind of information we can get from this curve.
 Figure 6: Problem 7
 
-
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p6_f6.png]]
 *effetto fotoelettrico circuito e spettro mercurio*
@@ -426,7 +415,6 @@ Corrente minima nell'elettrometro?
 (d) In che modo possiamo determinare la funzione di lavoro dell'anodo in base ai dati sperimentali ottenuti nei punti precedenti?
 (e) Traccia la curva corrente-tensione per uno spettro di emissione e discuti quali tipi di informazioni si possono ricavare da questa curva.
 Figura 6: Problema 7
-
 
 <!--fig:start-->
 ![[_attachments/BrTST-2018/BrTST-2018_p6_f6.png]]

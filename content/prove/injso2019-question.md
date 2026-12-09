@@ -930,7 +930,7 @@ Some metals impart very bright colours such as red, pink, yellow to the flame wh
 
 <div class="qlang-split" data-lang="it"></div>
 
-Alcuni metalli, quando riscaldati, conferiscono colori molto brillanti come rosso, rosa, giallo alla fiamma. La causa di questo fenomeno è l'eccitazione degli elettroni nella conchiglia elettronica più esterna. La configurazione elettronica nella conchiglia più esterna di questi metalli è rappresentata come
+Alcuni metalli, quando riscaldati, conferiscono colori molto brillanti come rosso, rosa, giallo alla fiamma. La causa di questo fenomeno è l'eccitazione degli elettroni nella guscio elettronica più esterna. La configurazione elettronica nella guscio più esterna di questi metalli è rappresentata come
 
 - (A) $(n-1)s^2p^6,\, ns^2p^1$
 - (B) $(n-1)s^2p^6d^{10},\, ns^1$

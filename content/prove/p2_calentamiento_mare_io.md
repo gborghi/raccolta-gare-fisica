@@ -1,5 +1,5 @@
 ---
-title: Spagna 2024 · Prova 2 · Riscaldamento mareale di Io
+title: Spagna · Prova 2 · Riscaldamento mareale di Io
 tipo: prova
 tags:
   - kg/prova
@@ -13,7 +13,7 @@ tags:
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 1" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -109,7 +109,7 @@ In the case of Io, $L_0 \ll r_0$ holds; therefore, throughout the rest of the pr
 
 
 
-<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,topic/elasticity-e-materials,topic/gravitation"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 2" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,topic/elasticity-e-materials,topic/gravitation"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -168,7 +168,7 @@ Hint: obtain from equation (1) the unit elongation $\varepsilon(x)$ and note tha
 
 
 
-<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,topic/thermodynamics,topic/elasticity-e-materials"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 3" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,topic/thermodynamics,topic/elasticity-e-materials"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -214,7 +214,7 @@ Help: the linear dilation for a temperature increase $\Delta T$ is given by the 
 
 
 
-<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 4" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/newtonian-mechanics,topic/rotational-dynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -276,7 +276,7 @@ Now orbital motion is considered, without the pivot. The rod has its center at $
 
 
 
-<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,topic/gravitation,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 5" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,topic/gravitation,topic/elasticity-e-materials,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -331,7 +331,7 @@ The following table shows the results of the calculations:
 
 
 
-<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/elasticity-e-materials,topic/astrophysics"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 6" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/planet,object/satellite,topic/gravitation,topic/elasticity-e-materials,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -380,7 +380,7 @@ Se Io è supposto da una barra di lunghezza $L_0$ pari al suo diametro, calcola 
 
 
 
-<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/spring,topic/elasticity-e-materials,topic/thermodynamics"></span>
+<span class="atom-split" id="q07" data-atom="q07" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 7" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/spring,topic/elasticity-e-materials,topic/thermodynamics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -445,7 +445,7 @@ Viscoelastic bodies exhibit mixed behavior that is partly elastic and partly vis
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/satellite,topic/thermodynamics,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 8" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/rod,object/satellite,topic/thermodynamics,topic/elasticity-e-materials,topic/oscillations-e-waves"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 
@@ -488,7 +488,7 @@ Calculate the work along an orbit and the power dissipated.
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna 2024 · Prova 2 · Riscaldamento mareale di Io — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/thermodynamics,topic/elasticity-e-materials,topic/astrophysics"></span>
+<span class="atom-split" id="q09" data-atom="q09" data-title="Spagna · Prova 2 · Riscaldamento mareale di Io — Quesito 9" data-tags="kg/prova,paese/Spagna,comp/Spagna,cluster/Meccanica,object/satellite,object/planet,topic/thermodynamics,topic/elasticity-e-materials,topic/astrophysics"></span>
 
 <div class="qlang-switch" data-default="es"></div>
 

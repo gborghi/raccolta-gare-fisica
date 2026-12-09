@@ -56,7 +56,6 @@ Measuring unit: s. Precision required: 0.5%.
 
 Un cilindro cavo di raggio $2\,\text{cm}$ sta inizialmente ruotando attorno al suo asse con una velocità angolare di $70\,\text{rad/s}$. Esso viene delicatamente posizionato e rilasciato in un angolo tra il pavimento ed il muro, come mostrato in figura. Se il coefficiente di attrito tra il cilindro ed ognuna delle due superfici è pari a $0.4$, dopo quanto tempo la rotazione cesserà?
 
-
 Unità di misura: s. Precisione richiesta: 0.5%.
 
 <!--fig:start-->
@@ -77,7 +76,6 @@ Unità di misura: s. Precisione richiesta: 0.5%.
 **Cylinder at an angle**
 
 A $2\,\text{cm}$ beam cable cylinder is initially rotating around its axis at an angular speed of $70\,\text{rad/s}$. It is gently placed and released into an angle between the floor and the wall, as shown in the figure. If the friction coefficient between the cylinder and each of the two surfaces is $0.4$, how long will the rotation stop?
-
 
 Measuring unit: s. Precision required: 0.5%.
 

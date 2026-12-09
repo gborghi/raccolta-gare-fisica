@@ -237,8 +237,6 @@ Los  coeficiente de absorción A  y de reflectividad R satisfacen  A + R =1
  
 La emisividad e es igual al coeficiente de absorción A.
 
-
-
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -688,7 +686,6 @@ Prueba Experimental
 Instancias Locales 
 Problemas Teóricos
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p07_f1.png]]
 ![[cuadernillo_2009_p07_f2.png]]
@@ -900,7 +897,6 @@ Istanza Nazionale Prova Sperimentale
  
 Istanze Locali Problemi Teorici
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p07_f1.png]]
 ![[cuadernillo_2009_p07_f2.png]]
@@ -966,61 +962,13 @@ d) Show that the refractive index of the prism is given by the following express
 e) Determine the refractive index n of the prism. Express the result with four significant figures.
 Note 2: In points b) and c) consider that the prism is small enough to assume that all rays (both reflected and refracted) emerge from a single point inside the prism.
 
-
 Note 3: Consider that light propagates at infinite speed.
 
 Note 4: For all calculations work with six significant figures.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figure 1
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figure 2
-
-
-
-
-
-
 
 A
 B
@@ -1029,44 +977,7 @@ D
 Earth
 Moon prism moon
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Figure 3: Not-to-scale diagram of one of the rays incident on the prism and its respective refractions. The angles have been exaggerated for greater clarity in the drawing.
-
 
 Necessary data:
 1. Radius of the Moon: 1737 km
@@ -1081,7 +992,6 @@ Useful formulas:
 Normal line to the side of the prism
 Normal line to the base of the prism
 Incident ray
-
 
 sen(
 )
@@ -1100,19 +1010,6 @@ a b a b a b a b a b a a a
 ±
 =
 = m
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 National Instance
 Experimental Test 
@@ -1201,8 +1098,6 @@ cierta sustancia traída de otro planeta.
  
 A partir de ella se quiere saber que cantidad de calor será necesaria en el caso de que 
 se posean 500 g de la misma sustancia para elevar su temperatura de 10 °C a 70 °C .
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -1751,7 +1646,6 @@ Puntaje:
  
 a) 1,5 b) 2 c) 2  d) 2 e) 2,5
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p21_f1.png]]
 <!--fig:end-->
@@ -1781,7 +1675,6 @@ Di fronte a d), la lamina compirà un moto armonico semplice e ne determina il p
  
 a) 1,5 b) 2 c) 2  d) 2 e) 2,5
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p21_f1.png]]
 <!--fig:end-->
@@ -1809,7 +1702,6 @@ e) Show that if x is very small compared to d (that is, x is negligible
 Compared to d), the blade will perform simple harmonic motion, and determine its period. Score:
  
 a) 1,5 b) 2 c) 2  d) 2 e) 2,5
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p21_f1.png]]
@@ -1881,8 +1773,6 @@ determina la temperatura que registra el “voltímetro” y la
 corriente que atraviesa cada resistencia. 
 Puntaje:              a) 2 b) 3 c) 2,5  
 d) 2,5
-
-
 
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -2110,7 +2000,6 @@ voltímetro V.
 c) El valor de la resistencia r 
 d) La resistencia equivalente del circuito
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p22_f1.png]]
 <!--fig:end-->
@@ -2134,7 +2023,6 @@ Voltmetro V.
 c) Il valore della resistenza r
 d) La resistenza equivalente del circuito
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p22_f1.png]]
 <!--fig:end-->
@@ -2156,7 +2044,6 @@ b) The voltage drop measured by the
 Voltmeter V.
 c) The value of resistance r
 d) The equivalent resistance of the circuit
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p22_f1.png]]
@@ -2202,7 +2089,6 @@ d) ¿Qué valor tiene el empuje hidrostático ascendente sobre el iceberg?
 e) ¿Cuál es el valor del peso del iceberg? (Recuerde que el iceberg está flotando en 
 reposo)
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p22_f1.png]]
 <!--fig:end-->
@@ -2227,7 +2113,6 @@ d) Qual è il valore della spinta idrostatica ascendente sull'iceberg?
 e) Qual è il valore del peso dell'iceberg? (Ricorda che l'iceberg sta galleggiando in
 riposo)
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p22_f1.png]]
 <!--fig:end-->
@@ -2250,7 +2135,6 @@ d) What is the value of the upward hydrostatic thrust on the iceberg?
 (Consider g=10 m/s²).
 e) What is the value of the weight of the iceberg? (Remember that the iceberg is floating in
 rest)
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p22_f1.png]]
@@ -2526,7 +2410,6 @@ Dada la configuración de cargas que se observan en el dibujo adjunto, calcular
  
 q1= - 4 x 10-3 C.  q2= - 2 x 10-4 C.  q3=+5 x 10-4 C.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p25_f1.png]]
 <!--fig:end-->
@@ -2546,7 +2429,6 @@ PT18. Bryn Gwyn, Chubut. Verde. Data la configurazione delle cariche osservata n
  
 q1= - 4 x 10-3 C. q2= - 2 x 10-4 C. q3=+5 x 10-4 C.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p25_f1.png]]
 <!--fig:end-->
@@ -2564,7 +2446,6 @@ q1= - 4 x 10-3 C. q2= - 2 x 10-4 C. q3=+5 x 10-4 C.
 PT18. Bryn Gwyn, Chubut. Green. Given the charge configuration shown in the attached drawing, calculate 1. the force acting on each of the charges. 2. Calculate the value of the electric field strength that would act on q3.
  
 q1= - 4 x 10-3 C. q2= - 2 x 10-4 C. q3=+5 x 10-4 C.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p25_f1.png]]
@@ -2628,8 +2509,6 @@ Dimensiones del pistón a 18°C:  altura= 15,9 cm
      radio= 5 cm 
 Considerar: aceleración de la gravedad: g= 10m/s2 
 Masa del pistón = 14,5 Kg.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -2734,8 +2613,6 @@ e) El tiempo que tarda el rayo en realizar su recorrido dentro del cuarto de cil
 Datos: C0= 300000 km/seg 
  
 AD = 1m
-
-
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
@@ -2915,8 +2792,6 @@ DATOS QUE PUEDEN SER ÚTILES
 δH2O (densidad del agua) = 1kg/lt 
 p0 (presión atmosférica) = 1013 HPa
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Snell's Law (metodo)|Snell's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -3060,8 +2935,6 @@ G = 6,674 x 10-11 N.m2/kg2
 σ (cte. de Boltzmann) = 5,67 x 10-8 W / (m2.K4) 
 Superficie de la esfera: 4πR2 
 RT (radio terrestre) = 6300km
-
-
 
 **Topic:** [[Gravitation]], [[Geometric Optics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Snell's Law (metodo)|Snell's Law]]
@@ -3292,7 +3165,6 @@ CeN2 (calor específico del nitrógeno) = 29,12 J / (kg.K)
 δN2 (densidad del nitrógeno) = 1,251 gr / lt (lo tomaremos como constante aunque en 
 realidad dependa de la presión y la temperatura)
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p31_f2.png]]
 ![[cuadernillo_2009_p32_f3.png]]
@@ -3340,7 +3212,6 @@ Si trova sul portacampioni, con una sezione di 5 x 10⁻⁵ m², ma a 15 cm dall
  
 DATI CHE POSSONO ESSERE UTILI KCu (conduttività del rame) = 372,1 W / (m·K) CeN2 (calore specifico dell'azoto) = 29,12 J / (kg·K) δN2 (densità dell'azoto) = 1,251 g / l (lo considereremo costante anche se in realtà dipende dalla pressione e dalla temperatura)
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p31_f2.png]]
 ![[cuadernillo_2009_p32_f3.png]]
@@ -3386,7 +3257,6 @@ e) the effective temperature at which the device is located, assuming that it is
 It is located on the sample holder, which has a cross-section of 5 x 10⁻⁵ m², but 15 cm from the position of the resistor.
  
 USEFUL DATA KCu (copper conductivity) = 372.1 W/(m·K) CeN2 (specific heat of nitrogen) = 29.12 J/(kg·K) δN2 (density of nitrogen) = 1.251 g/L (we will treat this as a constant even though in reality it depends on pressure and temperature)
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p31_f2.png]]
@@ -3742,8 +3612,6 @@ Mbici=1,5kg;
 Rrueda=0,3m;  
 Vvaso=250ml;        δleche=1.034 g/cm3
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -3890,8 +3758,6 @@ Mproyectil=3,4kg;
  
 Vrelativa=1m/s;
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -4022,7 +3888,6 @@ Datos:
  
 chierro = 0,113 cal/gºC
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p38_f1.png]]
 <!--fig:end-->
@@ -4060,7 +3925,6 @@ Dati: δacqua = 1 g/cm3
  
 chierro = 0,113 cal/gºC
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p38_f1.png]]
 <!--fig:end-->
@@ -4096,7 +3960,6 @@ Data: δwater = 1 g/cm3
 δiron = 7.86 g/cm³
  
 chierro = 0.113 cal/g·°C
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p38_f1.png]]
@@ -4139,8 +4002,6 @@ iii. calcule el tiempo que tarda el electrón en recorrer una distancia horizont
 longitud de las placas de metal. [2] 
 d. Utilice sus respuestas del punto c. para determinar si el electrón va a impactar 
 sobre una de las placas o si va a salir entre las mismas. [2]
-
-
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -4231,8 +4092,6 @@ i. la cantidad de carga que pasa por la batería, [2]
 ii. la energía proporcionada por el cargador de batería, [2] 
 iii. la energía total disipada en la resistencia interna del cargador de batería y en la de 
 la batería del auto. [2]
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
@@ -4407,7 +4266,6 @@ D hasta detenerse?
     eii) ¿Cuánto tiempo tardó en detenerse 
 desde D?.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p40_f1.png]]
 <!--fig:end-->
@@ -4436,7 +4294,6 @@ d) Con quale velocità arriva a D?
 e) ei) Qual è stata l'accelerazione media da
 D, fino a fermarsi? eii) Quanto tempo ci è voluto per fermarsi a partire da D?
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p40_f1.png]]
 <!--fig:end-->
@@ -4453,7 +4310,6 @@ D, fino a fermarsi? eii) Quanto tempo ci è voluto per fermarsi a partire da D?
 
 PT34. Ciudad de Santa Fe. Green.
 A rubber ball is thrown vertically upward from a point A with a speed of 30.0 m/s. After reaching its maximum height, the rubber ball, perfectly elastic, falls freely onto the same point A and bounces off with an angle of inclination of 50º until it reaches point B (see figure). From there, it travels through a quarter of a circumference of 10.0 m radius with the same speed it had at B, which it maintains constant along the path BC (points A, B and the quarter of a circumference are in the same plane). From point C it descends along a plane
-
 
 inclined 45º with the horizontal for 5.00 s and with an acceleration of 1 m/s2, then it moves along a horizontal surface and stops after traveling 200 m.
 Considering that the surfaces are perfectly polished (negligible friction) between points A and D of the trajectory, determine:
@@ -5193,7 +5049,6 @@ c) Calcular la corriente del circuito, L1 cerrado y L2 abierto
 d) Calcular potencia del circuito de cada uno de los puntos anteriores 
 e) Calcular Vabcd  con los interruptores cerrado
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p41_f1.png]]
 <!--fig:end-->
@@ -5219,7 +5074,6 @@ c) Calcolare la corrente del circuito, con L1 chiuso e L2 aperto
 d) Calcolare la potenza del circuito di ciascuno dei punti precedenti
 e) Calcolare Vabcd con gli interruttori chiusi
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p41_f1.png]]
 <!--fig:end-->
@@ -5243,7 +5097,6 @@ b) Calculate the circuit current with L1 open and L2 closed.
 c) Calculate the circuit current with L1 closed and L2 open.
 d) Calculate the circuit power for each of the preceding points
 e) Calculate Vabcd with the switches closed
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p41_f1.png]]
@@ -5704,7 +5557,6 @@ d) Calcula la distancia entre la salida y la llegada.
 e) Si Ruperto llegó dos segundos antes que Juan, ¿cuántos metros debió recorrer 
 Juan para alcanzar la misma velocidad que Ruperto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p44_f1.png]]
 <!--fig:end-->
@@ -5729,7 +5581,6 @@ d) Calcola la distanza tra la partenza e l'arrivo.
 e) Se Ruperto è arrivato due secondi prima di Juan, quanti metri ha dovuto percorrere?
 Juan, per raggiungere la stessa velocità di Ruperto?
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p44_f1.png]]
 <!--fig:end-->
@@ -5752,7 +5603,6 @@ Acceleration considering uniformly accelerated rectilinear motion.
 d) Calculate the distance between the departure point and the arrival point.
 e) If Ruperto arrived two seconds before Juan, how many meters must he have covered?
 Juan, to reach the same speed as Ruperto?
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p44_f1.png]]
@@ -6237,8 +6087,6 @@ N/kg. c) En  esta situación límite  de  equilibrio,    indica
 detalladamente todas las fuerzas que actúan sobre cada 
 uno de los dos bloques.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -6549,8 +6397,6 @@ las fuerzas sobre la esfera antes de cortarse y luego de ello.
 e) Calcule cuánto se comprimirá el resorte, luego que la esfera impacte 
 sobre él, si su constante es de 100 N/cm
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -6751,8 +6597,6 @@ el circuito en una semana, si solamente
 está en funcionamiento 3horas por día y 
 los 480kw.h cuestan $100
 
-
-
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -6895,8 +6739,6 @@ c) Si el recipiente se llena hasta el mismo nivel que el anterior pero sólo con
 ¿Cuál es el valor de la fuerza que hace el fondo del recipiente sobre la esfera cuando 
 ésta toca el fondo?
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7011,8 +6853,6 @@ c) Determina  que escalón golpeará primero el cuerpo cuando abandone el
 contacto con el tramo horizontal, si cada escalón mide 15cm de alto y 15cm de 
 ancho. 
 d) Calcula la rapidez del cuerpo al impactar con el escalón.
-
-
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -7162,8 +7002,6 @@ d) Si después de interceptar al primer avión, la segunda aeronave continuara s
 movimiento acelerado, ¿en cuanto tiempo estaría sobrevolando al 
 portaaviones?
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7237,8 +7075,6 @@ a) Calcular la velocidad inicial de la bala
 b) Determinar, si existen o no, posición/es para la/s cuales el peso es igual a la 
 fuerza realizada por la varilla 
 Datos: M= 1.5 kg; m=0.05 kg; L=1.2m
-
-
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -7407,8 +7243,6 @@ registrado para un vaso cuando la
 sección del mismo es 0,05.10-5 m2, la 
 distancia entre electrodos es 0,01 m y se le aplican 0,02 wb/m2
 
-
-
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7548,8 +7382,6 @@ Masa del 18O ≅ 18 u.m.a.
 Carga del electrón = Carga del protón ≅ 1,6 x 10-19 Coulomb 
 1 Tesla = 1 N.seg / m. Coulomb
 
-
-
 **Topic:** [[Magnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -7678,8 +7510,6 @@ abierto (circuito R-C) y el circuito con el interruptor cerrado (circuito RLC) e
 para maximizar su funcionamiento. 
 d) Determinar que impedancia es necesario conectar al circuito RLC para 
 transformarlo en resistivo puro si la frecuencia de la señal es 50 Hz.
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -7823,8 +7653,6 @@ que es la relación entre el volumen de la cámara en el PMI y el PMS siendo:
  
 c) Calcular el rendimiento del motor Otto en función de ρ y de γ. ¿Cuándo es 
 mayor el rendimiento con γ constante?
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -8812,8 +8640,6 @@ Densidad del agua 1000kg/m3
 Indice de refracción del agua 1,33 
 Indice de refracción del aire 1
 
-
-
 **Topic:** [[Fluid Mechanics]], [[Geometric Optics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -8980,8 +8806,6 @@ entre Julio y el trineo luego de que éste salta (no desliza sobre el trineo), y
 considerando despreciable el roce entre el trineo y el suelo: 
 f) Determine el cambio del impulso lineal en el trineo, en el hombre y en el sistema 
 trineo-hombre, y calcule la velocidad y energía cinética final del mismo.
-
-
 
 **Topic:** [[Conservation of Energy]], [[Thermodynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -9229,7 +9053,6 @@ cm
 ρ
 =
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p65_f1.png]]
 <!--fig:end-->
@@ -9290,7 +9113,6 @@ che il tempo d'impatto è di 0,1 s) Fortunatamente tu sei su questo sottomarino,
 e) Determina l'accelerazione di salita quando si lascia uscire tutta l'acqua, la velocità verticale in
 Al momento di uscire dall'acqua dopo aver risalito i 2500 m, calcoli infine l'altezza a cui il Nautilus si innalza sopra il livello del mare. "mobilis in mobili" 3 1,2 acquaMar g cm ρ =
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p65_f1.png]]
 <!--fig:end-->
@@ -9328,7 +9150,6 @@ b) What amount of water is necessary to enter the Nautilus to allow it to float 
 When it is 2.5 km from the surface, the pressures on the submarine are very intense and, due to this "uniform pressure," the Nautilus is compressed and undergoes a change in its volume but not in its shape.
 If we call p
 ∆ the pressure on the submarine, we can define the relationship between this quantity and the deformation by means of the following equation:
-
 
 0
 V p
@@ -9481,7 +9302,6 @@ C , la esfera está en equilibrio en
  
 f) Encontrar la carga sobre la esfera y la tensión en la cuerda.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p67_f2.png]]
 ![[cuadernillo_2009_p68_f3.png]]
@@ -9523,7 +9343,6 @@ equilibrio a 10º θ = . Infine, si colloca una sfera di sughero carica, con mas
  
 f) Determinare la forza agente sulla sfera e la tensione nella corda.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p67_f2.png]]
 ![[cuadernillo_2009_p68_f3.png]]
@@ -9547,12 +9366,9 @@ August 14, 1777, and died in Copenhagen on March 9,
 André-Marie Ampère he discovered the deflection of a magnetized needle when placed in a direction perpendicular to an electrical conductor, through which an electric current flows.
 This discovery was crucial in the development of electricity, since it revealed the relationship between electricity and magnetism.
 
-
-
 In his honor, we are going to pay him a small tribute by analyzing the behavior of this very particular manifestation of matter such as electric charge.
 First let us suppose that two small metallic spheres, each of mass 0.2 g, are suspended as pendulums by means of light threads from a common point.
 The spheres have the same electric charge, and it is found that the two reach equilibrium when each thread forms an angle of 5.0º with respect to the vertical. If each thread has a length of 30.0 cm:
-
 
 a) What is the magnitude of the charge on each sphere?
  Next, positive charges are placed at the three vertices of a rectangle. 
@@ -9575,9 +9391,6 @@ C
 C
 −
 +:
-
-
-
 
 e) Determine the intensity of the electric field that allows the spheres to be in equilibrium at
 10º
@@ -9835,7 +9648,6 @@ del zapatero. Ayúdese de la figura 6 en la que se muestra el pie visto de frent
 considere que el coeficiente de tensión superficial del agua es 
 σ = 7,28.10−2 N/m.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p69_f1.png]]
 ![[cuadernillo_2009_p70_f2.png]]
@@ -9875,9 +9687,6 @@ Per comprendere il significato della tensione superficiale un buon esempio è qu
 
                       Figura 3a
 
-
-
-
      Figura 3b 
  
 Nella figura 3a è rappresentato un tappeto elastico rettangolare fissato a un telaio rigido.
@@ -9898,7 +9707,6 @@ lunghezza l e dell'angolo di contatto θ che la superficie forma con l'orizzonta
 Poiché il raggio del filo è R << l, si può trascurare l'azione della tensione superficiale alle sue estremità.
 Il gerris lacustris è un insetto molto abbondante in stagni, lagune e in generale in acque dolci stagnanti, essendo il suo nome volgare zapatero. Questi animaletti
 "camminano" sull'acqua, non "nuotano" in essa. Quattro delle sue sei zampe terminano in una specie di piede a forma di cilindro che è quello che si appoggia orizzontalmente sull'acqua, comportandosi come il filo dell'esempio precedente. Le due zampe anteriori le usa più come "mani" che come "piedi". In una foto, come quella della figura 6, si può notare uno zapatero sulla superficie dell'acqua, che la deforma leggermente nei punti di appoggio, come se fosse una membrana.
-
 
 Figura 5
 
@@ -9961,7 +9769,6 @@ Figure 6
 On the photograph in Figure 5, the most relevant dimensions of the phenomenon have been indicated: the length of its "feet": l = 3.0 mm; the width of the depression it creates: D = 1.5 mm; and the "depth" of the depression: h = 0.5 mm.
 d) Using whatever approximations you deem appropriate, estimate the mass m.
 of the shoemaker. Refer to Figure 6, which shows the foot viewed from the front, and assume that the surface tension coefficient of water is σ = 7.28×10⁻² N/m.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p69_f1.png]]
@@ -10044,7 +9851,6 @@ El modelo de átomo clásico fracasa. La teoría cuántica es la que describe
 correctamente la estabilidad de la materia, prediciendo además las propiedades de los 
 átomos.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p72_f1.png]]
 <!--fig:end-->
@@ -10069,7 +9875,6 @@ in cui k è la costante di Coulomb, c è la velocità della luce ed e è la cari
  
 Il tempo τ si ottiene integrando tra i valori iniziale e finale di t e di r. (L'integrale è immediato). DATI: 1 eV = 1,60·10⁻¹⁹ J; massa dell'elettrone me = 9,11·10⁻³¹ kg; costante di Coulomb k = 8,99·10⁹ Nm²C⁻²; velocità della luce c = 3,00·10⁸ m/s; carica elementare e = 1,60·10⁻¹⁹ C. CONCLUSIONE: Se si è arrivati alla fine del problema, si constaterà che, secondo la teoria classica, la vita di un atomo è molto breve. Il modello di atomo classico fallisce. È la teoria quantistica a descrivere correttamente la stabilità della materia, prevedendo inoltre le proprietà degli atomi.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p72_f1.png]]
 <!--fig:end-->
@@ -10092,7 +9897,6 @@ the nucleus, very heavy and positively charged, and the light electrons orbiting
 where k is Coulomb's constant, c is the speed of light, and e is the elementary charge. 3) As it loses energy, the electron will trace orbits of progressively smaller radius. Find the expression for the emitted power P in terms of the radius r of the electron's circular orbit, r0, and E0. You can verify that both E(r) and P(r) tend to infinity as r tends to 0. This physical absurdity arises from the fact that in the old theories, the electron and the proton were idealized as point particles. Let us overlook these drawbacks and proceed to the aim of this exercise: 4) What is the time τ it would take for an electron to "fall" onto the nucleus from the ground-state orbit of radius r0? HINT: The power radiated by the electron (Larmor formula) must equal the (negatively signed) rate of change of the electron's mechanical energy per unit time, −dE/dt. This change represents a loss of energy, hence the negative sign. The following expressions will be useful to you:
  
 The time τ will be obtained by integrating between the initial and final values of t and r. (The integral is immediate.) DATA: 1 eV = 1.60×10⁻¹⁹ J; electron mass me = 9.11×10⁻³¹ kg; Coulomb constant k = 8.99×10⁹ Nm²C⁻²; speed of light c = 3.00×10⁸ m s⁻¹; elementary charge e = 1.60×10⁻¹⁹ C. CONCLUSION: If you have reached the end of the problem, you will find that, according to classical theory, the lifetime of an atom is very short. The classical atomic model fails. Quantum theory is the one that correctly describes the stability of matter and also predicts the properties of atoms.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p72_f1.png]]
@@ -10122,8 +9926,6 @@ sus coeficientes cinemáticos de fricción con el plano son µ1= 0.2 y µ2= 0.5 
 Resolver:                                    a) La aceleración del conjunto 
                                                    b) Realizar un diagrama de cuerpo aislado de c/u   
                                                    c) La tensión en la barra, se comprime o tracciona.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -10194,8 +9996,6 @@ La caja no intercambia calor con el exterior.
  
  
 T f= 85º
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Continuity Equation (metodo)|Continuity Equation]]
@@ -10280,8 +10080,6 @@ tiene un radio de r=0.3m y una manivela de L= 1.2m.
 1  
 2
 
-
-
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -10303,8 +10101,6 @@ ha un raggio di r=0,3 m e una maniglia di L=1,2 m.
                         α 
 1  
 2
-
-
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -10590,7 +10386,6 @@ la puerta es 1m (ver la figura). Sabiendo que todo el peso de la puerta lo sopor
 bisagra superior, se desean saber los valores de las fuerzas ejercidas sobre la puerta 
 en sus bisagras.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p75_f1.png]]
 <!--fig:end-->
@@ -10611,7 +10406,6 @@ PT94. Comodoro Rivadavia, Chubut. Azul. Le cerniere A e B di una porta del peso 
   
 Cerniera superiore, se si desidera conoscere i valori delle forze esercitate sulla porta nelle sue cerniere.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p75_f1.png]]
 <!--fig:end-->
@@ -10630,7 +10424,6 @@ PT94. Comodoro Rivadavia, Chubut. Azul. The hinges A and B of a door weighing 50
 
   
 Upper hinge: it is desired to know the values of the forces exerted on the door at its hinges.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p75_f1.png]]
@@ -10663,8 +10456,6 @@ de longitud. Suponiendo despreciable el rozamiento del esquiador con el aire, ca
 2. El módulo y componentes del vector velocidad 
 3. El desnivel y0 que hay entre el punto A, donde el esquiador empieza el vuelo, y 
 la pista donde aterriza.
-
-
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -10723,8 +10514,6 @@ el rendimiento del ciclo.
 Datos: 
 pA=400kPa; pB=200kPa; VD=0,005m3; 
 VC=0,015m3; CV=20,69 J/(mol . K); MAN=14; TB=160ºC
-
-
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]], [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -10786,8 +10575,6 @@ Finalmente se abre  S1. Se cierra S3 y luego S2. S4 permanece abierta
 f) ¿Cuál es la impedancia total del circuito? 
 g) ¿Cuál es la corriente eficaz? 
 h) Calcular el ángulo de fase entre corriente y voltaje
-
-
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Differential Equations (metodo)|Differential Equations]]
@@ -10883,7 +10670,6 @@ Se elimina la fuerza F y el rozamiento entre el bloque y la cuña. Se suelta el 
 que se encuentra a 40cm de vértice inferior de la cuña 
 e) Determinar la distancia recorrida por la cuña una vez que el bloque llego al suelo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p77_f1.png]]
 <!--fig:end-->
@@ -10914,7 +10700,6 @@ d) Calcolare la posizione del blocco trascorsi 0,5 s dall'applicazione della for
 F. Se si eliminano la forza F e l'attrito tra il blocco e la cuneo. Si lascia andare il blocco che si trova a 40 cm dal vertice inferiore della cuneo.
 e) Determinare la distanza percorsa dalla cuneo una volta che il blocco è giunto a terra.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p77_f1.png]]
 <!--fig:end-->
@@ -10943,7 +10728,6 @@ c) What distance separates the block from the wedge once the block reaches the g
 d) Calculate the position of the block after 0.5 s have elapsed since the force was applied.
 F. Force F and the friction between the block and the wedge are removed. The block, which is located 40 cm from the lower vertex of the wedge, is released.
 e) Determine the distance traveled by the wedge once the block has reached the ground.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p77_f1.png]]
@@ -10983,8 +10767,6 @@ durante 3s de manera que la barra se dispara hacia arriba.
 a) ¿Cuál es la altura maxima que alcanza la barra? 
 b) ¿Cuánto tiempo tarda en caer nuevamente al suelo? 
 δcobre=8960kg/m3
-
-
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -11080,8 +10862,6 @@ Datos:    g = 10 m/s2
                Pe agua = 1 gf/cm3 
                        Pe aluminio =  2,7 gf/cm3          
                Pe mercurio = 13,6 gf/cm3
-
-
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -11289,8 +11069,6 @@ del jardín es la separación con las propiedades linderas.
       e) ¿La caja de herramientas caerá sobre las flores? Justifique la respuesta. 
 Nota:  Considere g = 10 m / s2   y desprecie el rozamiento del aire.
 
-
-
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -11477,7 +11255,6 @@ E , y de los datos del problema.
 g) ¿Cuánto debe valer a  para que la velocidad media sobre los durmientes sea 
 2,5km/h ?
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p81_f1.png]]
 <!--fig:end-->
@@ -11507,7 +11284,6 @@ il cui asse concentra la massa totale per studiare gli impatti. Ogni traversa mi
 e) Disegni un grafico che mostri il vettore velocità negli istanti (i) al raggiungimento del
 bordo del traversino, (ii) immediatamente prima di impattare con il traversino successivo, (iii) immediatamente dopo l'impatto, (iv) quando si è saliti completamente sul traversino successivo. f) Trovi un'espressione per l'energia persa nel passare da un traversino all'altro in funzione dell'energia nell'istante (i), 0 E , e dei dati del problema. g) Quanto deve valere a affinché la velocità media sui traversini sia di 2,5 km/h?
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p81_f1.png]]
 <!--fig:end-->
@@ -11535,7 +11311,6 @@ d) Argue why it is valid to replace the bicycle with a single wheel in
 Whose axis concentrates the total mass for studying the impacts. Each sleeper measures 23 cm b = in width, and the spacing is 55 cm s = . While the wheel is fully supported on the sleeper, the cyclist maintains a constant acceleration a , stopping pedaling when they reach the edge of the sleeper and continuing until they have fully mounted the next one.
 e) Draw a diagram showing the velocity vector at the instants (i) when reaching the
 edge of the sleeper, (ii) immediately before impacting the next sleeper, (iii) immediately after the impact, (iv) when fully ascending onto the next sleeper. f) Find an expression for the energy lost when moving from one sleeper to the next, in terms of the energy at instant (i), 0 E , and the data given in the problem. g) What must the value of a be for the average speed over the sleepers to be 2.5 km/h?
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p81_f1.png]]
@@ -11809,8 +11584,6 @@ Velocidad inicial de la partícula:
 0m/s
 v =
 r
-
-
 
 **Topic:** [[Magnetism]], [[Electrostatics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Electric Potential Method (metodo)|Electric Potential Method]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -12219,7 +11992,6 @@ k
   
 Índice de refracción en función de la longitud de onda:
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p83_f1.png]]
 ![[cuadernillo_2009_p83_f2.png]]
@@ -12291,7 +12063,6 @@ Coefficiente di velocità di scambio termico: s k / 1 10 6,7 3 − × =
   
 Indice di rifrazione in funzione della lunghezza d'onda:
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p83_f1.png]]
 ![[cuadernillo_2009_p83_f2.png]]
@@ -12361,7 +12132,6 @@ Heat exchange rate coefficient: s k / 1 10 6,7 3 − × =
 
   
 Refractive index as a function of wavelength:
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p83_f1.png]]
@@ -12450,8 +12220,6 @@ promedio que recorre una partícula entre una colisión y la siguiente, y
 puede estimarse como la altura de un cubo cuya base es la sección eficaz, 
 y contiene un fotón en su volumen. Estime dicho camino libre x, de un 
 protón antes de sufrir una colisión con un fotón.
-
-
 
 **Topic:** [[Nuclear & Particle Physics]], [[Astrophysics]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Conservation Laws (metodo)|Conservation Laws]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -12564,7 +12332,6 @@ e) Determine los valores de I para los tiempos determinados en el punto C.
 f) Para descargar el capacitor, se mueve la llave a la posición 2, calcule el tiempo 
 de descarga y la corriente en dicho instante.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p87_f1.png]]
 <!--fig:end-->
@@ -12583,7 +12350,6 @@ de descarga y la corriente en dicho instante.
 PT107. San Miguel de Tucumán. Verde.
 Il progetto capachero.
 Uno studente dell'Instituto Técnico, dell'ultimo anno dell'indirizzo Costruzioni, riceve un compito affidatogli da alcuni fantasmi dell'istituto. Tanto è vero che
-
 
 lo studente Giménez si spaventa nel vedere questi fantasmi, che con facce terrificanti e barbe bianche. Come linee guida gli dice di utilizzare alcuni condensatori e resistori di facile reperibilità commerciale. Giménez, che conosce meno di fenomeni elettrici che di tecniche applicate nell'ingegneria nucleare, si dirige in cerca di aiuto al sempre ben stimato laboratorio di meccanica, dove San TME G  A si offre di dargli supporto. Per questo gli chiede che la settimana successiva lo studente Giménez gli presenti i disegni del suo progetto in formato A4 rispettando le norme DIN.
 Come era prevedibile, lo studente Giménez non fece le tavole, per cui fu cacciato da detto laboratorio. Giménez allora finì per fare alcuni collegamenti belli e architettonici ma poco pratici a causa della sua ignoranza in materia e andò a consultare il Principe Bl di Elettricità, che accettò vagamente di aiutarlo.
@@ -12611,7 +12377,6 @@ f) Per scaricare il condensatore, si sposta l'interruttore in posizione 2; calco
 PT107. San Miguel de Tucumán. Green.
 The capacitor project.
 A student at the Technical Institute, in the last year of the Constructions orientation, receives a task entrusted by some ghosts of the establishment. So much so that
-
 
 the student Giménez gets scared upon seeing these ghosts, who with terrifying faces and white beards. As guidelines he is told to use some capacitors and resistors that are easily commercially available. Giménez, who knows less about electrical phenomena than about the techniques applied in nuclear engineering, goes in search of help to the always well-regarded mechanics workshop, where San TME G  A offers to give him support. To that end, he asks that the following week the student Giménez present the drawings of his project in A4 format complying with DIN standards.
 As was to be expected, the student Giménez did not make the sheets, so he was thrown out of said workshop. Giménez then ended up making some pretty and architectural but impractical connections due to his lack of knowledge on the subject and went to consult the Prince Bl of Electricity, who vaguely agreed to help him.
@@ -12898,8 +12663,6 @@ con aceite, calcular:
 4. El volumen sumergido de la esfera superior. 
 5. La tensión de la cuerda.
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -13074,7 +12837,6 @@ Figura 3. La trayectoria de Cliff es exterior a la de la
 nave. Ambas, sin embargo, tienen un punto en 
 común: el apogeo, lugar donde se produjo el salto.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p91_f1.png]]
 ![[cuadernillo_2009_p91_f2.png]]
@@ -13126,7 +12888,6 @@ c-Il salto di Cliff 1-Il salto di Cliff ha qualche influenza sulla traiettoria d
  
 Rappresenta l'apogeo lunare, la distanza dall'apogeo al centro della Luna e , l'altezza all'apogeo. Figura 2. Il sistema descrive un'ellisse con il centro della Luna in uno dei suoi fuochi. è il semiasse maggiore, è il minore e la distanza tra il centro della Luna e il punto d'intersezione degli assi. Figura 3. La traiettoria di Cliff è esterna a quella della nave. Entrambe, tuttavia, hanno un punto in comune: l'apogeo, luogo in cui è avvenuto il salto.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p91_f1.png]]
 ![[cuadernillo_2009_p91_f2.png]]
@@ -13176,7 +12937,6 @@ a- On the launch track: 1- What acceleration did it impart to it in order to rea
 c- Cliff's jump 1- Does Cliff's jump have any effect on the capsule's trajectory? Justify this with the appropriate calculations. Just before reaching the end of the journey, there is a mountain 3.6 × 10³ m above the lunar surface. 2- What would be the values of the speed and the distance from the Moon's center at perigee of the new orbit that Cliff is following alone? Will he collide with the mountain? MOON Astronaut's orbit Spacecraft's orbit Rl h Ra LUN c b a RL Figure 1. The trajectory that the system would follow if escape velocity were not attained.
  
 It represents the lunar apogee, the distance from the apogee to the center of the Moon, and , the altitude at the apogee. Figure 2. The system describes an ellipse with the center of the Moon at one of its foci. is the semi-major axis, is the semi-minor axis, and is the distance between the center of the Moon and the intersection point of the axes. Figure 3. Cliff's trajectory lies outside that of the spacecraft. However, both trajectories have one point in common: the apogee, the location where the jump occurred.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p91_f1.png]]
@@ -13264,8 +13024,6 @@ Altura del inicial del resorte: yo= 5 cm
 Largo del recinto b=60 cm 
 Altura vertical de sustancia electrolítica a=20 cm 
 Ancho  c= 30 cm
-
-
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Graph Linearization (metodo)|Graph Linearization]]
@@ -14178,7 +13936,6 @@ debiéndose incluir en el informe los siguientes ítems:
 3. Valor obtenido del índice. 
 4. Errores y sus causas.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p13_f3.png]]
 <!--fig:end-->
@@ -14205,7 +13962,6 @@ In generale, l'indice di rifrazione di una sostanza trasparente più densa è ma
  
 Lavoro sperimentale: si propone di determinare l'indice di rifrazione del pezzo di vetro consegnato; nel rapporto devono essere inclusi i seguenti elementi: 1. Una descrizione della procedura sperimentale. 2. Tabella dei valori delle grandezze misurate. 3. Valore ottenuto per l'indice. 4. Errori e loro cause.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p13_f3.png]]
 <!--fig:end-->
@@ -14230,7 +13986,6 @@ The product of the refractive index of the first medium and the sine of the angl
 In general, the refractive index of a denser transparent substance is greater than that of a less dense material; that is, the speed of light is lower in the denser substance. Therefore, if a ray strikes obliquely a medium with a higher refractive index, it will be deflected toward the normal, whereas if it strikes a medium with a lower refractive index, it will be deflected away from the normal. Rays that strike in the direction of the normal are reflected and refracted in that same direction.
  
 Experimental Work: It is proposed to determine the refractive index of the supplied glass piece; the report must include the following items: 1. A description of the experimental procedure. 2. A table of the values of the measured quantities. 3. The obtained value of the index. 4. Errors and their causes.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p13_f3.png]]
@@ -14519,8 +14274,6 @@ c) 3  d) 2,5
 e) 3 f) 3 
 g) 3
 
-
-
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -14708,7 +14461,6 @@ conste de :
 • Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p100_f1.png]]
 <!--fig:end-->
@@ -14729,7 +14481,6 @@ PE4. San Fernando del Valle de Catamarca. Blu e Verde. Calcolo del peso specific
   
 2- Misuri il peso del corpo utilizzando il dinamometro. 3- Misuri la massa del corpo. 4- Calcoli il peso specifico del corpo e la sua densità. Requisiti: • Potrà utilizzare solo gli strumenti di scrittura e la calcolatrice non programmabile, oltre ai materiali della prova. • Al termine dell'esperienza dovrà consegnare una relazione scritta in caratteri chiari, composta da: • Formulazione del problema • Valori ottenuti dalle misurazioni, tabelle, grafici. • Fonti di errore • Risultato sperimentale di quanto richiesto. • Conclusioni • Commenti che desidera formulare riguardo alle difficoltà connesse allo svolgimento dell'esperienza.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p100_f1.png]]
 <!--fig:end-->
@@ -14748,7 +14499,6 @@ PE4. San Fernando del Valle de Catamarca. Blue and Green. Calculation of the spe
 
   
 2- Measure the weight of the body using the dynamometer. 3- Measure the mass of the body. 4- Calculate the specific weight of the body and its density. Requirements: • You may only use writing utensils and a non-programmable calculator, in addition to the materials provided for the test. • At the end of the experiment, you must submit a written report in clear handwriting, consisting of: • Statement of the problem • Values obtained from the measurements, tables, and graphs • Sources of error • Experimental result for what was requested • Conclusions • Comments you wish to make regarding difficulties related to carrying out the experiment.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p100_f1.png]]
@@ -14990,8 +14740,6 @@ Conclusiones
 Comentarios que desee realizar referidos dificultades relacionadas a la 
 realización de  la experiencia.
 
-
-
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -15117,7 +14865,6 @@ g = 9.8 m/s2
  
 Hoja de cálculos:
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p103_f1.png]]
 <!--fig:end-->
@@ -15167,7 +14914,6 @@ Dopo ogni misurazione, è necessario riportare nuovamente il recipiente a filo a
  
 Foglio di calcolo:
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p103_f1.png]]
 <!--fig:end-->
@@ -15215,7 +14961,6 @@ After each measurement, it is necessary to level the container again to the same
 1 kgf = 9.8 N 1 ml = 1 cm3 = 0.001 dm3 = 0.001 litre g = 9.8 m/s2
  
 Calculation sheet:
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p103_f1.png]]
@@ -15458,7 +15203,6 @@ INCERTEZAS CORRESPONDIENTES.
 NOTA: Avise al docente cuando termine de leer la prueba, éste hará una demostración 
 del funcionamiento del dispositivo experimental (sensor de impacto).
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p105_f1.png]]
 ![[cuadernillo_2009_p105_f2.png]]
@@ -15485,17 +15229,14 @@ Il modo di funzionamento è vario ma in questa esercitazione vi proponiamo di co
 • carta di giornale, tovaglioli, fogli A4 (superfici)
 • cilindro di alluminio (che fungerà da telaio per le superfici)
 
-
 • supporti: piede, doppio dado, asta
 • altri: nastro adesivo e elastici
 • strumenti di misura: metro a nastro e bilancia
-
 
 Figura 1: Fotografia di un sensore d'urto. 
  
 L'obiettivo di questa esercitazione è che lei possa, a partire dal dispositivo di impatto proposto (vedi figura 2), determinare i parametri caratteristici affinché, quando viene lasciato cadere (integro) da un'altezza maggiore di 5cm (H), si deteriori. Per deterioramento si intende che la massa soggetta alla molla, sospesa sulla membrana a un'altezza L0, la rompa, evidenziando l'impatto ricevuto.
 Per determinare i materiali e i valori adeguati dovrà fare un'analisi preliminare che le permetta di ricavare diverse grandezze.
-
 
 Figura 2: Schema del sensore di impatto proposto. 
  
@@ -15535,17 +15276,14 @@ The mode of operation is diverse, but in this practical exercise we suggest that
 • newspaper, napkins, A4 sheets (surfaces)
 • aluminum cylinder (which will act as a frame for the surfaces)
 
-
 • supports: base, double nut, rod
 • others: adhesive tape and elastic bands
 • measuring instruments: measuring tape and balance
-
 
 Figure 1: Photograph of an impact sensor. 
  
 The objective of this practice is for you to be able, from the proposed impact device (see figure 2), to determine the characteristic parameters so that, when it is dropped (whole) from a height greater than 5 cm (H), it deteriorates. Deterioration is understood as the mass attached to the spring suspended over the membrane at a height L0 breaking it, evidencing the impact received.
 To determine the appropriate materials and values, you must carry out a prior analysis that allows you to find out different quantities.
-
 
 Figure 2: Diagram of the proposed impact sensor. 
  
@@ -15864,7 +15602,6 @@ Comentarios finales
 Conclusiones 
 Y cualquier información que considere relevante
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p107_f1.png]]
 ![[cuadernillo_2009_p108_f2.png]]
@@ -16129,7 +15866,6 @@ RQ =            [2]
 8. Determine la intersección del gráfico con el eje horizontal. [1] 
 9. Comente el significado de este valor. [2]
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p109_f1.png]]
 <!--fig:end-->
@@ -16154,7 +15890,6 @@ essendo E la f.e.m. della batteria e k una costante di proporzionalità. A parti
   
 Utilizzare il valore fornito di RV per calcolare il valore di RQ. RQ = [2] 8. Determinare l'intersezione del grafico con l'asse orizzontale. [1] 9. Commentare il significato di questo valore. [2]
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p109_f1.png]]
 <!--fig:end-->
@@ -16177,7 +15912,6 @@ where E is the emf of the battery and k is a proportionality constant. Using the
 
   
 Use the provided RV value to calculate the RQ value. RQ = [2] 8. Determine the graph's intersection with the horizontal axis. [1] 9. Comment on the meaning of this value. [2]
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p109_f1.png]]
@@ -17030,8 +16764,6 @@ Procedimiento:
 5) Escribe el valor de medición incluyendo el error cometido. 
 6) Elabora una tabla de valores para volcar los datos y resultados obtenidos.
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -17058,8 +16790,6 @@ Procedura:
 4) Trova gli errori assoluti, relativi e percentuali di ogni misurazione. 
 5) Scrivi il valore di misurazione compreso l'errore commesso. 
 6) Stabilirà una tabella di valori per rovesciare i dati e i risultati ottenuti.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -17317,7 +17047,6 @@ Elaborar una memoria sobre el desarrollo del trabajo practico identificando las
 mayores fuentes de error y como podría mejorarse; e indicar hipótesis y 
 consideraciones usadas.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p115_f3.png]]
 ![[cuadernillo_2009_p116_f4.png]]
@@ -17400,7 +17129,6 @@ Specifica tecnica degli strumenti: • Intervallo di misura della tensione conti
  
 Specifica tecnica delle resistenze: • Tutte le resistenze hanno una tolleranza dell'1% Conclusioni Elaborare una relazione sullo svolgimento del lavoro pratico, individuando le principali fonti di errore e come si potrebbe migliorare; e indicare le ipotesi e le considerazioni utilizzate.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p115_f3.png]]
 ![[cuadernillo_2009_p116_f4.png]]
@@ -17481,7 +17209,6 @@ Important Considerations: • Set up the multimeter correctly for the measuremen
 Technical Specification of the Instruments: • DC voltage measurement range: 200 V, 20 V, 2000 mV, 200 mV • AC voltage measurement range: 750 V, 200 V • The multimeter error is expressed as a percentage of the reading plus the number of least significant digits. For the instruments supplied, consider (e = 1% of reading + 2 digits).
  
 Technical Specification of the Resistors: • All resistors have a tolerance of 1%. Conclusions: Prepare a report on the development of the practical work, identifying the main sources of error and how it could be improved; and state the hypotheses and considerations used.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p115_f3.png]]
@@ -17652,7 +17379,6 @@ compare con lo esperado teóricamente.
 2) Hallar la relación entre el ángulo de lanzamiento y el alcance. 
 3) Hallar la altura máxima del proyectil.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p118_f3.png]]
 <!--fig:end-->
@@ -17770,7 +17496,6 @@ Portata Angolo di tiro Lancio 1 Lancio 2 Lancio 3 Media 10°,
 1) Tracciare un grafico dell'angolo di tiro rispetto alla portata media, analizzare il grafico e
 confronta con quanto atteso teoricamente. 2) Determinare la relazione tra l'angolo di lancio e la gittata. 3) Determinare l'altezza massima del proiettile.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p118_f3.png]]
 <!--fig:end-->
@@ -17886,7 +17611,6 @@ Range, Firing Angle, Launch 1, Launch 2, Launch 3, Average 10°,
  
 1) Plot firing angle vs. average range, analyze the graph and
 Compare with what is expected theoretically. 2) Find the relationship between the launch angle and the range. 3) Find the maximum height of the projectile.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p118_f3.png]]
@@ -18170,7 +17894,6 @@ R
 R
 ε
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p120_f1.png]]
 <!--fig:end-->
@@ -18191,7 +17914,6 @@ Determinazione della resistenza interna di una pila.
 1. Introduzione
 Una batteria è normalmente considerata come una sorgente di tensione ideale, cioè una sorgente che non consuma potenza o che ha resistenza interna uguale a zero, tuttavia essa presenta una resistenza interna Rint che è misurabile. Uno schema che illustra il funzionamento reale di una batteria è mostrato in Fig.
 
-
 Figura 1. Rappresentazione schematica dell'esperimento. E è la f.e.m. prodotta dalla batteria. RL è la resistenza di un reostato, Rint è la resistenza interna della batteria che si vuole studiare. La Rint non è costante nel tempo poiché la batteria si scarica con il tempo. La conoscenza del suo valore permette di determinare il cosiddetto limite inferiore di impedenza (o resistenza) ottimale per una batteria non usata, il quale dovrebbe essere al di sotto dei 0.05 Ohm.
 La Rint di un componente è anche nota come impedenza di uscita. Questo concetto è importante in determinate applicazioni legate ad articoli elettronici (radio, telefoni cellulari, ecc.) e in elettrodomestici.
 2. Teoria
@@ -18199,7 +17921,6 @@ Considerando che il voltmetro ha resistenza interna infinita, si può semplifica
 Figura 2. Diagramma del circuito. E è la f.e.m. prodotta dalla batteria. RL è la resistenza di carico che nel nostro caso corrisponde al reostato, Rint è la resistenza interna della batteria che è diversa in batterie di produttori diversi e i è la corrente che circola in tutte le componenti. Per poter trovare un'espressione per determinare la resistenza interna della batteria dobbiamo usare le Leggi di Kirchhoff che di seguito si enunciano:
 1. La somma delle correnti che entrano in un nodo è uguale alla somma delle correnti che escono dal nodo
 2. La somma delle differenze di potenziale attraverso tutti gli elementi di un circuito chiuso deve essere zero.
-
 
 Per la legge di Ohm
 
@@ -18272,7 +17993,6 @@ Determination of the internal resistance of a battery.
 1. Introduction
 A battery is normally considered as an ideal voltage source, that is, a source that does not consume power or that has an internal resistance equal to zero; however, it has an internal resistance Rint that is measurable. A schematic diagram illustrating the real operation of a battery is shown in Fig.
 
-
 Figure 1. Schematic representation of the experiment. E is the e.m.f. produced by the battery. RL is the resistance of a rheostat, Rint is the internal resistance of the battery to be studied. Rint is not constant over time since the battery discharges over time. Knowledge of its value allows determining the so-called lower impedance (or resistance) limit optimal for an unused battery, which should be below 0.05 Ohms.
 The Rint of a component is also known as output impedance. This concept is important in certain applications related to electronic devices (radios, cell phones, etc.) and in household appliances.
 2. Theory
@@ -18280,7 +18000,6 @@ Considering that the voltmeter has infinite internal resistance, the circuit of 
 Figure 2. Circuit diagram. E is the emf produced by the battery. RL is the load resistance, which in our case corresponds to the rheostat, Rint is the internal resistance of the battery, which is different in batteries from different manufacturers, and i is the current flowing through all the components. In order to find an expression to determine the internal resistance of the battery, we must use Kirchhoff's Laws, which are stated below:
 1. The sum of the currents entering a junction is equal to the sum of the currents leaving the junction
 2. The sum of the potential differences across all the elements of a closed circuit must be zero.
-
 
 By Ohm's law
 
@@ -18673,8 +18392,6 @@ FEólica
 FRoz. 
 P
 
-
-
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
@@ -18819,7 +18536,6 @@ f) Determine la aceleración del carrito en función del ángulo.
 g) Determine la constante b de la fuerza eólica. 
 Aclaración: Cuantifique en todos los casos las incertezas en las mediciones.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p127_f1.png]]
 ![[cuadernillo_2009_p128_f2.png]]
@@ -18874,7 +18590,6 @@ Caratterizzazione della costante della forza eolica Utilizzando il dispositivo s
 e) Collegare la batteria al ventilatore mettendolo in funzione.
 f) Determina l'accelerazione del carrello in funzione dell'angolo. g) Determina la costante b della forza eolica. Chiarimento: in tutti i casi, quantifica le incertezze delle misurazioni.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p127_f1.png]]
 ![[cuadernillo_2009_p128_f2.png]]
@@ -18927,7 +18642,6 @@ Figure 3: Photo of the cart with a fan
 Characterization of the Wind Force Constant Using the previous experimental setup, we will measure the constant b of the wind force.
 e) Connect the battery to the fan by starting the fan.
 f) Determine the acceleration of the cart as a function of the angle. g) Determine the constant b of the aerodynamic force. Clarification: In all cases, quantify the uncertainties in the measurements.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p127_f1.png]]
@@ -18985,7 +18699,6 @@ correspondientes.
 5)   Elaborar un informe donde incluya los pasos seguidos, los gráficos, los cálculos,    
 los posibles errores cometidos y las conclusiones.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p129_f1.png]]
 <!--fig:end-->
@@ -19011,7 +18724,6 @@ Procedimento: Si posiziona il peso dell'anemometro facendogli toccare il pavimen
 1) Descriva il metodo sperimentale e analizzi le condizioni e le ipotesi a partire da
 i quali possono misurare la velocità del vento. Spieghi. 2) Segnalare i tratti in cui si effettueranno le misurazioni e misurare i tempi corrispondenti. 3) Calcolare l'accelerazione con cui sale il peso, con il relativo errore. 4) Calcolare la velocità del vento con il relativo errore. 5) Redigere una relazione in cui includere le fasi seguite, i grafici, i calcoli, gli eventuali errori commessi e le conclusioni.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p129_f1.png]]
 <!--fig:end-->
@@ -19035,7 +18747,6 @@ Procedure: Place the anemometer weight so that it touches the ground, and positi
  
 1) Describe the experimental method and analyze the conditions and assumptions starting from
 which can be used to measure wind speed. Explain. 2) Mark the sections where measurements will be taken and measure the corresponding times. 3) Calculate the acceleration with which the weight rises, along with its corresponding error. 4) Calculate the wind speed along with its corresponding error. 5) Prepare a report that includes the steps taken, the graphs, the calculations, the possible errors made, and the conclusions.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p129_f1.png]]
@@ -19119,7 +18830,6 @@ análisis de errores, conclusiones y
 todo lo que considere relevante en 
 el mismo.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p130_f1.png]]
 <!--fig:end-->
@@ -19161,8 +18871,6 @@ Istruzioni:
 1) Descriva il metodo sperimentale e analizzi le condizioni e le ipotesi a partire dalle quali può trovare il coefficiente di attrito statico massimo tra le superfici.
 2) Trovi la condizione di equilibrio statico utilizzando le Leggi di Newton.
 Una volta sviluppato il quadro teorico, monti il dispositivo sperimentale.
-
-
 
 •
 Determini la massa
@@ -19219,8 +18927,6 @@ Instructions:
 1) Describe the experimental method and analyze the conditions and assumptions from which the maximum coefficient of static friction between the surfaces can be found.
 2) Find the condition of static equilibrium using Newton's Laws.
 Once the theoretical framework has been developed, set up the experimental device.
-
-
 
 •
 Determine the mass
@@ -19394,8 +19100,6 @@ la amplitud, F(A), y el tiempo t.
 2.c) Representa gráficamente los puntos experimentales correspondientes, F(A) en 
 función de t. Ajusta estos puntos a una línea recta. 
 2.d) Deduce el coeficiente de amortiguamiento, γ.
-
-
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
@@ -19635,8 +19339,6 @@ le puso a π ?
 CONCLUSIONES FINALES: 
 Contrastar los resultados de K de la parte I con la segunda parte y concluir los errores 
 de cada caso, cual le resulta más preciso?.
-
-
 
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -20411,8 +20113,6 @@ Comentarios finales
 Conclusiones 
 Y cualquier otra información que considere relevante.
 
-
-
 **Topic:** [[Magnetism]]
 **Metodi:** [[Biot-Savart Law (metodo)|Biot-Savart Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -20848,7 +20548,6 @@ Ayuda:
 Exprese el índice de refracción del líquido en función de longitudes que usted puede 
 medir.
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p142_f1.png]]
 <!--fig:end-->
@@ -20871,7 +20570,6 @@ PE39. San Miguel de Tucumán. Verde. Determinazione dell'indice di rifrazione di
 Nota teorica. La legge di Snell è una formula semplice utilizzata per calcolare l'angolo di rifrazione della luce quando questa attraversa la superficie di separazione tra due mezzi di propagazione della luce (o di qualsiasi onda elettromagnetica) con indice di rifrazione diverso. Il nome deriva dal suo scopritore, il matematico olandese Willebrord Snel van Royen (1580-1626). Fu chiamata "Snell" in virtù del suo cognome, ma le furono aggiunte due "l" per via del suo nome, Willebrord, che contiene due "l". La legge di Snell è molto utilizzata in molti casi. Essa afferma che il prodotto dell'indice di rifrazione per il seno dell'angolo di incidenza è costante per qualsiasi raggio di luce che incida sulla superficie separatrice di due mezzi. Sebbene la legge di Snell sia stata formulata per spiegare i fenomeni di rifrazione della luce, può essere applicata a ogni tipo di onda che attraversi una superficie di separazione tra due mezzi in cui la velocità di propagazione dell'onda vari. Descrizione ottica. Consideriamo due mezzi caratterizzati da indici di rifrazione e separati da una superficie S. I raggi di luce che attraversano i due mezzi si rifrangeranno sulla superficie, variando la loro direzione di propagazione in dipendenza del rapporto tra gli indici di rifrazione e . Per un raggio luminoso con un angolo di incidenza sul primo mezzo, angolo tra la normale alla superficie e la direzione di propagazione del raggio, avremo che il raggio si propaga nel secondo mezzo con un angolo di rifrazione il cui valore si ottiene mediante la legge di Snell.
  
 Si noti che, nel caso di raggi incidenti perpendicolarmente alla superficie, i raggi rifratti emergono con un angolo per ogni y. La simmetria della legge di Snell implica che le traiettorie dei raggi luminosi siano reversibili. Vale a dire che, se un raggio incidente sulla superficie di separazione con un angolo di incidenza si rifrange nel mezzo con un angolo di rifrazione , allora un raggio incidente nella direzione opposta dal mezzo 2 con un angolo di incidenza si rifrange nel mezzo 1 con un angolo . Una regola qualitativa per determinare la direzione della rifrazione è che il raggio nel mezzo con indice di rifrazione maggiore si avvicina sempre alla direzione della normale alla superficie. La velocità della luce nel mezzo con indice di rifrazione maggiore è sempre minore. La legge di Snell può essere derivata dal principio di Fermat, il quale afferma che la traiettoria della luce è quella lungo cui i raggi luminosi impiegano meno tempo per andare da un punto all'altro. In un'analogia classica proposta dal fisico Richard Feynman, l'area con indice di rifrazione più basso è sostituita da una spiaggia, l'area con indice di rifrazione più alto dal mare, e il modo più rapido per un bagnino sulla spiaggia di salvare una persona che sta annegando in mare è percorrere il proprio tragitto fino a lei lungo una traiettoria che soddisfi la legge di Snell, cioè percorrendo una distanza maggiore nel mezzo più veloce e una distanza minore in quello più lento, deviando la propria traiettoria all'intersezione tra i due mezzi. Si consideri l'indice di rifrazione dell'aria del nostro laboratorio, n = 1,000 ±0,001. Aiuto: esprima l'indice di rifrazione del liquido in funzione di lunghezze che è possibile misurare.
-
 
 <!--fig:start-->
 ![[cuadernillo_2009_p142_f1.png]]
@@ -20897,7 +20595,6 @@ List of elements to be used.
 - Ruler, set square.
 - Millimeter or graph paper.
 - Masking tape.
-
 
 - Transparent cylindrical container.
 Theoretical note.
@@ -21321,7 +21018,6 @@ Experimental I
  
 Experimental II
 
-
 <!--fig:start-->
 ![[cuadernillo_2009_p144_f1.png]]
 ![[cuadernillo_2009_p145_f2.png]]
@@ -21360,9 +21056,6 @@ dove e sono le pressioni nei punti 1 e 2 rispettivamente,
 ,
 , e e sono le velocità nei punti 1 e 2 rispettivamente.
 D'altra parte, il moto bidimensionale di una particella liquida appartenente a un getto liquido (acqua) sarebbe correttamente regolato dalle seguenti equazioni:
-
-
-
 
 In un caso ideale, i risultati delle velocità ottenuti usando uno qualsiasi dei modelli dovrebbero essere uguali tra loro, tuttavia, questo non è il caso.
 La discrepanza nelle velocità potrebbe essere misurata sotto forma di un rapporto:
@@ -21412,15 +21105,6 @@ Ciò che si raccomanda è di posizionare prima il laser rispetto allo schermo.
 Per fare ciò mettiamo lo schermo in posizione (attaccato a una parete, per esempio) e sosteniamo temporaneamente uno specchio contro di esso. Accendiamo il laser e lo fissiamo in modo tale che il fascio riflesso sullo specchio coincida con quello incidente. Fatto ciò mettiamo il recipiente in posizione tra il laser e lo schermo mediante lo stesso principio (vedi Figura 1). Quando abbiamo tutto in posizione segniamo sullo schermo il punto (P) di incidenza del laser.
 Leggete il resto del testo, non affrettatevi ancora a riempire d'acqua il recipiente.
 
-
-
-
-
-
-
-
-
-
 Fascio laser
 Recipiente con liquido
 Schermo
@@ -21435,8 +21119,6 @@ Fascio di
 Recipient
 Schermo
 90o
-
-
 
      90o
 Figura 5. Disposizione iniziale vista dall'alto.
@@ -21477,8 +21159,6 @@ Prendiamo l'indice di rifrazione dell'aria come uguale a 1 e secondo la legge di
 
 Dove n è l'indice di rifrazione del liquido, e:
 
-
-
 E a sua volta
 
 Dove è la distanza tra il punto da cui il laser esce dal recipiente e lo schermo;
@@ -21506,7 +21186,6 @@ L t
 P
 2θ s e
 Figura 7. Cammino dei raggi per quando abbiamo il recipiente senza liquido.
-
 
 Sperimentale I
 
@@ -21547,9 +21226,6 @@ where  and  are the pressures at points 1 and 2 respectively,
 ,
 , and  and  are the velocities at points 1 and 2 respectively.
 On the other hand, the two-dimensional motion of a liquid particle belonging to a liquid jet (water) would be correctly governed by the following equations:
-
-
-
 
 In an ideal case, the velocity results obtained using either of the models should be equal to each other; however, this is not the case.
 The discrepancy in the velocities could be measured in the form of a ratio:
@@ -21599,15 +21275,6 @@ What is recommended is to first position the laser with respect to the screen.
 To do this, we place the screen in position (attached to a wall, for example) and temporarily hold a mirror against it. We turn on the laser and fix it so that the beam reflected on the mirror coincides with the incident beam. Once this is done, we place the container in position between the laser and the screen using the same principle (see Figure 1). When we have everything in position, we mark on the screen the point (P) of incidence of the laser.
 Read the rest of the text, do not rush yet to fill the container with water.
 
-
-
-
-
-
-
-
-
-
 Laser beam
 Container with liquid
 Screen
@@ -21622,8 +21289,6 @@ Beam of
 Container
 Screen
 90o
-
-
 
      90o
 Figure 5. Initial arrangement viewed from above.
@@ -21664,8 +21329,6 @@ We take the refractive index of air as equal to 1 and according to Snell's law:
 
 Where n is the refractive index of the liquid, and:
 
-
-
 And in turn
 
 Where is the distance between the point where the laser exits the container and the screen;
@@ -21693,8 +21356,6 @@ L t
 P
 2θ s e
 Figure 7. Ray path for when we have the container without liquid.
-
-
 
 Experimental I
 
@@ -21724,8 +21385,6 @@ Objetivo: Determinar el diámetro exterior de una arandela
 Materiales: Una arandela metálica y un calibre. 
 Procedimiento: Armar una tabla en la que figuren las mediciones, el valor más 
 probable y los desvíos. Calcular el error cuadrático medio y explicar su significado.
-
-
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Error Propagation (metodo)|Error Propagation]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]

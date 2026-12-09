@@ -53,7 +53,6 @@ $\rho Cu$ = 8920 kg $m-3$
 43. IPhO 2012 - Aufgaben der 2. Runde
 3 / 8
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p2_f1.png]]
 *Ladder with points A B C D*
@@ -80,7 +79,6 @@ parametri che compaiono quando l'anello ruota inizialmente attorno all'asse con 
 c) Calcola quanto tempo occorre affinché la frequenza angolare dell'anello diminuisca fino a metà del suo valore iniziale. (6 punti)
 Conduttività specifica del rame $\sigma Cu$ = 58,0 $\cdot$ 106 $Ω-1 m-1$ Densità del rame $\rho Cu$ = 8920 kg $m-3$ 43. IPhO 2012 - Compiti del 2° Turno 3 / 8
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p2_f1.png]]
 *Scala con i punti A B C D*
@@ -105,7 +103,6 @@ b) Determine the torque acting on the rotating ring as a function of the
 parameters that appear when the ring initially rotates about the axis with an angular frequency $\omega0$. (8 points)
 c) Compute how long it takes until the angular frequency of the ring has fallen to half its original value. (6 points)
 You may use the following values: Specific conductivity of copper $\sigma Cu$ = 58.0 $\cdot$ 106 $Ω-1 m-1$ Density of copper $\rho Cu$ = 8920 kg $m-3$ 43. IPhO 2012 - 2nd Round Problems 3/8
-
 
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p2_f1.png]]
@@ -309,7 +306,6 @@ E0 = 1367 W $m-2$
 Proton mass
 mp = 1,6726 $\cdot 10-27$ kg
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p5_f3.png]]
 *Pioneer 10 probe seen from above and from the side*
@@ -336,7 +332,6 @@ Potenza di uscita di 8 W verso la Terra. Determina anche la sua influenza sull'a
 e) La traiettoria di Pioneer avrebbe potuto essere calcolata con elevata precisione, tenendo conto della forza gravitazionale del Sole, dei pianeti e di altri corpi celesti secondo le formule della relatività generale. Anche la pressione di radiazione può essere modellata con precisione fino all'ordine di grandezza del
 Vento solare. Per misurare la posizione effettiva della sonda, si è utilizzato il tempo di percorrenza di un segnale radio tra la Terra e la sonda. La determinazione ad alta precisione della velocità è stata effettuata tramite lo spostamento Doppler dei segnali radio restituiti con accuratezza di fase. La frequenza portante del segnale2 era di 2,292 GHz. Determinare lo spostamento di frequenza previsto $\Delta f$ della frequenza portante a una distanza della sonda di r = 50 UA, trascurando le accelerazioni determinate nelle parti b)-d) e assumendo, a titolo di semplificazione, che la Terra sia ferma rispetto al Sole. Se non si è risolta la parte a), si può utilizzare il valore sostitutivo vr $\approx11$ km $s-1$ per la velocità radiale della sonda. Anche dopo aver incluso tutti gli effetti noti che determinano un'accelerazione della sonda, è rimasta una deriva aggiuntiva costante dello spostamento di frequenza pari a d $|\Delta f|$ /d t = $-1,34 \cdot 10-8$ Hz $s-1$. Determinare quanto deve essere grande l'accelerazione aggiuntiva della sonda affinché si produca questo effetto. (4 punti) f) Come possibile causa di questa accelerazione, è stata presa in considerazione la radiazione termica dell'alimentazione di bordo. Nelle analisi precedenti, infatti, l'effetto di una radiazione anisotropa era stato sottovalutato. La Figura 2 mostra la sonda in modo schematico. Figura 2: Pioneer 10 (vista dall'alto e di lato) con la cassetta degli strumenti, l'antenna parabolica (rivolta verso la Terra) e i generatori a radioisotopi (piccoli cilindri). L'alimentazione della sonda è fornita da generatori a radioisotopi alimentati a plutonio (semivita: 88 a) e, al lancio, fornivano una potenza termica P0 = 2580 W. Le termocoppie generano elettricità da questa potenza con un rendimento del 3,9%. I generatori a radioisotopi, mostrati come 2 In realtà questa frequenza portante era emessa dalla sonda, mentre la frequenza del segnale inviato dalla Terra era ancora moltiplicata per un fattore fisso. Tuttavia, ciò non ha alcun ruolo nella trattazione e quindi va trascurato. 43ª IPhO 2012 - Problemi del 2° turno 6 / 8 piccoli cilindri, sono spazialmente separati dal corpo principale della sonda e irradiano il calore non utilizzato attraverso piccole alette simmetriche rispetto alla direzione di volo, in modo che la sonda ne sia appena investita. Nella cassetta esagonale viene consumata l'intera potenza elettrica, ad eccezione della potenza irradiata dall'antenna. La faccia superiore della cassetta visibile nello schizzo a sinistra conduce il calore circa quattro volte meglio del resto della cassetta. Stimare l'accelerazione aggiuntiva della sonda nell'anno 1990 dovuta alla radiazione termica. Non si tratta di un calcolo esatto, ma di approssimare il risultato in modo ragionevole. A tal fine si possono fare ipotesi fortemente semplificative, le quali devono tuttavia essere plausibili e andrebbero giustificate nel miglior modo possibile. Si può supporre che le superfici calde irradino con una caratteristica lambertiana che dipende dall'angolo $\theta$ rispetto alla normale alla superficie, vale a dire che la potenza irradiata emessa da un elemento di superficie per frazione di angolo solido è proporzionale a $cos(\theta$). Si supponga inoltre che, della radiazione termica che incide sulla sonda, l'80% venga riflesso e il resto assorbito. Valutare se l'anomalia di Pioneer possa essere spiegata mediante la radiazione termica. Presentare sia gli argomenti a favore sia quelli contrari. (10 punti) I seguenti valori possono essere utili per lavorare sul problema: raggio dell'orbita terrestre (unità astronomica) 1 UA = 149,6 $\cdot$ 106 km massa solare MS = 1,99 $\cdot$ 1030 kg costante solare (irraggiamento solare vicino alla Terra) E0 = 1367 W $m-2$ massa del protone mp = 1,6726 $\cdot 10-27$ kg
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p5_f3.png]]
 *Sonda Pioneer 10 vista dall'alto e di lato*
@@ -361,7 +356,6 @@ d) The large parabolic antenna continuously transmits a focused radio beam with 
 Output power of 8 W toward Earth. Determine its influence too on the acceleration of the probe. (2 points) 43rd IPhO 2012 - Problems of the 2nd Round 5 / 8
 e) The Pioneer trajectory could be computed with high precision, taking into account the gravitational force of the Sun, planets and other celestial bodies according to the formulas of general relativity. The radiation pressure can also be modeled accurately to the order of magnitude of the
 Solar wind. To measure the actual probe position, the travel time of a radio signal between Earth and the probe was used. The high-precision velocity determination was carried out via the Doppler shift of the phase-accurately returned radio signals. The carrier frequency of the signal2 was 2,292 GHz. Determine the expected frequency shift $\Delta f$ of the carrier frequency at a probe distance of r = 50 AU, neglecting the accelerations determined in parts b)-d) and with the simplifying assumption of an Earth at rest relative to the Sun. If you have not solved part a), you may use the substitute value vr $\approx11$ km $s-1$ for the radial velocity of the probe. Even after including all known effects that lead to an acceleration of the probe, a constant additional drift of the frequency shift of d $|\Delta f|$ /d t = $-1,34 \cdot 10-8$ Hz $s-1$ remained. Determine how large the additional acceleration of the probe must be in order to cause this effect. (4 points) f) As a possible cause of this acceleration, the thermal radiation of the onboard power supply was considered. The effect of an anisotropic radiation had namely been underestimated in earlier analyses. Figure 2 shows the probe schematically. Figure 2: Pioneer 10 (from above and from the side) with instrument box, parabolic antenna (toward Earth) and radioisotope generators (small cylinders). The power supply of the probe is provided by radioisotope generators that are powered with plutonium (half-life: 88 a) and at launch provided a thermal power P0 = 2580 W. Thermocouples generate electricity from this with an efficiency of 3,9%. The radioisotope generators, shown as 2 In fact this carrier frequency was emitted by the probe, while the frequency of the signal sent from Earth was still multiplied by a fixed factor. This, however, plays no role for the consideration and is therefore to be disregarded. 43rd IPhO 2012 - Problems of the 2nd Round 6 / 8 small cylinders, are spatially separated from the main body of the probe and radiate their unused heat through small fins symmetric to the direction of flight in such a way that the probe is hardly struck by it. In the hexagonal box the entire electrical power is consumed, with the exception of the power radiated by the antenna. The top side of the box visible in the left sketch conducts heat about four times as well as the rest of the box. Estimate the additional acceleration of the probe in the year 1990 due to thermal radiation. This is not about an exact calculation but about approximating the result sensibly. For this, strongly simplifying assumptions may be made, which must, however, be plausible and should be justified as well as possible. You may assume that the warm surfaces radiate with a Lambertian characteristic depending on the angle $\theta$ to the surface normal, i.e. that the radiated power emitted per solid-angle fraction by a surface element is proportional to $cos(\theta$). Assume in addition that of the thermal radiation striking the probe, 80% is reflected and the rest absorbed. Assess whether the Pioneer anomaly can be explained by means of thermal radiation. Give both arguments for and against it. (10 points) The following values may be helpful for working on the problem: Radius of the Earth's orbit (Astronomical Unit) 1 AU = 149,6 $\cdot$ 106 km Solar mass MS = 1,99 $\cdot$ 1030 kg Solar constant (solar irradiance near Earth) E0 = 1367 W $m-2$ Proton mass mp = 1,6726 $\cdot 10-27$ kg
-
 
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p5_f3.png]]
@@ -506,7 +500,6 @@ Density of water
 $\rho Wasser$ = 1000 kg $m-3$
 Good luck!
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p7_f4.png]]
 *Contact angle of a drop on a surface*
@@ -537,7 +530,6 @@ Si noti che la velocità al substrato deve essere uguale a zero (v(0) = 0) e si 
 e) Dimostra con ciò che, per il volume di liquido $\Delta V$ che attraversa una sezione trasversale fissa in un tempo $\Delta t$, vale quanto segue
 $\Delta V$ $\Delta t$ = sin $\alpha \rho Wasser$ g b h3 3 $\eta$ . (2 punti) f) Investigando un rivolo d'acqua, determina sperimentalmente la viscosità dell'acqua. (8 punti) g) Confronta il tuo risultato con la viscosità effettiva dell'acqua e discuti le cause di eventuali scostamenti. (3 punti) 4.3 Esperimento di confronto per la determinazione della viscosità La viscosità dinamica dell'acqua può essere determinata anche con altri metodi. Un metodo di semplice attuazione sperimentale è la determinazione tramite la resistenza al flusso attraverso un tubo sottile, utilizzando la legge di Hagen-Poiseuille. h) Determina la viscosità dell'acqua misurando la resistenza al flusso attraverso un tubo sottile, e confronta il risultato con quello della parte precedente. (5 punti) Per il problema sperimentale, usa i seguenti valori: accelerazione di gravità sulla Terra g = 9,81 m $s-2$ Densità dell'acqua $\rho Wasser$ = 1000 kg $m-3$ Buona fortuna!
 
-
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p7_f4.png]]
 *Angolo di contatto di una goccia su una superficie*
@@ -566,7 +558,6 @@ d) Now determine the velocity profile v(x) of the trickle that is established at
 Note that the velocity at the substrate must be equal to zero (v(0) = 0), and use the fact that the velocity profile at the top of the liquid satisfies the condition dv/dx(h) = 0. (3 points)
 e) Show with this that for the liquid volume $\Delta V$ flowing through a fixed cross-section per time $\Delta t$, the following holds
 $\Delta V$ $\Delta t$ = sin $\alpha \rho Wasser$ g b h3 3 $\eta$ . (2 points) f) By investigating a water trickle, determine experimentally the viscosity of water. (8 points) g) Compare your result with the actual viscosity of water and discuss causes of possible deviations. (3 points) 4.3 Comparison experiment for the determination of viscosity The dynamic viscosity of water can also be determined in other ways. A method that is experimentally simple to carry out is determination via the flow resistance through a thin tube using the law of Hagen-Poiseuille. h) Determine the viscosity of water by measuring the flow resistance through a thin tube, and compare the result with the result from the previous part. (5 points) For the experimental problem use the following values: Gravitational acceleration on the Earth g = 9.81 m $s-2$ Density of water $\rho Wasser$ = 1000 kg $m-3$ Good luck!
-
 
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p7_f4.png]]

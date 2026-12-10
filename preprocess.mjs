@@ -53,7 +53,9 @@ function parseFrontmatter(raw) {
   return { data, content: m[2] }
 }
 
-const VAULT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "raccolte gare di Fisica", "Knowledge Graph")
+const VAULT =
+  process.env.PREPROCESS_VAULT ||
+  path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "raccolte gare di Fisica", "Knowledge Graph")
 const ROOT = path.dirname(fileURLToPath(import.meta.url))
 // Build artifacts live INSIDE the site repo (in Dropbox, sibling of the vault —
 // mirrors OlimpiadiMatematica/garaMate-pages). content/, staticgen/ and public/
@@ -1122,6 +1124,17 @@ Seleziona uno o più tag per filtrare i ${quesiti.length} quesiti classificati. 
 <div id="cerca"></div>
 `
   await fs.writeFile(path.join(CONTENT, "cerca.md"), cerca)
+
+  // content/ is wiped above. The statistics page is not in the vault.
+  const statistiche = `---
+title: Statistiche
+---
+
+Conteggi sugli aggregatori già nel sito. Il filtro di paese, gara e anni sta nell'indirizzo, così il link si può condividere.
+
+<div id="statistiche"></div>
+`
+  await fs.writeFile(path.join(CONTENT, "statistiche.md"), statistiche)
 
   console.log(`md written ${mdWritten}, assets copied ${assetsCopied}, indexed ${quesiti.length} quesiti, paginated ${pagedLists} concept lists, merged ${sibStats.merged} translation siblings (skipped: ${sibStats.sameLang} same-lang, ${sibStats.dupes} duplicate-lang, ${sibStats.noLang} no-lang)`)
   console.log(`translation back-links [[<translation_of>]] dropped: ${sibStats.backlinkBlocks} blocks, ${sibStats.backlinkLines} lines (${sibStats.backlinkNew} blocks changed vs the trailing-only rule)`)

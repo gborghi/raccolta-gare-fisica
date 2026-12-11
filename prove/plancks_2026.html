@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr"><head><link rel="canonical" href="https://gborghi.github.io/raccolta-gare-fisica/prove/plancks_2026"><title>PLANCKS 2026</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage Grotesque:wght@400;700&amp;family=Hanken Grotesk:ital,wght@0,400;0,600;1,400;1,600&amp;family=Spline Sans Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Raccolta Gare di Fisica"/><meta property="og:title" content="PLANCKS 2026"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="PLANCKS 2026"/><meta name="twitter:description" content="CHEERIOS EFFECT - BREAKFAST PHYSICS with Σ = 2D -1 3 -1 2 cos(θ) + 1 6 cos3(θ) the dimensionless resultant weight of the Cheerios."/><meta property="og:description" content="CHEERIOS EFFECT - BREAKFAST PHYSICS with Σ = 2D -1 3 -1 2 cos(θ) + 1 6 cos3(θ) the dimensionless resultant weight of the Cheerios."/><meta property="og:image:alt" content="CHEERIOS EFFECT - BREAKFAST PHYSICS with Σ = 2D -1 3 -1 2 cos(θ) + 1 6 cos3(θ) the dimensionless resultant weight of the Cheerios."/><meta property="og:image" content="https://raccolta-gare-fisica.pages.dev/static/og-card.png?v=1"/><meta property="og:image:url" content="https://raccolta-gare-fisica.pages.dev/static/og-card.png?v=1"/><meta name="twitter:image" content="https://raccolta-gare-fisica.pages.dev/static/og-card.png?v=1"/><meta property="og:image:type" content="image/png"/><meta property="twitter:domain" content="raccolta-gare-fisica.pages.dev"/><meta property="og:url" content="https://raccolta-gare-fisica.pages.dev/prove/plancks_2026"/><meta property="twitter:url" content="https://raccolta-gare-fisica.pages.dev/prove/plancks_2026"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="CHEERIOS EFFECT - BREAKFAST PHYSICS with Σ = 2D -1 3 -1 2 cos(θ) + 1 6 cos3(θ) the dimensionless resultant weight of the Cheerios."/><meta name="generator" content="Quartz"/><link href="../index.css?v=8e4b8d057a" rel="stylesheet" type="text/css" data-persist="true"/><style>.clipboard-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  right: 0;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.clipboard-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.clipboard-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.clipboard-button:focus {
+  outline: 0;
+}
+
+pre:hover > .clipboard-button {
+  opacity: 1;
+  transition: 0.2s;
+}</style><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js?v=2bfc63159a" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script></head><body data-slug="prove/plancks_2026" data-basepath><script>(function(){try{var b=document.body,s=(b.dataset.slug||"").replace(/(^|\/)index$/,"$1").replace(/\/$/,""),p=decodeURI(location.pathname).replace(/\.html$/,"").replace(/\/index$/,"/"),r="";if(s==="404"){r=window.__basepath||""}else if(s){var i=p.toLowerCase().lastIndexOf("/"+s.toLowerCase());r=i>0?p.slice(0,i):""}else{r=p.replace(/\/+$/,"")}b.dataset.basepath=r;window.__basepath=r}catch(e){}})()</script><nav class="navbar"><div class="navbar-inner"><button id="nav-sidebar-toggle" class="navbar-iconbtn" type="button" aria-label="Mostra o nascondi la barra laterale" aria-expanded="false" title="Barra laterale"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><a class="navbar-brand" href="../"><span class="navbar-logo-tile" aria-hidden="true">φ</span><span class="navbar-brand-name">Raccolta Gare di Fisica</span></a><div class="navbar-links"><a href="../clusters/">Aree</a><a href="../topics/">Argomenti</a><a href="../methods/">Metodi</a><a href="../skills/">Abilità</a><a href="../objects/">Oggetti</a><a href="../prove/">Prove</a><a href="../soluzioni/">Soluzioni</a><a href="../statistiche">Statistiche</a></div><div class="navbar-actions"><button id="nav-search" class="navbar-search" type="button" aria-label="Cerca nel sito"><span class="navbar-search-ic" aria-hidden="true">⌕</span><span class="navbar-search-ph">Cerca nel sito…</span><span class="navbar-search-kbd" aria-hidden="true">Ctrl K</span></button><a class="navbar-cta" href="../cerca">Ricerca per tag</a><a class="navbar-stat" href="../statistiche">Statistiche</a><button id="nav-dark" class="navbar-iconbtn navbar-dark" type="button" aria-label="Cambia tema chiaro/scuro" title="Tema"><span class="navbar-dark-ic" aria-hidden="true">◐</span></button></div></div></nav><div id="nav-scrim" aria-hidden="true"></div><script>
+(function(){
+  if (window.__rgfNavInit) return; window.__rgfNavInit = true;
+  var root = document.documentElement, body = document.body;
+  function syncToggle(open){
+    var t = document.getElementById("nav-sidebar-toggle");
+    if (t) t.setAttribute("aria-expanded", String(!!open));
+  }
+  function setSidebar(open){
+    if (open) body.setAttribute("data-lsb","open"); else body.removeAttribute("data-lsb");
+    try { localStorage.setItem("rgf-sidebar", open ? "open" : "closed"); } catch(e){}
+    syncToggle(open);
+  }
+  // restore (default closed)
+  try { if (localStorage.getItem("rgf-sidebar") === "open") { body.setAttribute("data-lsb","open"); } } catch(e){}
+  syncToggle(body.hasAttribute("data-lsb"));
+
+  // Force explorer folders COLLAPSED on every (re)render. The explorer fork auto-opens
+  // the folder containing the current page (folderIsPrefixOfCurrentSlug in its inline
+  // script) and can't be configured off. Open state lives ONLY in the .open class on
+  // .folder-outer, and the fork's own toggle handlers read that class, so stripping
+  // .open right after a render is desync-safe. We observe childList additions (i.e. the
+  // explorer rebuilding its tree) and strip; a user's icon-toggle is an attribute change,
+  // which this observer ignores, so manually-opened folders stay open until navigation.
+  function stripAutoOpen(scope){
+    var opened = scope.querySelectorAll(".folder-outer.open");
+    for (var i = 0; i < opened.length; i++) opened[i].classList.remove("open");
+  }
+  function attachExplorerCollapse(){
+    var uls = document.querySelectorAll(".explorer-ul");
+    for (var j = 0; j < uls.length; j++){
+      (function(ul){
+        if (ul.__rgfCollapseObs){ stripAutoOpen(ul); return; }
+        var obs = new MutationObserver(function(muts){
+          for (var k = 0; k < muts.length; k++){
+            var added = muts[k].addedNodes;
+            for (var n = 0; n < added.length; n++){
+              var el = added[n];
+              if (!el || el.nodeType !== 1) continue;
+              if ((el.classList && el.classList.contains("folder-outer")) ||
+                  (el.querySelector && el.querySelector(".folder-outer.open"))){
+                stripAutoOpen(ul); return;
+              }
+            }
+          }
+        });
+        obs.observe(ul, { childList: true, subtree: true });
+        ul.__rgfCollapseObs = obs;
+        stripAutoOpen(ul);
+      })(uls[j]);
+    }
+  }
+  attachExplorerCollapse();
+  document.addEventListener("nav", function(){ setTimeout(attachExplorerCollapse, 0); });
+  document.addEventListener("render", function(){ setTimeout(attachExplorerCollapse, 0); });
+
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest("#nav-sidebar-toggle")){ e.preventDefault(); setSidebar(!body.hasAttribute("data-lsb")); return; }
+    if (t.closest("#nav-scrim")){ setSidebar(false); return; }
+    if (t.closest("#nav-dark")){
+      e.preventDefault();
+      var cur = root.getAttribute("saved-theme") === "dark" ? "dark" : "light";
+      var next = cur === "dark" ? "light" : "dark";
+      root.setAttribute("saved-theme", next);
+      try { localStorage.setItem("theme", next); } catch(e2){}
+      document.dispatchEvent(new CustomEvent("themechange", { detail: { theme: next } }));
+      return;
+    }
+    if (t.closest("#home-graph-open")){
+      // Homepage "Grafo della conoscenza" card: open the global-graph modal by
+      // clicking the graph plugin's own trigger. The graph lives in the right rail
+      // (display:none on the index page) but .click() still fires its handler and
+      // the position:fixed overlay opens. If the trigger is missing, do nothing here
+      // and let the anchor's href (cerca) act as the fallback.
+      var gg = document.querySelector(".global-graph-icon");
+      if (gg) { e.preventDefault(); gg.click(); }
+      return;
+    }
+    if (t.closest("#nav-search")){
+      e.preventDefault();
+      // Open the tiered search modal (built by searchDepth.inline.ts). The modal clears
+      // __rgmSearchPending when it opens. If the script is stale/slow/broken and nothing
+      // opens within 2 s, fall back to the /cerca page, which carries the same search
+      // (never a dead tap: a phone that kept an old cached postscript.js hit exactly that).
+      window.__rgmSearchPending = true;
+      var sb = document.querySelector(".search-button");
+      if (sb) { sb.click(); }
+      setTimeout(function(){
+        if (!window.__rgmSearchPending) return;
+        window.__rgmSearchPending = false;
+        var cta = document.querySelector(".navbar-cta");
+        var href = cta ? cta.href : "";
+        var pn = location.pathname.split(".html").join("");
+        if (pn.slice(-6) === "/cerca" || pn.slice(-7) === "/cerca/") {
+          var ci = document.querySelector(".cerca-searchbar input");
+          if (ci) ci.focus();
+        } else if (href) {
+          location.assign(href);
+        }
+      }, 2000);
+      return;
+    }
+  });
+  // close the drawer on Escape
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && body.hasAttribute("data-lsb")) setSidebar(false);
+  });
+})();
+</script><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Raccolta Gare di Fisica</a></h2><div class="mobile-only"><div class="spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="Tema scuro"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Tema scuro"><title>Tema scuro</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Tema chiaro"><title>Tema chiaro</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="Modalità lettura"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Modalità lettura"><title>Modalità lettura</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a2, b2) => {\n    if (!a2.isFolder &amp;&amp; !b2.isFolder || a2.isFolder &amp;&amp; b2.isFolder) {\n      return (a2.displayName || \&quot;\&quot;).localeCompare(b2.displayName || \&quot;\&quot;, void 0, {\n        numeric: true,\n        sensitivity: \&quot;base\&quot;\n      });\n    }\n    if (!a2.isFolder &amp;&amp; b2.isFolder) {\n      return 1;\n    }\n    return -1;\n  }&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot; &amp;&amp; node.slugSegment !== \&quot;Svolgimenti\&quot;&quot;,&quot;mapFn&quot;:&quot;(node) => {\n    return node;\n  }&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-1567" aria-label="Esplora"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Esplora</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-1567" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../prove/">prove</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>PLANCKS 2026</a></div></nav><h1 class="article-title">PLANCKS 2026</h1><details class="note-properties metadata-container" open data-collapsed="false"><summary class="note-properties-header"><span class="note-properties-title">Properties</span><span class="note-properties-count">1</span></summary><table class="note-properties-table"><tbody><tr class="note-properties-row metadata-property"><td class="note-properties-key metadata-property-key">tags</td><td class="note-properties-value metadata-property-value"><span class="note-properties-tags"><a href="../cerca#tag=kg%2Fprova" class="internal internal-link tag-link">kg/prova</a><span class="note-properties-separator">, </span><a href="../cerca#tag=anno%2F2026" class="internal internal-link tag-link">anno/2026</a><span class="note-properties-separator">, </span><a href="../cerca#tag=paese%2Finternational" class="internal internal-link tag-link">paese/international</a><span class="note-properties-separator">, </span><a href="../cerca#tag=comp%2Fplancks" class="internal internal-link tag-link">comp/plancks</a><span class="note-properties-separator">, </span><a href="../cerca#tag=tipo-gara%2Fsquadre" class="internal internal-link tag-link">tipo-gara/squadre</a></span></td></tr></tbody></table></details><p show-comma="true" class="content-meta"><time datetime="2026-12-11T21:19:34.504Z">11 dic 2026</time><span>28 minuti</span></p><ul class="tags"><li><a href="../cerca#tag=kg%2Fprova" class="internal tag-link">kg/prova</a></li><li><a href="../cerca#tag=anno%2F2026" class="internal tag-link">anno/2026</a></li><li><a href="../cerca#tag=paese%2Finternational" class="internal tag-link">paese/international</a></li><li><a href="../cerca#tag=comp%2Fplancks" class="internal tag-link">comp/plancks</a></li><li><a href="../cerca#tag=tipo-gara%2Fsquadre" class="internal tag-link">tipo-gara/squadre</a></li></ul></div></div><article class="popover-hint"><div class="markdown-preview-view markdown-rendered"><div class="atom-reader" data-prova="plancks_2026"></div>
+<p><span class="atom-split" id="q01" data-atom="q01" data-title="PLANCKS 2026 — Problema 1" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/mono,topic/fluid-mechanics,argomento/fluidi,object/sphere"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>CHEERIOS EFFECT - BREAKFAST PHYSICS
+with
+Σ = 2D -1
+3
+-1
+2 cos(θ) + 1
+6 cos3(θ)
+the dimensionless resultant weight of the Cheerios.
+Now consider two floating Cheerios approaching each other. Each Cheerio causes an interfacial deformation h(r) of the
+milk-air interface in its proximity. This interfacial deformation is determined by the balance between the local capillary and
+hydrostatic pressures in the milk γ∇2h = ρmgh. One can show that as a result, the interface shape close to an isolated
+Cheerio is approximately given by
+h(r) = -h′
+c sin(ϕc)RK0
+ r
+L
+
+where L =
+p
+γ/ρmg is the capillary length scale, and Kn(x) is the nth-order modified Bessel function of the second kind,
+which is real and positive-valued for n ≥0, x > 0 and tends to zero as |x| →∞. Furthermore dK0
+dx
+= -K1(x). In the
+following, you may assume that (to leading order) the presence of Cheerio 1 does not affect the shape of the interface close
+to Cheerio 2, and vice versa.
+3. [3 points]: Show that the change in gravitational potential energy of Cheerio 1 by interacting with the deformed
+interface caused by Cheerio 2 is given by
+E(ℓ) = -2πγR2B2Σ2K0
+ ℓ
+L
+
+with ℓthe horizontal distance between the centers of the two Cheerios.
+4. [1 point]: Determine the horizontal force of interaction F(ℓ) between the two Cheerios and explain why they will attract
+each other.
+Now suppose that next to a Cheerio, you also carefully float a pushpin (with a density ρp > ρm, so its weight will be carried
+by the surface tension force) at the surface of your milk. Assume the pushpin has the same wetting properties as the Cheerio
+(i.e. same contact angle with milk).
+5. [1 point]: If you bring this pushpin close to a Cheerio, will they also attract each other and clump together? Why
+(not)?
+End of question.
+5</p>
+<p>===<span class="text-highlight"> PAGE 6 </span>===
+2
+PARTIAL COHERENCE AND 3D IMAGING
+2
+Partial coherence and 3D imaging [10 marks]
+Prof. Dr. Andrea Fiore
+Optical coherence tomography (oct) is a medical imaging technique based on the partial coherence of light.
+It allows
+resolving layers at different depths below the surface of a tissue, and it is for example used to make a cross-sectional image
+of the retina.
+Consider the simplified oct system shown in figure 2.
+Figure 2: A simplified oct system.
+The source is a light-emitting diode (led) which emits chaotic light with a power spectral density given by a single Lorentzian
+line centred at a wavelength λ0 = 1300 nm, with a full-width half-maximum of 10 nm. BS is a 50/50 beamsplitter with equal
+transmittance and reflectance, B is a perfect mirror and A1, A2 are two semireflecting interfaces (e.g. between different
+layers within a tissue) that we want to detect. To this aim we record the interferogram, i.e. the power measured by the
+detector as a function of the position x of mirror B. A filter F centered at 1300 nm with full-width half-maximum of 1 nm
+can be placed on the optical path. D is a detector (in a real oct system it would be a camera).
+First assume that A1 and B fully reflect and the filter F is not present. The power measured by the detector is proportional
+to the temporal average of the modulus square of the total electric field,
+PD ∝</p>
+<h1 id="eat--ebt--τ2">|EA(t) + EB(t + τ)|2<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#eat--ebt--τ2" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>
+|EA(t)|2
++</p>
+<p>|EB(t)|2</p>
+<ul>
+<li>2Re [⟨E∗
+A(t)EB(t + τ)⟩]</li>
+</ul>
+<p>,
+where EA, EB are the fields reflected from mirrors A, B respectively, after propagation to the detector, and τ is the relatvie
+delay in the two arms, depending on the position x of mirror B, as τ = -2 x
+c (having defined x = 0 as the position for which
+the optical path difference is zero). If the mirrors have a reflectivity of 1 we can set EA(t) = EB(t) = AE0(t), where E0(t) is
+the field at the input of the interferometer, and we retrieve the usual expression for a balanced interferometer
+PD ∝|A|2
+|E0(t) + E(t + τ)|2
+= 2|A|2
+|E0(t)|2 
+1 + Re
+E∗
+0 (t)E0(t + τ)
+⟨|E0(t)|2⟩
+
+= 2|A|2
+|E0(t)|2 n
+1 + Re[g(1)(τ)]
+o
+(1)
+6</p>
+<p>===<span class="text-highlight"> PAGE 7 </span>===
+2</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/fluid-mechanics" class="internal internal-link alias" data-slug="topics/fluid-mechanics">Fluid Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/hydrostatic-equilibrium-(metodo)" class="internal internal-link alias" data-slug="methods/hydrostatic-equilibrium-(metodo)">Hydrostatic Equilibrium</a>, <a href="../methods/approximation--and--series-expansion-(metodo)" class="internal internal-link alias" data-slug="methods/approximation--and--series-expansion-(metodo)">Approximation &amp; Series Expansion</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/sphere-(object)" class="internal internal-link alias" data-slug="objects/sphere-(object)">Sphere</a></p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Effetto Cheerios, fisica della colazione [10 punti]. I cereali che galleggiano si aggregano o si attaccano alla parete della ciotola. Si modellano come sfere di densità <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> e raggio <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> che galleggiano nel latte, densità <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">ρ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, tensione superficiale <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span></span></span></span>. L’angolo di contatto <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6741em;"></span><span class="mord">9</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6741em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span> è fissato. 1. [3] Mostrare che il bilancio verticale delle forze su un Cheerio sferico galleggiante dà la relazione stampata. 2. [2] Per deformazioni piccole dell’interfaccia (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≪</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span>), mostrare la relazione stampata. 3. [3] Mostrare come cambia l’energia potenziale gravitazionale del Cheerio 1 per l’interazione con l’interfaccia deformata. Le formule spezzate dallo strato di testo non sono riscritte. Il PDF non nomina una città: non la aggiungo. Il PDF non contiene le soluzioni.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/fluid-mechanics" class="internal internal-link alias" data-slug="topics/fluid-mechanics">Meccanica dei fluidi</a>
+<strong>Metodi:</strong> <a href="../methods/hydrostatic-equilibrium-(metodo)" class="internal internal-link alias" data-slug="methods/hydrostatic-equilibrium-(metodo)">Equilibrio idrostatico</a>, <a href="../methods/approximation--and--series-expansion-(metodo)" class="internal internal-link alias" data-slug="methods/approximation--and--series-expansion-(metodo)">Approssimazione e sviluppo in serie</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> <a href="../objects/sphere-(object)" class="internal internal-link alias" data-slug="objects/sphere-(object)">Sfera</a></p>
+<p><span class="atom-split" id="q02" data-atom="q02" data-title="PLANCKS 2026 — Problema 2" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/mono,topic/wave-optics,argomento/ottica"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>PARTIAL COHERENCE AND 3D IMAGING
+where g(1)(τ) is the degree of first-order temporal coherence.
+For a source with a Lorentzian spectrum it is given by
+g(1)(τ) = eiω0τe-|τ|/τc where ω0 = 2π c
+λ0 is the central frequency and τc =
+λ2
+0
+πc∆λFWHM is the coherence time. Therefore for a
+balanced interferometer PD ∝1+cos(ω0τ)e-|τ|/τc and the interference is nearly complete (the two fields can cancel eachother
+giving a zero output power for certain delays).</p>
+<ol>
+<li>[3 points]: Calculate the maximum visibility of the interferogram in the case where the interface A1 reflects 50% of
+the power and A2 does not reflect. The visibility is defined as V = Pmax-Pmin
+Pmax+Pmin , where Pmax and Pmin are the maximum
+and minimum power measured by the detector when varying x.</li>
+<li>[3 points]: Make a qualitative sketch of the interferogram in the case where both A1 and A2 reflect 50% of the power,
+their distance is 250 µm and no filter is present</li>
+<li>[2 points]: How does the interferogram in 2. change if the filter F is inserted in the system at the position indicated in
+the figure?</li>
+<li>[1 point]: If you need to increase the axial resolution (i.e. the minimum distance between A1 and A2 that can be
+measured), how would you change the source?</li>
+<li>[1 point]: We now replace the led with a quantum source, which produces one photon at a time (single-photon source),
+with the same spectrum as the led. D is replaced with a single-photon detector. Discuss how the answers to questions
+1., 2. and 3. will change.
+End of question.
+7</li>
+</ol>
+<p>===<span class="text-highlight"> PAGE 8 </span>===
+3
+WOODWIND INSTRUMENTS
+3
+Woodwind instruments [10 points]
+Bart Zonneveld
+This problem involves the class of woodwind musical instruments, in particular the transverse flute, the clarinet and the
+saxophone3. We will analyze how the different instruments will make their sound. This problem is based on theory from
+the book by Fletcher &amp; Rossing “The Physics of Musical Instruments”, which I can highly recommend for the music-playing
+physicist (after the competition of course!).
+We start by analyzing the wave propagation of sound wave through the air. We assume that both density and pressure
+fluctuations are small (so dρ ≪ρ0 and dp ≪p0), so we only consider the lowest order approximation. Furthermore, we
+assume the air to behave adiabatically, so following the adiabatic equation
+pV γ = constant,
+where γ is some constant depending on the properties of the air.4</p>
+<ol>
+<li>[2 points]: Use the adiabatic equation above and Newton’s laws to derive the pressure wave equation
+∂2p
+∂t2 = c2∇2p,
+and express the speed of sound c in terms of γ, the (mean) air density ρ0 and the (mean) air pressure p0.
+Here ∇2 is the Laplace differential operator, which is given by
+∂2
+∂x2 + ∂2
+∂y2 + ∂2
+∂z2
+in Cartesian coordinates, and by
+∂2
+∂r2 + 2
+r
+∂
+∂r + 1
+r2
+∂2
+∂θ2 + cot(θ)
+r2
+∂
+∂θ + ∂2
+∂ϕ2
+in spherical coordinates.
+Hint: follow an infinitesimal package of air as it is displaced and consequently its volume fluctuates under pressure
+fluctuations.
+We now verify our assumption of adiabatic behaviour. For this assumption to be valid, we need that the heat transfer to be
+small, specifically
+ ∂Q
+∂t
+ ≪ρ0Cv
+ ∂T
+∂t
+.</li>
+<li>[1 point]: Use the fact that the heat transfer
+ ∂Q
+∂t
+ is proportional to ∇2T to show that the adiabatic assumption is
+valid below some frequency ω0.
+In practice, this cut-off frequency is very high (≈1010 Hz), so the adiabatic assumption is always satisfied.
+We will now focus on the three instruments: the transverse flute, the clarinet and the saxophone. All three instruments
+have holes along their tubes, which effectively shorten the tubes. These holes can be closed using fingers or keys, creating
+lower pitched sounds. The lowest note and its overtones are thus determined by the full length of the instrument.
+There are 3 properties that make the instruments different:
+i The flute has two open sides, which mean that there are no pressure fluctuations on either ends. The clarinet and
+saxophone are open at the bell at the bottom, but are closed at the top, meaning ∇p vanishes there.
+3Contrary to what the name might suggest, woodwind instruments are not necessarily made from wood. In fact, their defining property is that
+they produce sound by either spilling air using a sharp edge, or using a reed.
+4For regular air γ ≈1.4, but please keep γ as a parameter in your solutions.
+8</li>
+</ol>
+<p>===<span class="text-highlight"> PAGE 9 </span>===
+3
+WOODWIND INSTRUMENTS
+ii The flute and the clarinet have cylindrical bores, while the saxophone has a conical bore.
+iii The flute uses a sharp edge to create fluctuations, while the clarinet and the saxophone use reeds.
+3. [2.5 points]: Use the first two properties above to show that the lowest note and its overtones of these instruments are
+given by:
+• Flute and saxophone: f = c n
+2L
+• Clarinet: f = c (2n-1)
+4L
+Here L is the instrument length and n = 1, 2, 3, … enumerates the lowest note and its overtones.
+Hint: For the saxophone, the notes are given by a spherical symmetric solution to the wave equation p(t, r). The
+functional form of this equation can easily be guessed, considering that the transported power of the fluctuations is
+proportional to the pressure fluctuations squared.
+We have computed the resonance frequencies of the instruments, but the question remains how the instrument actually
+produces these frequencies. We will consider only the reeds, leaving the flute aside.
+The reed has its own resonance frequency, but this is not at all the correct frequency for the instrument.5 There is thus
+another mechanism that ensures the reed will create the correct frequencies.
+The reed controls the flow of air into the instrument according to the pressure difference inside and outside the instrument:
+If the pressure inside is larger than outside, the reed will bend outwards, further opening the mouthpiece and thus increasing
+the flow. On the other hand, if the pressure inside is smaller, the reed bends inward, reducing the airflow.6
+4. [1 point]: Explain qualitatively how this property leads to the reed producing the correct frequencies in the instrument.
+In the ideal case, sound waves moving down the instrument perfectly reflect at the bottom of the instrument.7
+This reflection is due to the change of acoustic impedance in the tube, which is given by Z = ρc
+A where A is the cross-sectional
+area of the tube. When the acoustic impedance changes, we get reflection of a part of the wave’s power. This reflection
+fraction is given by (Z2 -Z1)2/(Z2 + Z1)2, where Z1 and Z2 are the impedances before and after the change.
+Indeed, a naive approach would be to set A = ∞at the end of the instrument, giving Zend = 0 and perfect reflection. In
+practice, Zend will be significantly smaller than Ztube, but non-zero. Still this means a lot of reflection. The clarinet and the
+saxophone both have a bell at the bottom that helps with impedance-matching to reduce this reflection somewhat.
+We will very crudely approximate the bell of the instrument by a short tube of twice the area as the original tube. In this
+model we thus have two impedance changes.
+5. [1.5 points]: Neglecting multiple reflections and keeping only terms linear terms in Zend, show that the instrument in
+this approximated bell model radiates 16/9 times as much power as the instrument without bell.
+The term ‘impedance’ might ring a bell from electronics. In fact, we can find an analogy to electrical circuits, where the
+pressure translates to electrical potential and the airflow translates to electrical current.
+6. [0.5 points]: The mass of the air in a confined tube acts as an ‘acoustic component’ with impedance (per unit length) of
+Z = ρc
+A . In the electrical analogy, does this ‘component’ correspond to a resistor, a capacitor or an inductor? Explain
+your answer using physical arguments, so not just based on the complex phase of the impedance.
+7. [1 point]: What physical systems in or attached to a woodwind instrument would correspond to the other two compo-
+nents? Please explain your answers.
+5In fact, exciting this frequency gives a high pitch squeak, sometimes heard at beginners. Sorry neighbors…
+6In some cases blocking the flow completely.
+7Although we need this reflection to get resonance, perfect reflection would mean that the sound never reaches our ears!
+9</p>
+<p>===<span class="text-highlight"> PAGE 10 </span>===
+3</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/wave-optics" class="internal internal-link alias" data-slug="topics/wave-optics">Wave Optics</a>
+<strong>Metodi:</strong> <a href="../methods/interference--and--diffraction-analysis-(metodo)" class="internal internal-link alias" data-slug="methods/interference--and--diffraction-analysis-(metodo)">Interference &amp; Diffraction Analysis</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> —</p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Coerenza parziale e imaging 3D [10 punti]. 1. [3] Visibilità massima dell’interferogramma se l’interfaccia <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> riflette il <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">50%</span></span></span></span> della potenza. 2. [3] Schizzo qualitativo dell’interferogramma se <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> e <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> riflettono entrambi il <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">50%</span></span></span></span>. 3. [2] Come cambia l’interferogramma del punto 2 se si inserisce il filtro <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span></span></span></span> nella posizione indicata. Le formule spezzate non sono riscritte. Nessuna soluzione nel PDF.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/wave-optics" class="internal internal-link alias" data-slug="topics/wave-optics">Ottica ondulatoria</a>
+<strong>Metodi:</strong> <a href="../methods/interference--and--diffraction-analysis-(metodo)" class="internal internal-link alias" data-slug="methods/interference--and--diffraction-analysis-(metodo)">Interferenza e diffrazione</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> —</p>
+<p><span class="atom-split" id="q03" data-atom="q03" data-title="PLANCKS 2026 — Problema 3" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/mono,topic/oscillations-waves,argomento/onde-e-oscillazioni,object/pipe-tube"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>WOODWIND INSTRUMENTS
+By opening keyholes, the musician can create an open connection to the outside, somewhere in the instrument. In the ideal
+situation, this forces the pressure at that point to be zero, effectively shortening the instrument and thus creating a higher
+pitch. In practice however, the air inside the open keyhole, which is in between the tube and the ‘outside world’ also has
+some mass, and thus some impedance.
+8. [0.5 points]: Using the electrical analogy, argue that a realistic open keyhole acts as a high-pass filter.
+On the one hand, this effect is annoying: high overtones will not correspond to the (first) open keyhole, instead they become
+overtones of the lowest tone of the instrument. On the other hand, this effect is actively used at the ‘octave key’, which can
+open a small hole (so large impedance), which suppresses only the lower notes, forcing the instrument to play one octave
+higher.
+End of question.
+10</p>
+<p>===<span class="text-highlight"> PAGE 11 </span>===
+4
+DEATH RACE PILOT
+4
+Death Race pilot [10 points]
+Prof. Dr. Alexei Lyulin
+A</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillations &amp; Waves</a>
+<strong>Metodi:</strong> <a href="../methods/wave-equation-(metodo)" class="internal internal-link alias" data-slug="methods/wave-equation-(metodo)">Wave Equation</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/pipe-tube-(object)" class="internal internal-link alias" data-slug="objects/pipe-tube-(object)">Pipe-Tube</a></p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Strumenti a fiato [10 punti]. 1. [2] Dall’equazione adiabatica e dalle leggi di Newton, l’equazione d’onda per la pressione. 3. [2,5] Dalle prime due proprietà, la nota più grave e i suoi ipertoni. 5. [1,5] Trascurando le riflessioni multiple e tenendo solo i termini lineari in <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">Z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">end</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, mostrare il risultato per lo strumento indicato. 6. [0,5] La massa d’aria in un tubo confinato è un componente acustico di impedenza (per unità di lunghezza) come nel PDF. 8. [0,5] Con l’analogia elettrica, un foro di chiave aperto realistico si comporta da filtro passa-alto. Le formule spezzate non sono riscritte.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillazioni e onde</a>
+<strong>Metodi:</strong> <a href="../methods/wave-equation-(metodo)" class="internal internal-link alias" data-slug="methods/wave-equation-(metodo)">Equazione d’onda</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> <a href="../objects/pipe-tube-(object)" class="internal internal-link alias" data-slug="objects/pipe-tube-(object)">Tubo</a></p>
+<p><span class="atom-split" id="q04" data-atom="q04" data-title="PLANCKS 2026 — Problema 4" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/4,multidisciplina/mono,topic/newtonian-mechanics,argomento/meccanica"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>Death Race pilot traveling at speed v0 suddenly sees a long, high wall across the road ahead. To avoid a collision, the pilot
+can either</p>
+<ol>
+<li>[1 point]: Slam on the brakes,</li>
+<li>[2 points]: Simply swerve (without breaking) to the side (his trajectory will form a circle in this case), or</li>
+<li>[7 points]: Swerve to the side while simultaneously breaking with the rear wheels. In this case, using steering, the
+friction force which acts on the rear wheels, can change its direction. The pilot trajectory is still assumed to be circular.
+Which of these three methods is more effective (and by how much?), i.e., which method would be preferable to avoid a
+collision with the nearest obstacle? To estimate this efficiency, calculate, in each case, the distance L (from the wall) between
+the start of the pilot action and the full stop of the auto. Total mass (pilot + car) is M. The coefficient of friction between
+the wheels of the racer and the road is µ. Assume that the total weight (pilot + car) is equally distributed between front
+and rear wheels.
+End of question.
+11</li>
+</ol>
+<p>===<span class="text-highlight"> PAGE 12 </span>===
+5
+GRAVITATIONAL WAVES OF A BINARY SYSTEM
+5</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/kinematic-equations-(metodo)" class="internal internal-link alias" data-slug="methods/kinematic-equations-(metodo)">Kinematic Equations</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> —</p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Pilota di Death Race [10 punti]. Il pilota deve evitare l’ostacolo. 2. [2] Sterzare senza frenare: la traiettoria è un arco di circonferenza. 3. [7] Sterzare e insieme frenare con le ruote posteriori; con lo sterzo, la traiettoria è quella del PDF. Le formule spezzate non sono riscritte.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/kinematic-equations-(metodo)" class="internal internal-link alias" data-slug="methods/kinematic-equations-(metodo)">Equazioni della cinematica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> —</p>
+<p><span class="atom-split" id="q05" data-atom="q05" data-title="PLANCKS 2026 — Problema 5" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/multi,topic/oscillations-waves,topic/gravitation,argomento/onde-e-oscillazioni,object/star"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>Gravitational waves of a binary system [10 points]
+Prof. Dr. Gijs Nelemans
+One of the consequences of Einstein’s General Relativity (GR) theory is that waves in spacetime itself are possible: gravita-
+tional waves (GW). In this exercise we will investigate some of the properties of these waves, in part by comparing them to
+waves in a string, a concept that you should be familiar with. In GR, gravitational waves are caused by accelerated masses,
+similar to the production of electromagnetic waves by accelerated charges. However, conservation considerations show that
+only a changing mass quadrupole moment generates GW. Considering a sources consisting of two objects orbiting around a
+common center of mass with masses m1, m2, separation a and angular frequency ω, the energy lost in the emission of GW
+is given by
+˙EGW = 32
+5
+G
+c5 µ2a4ω6
+with µ =
+m1m2
+m1+m2 .</p>
+<ol>
+<li>[1 point]: Use Kepler’s third law to simplify this equation by eliminating a and use ω = πfGW to write it in terms of the
+frequency of the GW (fGW ) that is twice the frequency of the binary. The combination of mass terms (m1m2)3/5/(m1+
+m2)1/5 = M is called the chirp mass.</li>
+<li>[1 point]: Derive the equation for the GW flux (energy per unit time per unit area) that passes through at distance d
+of the source.</li>
+<li>[2 points]: However, contrary to for instance CCD camera’s (such as in your phone), we don’t detect GW via the energy
+in the waves, but we measure the distortion of spacetime, which essentially is the amplitude of the wave. We first recap
+the case of waves in a string. Use dimensional analysis to derive how the energy of waves in a string depend on the
+properties of the string (mass or density) and the wave (amplitude, frequency).</li>
+<li>[2 points]: Discuss what is different in the case of GW and derive how for GW the energy depends on the properties
+of the GW (amplitude, frequency). Derive what combination of natural constants (Gacb) should be the pre-factor to
+make the units work out correctly.</li>
+<li>[1.5 points]: Equate the energy flux at distance d to this energy flux in the GW to determine how the amplitude of
+the GW (tradionally given in strain amplitude h = ∆L/L = A/L) depends on the properties of the source and the
+distance.</li>
+<li>[1 point]: Calculate the value of the strain for a number of different types of binary sources (note the different units
+for distance!):
+• The first detected GW source, GW150914 consisting of two black holes with masses m1, m2 = 36, 29 M⊙at
+fGW = 100 Hz and d = 440 Mpc
+• The first detected double neutron stars GW170817, with masses m1, m2 = 1.4, 1.3 M⊙at fGW = 100 Hz and
+d = 40 Mpc
+• A binary consisting of two white dwarfs, with masses m1, m2 = 0.6, 0.6 M⊙at fGW = 2 · 10-3 Hz and d = 10 kpc
+• A binary consisting of two massive black holes, with masses m1, m2 = 106, 106 M⊙at fGW = 2 · 10-3 Hz and
+d = 10 Gpc
+For this question, you may use that 1 Pc = 3.0857 · 1016 m and M⊙= 1.988 · 1030 kg.</li>
+<li>[1.5 points]: The first two were measured with detectors on Earth (the LIGO and Virgo detectors) that have arm
+lengths of 4 and 3 km, but effective arm lengths (L) of order 500 km. Calculate the difference in armlength ∆L that
+the GW cause in the detector and compare that to the wavelength of the lasers used (about 1 µm) and discuss how
+challenging you think this is.
+End of question.
+12</li>
+</ol>
+<p>===<span class="text-highlight"> PAGE 13 </span>===
+6
+THE PENROSE PROCESS
+6
+The Penrose process [10 points]
+Dr. Beatrice Bonga
+Rotating black holes have a special region called the ergoregion, which is located between the event horizon r+ = M +
+√
+M 2 -a2 and the ergosurface rerg = M +
+p
+M 2 -a2 cos2(θ), where M is the mass of the black hole and a = J/M describes
+its spin (the expressions are given in Boyer-Lindquist coordinates). In this region spacetime is dragged so intensely that
+staying stationary relative to observers far away is impossible. Within this region, all particles must rotate with the black
+hole, and energy can be extracted through the Penrose process. You will explore this in this exercise.
+Warm-up: the BH-Powered Circuit
+Figure 3 illustrates a gedankenexperiment where a ring is lowered into the ergoregion of a spinning black hole. Rigid shafts
+connect this ring to a magnet inside a wire coil far away.</p>
+<ol>
+<li>[1 point]: Explain how in this set-up the light will turn on.</li>
+<li>[0.5 points]: Identify the physical quantity being extracted from the black hole to power the lightbulb.
+Figure 3: A gedankenexperiment in which the rotation of the black hole will turn on the light without directly touching it.
+Figure taken from <a href="https://link.springer.com/book/10.1007/978-3-319-19000-6" class="external external-link">https://link.springer.com/book/10.1007/978-3-319-19000-6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>.
+Penrose process
+Penrose came up with the following thought experiment. Consider a particle with rest mass µ0 at rest at infinity (i.e.,
+E(0) = µ0) confined to the equatorial plane and falling into the rotating black hole. The radial evolution of such a trajectory
+is described by the following differential equation:
+˙r2 = E2
+µ2 + 2M
+r3
+aE
+µ -L
+µ
+2</li>
+</ol>
+<ul>
+<li>a2E2 -L2
+µ2r2
+-r2 + a2 -2Mr
+r2
+where the dot indicates a derivative with respect to the affine parameter along the trajectory, E is the energy of the particle,
+L its angular momentum and µ its rest mass. At a turning point in its trajectory, r0, the particle decays into two products
+with masses µfin. This is illustrated in Fig. 4.
+13</li>
+</ul>
+<p>===<span class="text-highlight"> PAGE 14 </span>===
+6
+THE PENROSE PROCESS
+E0> 0
+E2
+E 1
+Figure 4: Illustration of</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillations &amp; Waves</a>, <a href="../topics/gravitation" class="internal internal-link" data-slug="topics/gravitation">Gravitation</a>
+<strong>Metodi:</strong> <a href="../methods/wave-equation-(metodo)" class="internal internal-link alias" data-slug="methods/wave-equation-(metodo)">Wave Equation</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Star</a></p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Onde gravitazionali di un sistema binario [10 punti]. 3. [2] A differenza di un CCD, non si rivela l’onda gravitazionale tramite l’energia nel modo indicato. 4. [2] Che cosa cambia per l’onda gravitazionale, e come l’energia dipende dalle proprietà indicate. 5. [1,5] Uguagliare il flusso di energia a distanza <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span></span></span></span> al flusso nell’onda, e ricavare come l’ampiezza dipende da quelle grandezze. 7. [1,5] I primi due eventi sono stati misurati da rivelatori a terra (LIGO e Virgo) con bracci della lunghezza indicata nel PDF. Le formule spezzate non sono riscritte.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillazioni e onde</a>, <a href="../topics/gravitation" class="internal internal-link alias" data-slug="topics/gravitation">Gravitazione</a>
+<strong>Metodi:</strong> <a href="../methods/wave-equation-(metodo)" class="internal internal-link alias" data-slug="methods/wave-equation-(metodo)">Equazione d’onda</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Stella</a></p>
+<p><span class="atom-split" id="q06" data-atom="q06" data-title="PLANCKS 2026 — Problema 6" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/multi,topic/gravitation,topic/special-relativity,argomento/gravitazione-e-astrofisica,object/black-hole"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>the Penrose process: one particle is on a geodesic trajectory arriving from far away and at its turning
+point decays into two particles with E(1) > E(2).
+3. [4 points]: Show that the energy of the escaping products is given by:
+E(1) = µ0
+2
+”
+1 +
+s
+2M
+r0
+
+1 -4µ2
+fin
+µ2
+0
+#
+E(2) = µ0
+2
+”
+1 -
+s
+2M
+r0
+
+1 -4µ2
+fin
+µ2
+0
+#
+.
+Hint: use angular momentum and energy conservation.
+4. [3 points]: Derive the condition on r0 such that E(1) > E(0). If E(1) > E(0), what is the energy of the second particle
+(E(2))?
+5. [1.5 points]: Now let’s assume the particle decays into two photons (so that µfin = 0).
+Show that the maximum
+efficiency η = E(1)-E(0)
+E(0)
+for an extremal black hole (that is, a black hole that rotates at the maximum spin for which
+a = M and r0 = r+) is
+ηmax =
+√
+2 -1
+2
+.
+End of question.
+14</p>
+<p>===<span class="text-highlight"> PAGE 15 </span>===
+7
+ROTATING ELASTIC CORD
+7</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/gravitation" class="internal internal-link" data-slug="topics/gravitation">Gravitation</a>, <a href="../topics/special-relativity" class="internal internal-link alias" data-slug="topics/special-relativity">Special Relativity</a>
+<strong>Metodi:</strong> <a href="../methods/energy-conservation-method-(metodo)" class="internal internal-link alias" data-slug="methods/energy-conservation-method-(metodo)">Energy Conservation Method</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/black-hole-(object)" class="internal internal-link alias" data-slug="objects/black-hole-(object)">Black Hole</a></p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Il processo di Penrose [10 punti]. 2. [0,5] Quale grandezza fisica viene estratta dal buco nero per alimentare la lampadina. 3. [4] Mostrare che l’energia dei prodotti che sfuggono è data dall’espressione stampata. 4. [3] La condizione su <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> perché <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9271em;vertical-align:-0.0391em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.888em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mtight">1</span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.888em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.888em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mopen mtight">(</span><span class="mord mtight">0</span><span class="mclose mtight">)</span></span></span></span></span></span></span></span></span></span></span></span>. Se vale, qual è l’energia della seconda particella. 5. [1,5] La particella decade in due fotoni (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">μ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight"><span class="mord mathrm mtight">fin</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>). Le formule spezzate non sono riscritte.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/gravitation" class="internal internal-link alias" data-slug="topics/gravitation">Gravitazione</a>, <a href="../topics/special-relativity" class="internal internal-link alias" data-slug="topics/special-relativity">Relatività ristretta</a>
+<strong>Metodi:</strong> <a href="../methods/energy-conservation-method-(metodo)" class="internal internal-link alias" data-slug="methods/energy-conservation-method-(metodo)">Conservazione dell’energia</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> <a href="../objects/black-hole-(object)" class="internal internal-link alias" data-slug="objects/black-hole-(object)">Buco nero</a></p>
+<p><span class="atom-split" id="q07" data-atom="q07" data-title="PLANCKS 2026 — Problema 7" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/multi,topic/oscillations-waves,topic/newtonian-mechanics,argomento/onde-e-oscillazioni,object/rope-string"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>Rotating elastic cord [10 points]
+Prof. Dr. Alexei Lyulin
+A bead of mass M is attached to the end of an elastic cord of mass m, whose length in the undeformed state is L0. The cord
+with the bead rotates in a horizontal plane about an axis that passes through the other end of the cord with some angular
+velocity ω. The bead slides on a smooth surface; the cord does not sag. The additional stretching of the cord due to a change
+in its cross-sectional area S can be neglected. The cord obeys Hooke’s law for any deformation and its Young’s modulus is
+given by E.</p>
+<ol>
+<li>[7 points]: How does the distance L from the axis of rotation to the bead depend on the angular velocity ω?</li>
+<li>[3 points]: Analyse this dependence for slow rotation (ω →0). Produce the equation from which the critical angular
+velocity ωcr (when L →∞) can be calculated.
+End of question.
+15</li>
+</ol>
+<p>===<span class="text-highlight"> PAGE 16 </span>===
+8
+WAVE FUNCTION COLLAPSE
+8
+Wave function collapse [10 points]
+Prof. Dr. Gesa Welker
+Researchers worldwide are trying to find the limits of Quantum Mechanics, for example by experimentally testing wave
+function collapse models. We consider a mechanical resonator that is used in such an experiment. It can be described by the
+Hamiltonian
+H = ℏΩmˆb†ˆb + 1
+2ℏΩm,
+(2)
+where Ωm is the mechanical resonance frequency of the fundamental resonator mode and ˆb† and ˆb are the phonon creation
+and annihilation operators with
+ˆb =
+r
+mΩm
+2ℏ
+
+ˆx +
+i
+mΩm
+ˆp
+
+(3)
+and ˆb† its complex conjugate. m is the resonator mass.</p>
+<ol>
+<li>[2 points]: Explain qualitatively (in 1-2 sentences) what wave function collapse is. Then name 2 potential causes of
+wave function collapse. For each of those causes, what are the consequences for the foundations of Physics?</li>
+<li>[3 points]: For some wave function collapse experiments, the resonator needs to be cooled into its quantum mechancial
+ground state. Using the equipartition theorem, calculate the effective temperature that the resonator needs to have to
+be in the quantum-mechanical ground state.</li>
+<li>[3 points]: Using equation 3, calculate the amplitude of the resonator’s zero-point fluctuations. What are the implica-
+tions of this value for measuring quantum-mechanical superpositions in position?</li>
+<li>[2 points]: In some collapse models (e.g. the so-called CSL model), wave function collapse will create heat, which
+shows up as extra noise in the displacement of the resonator. This noise can fluctuate and be different depending
+on its frequency. Experiments therefore measure the mechanical noise spectrum of the resonator, see Figure 5 as an
+example. The displacement noise spectral density is defined as the Fourier transform of the displacement autocorrelation
+Figure 5: Mechanical noise spectrum of the resonator, graph adapted from arXiv:1303.0733v1
+Sxx(ω) ≡
+Z -∞
+∞
+⟨x(t)x(0)⟩eiωtdt
+(4)
+16</li>
+</ol>
+<p>===<span class="text-highlight"> PAGE 17 </span>===
+8</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillations &amp; Waves</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/hooke's-law-(metodo)" class="internal internal-link alias" data-slug="methods/hooke's-law-(metodo)">Hooke’s Law</a>, <a href="../methods/differential-equations-(metodo)" class="internal internal-link alias" data-slug="methods/differential-equations-(metodo)">Differential Equations</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/rope-string-(object)" class="internal internal-link alias" data-slug="objects/rope-string-(object)">Rope-String</a></p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Corda elastica in rotazione [10 punti]. 1. [7] Come dipende da <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span></span></span></span> la distanza <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">L</span></span></span></span> fra l’asse di rotazione e la perlina. 2. [3] Il limite di rotazione lenta (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>), e l’equazione da cui si ricava la velocità angolare critica. Le formule spezzate non sono riscritte.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillazioni e onde</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/hooke's-law-(metodo)" class="internal internal-link alias" data-slug="methods/hooke's-law-(metodo)">Legge di Hooke</a>, <a href="../methods/differential-equations-(metodo)" class="internal internal-link alias" data-slug="methods/differential-equations-(metodo)">Equazioni differenziali</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> <a href="../objects/rope-string-(object)" class="internal internal-link alias" data-slug="objects/rope-string-(object)">Fune</a></p>
+<p><span class="atom-split" id="q08" data-atom="q08" data-title="PLANCKS 2026 — Problema 8" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/5,multidisciplina/mono,topic/modern-quantum-physics,argomento/fisica-moderna"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>WAVE FUNCTION COLLAPSE
+How can you derive the variance of the mechanical displacement, ⟨x2⟩, from equation 4 and a measured mechanical
+noise spectrum?
+End of question.
+17</p>
+<p>===<span class="text-highlight"> PAGE 18 </span>===
+9
+OPTICAL WAVEGUIDING PRINCIPLES
+9</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Modern-Quantum Physics</a>
+<strong>Metodi:</strong> <a href="../methods/approximation--and--series-expansion-(metodo)" class="internal internal-link alias" data-slug="methods/approximation--and--series-expansion-(metodo)">Approximation &amp; Series Expansion</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> —</p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Collasso della funzione d’onda [10 punti]. 1. [2] In una o due frasi, che cos’è il collasso della funzione d’onda, e due cause possibili. 2. [3] In alcuni esperimenti il risonatore va raffreddato nel suo stato fondamentale quantistico. 3. [3] Dall’equazione 3, l’ampiezza delle fluttuazioni di punto zero del risonatore, e che cosa implica. 4. [2] In alcuni modelli (per esempio CSL) il collasso produce calore. Le formule spezzate non sono riscritte.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Fisica moderna e quantistica</a>
+<strong>Metodi:</strong> <a href="../methods/approximation--and--series-expansion-(metodo)" class="internal internal-link alias" data-slug="methods/approximation--and--series-expansion-(metodo)">Approssimazione e sviluppo in serie</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> —</p>
+<p><span class="atom-split" id="q09" data-atom="q09" data-title="PLANCKS 2026 — Problema 9" data-tags="kg/prova,paese/International,comp/PLANCKS,tipo-gara/squadre,livello/universitario,difficolta/4,multidisciplina/multi,topic/geometric-optics,topic/wave-optics,argomento/ottica"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<p>Optical waveguiding principles [5 points]
+Prof. Dr. Oded Raz
+A planar optical waveguide has a core (film) refractive index nf. On one side (or symmetrically both sides, if you prefer)
+the core is surrounded by N cladding layers.
+The refractive index of cladding layer k is nk and its thickness is dk for
+k = 1, 2, … , N. Beyond the last layer is a semi-infinite external medium (the ”outer cladding”) with refractive index nN+1.
+The launch medium has reflective index n0 (often n0 = 1 for air).
+Figure 6: An example of the setup.
+Assume nf > nk for all cladding layers so that guidance by total internal reflection is possible. In the simplest single-cladding
+case, the critical angle condition is θc = sin-1(n1/nf).
+The beam enters the waveguide through the input facet at an angle θ0 (in medium n0) measured relative to the facet normal.</p>
+<ol>
+<li>[1.5 points]: As a warmup, assume a single cladding layer. Using Snell’s law and total internal reflection, show that
+the maximum acceptance half-angle satisties
+θmax = sin-1
+
+
+q
+n2
+f -n2
+1
+n0
+
+
+and define the numerical aperture
+NA = n0 sin(θmax) =
+q
+n2
+f -n2</li>
+<li></li>
+</ol>
+<p>(These are the standard ray-optics acceptance-angle/NA relations).
+2. [3.5 points]: Now assume N cladding layers that are optically thick enough (or the field penetration is negligible) so
+that no frustrated-tir tunneling occurs through the multilayer stack. In that case, the multilayer cladding behaves (for
+confinement purposes) like an effective semi-infinite cladding whose index is the largest index encountered outside the
+core:
+nclad, max = max{n1, n2, … , nN+1}.
+Show that a closed-form estimate for the acceptance angle is
+θmax ≈sin-1
+
+
+q
+n2
+f -n2
+clad, max
+n0
+
+
+and therefore
+NA ≈
+q
+n2
+f -n2
+clad, max.
+End of question.
+18</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/geometric-optics" class="internal internal-link alias" data-slug="topics/geometric-optics">Geometric Optics</a>, <a href="../topics/wave-optics" class="internal internal-link alias" data-slug="topics/wave-optics">Wave Optics</a>
+<strong>Metodi:</strong> <a href="../methods/snell's-law-(metodo)" class="internal internal-link alias" data-slug="methods/snell's-law-(metodo)">Snell’s Law</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>
+<strong>Objects:</strong> —</p>
+<div class="qlang-split" data-lang="it"></div>
+<p>Principi di guida d’onda ottica [5 punti]. Una guida planare ha un nucleo (film) di indice <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span>. Da un lato, o in modo simmetrico dai due, il nucleo è circondato da <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.109em;">N</span></span></span></span> strati di cladding, di indice <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> e spessore <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">d</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>. Oltre l’ultimo strato c’è un mezzo esterno semi-infinito di indice <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6389em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.109em;">N</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span></span></span></span>. Il mezzo di lancio ha indice <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> (spesso <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> per l’aria). Si assume <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8252em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> per tutti i cladding, così è possibile la guida per riflessione totale. Nel caso di un solo cladding, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">θ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.158em;vertical-align:-0.2861em;"></span><span class="mop"><span class="mop">sin</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8719em;"><span style="top:-3.1208em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">/</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.1076em;">f</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>. 1. [1,5] Con un solo cladding, dalla legge di Snell e dalla riflessione totale, mostrare la condizione stampata. Le formule spezzate non sono riscritte. Il PDF non contiene le soluzioni e non nomina una città.</p>
+<p><strong>Fonte:</strong> <a href="https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf" class="external external-link">Question booklet (PDF)<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><strong>Topic:</strong> <a href="../topics/geometric-optics" class="internal internal-link alias" data-slug="topics/geometric-optics">Ottica geometrica</a>, <a href="../topics/wave-optics" class="internal internal-link alias" data-slug="topics/wave-optics">Ottica ondulatoria</a>
+<strong>Metodi:</strong> <a href="../methods/snell's-law-(metodo)" class="internal internal-link alias" data-slug="methods/snell's-law-(metodo)">Legge di Snell</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>
+<strong>Objects:</strong> —</p></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Vista grafico</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false,&quot;maxNodes&quot;:220}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="desktop-only"></div></div><footer class><p>Creato con <a href="https://quartz.jzhao.xyz/">Quartz v5.0.0</a> © 2026</p><ul><li><a href="https://github.com/gborghi/raccolta-gare-fisica">GitHub</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">var i='<svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true"><path fill-rule="evenodd" d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 010 1.5h-1.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-1.5a.75.75 0 011.5 0v1.5A1.75 1.75 0 019.25 16h-7.5A1.75 1.75 0 010 14.25v-7.5z"></path><path fill-rule="evenodd" d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0114.25 11h-7.5A1.75 1.75 0 015 9.25v-7.5zm1.75-.25a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25h-7.5z"></path></svg>',s='<svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true"><path fill-rule="evenodd" fill="rgb(63, 185, 80)" d="M13.78 4.22a.75.75 0 010 1.06l-7.25 7.25a.75.75 0 01-1.06 0L2.22 9.28a.75.75 0 011.06-1.06L6 10.94l6.72-6.72a.75.75 0 011.06 0z"></path></svg>',d=()=>{let o=document.getElementsByTagName("pre");for(let n=0;n<o.length;n++){let a=o[n];if(!a)continue;let t=a.getElementsByTagName("code")[0];if(t){let c=(t.dataset.clipboard?JSON.parse(t.dataset.clipboard):t.innerText).replace(/\n\n/g,`
+`),e=document.createElement("button");e.className="clipboard-button",e.type="button",e.innerHTML=i,e.ariaLabel="Copy source";let r=()=>{navigator.clipboard.writeText(c).then(()=>{e.blur(),e.innerHTML=s,setTimeout(()=>{e.innerHTML=i,e.style.borderColor=""},2e3)},l=>console.error(l))};e.addEventListener("click",r),window.addCleanup(()=>e.removeEventListener("click",r)),a.prepend(e)}}};document.addEventListener("nav",d);document.addEventListener("render",d);
+</script><script type="application/javascript" data-persist="true">function c(e){return e.document.body.dataset.slug}var d=e=>`${c(window)}-checkbox-${e}`,l=()=>{document.querySelectorAll("input.checkbox-toggle").forEach((t,s)=>{let n=d(s),o=u=>{let r=u.target?.checked?"true":"false";localStorage.setItem(n,r)};t.addEventListener("change",o),window.addCleanup(()=>t.removeEventListener("change",o)),localStorage.getItem(n)==="true"&&(t.checked=!0)})};document.addEventListener("nav",l);document.addEventListener("render",l);
+</script><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function o(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let c=e.classList.contains("is-collapsed");s.style.gridTemplateRows=c?"0fr":"1fr"}}document.addEventListener("nav",o);document.addEventListener("render",o);
+</script><script type="module" data-persist="true">var C=Object.defineProperty;var b=(s,e,t)=>e in s?C(s,e,{enumerable:!0,configurable:!0,writable:!0,value:t}):s[e]=t;var d=(s,e,t)=>b(s,typeof e!="symbol"?e+"":e,t);function f(s,e){if(!s)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}s?.addEventListener("click",t),window.addCleanup(()=>s?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function y(s){for(;s.firstChild;)s.removeChild(s.firstChild)}var p=class{constructor(e,t){this.container=e;this.content=t;d(this,"isDragging",!1);d(this,"startPan",{x:0,y:0});d(this,"currentPan",{x:0,y:0});d(this,"scale",1);d(this,"MIN_SCALE",.5);d(this,"MAX_SCALE",3);d(this,"cleanups",[]);this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),a=this.onTouchEnd.bind(this),i=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",a),window.addEventListener("resize",i),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",a),()=>window.removeEventListener("resize",i))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,a=t-this.scale;this.currentPan.x-=o*a,this.currentPan.y-=r*a,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},H=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],L;async function M(){let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;L||(L=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs"));let t=L.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let i of e){i.removeAttribute("data-processed");let c=n.get(i);c&&(i.innerHTML=c)}let r=H.reduce((i,c)=>(i[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),i),{}),a=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:a?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let a=e[r],i=a.parentElement,c=i.querySelector(".clipboard-button"),u=i.querySelector(".expand-button"),v=window.getComputedStyle(c),w=c.offsetWidth+parseFloat(v.marginLeft||"0")+parseFloat(v.marginRight||"0");u.style.right=`calc(${w}px + 0.3rem)`,i.prepend(u);let l=i.querySelector("#mermaid-container");if(!l)return;let h=null,g=()=>{let E=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let x=a.querySelector("svg").cloneNode(!0);m.appendChild(x),l.classList.add("active"),E.style.cursor="grab",h=new p(E,m)},T=()=>{l.classList.remove("active"),h?.cleanup(),h=null};u.addEventListener("click",g),f(l,T),window.addCleanup(()=>{h?.cleanup(),u.removeEventListener("click",g)})}}document.addEventListener("nav",M);document.addEventListener("render",M);
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js?v=ed3f1e0fd9" type="module" data-persist="true"></script></html>

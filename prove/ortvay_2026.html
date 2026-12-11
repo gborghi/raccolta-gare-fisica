@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr"><head><link rel="canonical" href="https://gborghi.github.io/raccolta-gare-fisica/prove/ortvay_2026"><title>Ortvay 2026</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage Grotesque:wght@400;700&amp;family=Hanken Grotesk:ital,wght@0,400;0,600;1,400;1,600&amp;family=Spline Sans Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Raccolta Gare di Fisica"/><meta property="og:title" content="Ortvay 2026"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Ortvay 2026"/><meta name="twitter:description" content="“The North Building in the Lágymányos Campus of Eötvös University features a nearly hemispherical hall, which is quite charateristic from its echoing.”— this is how, in the (binary) 110000th Ortvay competition the text of the 10th problem began."/><meta property="og:description" content="“The North Building in the Lágymányos Campus of Eötvös University features a nearly hemispherical hall, which is quite charateristic from its echoing.”— this is how, in the (binary) 110000th Ortvay competition the text of the 10th problem began."/><meta property="og:image:alt" content="“The North Building in the Lágymányos Campus of Eötvös University features a nearly hemispherical hall, which is quite charateristic from its echoing.”— this is how, in the (binary) 110000th Ortvay competition the text of the 10th problem began."/><meta property="og:image" content="https://raccolta-gare-fisica.pages.dev/static/og-card.png?v=1"/><meta property="og:image:url" content="https://raccolta-gare-fisica.pages.dev/static/og-card.png?v=1"/><meta name="twitter:image" content="https://raccolta-gare-fisica.pages.dev/static/og-card.png?v=1"/><meta property="og:image:type" content="image/png"/><meta property="twitter:domain" content="raccolta-gare-fisica.pages.dev"/><meta property="og:url" content="https://raccolta-gare-fisica.pages.dev/prove/ortvay_2026"/><meta property="twitter:url" content="https://raccolta-gare-fisica.pages.dev/prove/ortvay_2026"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="“The North Building in the Lágymányos Campus of Eötvös University features a nearly hemispherical hall, which is quite charateristic from its echoing.”— this is how, in the (binary) 110000th Ortvay competition the text of the 10th problem began."/><meta name="generator" content="Quartz"/><link href="../index.css?v=8e4b8d057a" rel="stylesheet" type="text/css" data-persist="true"/><style>.clipboard-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  right: 0;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.clipboard-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.clipboard-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.clipboard-button:focus {
+  outline: 0;
+}
+
+pre:hover > .clipboard-button {
+  opacity: 1;
+  transition: 0.2s;
+}</style><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js?v=2bfc63159a" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script></head><body data-slug="prove/ortvay_2026" data-basepath><script>(function(){try{var b=document.body,s=(b.dataset.slug||"").replace(/(^|\/)index$/,"$1").replace(/\/$/,""),p=decodeURI(location.pathname).replace(/\.html$/,"").replace(/\/index$/,"/"),r="";if(s==="404"){r=window.__basepath||""}else if(s){var i=p.toLowerCase().lastIndexOf("/"+s.toLowerCase());r=i>0?p.slice(0,i):""}else{r=p.replace(/\/+$/,"")}b.dataset.basepath=r;window.__basepath=r}catch(e){}})()</script><nav class="navbar"><div class="navbar-inner"><button id="nav-sidebar-toggle" class="navbar-iconbtn" type="button" aria-label="Mostra o nascondi la barra laterale" aria-expanded="false" title="Barra laterale"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><a class="navbar-brand" href="../"><span class="navbar-logo-tile" aria-hidden="true">φ</span><span class="navbar-brand-name">Raccolta Gare di Fisica</span></a><div class="navbar-links"><a href="../clusters/">Aree</a><a href="../topics/">Argomenti</a><a href="../methods/">Metodi</a><a href="../skills/">Abilità</a><a href="../objects/">Oggetti</a><a href="../prove/">Prove</a><a href="../soluzioni/">Soluzioni</a><a href="../statistiche">Statistiche</a></div><div class="navbar-actions"><button id="nav-search" class="navbar-search" type="button" aria-label="Cerca nel sito"><span class="navbar-search-ic" aria-hidden="true">⌕</span><span class="navbar-search-ph">Cerca nel sito…</span><span class="navbar-search-kbd" aria-hidden="true">Ctrl K</span></button><a class="navbar-cta" href="../cerca">Ricerca per tag</a><a class="navbar-stat" href="../statistiche">Statistiche</a><button id="nav-dark" class="navbar-iconbtn navbar-dark" type="button" aria-label="Cambia tema chiaro/scuro" title="Tema"><span class="navbar-dark-ic" aria-hidden="true">◐</span></button></div></div></nav><div id="nav-scrim" aria-hidden="true"></div><script>
+(function(){
+  if (window.__rgfNavInit) return; window.__rgfNavInit = true;
+  var root = document.documentElement, body = document.body;
+  function syncToggle(open){
+    var t = document.getElementById("nav-sidebar-toggle");
+    if (t) t.setAttribute("aria-expanded", String(!!open));
+  }
+  function setSidebar(open){
+    if (open) body.setAttribute("data-lsb","open"); else body.removeAttribute("data-lsb");
+    try { localStorage.setItem("rgf-sidebar", open ? "open" : "closed"); } catch(e){}
+    syncToggle(open);
+  }
+  // restore (default closed)
+  try { if (localStorage.getItem("rgf-sidebar") === "open") { body.setAttribute("data-lsb","open"); } } catch(e){}
+  syncToggle(body.hasAttribute("data-lsb"));
+
+  // Force explorer folders COLLAPSED on every (re)render. The explorer fork auto-opens
+  // the folder containing the current page (folderIsPrefixOfCurrentSlug in its inline
+  // script) and can't be configured off. Open state lives ONLY in the .open class on
+  // .folder-outer, and the fork's own toggle handlers read that class, so stripping
+  // .open right after a render is desync-safe. We observe childList additions (i.e. the
+  // explorer rebuilding its tree) and strip; a user's icon-toggle is an attribute change,
+  // which this observer ignores, so manually-opened folders stay open until navigation.
+  function stripAutoOpen(scope){
+    var opened = scope.querySelectorAll(".folder-outer.open");
+    for (var i = 0; i < opened.length; i++) opened[i].classList.remove("open");
+  }
+  function attachExplorerCollapse(){
+    var uls = document.querySelectorAll(".explorer-ul");
+    for (var j = 0; j < uls.length; j++){
+      (function(ul){
+        if (ul.__rgfCollapseObs){ stripAutoOpen(ul); return; }
+        var obs = new MutationObserver(function(muts){
+          for (var k = 0; k < muts.length; k++){
+            var added = muts[k].addedNodes;
+            for (var n = 0; n < added.length; n++){
+              var el = added[n];
+              if (!el || el.nodeType !== 1) continue;
+              if ((el.classList && el.classList.contains("folder-outer")) ||
+                  (el.querySelector && el.querySelector(".folder-outer.open"))){
+                stripAutoOpen(ul); return;
+              }
+            }
+          }
+        });
+        obs.observe(ul, { childList: true, subtree: true });
+        ul.__rgfCollapseObs = obs;
+        stripAutoOpen(ul);
+      })(uls[j]);
+    }
+  }
+  attachExplorerCollapse();
+  document.addEventListener("nav", function(){ setTimeout(attachExplorerCollapse, 0); });
+  document.addEventListener("render", function(){ setTimeout(attachExplorerCollapse, 0); });
+
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest("#nav-sidebar-toggle")){ e.preventDefault(); setSidebar(!body.hasAttribute("data-lsb")); return; }
+    if (t.closest("#nav-scrim")){ setSidebar(false); return; }
+    if (t.closest("#nav-dark")){
+      e.preventDefault();
+      var cur = root.getAttribute("saved-theme") === "dark" ? "dark" : "light";
+      var next = cur === "dark" ? "light" : "dark";
+      root.setAttribute("saved-theme", next);
+      try { localStorage.setItem("theme", next); } catch(e2){}
+      document.dispatchEvent(new CustomEvent("themechange", { detail: { theme: next } }));
+      return;
+    }
+    if (t.closest("#home-graph-open")){
+      // Homepage "Grafo della conoscenza" card: open the global-graph modal by
+      // clicking the graph plugin's own trigger. The graph lives in the right rail
+      // (display:none on the index page) but .click() still fires its handler and
+      // the position:fixed overlay opens. If the trigger is missing, do nothing here
+      // and let the anchor's href (cerca) act as the fallback.
+      var gg = document.querySelector(".global-graph-icon");
+      if (gg) { e.preventDefault(); gg.click(); }
+      return;
+    }
+    if (t.closest("#nav-search")){
+      e.preventDefault();
+      // Open the tiered search modal (built by searchDepth.inline.ts). The modal clears
+      // __rgmSearchPending when it opens. If the script is stale/slow/broken and nothing
+      // opens within 2 s, fall back to the /cerca page, which carries the same search
+      // (never a dead tap: a phone that kept an old cached postscript.js hit exactly that).
+      window.__rgmSearchPending = true;
+      var sb = document.querySelector(".search-button");
+      if (sb) { sb.click(); }
+      setTimeout(function(){
+        if (!window.__rgmSearchPending) return;
+        window.__rgmSearchPending = false;
+        var cta = document.querySelector(".navbar-cta");
+        var href = cta ? cta.href : "";
+        var pn = location.pathname.split(".html").join("");
+        if (pn.slice(-6) === "/cerca" || pn.slice(-7) === "/cerca/") {
+          var ci = document.querySelector(".cerca-searchbar input");
+          if (ci) ci.focus();
+        } else if (href) {
+          location.assign(href);
+        }
+      }, 2000);
+      return;
+    }
+  });
+  // close the drawer on Escape
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && body.hasAttribute("data-lsb")) setSidebar(false);
+  });
+})();
+</script><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Raccolta Gare di Fisica</a></h2><div class="mobile-only"><div class="spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="Tema scuro"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Tema scuro"><title>Tema scuro</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Tema chiaro"><title>Tema chiaro</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="Modalità lettura"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Modalità lettura"><title>Modalità lettura</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a2, b2) => {\n    if (!a2.isFolder &amp;&amp; !b2.isFolder || a2.isFolder &amp;&amp; b2.isFolder) {\n      return (a2.displayName || \&quot;\&quot;).localeCompare(b2.displayName || \&quot;\&quot;, void 0, {\n        numeric: true,\n        sensitivity: \&quot;base\&quot;\n      });\n    }\n    if (!a2.isFolder &amp;&amp; b2.isFolder) {\n      return 1;\n    }\n    return -1;\n  }&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot; &amp;&amp; node.slugSegment !== \&quot;Svolgimenti\&quot;&quot;,&quot;mapFn&quot;:&quot;(node) => {\n    return node;\n  }&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-1458" aria-label="Esplora"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Esplora</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-1458" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../prove/">prove</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Ortvay 2026</a></div></nav><h1 class="article-title">Ortvay 2026</h1><details class="note-properties metadata-container" open data-collapsed="false"><summary class="note-properties-header"><span class="note-properties-title">Properties</span><span class="note-properties-count">1</span></summary><table class="note-properties-table"><tbody><tr class="note-properties-row metadata-property"><td class="note-properties-key metadata-property-key">tags</td><td class="note-properties-value metadata-property-value"><span class="note-properties-tags"><a href="../cerca#tag=kg%2Fprova" class="internal internal-link tag-link">kg/prova</a><span class="note-properties-separator">, </span><a href="../cerca#tag=anno%2F2026" class="internal internal-link tag-link">anno/2026</a><span class="note-properties-separator">, </span><a href="../cerca#tag=paese%2Fhungary" class="internal internal-link tag-link">paese/hungary</a><span class="note-properties-separator">, </span><a href="../cerca#tag=comp%2Fortvay" class="internal internal-link tag-link">comp/ortvay</a><span class="note-properties-separator">, </span><a href="../cerca#tag=cluster%2Fmeccanica" class="internal internal-link tag-link">cluster/meccanica</a></span></td></tr></tbody></table></details><p show-comma="true" class="content-meta"><time datetime="2026-12-11T21:19:34.345Z">11 dic 2026</time><span>47 minuti</span></p><ul class="tags"><li><a href="../cerca#tag=kg%2Fprova" class="internal tag-link">kg/prova</a></li><li><a href="../cerca#tag=anno%2F2026" class="internal tag-link">anno/2026</a></li><li><a href="../cerca#tag=paese%2Fhungary" class="internal tag-link">paese/hungary</a></li><li><a href="../cerca#tag=comp%2Fortvay" class="internal tag-link">comp/ortvay</a></li><li><a href="../cerca#tag=cluster%2Fmeccanica" class="internal tag-link">cluster/meccanica</a></li></ul></div></div><article class="popover-hint"><div class="markdown-preview-view markdown-rendered"><div class="atom-reader" data-prova="ortvay_2026"></div>
+<p><span class="atom-split" id="q01" data-atom="q01" data-title="Ortvay 2026 — Problem 1" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Onde e Oscillazioni,topic/oscillations-e-waves,topic/newtonian-mechanics,object/sphere"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol>
+<li>“The North Building in the Lágymányos Campus of Eötvös University features a nearly hemispherical hall, which is quite charateristic from its echoing.”— this is how, in the (binary)
+110000th Ortvay competition the text of the 10th problem began. So it is natural that now,
+in the 111000th competition, we revisit the topic.
+If we speak near the middle of the hall, we hear the echo surprisingly strongly. And if we clap,
+we hear periodically repeating, fading echoes. Naively, one would think that the repetition
+period is identical to the time it takes for sound to make the round trip between the floor
+and the ceiling. However, based on the hall’s height of h ≈10.8 m and the sound speed of
+344.7 m/s, we get approximately 0.063 s for this, which is clearly too frequent a repetition.
+Even without measurement, it can be determined that the number of repetitions is around
+4—5 per second.
+Why is this so, and exactly what value do we get for the period time?
+For the calculation, you need to know that the ceiling of the hall is a spherical surface with
+radius R ≈15.2 m, meaning that even if the spherical surface were continued down to the floor,
+it would not form a complete hemisphere. The base of the hall is, of course, flat. Modeling
+the sound waves with perfectly elastically bouncing particles, let us first examine, for a given
+value of h, what is the optimal value of R from the perspective of the first echo’s strength,
+for sound waves traveling near the vertical axis of symmetry! Does our height significantly
+influence this and the repetition period? How much do these results change if we don’t only
+consider particles traveling near the axis of symmetry!
+(Zoltán Kaufmann)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillations &amp; Waves</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/sphere-(object)" class="internal internal-link alias" data-slug="objects/sphere-(object)">Sphere</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=1" class="external external-link">Testo (PDF) — p.1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol>
+<li>«L’edificio Nord nel campus di Lágymányos dell’Università Eötvös presenta una sala quasi emisferica, assai caratteristica per la sua eco.» — così iniziava, nella 110000ª competizione Ortvay (in binario), il testo del 10º problema. È dunque naturale che ora, nella 111000ª competizione, si ritorni sull’argomento.
+Se si parla vicino al centro della sala, si ode l’eco in modo sorprendentemente forte. E se si battono le mani, si odono echi che si ripetono periodicamente e si affievoliscono. Ingenuamente si penserebbe che il periodo di ripetizione coincida con il tempo impiegato dal suono per compiere il percorso di andata e ritorno tra il pavimento e il soffitto. Tuttavia, in base all’altezza della sala h ≈10.8 m e alla velocità del suono di 344.7 m/s, per questo si ottiene circa 0.063 s, ossia una ripetizione chiaramente troppo frequente. Anche senza misurazioni si può stabilire che il numero di ripetizioni è circa 4—5 al secondo.
+Perché è così, e quale valore si ottiene esattamente per il periodo?
+Per il calcolo occorre sapere che il soffitto della sala è una superficie sferica di raggio R ≈15.2 m, il che significa che, anche se la superficie sferica fosse prolungata fino al pavimento, non formerebbe un emisfero completo. La base della sala è, naturalmente, piana. Modellizzando le onde sonore con particelle che rimbalzano in modo perfettamente elastico, si determini anzitutto, per un dato valore di h, il valore ottimale di R dal punto di vista dell’intensità della prima eco, per le onde sonore che viaggiano in prossimità dell’asse verticale di simmetria. La nostra statura influenza in modo significativo questo valore e il periodo di ripetizione? Di quanto cambiano questi risultati se non si considerano soltanto le particelle che viaggiano in prossimità dell’asse di simmetria!
+(Zoltán Kaufmann)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/oscillations--and--waves" class="internal internal-link alias" data-slug="topics/oscillations--and--waves">Oscillazioni e onde</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/sphere-(object)" class="internal internal-link alias" data-slug="objects/sphere-(object)">Sfera</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=1" class="external external-link">Testo (PDF) — p.1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q02" data-atom="q02" data-title="Ortvay 2026 — Problem 2" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="2">
+<li>We would like to measure the radius of the Earth. The ‘mass’ of a ceramic mug was measured
+to be 469.90 grams on the 3rd floor of the North Building of ELTE’s Lágymányos campus in
+Budapest, and as 469.86 grams on the top of János Hill in Budapest using an exceptionally
+high resolution digital scale.
+Let us consider the shape of János Hill as a right cone with
+a half-opening angle of 45 degrees.
+What is the radius of the Earth and its experimental
+uncertainty?
+(Gábor Veres and Imre Derényi)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Experimental Data Analysis</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=1" class="external external-link">Testo (PDF) — p.1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="2">
+<li>Si vuole misurare il raggio della Terra. La «massa» di una tazza di ceramica è stata misurata pari a 469.90 grammi al 3° piano del North Building del campus Lágymányos dell’ELTE a Budapest e pari a 469.86 grammi sulla cima del János Hill a Budapest, mediante una bilancia digitale a risoluzione eccezionalmente elevata.
+Si consideri la forma del János Hill come un cono retto con semiangolo di apertura di 45 gradi.
+Determinare il raggio della Terra e la sua incertezza sperimentale.
+(Gábor Veres e Imre Derényi)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Analisi di dati sperimentali</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=1" class="external external-link">Testo (PDF) — p.1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q03" data-atom="q03" data-title="Ortvay 2026 — Problem 3" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Termodinamica,topic/thermodynamics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="3">
+<li>We measured the temperature in Balatonfőkajár, Újpest and Dunaújváros on a summer day,
+from noon to 10 p.m., every 10 minutes, in degrees Celsius. The measured data are provided
+below. As an approximation, let us assume that a completely straight, very long, cold front
+moving at a constant speed and in a constant direction passed through the country. How
+much later did the front arrive at Kecskemét than at Balatonfőkajár? Let us also give the
+experimental uncertainty of this quantity.
+Újpest (coordinates: 47.5670, 19.0980):
+28.5, 28.5, 28.4, 28.7, 28.9, 28.8, 28.2, 28.3, 28.1, 28.2, 28.0, 27.9, 27.8, 27.9, 28.1, 27.9,
+27.9, 27.9, 27.8, 27.7, 27.6, 27.1, 26.4, 25.7, 24.7, 23.8, 22.8, 21.9, 21.1, 19.8, 18.2, 17.7,
+17.4, 17.3, 17.1, 16.8, 16.6, 16.4, 16.3, 16.2, 16.2, 16.2, 16.4, 16.5, 16.6, 16.4, 16.3, 16.1,
+16.1, 16.0, 16.0, 15.9, 15.9, 15.7, 15.5, 15.4, 15.3, 15.3, 15.3, 15.4, 15.5.
+Dunaújváros (coordinates: 46.9506, 18.9522):
+27.0, 27.7, 28.3, 28.2, 28.9, 29.0, 28.9, 28.9, 30.0, 29.6, 29.8, 30.5, 30.2, 30.9, 30.0, 30.0,
+31.2, 30.9, 31.1, 29.6, 29.5, 30.1, 26.8, 24.8, 24.0, 23.5, 22.4, 22.6, 21.1, 20.2, 20.5, 20.3,
+19.9, 19.6, 19.4, 19.1, 18.7, 18.4, 18.3, 18.3, 18.0, 18.2, 18.0, 18.3, 18.0, 17.7, 17.5, 17.2,
+17.1, 17.0, 16.9, 16.8, 17.1, 17.2, 17.2, 17.3, 17.0, 16.9, 16.8, 16.7, 16.7.
+Balatonfőkajár (coordinates: 47.0194, 18.2158):
+28.9, 29.0, 29.1, 29.1, 29.5, 29.9, 30.1, 30.2, 29.7, 30.5, 30.5, 30.6, 30.7, 30.8, 30.9, 30.9,
+29.9, 26.9, 25.5, 24.9, 23.2, 21.9, 20.8, 20.4, 20.4, 19.8, 19.6, 19.3, 19.2, 18.4, 18.3, 17.6,
+17.0, 16.7, 16.1, 16.1, 16.1, 16.1, 16.1, 16.1, 17.4, 17.4, 17.4, 17.5, 17.5, 17.5, 17.3, 17.3,
+17.3, 17.3, 17.3, 17.3, 17.2, 17.0, 16.8, 16.5, 16.4, 16.4, 16.6, 16.7, 16.7.
+(Gábor Veres)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/thermodynamics" class="internal internal-link" data-slug="topics/thermodynamics">Thermodynamics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Experimental Data Analysis</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=2" class="external external-link">Testo (PDF) — p.2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="3">
+<li>Si è misurata la temperatura a Balatonfőkajár, Újpest e Dunaújváros in un giorno d’estate, da mezzogiorno alle 10 di sera, ogni 10 minuti, in gradi Celsius. I dati misurati sono forniti di seguito. Si consideri, in approssimazione, che un fronte freddo completamente rettilineo, molto lungo, in moto a velocità costante e in direzione costante abbia attraversato il Paese. Determinare di quanto più tardi il fronte è arrivato a Kecskemét rispetto a Balatonfőkajár. Si dia anche l’incertezza sperimentale di questa grandezza.
+Újpest (coordinate: 47.5670, 19.0980):
+28.5, 28.5, 28.4, 28.7, 28.9, 28.8, 28.2, 28.3, 28.1, 28.2, 28.0, 27.9, 27.8, 27.9, 28.1, 27.9,
+27.9, 27.9, 27.8, 27.7, 27.6, 27.1, 26.4, 25.7, 24.7, 23.8, 22.8, 21.9, 21.1, 19.8, 18.2, 17.7,
+17.4, 17.3, 17.1, 16.8, 16.6, 16.4, 16.3, 16.2, 16.2, 16.2, 16.4, 16.5, 16.6, 16.4, 16.3, 16.1,
+16.1, 16.0, 16.0, 15.9, 15.9, 15.7, 15.5, 15.4, 15.3, 15.3, 15.3, 15.4, 15.5.
+Dunaújváros (coordinate: 46.9506, 18.9522):
+27.0, 27.7, 28.3, 28.2, 28.9, 29.0, 28.9, 28.9, 30.0, 29.6, 29.8, 30.5, 30.2, 30.9, 30.0, 30.0,
+31.2, 30.9, 31.1, 29.6, 29.5, 30.1, 26.8, 24.8, 24.0, 23.5, 22.4, 22.6, 21.1, 20.2, 20.5, 20.3,
+19.9, 19.6, 19.4, 19.1, 18.7, 18.4, 18.3, 18.3, 18.0, 18.2, 18.0, 18.3, 18.0, 17.7, 17.5, 17.2,
+17.1, 17.0, 16.9, 16.8, 17.1, 17.2, 17.2, 17.3, 17.0, 16.9, 16.8, 16.7, 16.7.
+Balatonfőkajár (coordinate: 47.0194, 18.2158):
+28.9, 29.0, 29.1, 29.1, 29.5, 29.9, 30.1, 30.2, 29.7, 30.5, 30.5, 30.6, 30.7, 30.8, 30.9, 30.9,
+29.9, 26.9, 25.5, 24.9, 23.2, 21.9, 20.8, 20.4, 20.4, 19.8, 19.6, 19.3, 19.2, 18.4, 18.3, 17.6,
+17.0, 16.7, 16.1, 16.1, 16.1, 16.1, 16.1, 16.1, 17.4, 17.4, 17.4, 17.5, 17.5, 17.5, 17.3, 17.3,
+17.3, 17.3, 17.3, 17.3, 17.2, 17.0, 16.8, 16.5, 16.4, 16.4, 16.6, 16.7, 16.7.
+(Gábor Veres)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/thermodynamics" class="internal internal-link alias" data-slug="topics/thermodynamics">Termodinamica</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Analisi di dati sperimentali</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=2" class="external external-link">Testo (PDF) — p.2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q04" data-atom="q04" data-title="Ortvay 2026 — Problem 4" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/sphere"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="4">
+<li>A rigid hemisphere lies on a horizontal plane on its flat surface. The hemisphere is able to slide
+on the plane without friction. An other small body may move on the surface of the hemisphere
+without friction. The air drag is negligible. Initially, the small body is located at the top of
+the hemisphere, the system is at rest. Then the hemisphere is jolted horizontally with a very
+short duration push.
+When the small body reaches the horizontal base plane, it leaves a mark at the point of contact.
+a) What is the infimum of the distance between the point of contact and the edge of the
+hemisphere? Provide a numerical result, expressed in units of the radius of the hemisphere.
+Under what physical conditions can this infimum be approached?
+b) Study possible scenarios for the process of this phenomenon.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/sphere-(object)" class="internal internal-link alias" data-slug="objects/sphere-(object)">Sphere</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=2" class="external external-link">Testo (PDF) — p.2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="4">
+<li>Un emisfero rigido giace su un piano orizzontale, appoggiato sulla propria superficie piana. L’emisfero può scorrere sul piano senza attrito. Un altro piccolo corpo può muoversi sulla superficie dell’emisfero senza attrito. La resistenza dell’aria è trascurabile. Inizialmente il piccolo corpo si trova sulla sommità dell’emisfero e il sistema è in quiete. L’emisfero riceve quindi una spinta orizzontale di durata molto breve.
+Quando il piccolo corpo raggiunge il piano orizzontale di base, lascia un segno nel punto di contatto.
+a) Qual è l’estremo inferiore della distanza tra il punto di contatto e il bordo dell’emisfero? Fornire un risultato numerico, espresso in unità del raggio dell’emisfero. In quali condizioni fisiche ci si può avvicinare a tale estremo inferiore?
+b) Studiare i possibili scenari del processo di questo fenomeno.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/sphere-(object)" class="internal internal-link alias" data-slug="objects/sphere-(object)">Sfera</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=2" class="external external-link">Testo (PDF) — p.2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q05" data-atom="q05" data-title="Ortvay 2026 — Problem 5" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum,object/cylinder,object/gas,object/star"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="5">
+<li>A cylinder containing compressed gas is floating in space, completely weightless. A micrometeor
+punctures a tiny hole in the wall of the cylinder (but slows down just enough so it does not
+escape on the other side). Due to the small mass of the meteor, the collision does not change
+either the velocity or the state of rotation of the cylinder; after the collision, the angular velocity
+and the velocity of the center of mass of the cylinder are both zero.
+The gas starts to escape from the cylinder through the hole at a constant velocity, which causes
+the cylinder to move. Let us consider the cylinder (with its contents) as a rigid body; during the
+motion, the total mass of the cylinder and the pressure inside can be assumed approximately
+constant, and the motion is non-relativistic. We find that after a while the velocity of the center
+of mass of the gas cylinder becomes constant, although the outflow of gas is continuous. What
+is the condition for this? Let us express the magnitude of the gradually achieved constant
+velocity in terms of the relevant parameters!
+(Máté Vigh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>, <a href="../topics/conservation-of-momentum" class="internal internal-link alias" data-slug="topics/conservation-of-momentum">Conservation of Momentum</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>, <a href="../methods/conservation-of-momentum-(metodo)" class="internal internal-link alias" data-slug="methods/conservation-of-momentum-(metodo)">Conservation of Momentum</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cylinder</a>, <a href="../objects/gas-(object)" class="internal internal-link alias" data-slug="objects/gas-(object)">Gas</a>, <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Star</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=2" class="external external-link">Testo (PDF) — p.2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="5">
+<li>Un cilindro contenente gas compresso fluttua nello spazio, in condizioni di completa assenza di peso. Un micrometeoroide pratica un forellino nella parete del cilindro (ma rallenta quel tanto che basta per non fuoriuscire dal lato opposto). A causa della piccola massa del meteoroide, l’urto non modifica né la velocità del cilindro né il suo stato di rotazione; dopo l’urto, la velocità angolare e la velocità del centro di massa del cilindro sono entrambe nulle.
+Il gas inizia a fuoriuscire dal cilindro attraverso il foro a velocità costante, e ciò mette in moto il cilindro. Si consideri il cilindro (con il suo contenuto) come un corpo rigido; durante il moto, la massa totale del cilindro e la pressione al suo interno si possono assumere approssimativamente costanti, e il moto non è relativistico. Si trova che dopo un certo tempo la velocità del centro di massa del cilindro contenente il gas diventa costante, benché la fuoriuscita del gas sia continua. Qual è la condizione affinché ciò avvenga? Si esprima il modulo della velocità costante che si raggiunge gradualmente in funzione dei parametri rilevanti!
+(Máté Vigh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>, <a href="../topics/conservation-of-momentum" class="internal internal-link alias" data-slug="topics/conservation-of-momentum">Conservazione della quantità di moto</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>, <a href="../methods/conservation-of-momentum-(metodo)" class="internal internal-link alias" data-slug="methods/conservation-of-momentum-(metodo)">Conservazione della quantità di moto</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cilindro</a>, <a href="../objects/gas-(object)" class="internal internal-link alias" data-slug="objects/gas-(object)">Gas</a>, <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Stella</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=2" class="external external-link">Testo (PDF) — p.2<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q06" data-atom="q06" data-title="Ortvay 2026 — Problem 6" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/cylinder,object/rope-string"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="6">
+<li>In a cylindrical fixed trough with radius R, a point mass m is held on a rope as shown in the
+figure, with the rope passing over the trough and the other end attached to a mass M hanging
+vertically. The acceleration due to gravity is g. Initially, the mass m is at rest at an angle φ0
+(−π/2 ≤φ0 ≤π/2). Study the motion of the two bodies as a function of the given parameters.
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Diagrammatic Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cylinder</a>, <a href="../objects/rope-string-(object)" class="internal internal-link alias" data-slug="objects/rope-string-(object)">Rope-String</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=3" class="external external-link">Testo (PDF) — p.3<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="6">
+<li>In un canale cilindrico fisso di raggio R, una massa puntiforme m è trattenuta da una fune come mostrato in figura, con la fune che passa sopra il canale e l’altra estremità collegata a una massa M appesa verticalmente. L’accelerazione di gravità è g. Inizialmente la massa m è in quiete a un angolo φ0 (−π/2 ≤φ0 ≤π/2). Si studi il moto dei due corpi in funzione dei parametri dati.
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Ragionamento su figure</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cilindro</a>, <a href="../objects/rope-string-(object)" class="internal internal-link alias" data-slug="objects/rope-string-(object)">Fune</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=3" class="external external-link">Testo (PDF) — p.3<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q07" data-atom="q07" data-title="Ortvay 2026 — Problem 7" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/bubble"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="7">
+<li>What is the shape of a bubble hanging from a horizontal ceiling in a uniform gravitational
+field? Assume that the surface mass density of the bubble’s film is uniform. What is the
+pressure inside the bubble? Perform numerical calculations if it is no longer possible to proceed
+analytically, and attach the resulting figures to the solution. There is no need to submit code,
+only to summarize in writing which methods were required.
+(Máté Tibor Veszeli)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>, <a href="../methods/newton's-law-of-gravitation-(metodo)" class="internal internal-link alias" data-slug="methods/newton's-law-of-gravitation-(metodo)">Newton’s Law of Gravitation</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Diagrammatic Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/bubble-(object)" class="internal internal-link alias" data-slug="objects/bubble-(object)">Bubble</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=3" class="external external-link">Testo (PDF) — p.3<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="7">
+<li>Qual è la forma di una bolla appesa a un soffitto orizzontale in un campo gravitazionale uniforme? Si assuma che la densità superficiale di massa della pellicola della bolla sia uniforme. Qual è la pressione all’interno della bolla? Si eseguano calcoli numerici qualora non sia più possibile procedere analiticamente, e si alleghino alla soluzione le figure ottenute. Non è necessario consegnare il codice, ma soltanto riassumere per iscritto quali metodi sono stati necessari.
+(Máté Tibor Veszeli)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>, <a href="../methods/newton's-law-of-gravitation-(metodo)" class="internal internal-link alias" data-slug="methods/newton's-law-of-gravitation-(metodo)">Legge di gravitazione di Newton</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Ragionamento su figure</a>
+<strong>Objects:</strong> <a href="../objects/bubble-(object)" class="internal internal-link alias" data-slug="objects/bubble-(object)">Bolla</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=3" class="external external-link">Testo (PDF) — p.3<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q08" data-atom="q08" data-title="Ortvay 2026 — Problem 8" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/star,object/prism"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="8">
+<li>The inhabitants of Flat Earth live on two square sides of a rectangular prism with side length a,
+thickness h, and homogeneous density ϱ. The government of Flat Earth has had enough of
+the division. The Prime Minister issued an order: in the middle of both sides of Flat Earth,
+they should start drilling a small hole with a cross-section A (A ≪a2). Trusting that the two
+holes will eventually meet, they will succeed in uniting the inhabitants of both sides of Flat
+Earth. The energy required to transport the rock to the surface during excavation would be
+provided by the previously ordered nuclear power plant with capacity P. Money is no object.
+If everything goes well, how long will the excavation take? The excavated rock is currently
+near the hole, and its spreading is part of a later project.
+(Data: a = 10000 km, h = 2000 km, A = 5 m2, ϱ = 5500 kg/m3, P = 1000 MW)
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Experimental Data Analysis</a>
+<strong>Objects:</strong> <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Star</a>, <a href="../objects/prism-(object)" class="internal internal-link alias" data-slug="objects/prism-(object)">Prism</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=3" class="external external-link">Testo (PDF) — p.3<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="8">
+<li>Gli abitanti della Terra Piatta vivono sulle due facce quadrate di un parallelepipedo rettangolo di lato a, spessore h e densità omogenea ϱ. Il governo della Terra Piatta ne ha abbastanza della divisione. Il Primo Ministro ha emanato un ordine: al centro di entrambe le facce della Terra Piatta si inizi a perforare un piccolo foro di sezione trasversale A (A ≪a2). Confidando che i due fori finiranno per incontrarsi, si riuscirà a unire gli abitanti di entrambe le facce della Terra Piatta. L’energia necessaria per trasportare la roccia in superficie durante lo scavo sarebbe fornita dalla centrale nucleare, di potenza P, ordinata in precedenza. Non si bada a spese. Se tutto va bene, calcolare quanto durerà lo scavo. La roccia scavata si trova attualmente in prossimità del foro, e il suo spargimento fa parte di un progetto successivo.
+(Dati: a = 10000 km, h = 2000 km, A = 5 m2, ϱ = 5500 kg/m3, P = 1000 MW)
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Analisi di dati sperimentali</a>
+<strong>Objects:</strong> <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Stella</a>, <a href="../objects/prism-(object)" class="internal internal-link alias" data-slug="objects/prism-(object)">Prisma</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=3" class="external external-link">Testo (PDF) — p.3<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q09" data-atom="q09" data-title="Ortvay 2026 — Problem 9" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Termodinamica,topic/thermodynamics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="9">
+<li>A toilet paper roll rests on a toilet paper holder with a horizontal axis, and a sheet hangs down
+from its end. With what speed must one pull suddenly the end of the hanging part so that
+the last sheet tears off? By introducing relevant parameters, construct a physical model to
+describe the phenomenon.
+(Dávid Szepessy)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/thermodynamics" class="internal internal-link" data-slug="topics/thermodynamics">Thermodynamics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="9">
+<li>Un rotolo di carta igienica poggia su un portarotolo ad asse orizzontale, e un foglio pende verso il basso dalla sua estremità. Determinare con quale velocità si deve tirare di scatto l’estremità della parte pendente affinché l’ultimo foglio si strappi. Introducendo i parametri rilevanti, costruire un modello fisico che descriva il fenomeno.
+(Dávid Szepessy)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/thermodynamics" class="internal internal-link alias" data-slug="topics/thermodynamics">Termodinamica</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q10" data-atom="q10" data-title="Ortvay 2026 — Problem 10" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="10">
+<li>Two bodies of mass m can move along a straight line, and the interaction is given by a pair
+potential V (x1 −x2). Let us assume the symmetry V (x) = V (−x). The potential is unknown,
+and we intend to obtain information about it, using a thought experiment which is motivated
+by particle physics. We initialize the two particles far apart, with velocities v and −v. We
+don’t have an apparatus to follow the entire motion, but we can measure the trajectories of
+the two particles after a long time. Let us assume that the two masses don’t stick together, so
+the two particles either pass each other or there is a full reflection. If there was no interaction,
+then the trajectory of one of the particles could be described in a suitable coordinate system
+with the equation x = vt. In the case of the interaction let us assume that a long time before
+scattering, the trajectory is x = vt to a good approximation. After scattering we find x = vt+d
+to a good approximation. What can the sign of the shift d tell us about whether the potential
+is attractive or repulsive? Given the velocity dependence of the displacement d, how can we
+deduce the shape of the potential? Let us examine some simple cases!
+(Balázs Pozsgay)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Experimental Data Analysis</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="10">
+<li>Due corpi di massa m possono muoversi lungo una retta, e l’interazione è data da un potenziale di coppia V (x1 −x2). Si assuma la simmetria V (x) = V (−x). Il potenziale è ignoto, e si intende ricavarne informazioni mediante un esperimento mentale motivato dalla fisica delle particelle. Si dispongono inizialmente le due particelle a grande distanza, con velocità v e −v. Non si dispone di un apparato per seguire l’intero moto, ma si possono misurare le traiettorie delle due particelle dopo un tempo lungo. Si assuma che le due masse non restino attaccate, cosicché le due particelle o si oltrepassano oppure si ha una riflessione completa. In assenza di interazione, la traiettoria di una delle particelle si potrebbe descrivere, in un opportuno sistema di coordinate, con l’equazione x = vt. Nel caso dell’interazione si assuma che, molto tempo prima della diffusione, la traiettoria sia x = vt con buona approssimazione. Dopo la diffusione si trova x = vt+d con buona approssimazione. Che cosa può indicare il segno dello spostamento d sul carattere attrattivo o repulsivo del potenziale? Data la dipendenza dalla velocità dello spostamento d, come si può dedurre la forma del potenziale? Si esaminino alcuni casi semplici!
+(Balázs Pozsgay)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Analisi di dati sperimentali</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q11" data-atom="q11" data-title="Ortvay 2026 — Problem 11" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/cylinder"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="11">
+<li>A cylinder with homogeneous mass distribution, density ϱ, radius a and length h is cut into
+two equal halves in a plane perpendicular to its symmetry axis. What is the attractive force
+between the two halves if the distance between them is negligible compared to the dimensions
+of the cylinder? In the absence of an analytical result, calculate the attractive force numerically
+for different values of h/a. Determine the approximate analytical form of the attractive force
+in the case of h ≫a and compare it with the numerical results.
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cylinder</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="11">
+<li>Un cilindro a distribuzione di massa omogenea, di densità ϱ, raggio a e lunghezza h, è tagliato in due metà uguali secondo un piano perpendicolare al suo asse di simmetria. Qual è la forza attrattiva tra le due metà se la distanza tra esse è trascurabile rispetto alle dimensioni del cilindro? In assenza di un risultato analitico, si calcoli numericamente la forza attrattiva per diversi valori di h/a. Si determini la forma analitica approssimata della forza attrattiva nel caso h ≫a e la si confronti con i risultati numerici.
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cilindro</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q12" data-atom="q12" data-title="Ortvay 2026 — Problem 12" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="12">
+<li>Put the images in chronological order.
+Explain what happened based on your physical intuition. Create a physical model that is as
+accurate as possible, with realistic physical parameters, that can reconstruct the phenomenon.
+Solve the model analytically or numerically.
+(István Csabai)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="12">
+<li>Disporre le immagini in ordine cronologico.
+Spiegare che cosa è accaduto sulla base dell’intuizione fisica. Costruire un modello fisico il più accurato possibile, con parametri fisici realistici, in grado di ricostruire il fenomeno.
+Risolvere il modello analiticamente o numericamente.
+(István Csabai)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=4" class="external external-link">Testo (PDF) — p.4<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q13" data-atom="q13" data-title="Ortvay 2026 — Problem 13" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Fluidi,topic/fluid-mechanics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="13">
+<li>An ellipsoid-shaped rigid body floats on water. The body has uniform density ϱ, while the
+water density is ϱ0 > ϱ. The semi-axes of the ellipsoid are a ≥b ≥c, and we define the ratios
+k = b/a, l = c/b, r = ϱ/ϱ0. Depending on the values of (k, l, r), the body can float in different
+equilibrium orientations. These equilibria may be stable or unstable and can include inclined
+configurations characterized by orientation angles (φ, ϑ). Determine the stable and unstable
+equilibrium orientations of the ellipsoid as functions of (k, l, r).
+(Szilveszter Fehér and Róbert Németh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/fluid-mechanics" class="internal internal-link alias" data-slug="topics/fluid-mechanics">Fluid Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=5" class="external external-link">Testo (PDF) — p.5<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="13">
+<li>Un corpo rigido ellissoidale galleggia sull’acqua. Il corpo ha densità uniforme ϱ, mentre la densità dell’acqua è ϱ0 > ϱ. I semiassi dell’ellissoide sono a ≥b ≥c, e si definiscono i rapporti k = b/a, l = c/b, r = ϱ/ϱ0. A seconda dei valori di (k, l, r), il corpo può galleggiare in diverse orientazioni di equilibrio. Tali equilibri possono essere stabili o instabili e possono comprendere configurazioni inclinate caratterizzate dagli angoli di orientazione (φ, ϑ). Determinare le orientazioni di equilibrio stabili e instabili dell’ellissoide in funzione di (k, l, r).
+(Szilveszter Fehér e Róbert Németh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/fluid-mechanics" class="internal internal-link alias" data-slug="topics/fluid-mechanics">Meccanica dei fluidi</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=5" class="external external-link">Testo (PDF) — p.5<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q14" data-atom="q14" data-title="Ortvay 2026 — Problem 14" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/rotational-dynamics,topic/newtonian-mechanics,object/cylinder,object/planet,object/disk"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="14">
+<li>‘Planet Flatwater’ is a solid cylinder of homogeneous rock with a square cross-section. Its
+average density and total mass are the same as that of Earth. The cylinder rotates once every
+three hours on its axis. The disk of the planet is covered by a sea, all the way to the Rim, just
+barely not overflowing.
+An intelligent fish species is living in the sea of the planet. They learned about the existence
+of other Earths (flat and non-flat) and even the very concept of „land” from a radio broadcast
+from distant Earth, which was broadcasting a scientific debate. They liked the idea very much,
+and a brave group decided to follow in the footsteps of the amphibians who once conquered
+the distant Earth—later to grow legs and crawl out onto land. This plan was greatly hindered
+by the fact that the sea reaches the Rim, so there is no land at all on the disc. (Even the
+revolutionary fish did not dare to think of crossing the Rim.) Some suggested that one could
+throw some surface water into space, but this was quickly voted down by the majority of fish
+who wanted to continue swimming in the sea (“We are the sea!” - they gaped).
+Finally, they agreed upon a compromise: they would ask for the help of the Vogons, the
+popular planetary technicians they had also met from terrestrial radio broadcasts, and have
+them slow down the rotation of their planet—to the point of stopping it completely. Prostetnic
+Vogon Jeltz accepted the assignment. The impossibly huge yellow somethings set to work, the
+reformer fish were soon happy to see the sea recede, and the long-awaited land appeared along
+the ring of the Rim. It kept growing until the rotation of the planet stopped completely. (The
+rotation was slowed down adiabatically, so the location of the ocean was always able to adapt
+to the current angular velocity of rotation without major disturbances.)
+a) The task of the participants in the Ortvay competition is simple: calculate and plot the
+proportion of land area and the greatest depth of the sea during the deceleration process as a
+function of the planet’s rotation angular velocity. Give precise numerical values, with justified
+calculations to sufficient details. (Assume that the mass of seawater is negligible in comparison
+to the mass of the rock.)
+The joy of the fish preparing to land, however, was soon turned to sorrow, for the land ring
+was overrun with Vogon fishing tourists, who particularly enjoyed catching the fish swimming
+around the coast, enthusiastic to become amphibians. When they mentioned this, Prostetnic
+Vogon Jeltz shrugged his part of the body one would call shoulders: “Don’t you wish for dry
+land? Now we can help you get there.”
+The fish finally decided to cancel the contract and ask for the planet’s rotation to be restored
+again. Prostetnic Vogon Jeltz nodded after the usual fuss, and the automated yellow somethings
+began to accelerate the rotation of the planet. But they didn’t stop even when the sea reached
+the Rim again. The Vogons left the impossibly huge yellow somethings behind, and the fish
+had no access to the construction fleet control system. Then one fine day…
+b) The fragmented account of the unfolding evens available in the Galactic Library cuts off here.
+However, the participants of the Ortvay competition can continue their previous calculations
+and reconstruct subsequent events, supporting the improbable story with precise numerical
+values.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/rotational-dynamics" class="internal internal-link alias" data-slug="topics/rotational-dynamics">Rotational Dynamics</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cylinder</a>, <a href="../objects/planet-(object)" class="internal internal-link alias" data-slug="objects/planet-(object)">Planet</a>, <a href="../objects/disk-(object)" class="internal internal-link alias" data-slug="objects/disk-(object)">Disk</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=5" class="external external-link">Testo (PDF) — p.5<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="14">
+<li>‘Planet Flatwater’ è un cilindro solido di roccia omogenea a sezione quadrata. La sua densità media e la sua massa totale sono uguali a quelle della Earth. Il cilindro ruota sul proprio asse una volta ogni tre ore. Il disco del pianeta è coperto da un mare fino al Rim, e per un soffio non trabocca.</li>
+</ol>
+<p>Nel mare del pianeta vive una specie di pesci intelligenti. Da una trasmissione radio proveniente dalla lontana Earth, che stava trasmettendo un dibattito scientifico, essi appresero l’esistenza di altre Earth (piatte e non piatte) e perfino il concetto stesso di «terraferma». L’idea piacque loro moltissimo, e un gruppo coraggioso decise di seguire le orme degli anfibi che un tempo conquistarono la lontana Earth — per poi farsi crescere le zampe e strisciare fuori, sulla terraferma. Il piano era gravemente ostacolato dal fatto che il mare giunge fino al Rim, sicché sul disco non vi è terraferma alcuna. (Neppure i pesci rivoluzionari osarono pensare di varcare il Rim.) Alcuni suggerirono di gettare nello spazio un po’ d’acqua superficiale, ma la proposta fu rapidamente respinta dalla maggioranza dei pesci, che volevano continuare a nuotare nel mare («Noi siamo il mare!», spalancarono la bocca).</p>
+<p>Infine si accordarono su un compromesso: avrebbero chiesto l’aiuto dei Vogons, i popolari tecnici planetari che avevano anch’essi conosciuto dalle trasmissioni radio terrestri, perché rallentassero la rotazione del loro pianeta fino ad arrestarla del tutto. Prostetnic Vogon Jeltz accettò l’incarico. Le cose gialle di un’enormità impossibile si misero all’opera; i pesci riformatori furono presto lieti di vedere il mare ritirarsi, e la tanto attesa terraferma apparve lungo l’anello del Rim. Essa continuò a estendersi finché la rotazione del pianeta non si arrestò completamente. (La rotazione fu rallentata adiabaticamente, sicché la posizione dell’oceano poté sempre adattarsi alla velocità angolare di rotazione del momento, senza perturbazioni di rilievo.)</p>
+<p>a) Il compito dei partecipanti al concorso Ortvay è semplice: calcolare e rappresentare graficamente la proporzione di superficie emersa e la massima profondità del mare durante il processo di decelerazione, in funzione della velocità angolare di rotazione del pianeta. Si diano valori numerici precisi, con calcoli giustificati e sufficientemente dettagliati. (Si assuma che la massa dell’acqua marina sia trascurabile rispetto alla massa della roccia.)</p>
+<p>La gioia dei pesci che si preparavano a sbarcare si mutò tuttavia presto in dolore, poiché l’anello di terraferma fu invaso da turisti Vogons dediti alla pesca, che si divertivano in particolare a catturare i pesci che nuotavano lungo la costa, entusiasti di diventare anfibi. Quando glielo fecero presente, Prostetnic Vogon Jeltz scrollò quella parte del corpo che si potrebbe chiamare spalle: «Non desiderate la terra asciutta? Ora possiamo aiutarvi ad arrivarci.»</p>
+<p>I pesci decisero infine di annullare il contratto e di chiedere che la rotazione del pianeta fosse di nuovo ripristinata. Prostetnic Vogon Jeltz annuì dopo il consueto trambusto, e le cose gialle automatizzate cominciarono ad accelerare la rotazione del pianeta. Ma non si fermarono neppure quando il mare raggiunse di nuovo il Rim. I Vogons lasciarono indietro le cose gialle di un’enormità impossibile, e i pesci non avevano accesso al sistema di controllo della flotta di costruzione. Poi, un bel giorno…</p>
+<p>b) Il resoconto frammentario degli eventi in corso, disponibile nella Galactic Library, si interrompe qui. I partecipanti al concorso Ortvay possono tuttavia proseguire i calcoli precedenti e ricostruire gli eventi successivi, sostenendo l’improbabile racconto con valori numerici precisi.</p>
+<p>(Gyula Dávid)</p>
+<p><strong>Topic:</strong> <a href="../topics/rotational-dynamics" class="internal internal-link alias" data-slug="topics/rotational-dynamics">Dinamica rotazionale</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/cylinder-(object)" class="internal internal-link alias" data-slug="objects/cylinder-(object)">Cilindro</a>, <a href="../objects/planet-(object)" class="internal internal-link alias" data-slug="objects/planet-(object)">Pianeta</a>, <a href="../objects/disk-(object)" class="internal internal-link alias" data-slug="objects/disk-(object)">Disco</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=5" class="external external-link">Testo (PDF) — p.5<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q15" data-atom="q15" data-title="Ortvay 2026 — Problem 15" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Fisica Moderna,topic/modern-quantum-physics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="15">
+<li>The Hamiltonian of a mechanical system with one degree of freedom is the following:
+H(q, p) = A tan (α p2 + β q2)
+(α p2 + β q2)12 ,
+where A, α, and β are real parameters.
+Derive the canonical equations of motion and solve them analytically. Sketch the phase space
+of the system, plot the trajectories. Find the fixpoints and study their stability. Discuss the
+solutions according to the values of the parameters.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Modern-Quantum Physics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=6" class="external external-link">Testo (PDF) — p.6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="15">
+<li>L’hamiltoniana di un sistema meccanico a un grado di libertà è la seguente:
+H(q, p) = A tan (α p2 + β q2)
+(α p2 + β q2)12 ,
+dove A, α e β sono parametri reali.
+Si ricavino le equazioni canoniche del moto e si risolvano analiticamente. Si schizzi lo spazio delle fasi del sistema e si traccino le traiettorie. Si determinino i punti fissi e se ne studi la stabilità. Si discutano le soluzioni secondo i valori dei parametri.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Fisica quantistica</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=6" class="external external-link">Testo (PDF) — p.6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q16" data-atom="q16" data-title="Ortvay 2026 — Problem 16" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/wire,object/coil,object/inductor"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="16">
+<li>On a plastic torus of major radius R and a rectangular cross-section of side lengths a and b,
+we coil N turns of a copper wire, realizing a toroidal inductor (b ≪R, a). A circular conductor
+of radius r is placed concentrically and coaxially with the coil, as seen in the top-view and
+side-view figures below (r &lt; R −a/2, b ≪R −a/2 −r).
+N
+R
+a
+b
+r
+Calculate the mutual inductance of the system. How does this quantity depend on the geometric
+parameters R, a, and r, and on the exact shape of the copper wire?
+(Róbert Németh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Diagrammatic Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/wire-(object)" class="internal internal-link alias" data-slug="objects/wire-(object)">Wire</a>, <a href="../objects/coil-(object)" class="internal internal-link alias" data-slug="objects/coil-(object)">Coil</a>, <a href="../objects/inductor-(object)" class="internal internal-link alias" data-slug="objects/inductor-(object)">Inductor</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=6" class="external external-link">Testo (PDF) — p.6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="16">
+<li>Su un toro di plastica di raggio maggiore R e di sezione rettangolare di lati a e b si avvolgono N spire di filo di rame, realizzando un induttore toroidale (b ≪R, a). Un conduttore circolare di raggio r è posto concentricamente e coassialmente rispetto alla bobina, come si vede nelle figure in vista dall’alto e in vista laterale riportate sotto (r &lt; R −a/2, b ≪R −a/2 −r).
+N
+R
+a
+b
+r
+Calcolare l’induttanza mutua del sistema. In che modo questa grandezza dipende dai parametri geometrici R, a e r e dalla forma esatta del filo di rame?
+(Róbert Németh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Ragionamento su figure</a>
+<strong>Objects:</strong> <a href="../objects/wire-(object)" class="internal internal-link alias" data-slug="objects/wire-(object)">Filo</a>, <a href="../objects/coil-(object)" class="internal internal-link alias" data-slug="objects/coil-(object)">Bobina</a>, <a href="../objects/inductor-(object)" class="internal internal-link alias" data-slug="objects/inductor-(object)">Induttore</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=6" class="external external-link">Testo (PDF) — p.6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q17" data-atom="q17" data-title="Ortvay 2026 — Problem 17" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Elettromagnetismo,topic/magnetism,object/wire,object/magnet"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="17">
+<li>A current of magnitude I flows in the circular conductor wire shown in the figure (red curve).
+By how much does the magnitude of the magnetic field B change at the center of the circle
+(at point P) if the unstretchable wire is deformed as shown in the figure (blue curve) while
+remaining in the plane of the original circle? We expect a numerical result accurate to three
+decimal places, with a detailed description of the calculation procedure.
+6
+4
+2
+0
+2
+4
+X
+4
+2
+0
+2
+4
+Y
+P
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/magnetism" class="internal internal-link" data-slug="topics/magnetism">Magnetism</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Diagrammatic Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/wire-(object)" class="internal internal-link alias" data-slug="objects/wire-(object)">Wire</a>, <a href="../objects/magnet-(object)" class="internal internal-link alias" data-slug="objects/magnet-(object)">Magnet</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=6" class="external external-link">Testo (PDF) — p.6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="17">
+<li>Nel filo conduttore circolare mostrato in figura (curva rossa) scorre una corrente di intensità I. Di quanto varia il modulo del campo magnetico B nel centro della circonferenza (nel punto P) se il filo inestensibile viene deformato come mostrato in figura (curva blu), restando nel piano della circonferenza originaria? Si attende un risultato numerico preciso alla terza cifra decimale, con una descrizione dettagliata del procedimento di calcolo.
+6
+4
+2
+0
+2
+4
+X
+4
+2
+0
+2
+4
+Y
+P
+(József Cserti)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/magnetism" class="internal internal-link alias" data-slug="topics/magnetism">Magnetismo</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Ragionamento su figure</a>
+<strong>Objects:</strong> <a href="../objects/wire-(object)" class="internal internal-link alias" data-slug="objects/wire-(object)">Filo</a>, <a href="../objects/magnet-(object)" class="internal internal-link alias" data-slug="objects/magnet-(object)">Magnete</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=6" class="external external-link">Testo (PDF) — p.6<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q18" data-atom="q18" data-title="Ortvay 2026 — Problem 18" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Elettromagnetismo,topic/magnetism,object/magnet,object/atom"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="18">
+<li>The atoms of a strange molecule are arranged in the vertices of a rigid cube, according to the
+figure. Each atom possesses an internal angular momentum of magnitude S, and of continuously
+varying direction (classical spin).
+J
+S
+Between the nearest neighbors, there is a Heisenberg-type interaction, with a uniform ferromagnetic or antiferromagnetic exchange constant J.
+Determine the possible equilibrium
+configurations of the system and analyze their stability.
+(Róbert Németh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/magnetism" class="internal internal-link" data-slug="topics/magnetism">Magnetism</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>, <a href="../methods/torque--and--angular-momentum-analysis-(metodo)" class="internal internal-link alias" data-slug="methods/torque--and--angular-momentum-analysis-(metodo)">Torque &amp; Angular Momentum Analysis</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Diagrammatic Reasoning</a>
+<strong>Objects:</strong> <a href="../objects/magnet-(object)" class="internal internal-link alias" data-slug="objects/magnet-(object)">Magnet</a>, <a href="../objects/atom-(object)" class="internal internal-link alias" data-slug="objects/atom-(object)">Atom</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=7" class="external external-link">Testo (PDF) — p.7<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="18">
+<li>Gli atomi di una strana molecola sono disposti ai vertici di un cubo rigido, secondo la figura. Ciascun atomo possiede un momento angolare interno di modulo S e di direzione variabile con continuità (spin classico).
+J
+S
+Tra i primi vicini vi è un’interazione di tipo Heisenberg, con una costante di scambio J uniforme, ferromagnetica o antiferromagnetica.
+Determinare le possibili configurazioni di equilibrio del sistema e analizzarne la stabilità.
+(Róbert Németh)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/magnetism" class="internal internal-link alias" data-slug="topics/magnetism">Magnetismo</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>, <a href="../methods/torque--and--angular-momentum-analysis-(metodo)" class="internal internal-link alias" data-slug="methods/torque--and--angular-momentum-analysis-(metodo)">Momento torcente e momento angolare</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Ragionamento su figure</a>
+<strong>Objects:</strong> <a href="../objects/magnet-(object)" class="internal internal-link alias" data-slug="objects/magnet-(object)">Magnete</a>, <a href="../objects/atom-(object)" class="internal internal-link alias" data-slug="objects/atom-(object)">Atomo</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=7" class="external external-link">Testo (PDF) — p.7<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q19" data-atom="q19" data-title="Ortvay 2026 — Problem 19" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,object/particle-beam"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="19">
+<li>An infinite mass object is fixed at the origin of an inertial system. The object generates a
+four-scalar field Φ(r) = G/r where G is the scalar charge of the central object and r is the
+(three-)distance from the origin.
+A paralel beam of particles with mass m, scalar charge g and (three-)velocity u arrives from
+infinity.
+Calculate and plot the differential cross section of the scattering process. Discuss the different
+outcomes.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/particle-beam-(object)" class="internal internal-link alias" data-slug="objects/particle-beam-(object)">Particle Beam</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=7" class="external external-link">Testo (PDF) — p.7<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="19">
+<li>Un oggetto di massa infinita è fissato nell’origine di un sistema inerziale. L’oggetto genera un campo quadriscalare Φ(r) = G/r, dove G è la carica scalare dell’oggetto centrale e r è la distanza tridimensionale dall’origine.
+Un fascio parallelo di particelle di massa m, carica scalare g e velocità tridimensionale u giunge dall’infinito.
+Calcolare e rappresentare graficamente la sezione d’urto differenziale del processo di diffusione. Discutere i diversi esiti.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/particle-beam-(object)" class="internal internal-link alias" data-slug="objects/particle-beam-(object)">Fascio di particelle</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=7" class="external external-link">Testo (PDF) — p.7<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q20" data-atom="q20" data-title="Ortvay 2026 — Problem 20" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics,topic/conservation-of-momentum,object/gas,object/electron,object/magnet"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="20">
+<li>The dynamics of an anisotropic two-dimensional electron gas is described by two effective mass
+parameters, Mx and My. The one-particle Hamiltonian of the system is
+ˆH =
+ˆp2
+x
+2Mx</li>
+</ol>
+<ul>
+<li></li>
+</ul>
+<p>ˆp2
+y
+2My
+,
+where ˆpx and ˆpy are components of the momentum operator. Our goal is to determine these
+mass parameters in a thought experiment. To this end, we apply a homogeneous magnetic
+field of flux density B perpendicularly to the system. Following this, there is only a single
+operation we can perform, but we can repeat it an arbitrary number of times and at arbitrary
+intervals: the measurement of the angular momentum component ˆLz = ˆxˆpy −ˆyˆpx. Is it possible
+to determine Mx and My in this manner? If so, give an example of a suitable measurement
+protocol. If not, justify why not.
+(Róbert Németh)</p>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>, <a href="../topics/conservation-of-momentum" class="internal internal-link alias" data-slug="topics/conservation-of-momentum">Conservation of Momentum</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>, <a href="../methods/torque--and--angular-momentum-analysis-(metodo)" class="internal internal-link alias" data-slug="methods/torque--and--angular-momentum-analysis-(metodo)">Torque &amp; Angular Momentum Analysis</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Experimental Data Analysis</a>
+<strong>Objects:</strong> <a href="../objects/gas-(object)" class="internal internal-link alias" data-slug="objects/gas-(object)">Gas</a>, <a href="../objects/electron-(object)" class="internal internal-link alias" data-slug="objects/electron-(object)">Electron</a>, <a href="../objects/magnet-(object)" class="internal internal-link alias" data-slug="objects/magnet-(object)">Magnet</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=7" class="external external-link">Testo (PDF) — p.7<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="20">
+<li>La dinamica di un gas di elettroni bidimensionale anisotropo è descritta da due parametri di massa efficace, Mx e My. L’hamiltoniana di singola particella del sistema è
+ˆH =
+ˆp2
+x
+2Mx</li>
+</ol>
+<ul>
+<li></li>
+</ul>
+<p>ˆp2
+y
+2My
+,
+dove ˆpx e ˆpy sono le componenti dell’operatore impulso. Si vuole determinare questi parametri di massa in un esperimento mentale. A tale scopo si applica un campo magnetico omogeneo di densità di flusso B perpendicolarmente al sistema. In seguito si dispone di una sola operazione, ripetibile però un numero arbitrario di volte e a intervalli arbitrari: la misura della componente del momento angolare ˆLz = ˆxˆpy −ˆyˆpx. È possibile determinare Mx e My in questo modo? In caso affermativo, si dia un esempio di protocollo di misura adeguato. In caso negativo, si giustifichi perché non lo è.
+(Róbert Németh)</p>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>, <a href="../topics/conservation-of-momentum" class="internal internal-link alias" data-slug="topics/conservation-of-momentum">Conservazione della quantità di moto</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>, <a href="../methods/torque--and--angular-momentum-analysis-(metodo)" class="internal internal-link alias" data-slug="methods/torque--and--angular-momentum-analysis-(metodo)">Momento torcente e momento angolare</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Analisi di dati sperimentali</a>
+<strong>Objects:</strong> <a href="../objects/gas-(object)" class="internal internal-link alias" data-slug="objects/gas-(object)">Gas</a>, <a href="../objects/electron-(object)" class="internal internal-link alias" data-slug="objects/electron-(object)">Elettrone</a>, <a href="../objects/magnet-(object)" class="internal internal-link alias" data-slug="objects/magnet-(object)">Magnete</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=7" class="external external-link">Testo (PDF) — p.7<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q21" data-atom="q21" data-title="Ortvay 2026 — Problem 21" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Termodinamica,topic/thermodynamics,object/gas"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="21">
+<li>Let us examine the phase transition of a two-dimensional classical interacting gas in a simulation. For the simulation, we can use the following GitHub repository:
+<a href="https://github.com/veszeli/hamiltonian_gas_dynamics_and_statistics" class="external external-link">https://github.com/veszeli/hamiltonian_gas_dynamics_and_statistics<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>.
+The M2Interaction class in the gas_interaction.py file describes an interaction potential
+that includes an attractive term, making it suitable for modeling a condensed phase system as
+well.
+Upair(ri, rj) =
+
+
+
+
+
+
+
+
+
+
+
+umax + kdown d
+| d &lt; d1
+umin + kup (d −d1)
+| d1 &lt; d &lt; d2
+0
+| d2 &lt; d
+with d = ∥ri −rj∥, kdown = umin−umax
+d1
+and kup = −umin
+d2−d1
+Choose the system parameters so that a phase transition is possible, and modify the simulation
+so that this event can be observed.
+At the given parameters, at what temperature will this occur? How would you construct a
+phase diagram for this system?
+Treat the task as an experiment for which a report must be written. No code needs to be submitted; just describe the principles on which you modified or supplemented the code. Prepare
+informative figures for the main results.
+(Máté Tibor Veszeli)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/thermodynamics" class="internal internal-link" data-slug="topics/thermodynamics">Thermodynamics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Diagrammatic Reasoning</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Experimental Data Analysis</a>
+<strong>Objects:</strong> <a href="../objects/gas-(object)" class="internal internal-link alias" data-slug="objects/gas-(object)">Gas</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=8" class="external external-link">Testo (PDF) — p.8<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="21">
+<li>Si esamini, in una simulazione, la transizione di fase di un gas classico interagente bidimensionale. Per la simulazione si può utilizzare il seguente archivio GitHub:
+<a href="https://github.com/veszeli/hamiltonian_gas_dynamics_and_statistics" class="external external-link">https://github.com/veszeli/hamiltonian_gas_dynamics_and_statistics<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a>.
+La classe M2Interaction nel file gas_interaction.py descrive un potenziale di interazione che include un termine attrattivo e risulta quindi adatta anche a modellizzare un sistema in fase condensata.
+Upair(ri, rj) =
+
+
+
+
+
+
+
+
+
+
+
+umax + kdown d
+| d &lt; d1
+umin + kup (d −d1)
+| d1 &lt; d &lt; d2
+0
+| d2 &lt; d
+con d = ∥ri −rj∥, kdown = umin−umax
+d1
+e kup = −umin
+d2−d1
+Si scelgano i parametri del sistema in modo che una transizione di fase sia possibile e si modifichi la simulazione così che tale evento possa essere osservato.
+Per i parametri dati, a quale temperatura ciò avverrà? Come si costruirebbe un diagramma di fase per questo sistema?
+Si tratti il compito come un esperimento per il quale va redatta una relazione. Non occorre consegnare alcun codice; si descrivano soltanto i principi in base ai quali il codice è stato modificato o integrato. Si preparino figure informative per i risultati principali.
+(Máté Tibor Veszeli)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/thermodynamics" class="internal internal-link alias" data-slug="topics/thermodynamics">Termodinamica</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>, <a href="../skills/diagrammatic-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/diagrammatic-reasoning-(competenza)">Ragionamento su figure</a>, <a href="../skills/experimental-data-analysis-(competenza)" class="internal internal-link alias" data-slug="skills/experimental-data-analysis-(competenza)">Analisi di dati sperimentali</a>
+<strong>Objects:</strong> <a href="../objects/gas-(object)" class="internal internal-link alias" data-slug="objects/gas-(object)">Gas</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=8" class="external external-link">Testo (PDF) — p.8<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q22" data-atom="q22" data-title="Ortvay 2026 — Problem 22" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Meccanica,topic/newtonian-mechanics"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="22">
+<li>Study the expansion of the flat (i.e. the space is not curved, k = 0), homogeneous and isotropic
+universe with Robertson–Walker metric, assuming different models of matter. The cosmological constant Λ may be positive, negative or zero.
+a) Let the equation of state be the following: p = αε2 where α is a real (positive or negative)
+coefficient. Derive the relation between the energy density ε and the scale factor a(t).
+Derive the Friedmann equations of the expansion and study qualitatively the different storyboards of the expansion. Assuming Λ = 0 calculate analytically and plot the funcions ε(t) and
+a(t).
+b) Repeat the above considerations using the equation of state p = β√ε where β is a real
+(positive or negative) coefficient.
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=8" class="external external-link">Testo (PDF) — p.8<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="22">
+<li>Studiare l’espansione dell’universo piatto (ossia lo spazio non è curvo, k = 0), omogeneo e isotropo, con metrica di Robertson–Walker, assumendo diversi modelli di materia. La costante cosmologica Λ può essere positiva, negativa o nulla.
+a) Si consideri la seguente equazione di stato: p = αε2, dove α è un coefficiente reale (positivo o negativo). Determinare la relazione tra la densità di energia ε e il fattore di scala a(t). Determinare le equazioni di Friedmann dell’espansione e studiare qualitativamente i diversi scenari dell’espansione. Assumendo Λ = 0, calcolare analiticamente e rappresentare graficamente le funzioni ε(t) e a(t).
+b) Ripetere le considerazioni precedenti usando l’equazione di stato p = β√ε, dove β è un coefficiente reale (positivo o negativo).
+(Gyula Dávid)</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=8" class="external external-link">Testo (PDF) — p.8<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q23" data-atom="q23" data-title="Ortvay 2026 — Problem 23" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Fisica Moderna,topic/modern-quantum-physics,object/electron"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="23">
+<li>Consider the single-site (or zero-hopping) limit of the Hubbard model, i.e., when the electrons in
+the lattice cannot jump to neighboring sites, in the path integral formalism. The Hamiltonian
+of the full system is simply the sum of the independent, single-site Hamiltonians. One such
+Hamiltonian is
+H = Un↓n↑−µ(n↓+ n↑) ,
+with U > 0, and with spin σ = ↓or ↑number operator nσ = c†
+σcσ. The electron creation and
+annihilation operators are respectively cσ and c†
+σ. The fermionic coherent state for spin ↓/ ↑
+electrons described by Grassmann numbers ψ = (ψ↓, ψ↑) is
+|ψ⟩≡|ψ↓, ψ↑⟩= e−P
+σ ψσc†
+σ|0, 0⟩,
+with vacuum state |0, 0⟩≡|0⟩.
+Consider the matrix element corresponding to some small imaginary time step ∆τ
+e−ψ∗ψ⟨ψ|e−∆τH|ψ′⟩.
+Expand the matrix element in ∆τ. Collect for each order what terms appear and what terms
+vanish due to the anticommuting nature of Grassmann numbers. Insert the identity
+1 =
+r
+∆τ
+2πU
+Z ∞
+−∞
+dφ exp</li>
+</ol>
+<p>−∆τ
+2U
+φ −iU(ψ∗e∆τµψ′)
+2
+—
+into the matrix element and cancel out one of the terms that is quartic in the fermion fields.
+Consequently, the dynamical auxiliary field φ will appear, alongside with the coupling ∝φψ∗ψ′.
+Are there any more fourth-order terms left? If so, justify why they can be neglected still if
+∆τ →0.
+Show that the matrix element can be recast into the form
+r
+∆τ
+2πU
+Z ∞
+−∞
+dφ e−∆τφ2/(2U) exp</p>
+<p>ψ∗e∆τ(µ+iφ+U/2)+O(∆τ 3/2)ψ′
+—
+.
+Then, dropping the O(∆τ 3/2) term, write down the single-site partition function as a path
+integral over fields φ, ψ, ψ∗. For now keep ∆τ finite, and write it as ∆τ = β/N. For finite N,
+carry out the integral over the fermionic fields exactly.
+At this point the finite-N effective action SN
+eff[{φ}N
+k=1] depends only on the auxiliary field φ.
+Take the N →∞limit, then write the auxiliary field φ(τ) as a Matsubara sum. Determine
+which Matsubara modes contribute from the fermionic part of the action, and which modes give
+only a Gaussian (free) term. At this point the partition function is reduced to a one-dimensional
+integral. Evaluate this integral exactly.
+(Dávid Pesznyák)</p>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Modern-Quantum Physics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>, <a href="../methods/gauss's-law-(metodo)" class="internal internal-link alias" data-slug="methods/gauss's-law-(metodo)">Gauss’s Law</a>, <a href="../methods/statistical-averaging-(metodo)" class="internal internal-link alias" data-slug="methods/statistical-averaging-(metodo)">Statistical Averaging</a>, <a href="../methods/calculus-integration-(metodo)" class="internal internal-link alias" data-slug="methods/calculus-integration-(metodo)">Calculus-Integration</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/electron-(object)" class="internal internal-link alias" data-slug="objects/electron-(object)">Electron</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=9" class="external external-link">Testo (PDF) — p.9<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="23">
+<li>Si consideri il limite a sito singolo (o a salto nullo) del modello di Hubbard, ossia il caso in cui gli elettroni nel reticolo non possono saltare sui siti vicini, nel formalismo dell’integrale sui cammini. L’hamiltoniana del sistema completo è semplicemente la somma delle hamiltoniane indipendenti di sito singolo. Una tale hamiltoniana è
+H = Un↓n↑−µ(n↓+ n↑) ,
+con U > 0 e con l’operatore numero di spin σ = ↓ o ↑, nσ = c†σcσ. Gli operatori di creazione e di annichilazione degli elettroni sono rispettivamente cσ e c†σ. Lo stato coerente fermionico per gli elettroni di spin ↓/↑, descritto dai numeri di Grassmann ψ = (ψ↓, ψ↑), è
+|ψ⟩≡|ψ↓, ψ↑⟩= e−Pσ ψσc†σ|0, 0⟩,
+con stato di vuoto |0, 0⟩≡|0⟩.
+Si consideri l’elemento di matrice corrispondente a un piccolo passo di tempo immaginario ∆τ
+e−ψ∗ψ⟨ψ|e−∆τH|ψ′⟩.
+Sviluppare l’elemento di matrice in ∆τ. Raccogliere, per ciascun ordine, quali termini compaiono e quali termini si annullano a causa della natura anticommutante dei numeri di Grassmann. Inserire l’identità
+1 =
+r
+∆τ
+2πU
+Z ∞
+−∞
+dφ exp</li>
+</ol>
+<p>−∆τ
+2U
+φ −iU(ψ∗e∆τµψ′)
+2
+—
+nell’elemento di matrice e cancellare uno dei termini che è quartico nei campi fermionici. Di conseguenza comparirà il campo ausiliario dinamico φ, insieme all’accoppiamento ∝φψ∗ψ′. Restano altri termini del quarto ordine? In caso affermativo, giustificare perché possano ancora essere trascurati se ∆τ →0.
+Dimostrare che l’elemento di matrice può essere riscritto nella forma
+r
+∆τ
+2πU
+Z ∞
+−∞
+dφ e−∆τφ2/(2U) exp</p>
+<p>ψ∗e∆τ(µ+iφ+U/2)+O(∆τ 3/2)ψ′
+—
+.
+Quindi, trascurando il termine O(∆τ 3/2), scrivere la funzione di partizione di sito singolo come integrale sui cammini sui campi φ, ψ, ψ∗. Per ora si mantenga ∆τ finito e lo si scriva come ∆τ = β/N. Per N finito, calcolare esattamente l’integrale sui campi fermionici.
+A questo punto l’azione efficace a N finito SN
+eff[{φ}N
+k=1] dipende soltanto dal campo ausiliario φ.
+Prendere il limite N →∞, quindi scrivere il campo ausiliario φ(τ) come somma di Matsubara. Determinare quali modi di Matsubara contribuiscono dalla parte fermionica dell’azione e quali modi danno soltanto un termine gaussiano (libero). A questo punto la funzione di partizione è ridotta a un integrale unidimensionale. Calcolare esattamente questo integrale.
+(Dávid Pesznyák)</p>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Fisica quantistica</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>, <a href="../methods/gauss's-law-(metodo)" class="internal internal-link alias" data-slug="methods/gauss's-law-(metodo)">Legge di Gauss</a>, <a href="../methods/statistical-averaging-(metodo)" class="internal internal-link alias" data-slug="methods/statistical-averaging-(metodo)">Media statistica</a>, <a href="../methods/calculus-integration-(metodo)" class="internal internal-link alias" data-slug="methods/calculus-integration-(metodo)">Integrazione</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/electron-(object)" class="internal internal-link alias" data-slug="objects/electron-(object)">Elettrone</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=9" class="external external-link">Testo (PDF) — p.9<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<p><span class="atom-split" id="q24" data-atom="q24" data-title="Ortvay 2026 — Problem 24" data-tags="kg/prova,paese/Hungary,comp/Ortvay,cluster/Fisica Moderna,topic/modern-quantum-physics,topic/newtonian-mechanics,object/star,object/ball"></span></p>
+<div class="qlang-switch" data-default="en"></div>
+<ol start="24">
+<li>Dr. Absoluto Zero, the Hereditary President of the small but rightly forgotten equatorial country of Gummy Coast (Father of the Fatherland, Protector of Orphans and Widows, Guardian
+of the Rubber Palms, etc.), sent his scouts to the neighboring empires. Their task was to gather
+information about the research they conduct that might have an impact on Gummy Coast’s
+national security. Based on the reports, it turned out that for some time now, they had been
+trying to achieve Quantum Supremacy everywhere, although opinions differed as to whether
+this Quantum Supremacy, if achieved, would be truly practical. After serious consideration,
+the dictator summoned his Chief Court Physicist and told to him:
+“We cannot allow our beloved Republic to fall behind the neighboring empires! It is very
+important that we also urgently achieve Quantum Supremacy. But we must not achieve some
+useless Quantum Supremacy! Our Quantum Supremacy must be useful and hit hard! You
+know what? Specifically hit hard! (Here he looked up sideways.) Let’s create the Quantum
+Cannonball of Gummy Coast!”
+Dr. Ali Tudde Mynek nodded frowning. Some obvious technical difficulties, such as decoherence
+and the public procurement administrative difficulties flashed through his mind, and he was
+trying to push them away when the President—excited by his own genie—continued:
+“And the Quantum Cannonball should be faster! Reach its target faster than a regular cannonball! That would be a truly useful Superiority!” he said, and His Absoluteness stormed off.
+The physicist walked back to the Rubber Physics Research Institute with concern, and that
+same day he called an old acquaintance who worked at IBM (International Ballistics of Matter).
+After a long conversation, they agreed that it might be worth a feasibility study and a prototype
+development tender. This would also buy them time, and then… They specified the goals to
+be achieved in the tender to be announced:
+“Quantum Cannonball, marching towards Quantum Supremacy! Prepare a one-dimensional
+single-particle state (denote the position variable by x) whose support is the interval [0, a].
+Denote the expectation value of the particle’s momentum by p. Calculate how long it would take
+a reference (same mass, same momentum, also performing one-dimensional motion) classical
+cannonball to reach the target located at 10 a, and denote this time by T. To avoid any questions
+about whether the Quantum Cannonball is really faster than the reference cannonball, when
+calculating T, let us start the classical cannonball from the point with coordinate a. The goal
+for the Quantum Cannonball is to reach the target sooner than T. That is, the probability that
+the Quantum Cannonball launched at time 0 will be located to the right of the target point
+(x > 10 a) after exactly T time should be maximal.”
+Ali Tudde Mynek then considered why he should do the calculations himself. Therefore, he
+forwarded the call for applications to the participants of the Ortvay competition, asking them
+to put a feasibility study on the table.
+The prototypes will be presented at Round Square next to the University of Science and
+Technology, named after Dr. Absoluto Zero, in the presence of the dictator sometime during
+the year. Due to urgency, decoherence will not be addressed in the preliminary solution of
+the task. However, we request the studies to be submitted within 10 days. The study should
+only include the shape of the wave function of the Quantum Cannonball and how the applicant
+arrived at its result.
+Given the high national security importance of the task, we accept
+theoretical considerations, approximations and numerical calculations as well.
+(Győző Egri)
+(Győző Egri)
+\end{document}</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Modern-Quantum Physics</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Newtonian Mechanics</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Physical Modeling</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Physical Reasoning</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Mathematical Modeling</a>
+<strong>Objects:</strong> <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Star</a>, <a href="../objects/ball-(object)" class="internal internal-link alias" data-slug="objects/ball-(object)">Ball</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=10" class="external external-link">Testo (PDF) — p.10<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p>
+<div class="qlang-split" data-lang="it"></div>
+<ol start="24">
+<li>Il Dr. Absoluto Zero, Presidente ereditario del piccolo ma giustamente dimenticato paese equatoriale di Gummy Coast (Padre della Patria, Protettore degli Orfani e delle Vedove, Custode delle Palme della Gomma, ecc.), inviò i suoi ricognitori negli imperi vicini. Il loro compito era raccogliere informazioni sulle ricerche che essi conducono e che potrebbero avere ripercussioni sulla sicurezza nazionale di Gummy Coast. Sulla base dei rapporti emerse che, già da qualche tempo, ovunque si cercava di conseguire la Supremazia Quantistica, sebbene i pareri divergessero sul fatto che tale Supremazia Quantistica, una volta raggiunta, sarebbe stata davvero pratica. Dopo attenta riflessione, il dittatore convocò il suo Fisico Capo di Corte e gli disse:
+«Non possiamo permettere che la nostra amata Repubblica resti indietro rispetto agli imperi vicini! È molto importante che anche noi conseguiamo con urgenza la Supremazia Quantistica. Ma non dobbiamo conseguire una qualche Supremazia Quantistica inutile! La nostra Supremazia Quantistica deve essere utile e colpire duro! Sapete che cosa? Colpire duro, in senso proprio! (Qui alzò lo sguardo di sbieco.) Creiamo la Palla di Cannone Quantistica di Gummy Coast!»
+Il Dr. Ali Tudde Mynek annuì accigliato. Alcune evidenti difficoltà tecniche, come la decoerenza e le difficoltà amministrative degli appalti pubblici, gli balenarono nella mente, ed egli cercava di scacciarle quando il Presidente — eccitato dal proprio genio — proseguì:
+«E la Palla di Cannone Quantistica deve essere più veloce! Raggiungere il bersaglio più in fretta di una palla di cannone ordinaria! Quella sarebbe una Superiorità davvero utile!» disse, e Sua Assolutezza si allontanò come una furia.
+Il fisico tornò preoccupato al Rubber Physics Research Institute e, quello stesso giorno, chiamò una vecchia conoscenza che lavorava all’IBM (International Ballistics of Matter). Dopo una lunga conversazione, concordarono che poteva valere la pena uno studio di fattibilità e un bando per lo sviluppo di un prototipo. Ciò avrebbe anche permesso di guadagnare tempo, e poi… Precisarono gli obiettivi da raggiungere nel bando da pubblicare:
+«Palla di Cannone Quantistica, in marcia verso la Supremazia Quantistica! Preparare uno stato unidimensionale di particella singola (si denoti la variabile di posizione con x) il cui supporto sia l’intervallo [0, a]. Si denoti con p il valore di aspettazione della quantità di moto della particella. Calcolare quanto tempo impiegherebbe una palla di cannone classica di riferimento (stessa massa, stessa quantità di moto, anch’essa in moto unidimensionale) per raggiungere il bersaglio situato in 10 a, e si denoti tale tempo con T. Per evitare qualunque questione sul fatto che la Palla di Cannone Quantistica sia davvero più veloce della palla di cannone di riferimento, nel calcolo di T si faccia partire la palla di cannone classica dal punto di coordinata a. L’obiettivo per la Palla di Cannone Quantistica è raggiungere il bersaglio prima di T. Ossia, la probabilità che la Palla di Cannone Quantistica lanciata al tempo 0 si trovi a destra del punto bersaglio (x > 10 a) dopo un tempo esattamente pari a T deve essere massima.»
+Ali Tudde Mynek si chiese allora perché avrebbe dovuto eseguire i calcoli lui stesso. Pertanto inoltrò il bando ai partecipanti del concorso Ortvay, chiedendo loro di presentare uno studio di fattibilità.
+I prototipi saranno presentati a Round Square, accanto alla University of Science and Technology intitolata al Dr. Absoluto Zero, alla presenza del dittatore, in un qualche momento nel corso dell’anno. Per l’urgenza, la decoerenza non sarà affrontata nella soluzione preliminare del problema. Si chiede tuttavia che gli studi siano consegnati entro 10 giorni. Lo studio deve includere soltanto la forma della funzione d’onda della Palla di Cannone Quantistica e il modo in cui il candidato è giunto al proprio risultato.
+Data l’elevata importanza del compito per la sicurezza nazionale, si accettano anche considerazioni teoriche, approssimazioni e calcoli numerici.
+(Győző Egri)
+(Győző Egri)
+\end{document}</li>
+</ol>
+<p><strong>Topic:</strong> <a href="../topics/modern-quantum-physics" class="internal internal-link alias" data-slug="topics/modern-quantum-physics">Fisica quantistica</a>, <a href="../topics/newtonian-mechanics" class="internal internal-link alias" data-slug="topics/newtonian-mechanics">Meccanica newtoniana</a>
+<strong>Metodi:</strong> <a href="../methods/physical-modeling-(metodo)" class="internal internal-link alias" data-slug="methods/physical-modeling-(metodo)">Modellizzazione fisica</a>
+<strong>Competenze:</strong> <a href="../skills/physical-reasoning-(competenza)" class="internal internal-link alias" data-slug="skills/physical-reasoning-(competenza)">Ragionamento fisico</a>, <a href="../skills/mathematical-modeling-(competenza)" class="internal internal-link alias" data-slug="skills/mathematical-modeling-(competenza)">Modellizzazione matematica</a>
+<strong>Objects:</strong> <a href="../objects/star-(object)" class="internal internal-link alias" data-slug="objects/star-(object)">Stella</a>, <a href="../objects/ball-(object)" class="internal internal-link alias" data-slug="objects/ball-(object)">Palla</a>
+<strong>Fonte:</strong> <a href="https://ortvay.elte.hu/2026/E26.pdf#page=10" class="external external-link">Testo (PDF) — p.10<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></p></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Vista grafico</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false,&quot;maxNodes&quot;:220}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="desktop-only"></div></div><footer class><p>Creato con <a href="https://quartz.jzhao.xyz/">Quartz v5.0.0</a> © 2026</p><ul><li><a href="https://github.com/gborghi/raccolta-gare-fisica">GitHub</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">var i='<svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true"><path fill-rule="evenodd" d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 010 1.5h-1.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-1.5a.75.75 0 011.5 0v1.5A1.75 1.75 0 019.25 16h-7.5A1.75 1.75 0 010 14.25v-7.5z"></path><path fill-rule="evenodd" d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0114.25 11h-7.5A1.75 1.75 0 015 9.25v-7.5zm1.75-.25a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25h-7.5z"></path></svg>',s='<svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true"><path fill-rule="evenodd" fill="rgb(63, 185, 80)" d="M13.78 4.22a.75.75 0 010 1.06l-7.25 7.25a.75.75 0 01-1.06 0L2.22 9.28a.75.75 0 011.06-1.06L6 10.94l6.72-6.72a.75.75 0 011.06 0z"></path></svg>',d=()=>{let o=document.getElementsByTagName("pre");for(let n=0;n<o.length;n++){let a=o[n];if(!a)continue;let t=a.getElementsByTagName("code")[0];if(t){let c=(t.dataset.clipboard?JSON.parse(t.dataset.clipboard):t.innerText).replace(/\n\n/g,`
+`),e=document.createElement("button");e.className="clipboard-button",e.type="button",e.innerHTML=i,e.ariaLabel="Copy source";let r=()=>{navigator.clipboard.writeText(c).then(()=>{e.blur(),e.innerHTML=s,setTimeout(()=>{e.innerHTML=i,e.style.borderColor=""},2e3)},l=>console.error(l))};e.addEventListener("click",r),window.addCleanup(()=>e.removeEventListener("click",r)),a.prepend(e)}}};document.addEventListener("nav",d);document.addEventListener("render",d);
+</script><script type="application/javascript" data-persist="true">function c(e){return e.document.body.dataset.slug}var d=e=>`${c(window)}-checkbox-${e}`,l=()=>{document.querySelectorAll("input.checkbox-toggle").forEach((t,s)=>{let n=d(s),o=u=>{let r=u.target?.checked?"true":"false";localStorage.setItem(n,r)};t.addEventListener("change",o),window.addCleanup(()=>t.removeEventListener("change",o)),localStorage.getItem(n)==="true"&&(t.checked=!0)})};document.addEventListener("nav",l);document.addEventListener("render",l);
+</script><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function o(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let c=e.classList.contains("is-collapsed");s.style.gridTemplateRows=c?"0fr":"1fr"}}document.addEventListener("nav",o);document.addEventListener("render",o);
+</script><script type="module" data-persist="true">var C=Object.defineProperty;var b=(s,e,t)=>e in s?C(s,e,{enumerable:!0,configurable:!0,writable:!0,value:t}):s[e]=t;var d=(s,e,t)=>b(s,typeof e!="symbol"?e+"":e,t);function f(s,e){if(!s)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}s?.addEventListener("click",t),window.addCleanup(()=>s?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function y(s){for(;s.firstChild;)s.removeChild(s.firstChild)}var p=class{constructor(e,t){this.container=e;this.content=t;d(this,"isDragging",!1);d(this,"startPan",{x:0,y:0});d(this,"currentPan",{x:0,y:0});d(this,"scale",1);d(this,"MIN_SCALE",.5);d(this,"MAX_SCALE",3);d(this,"cleanups",[]);this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),a=this.onTouchEnd.bind(this),i=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",a),window.addEventListener("resize",i),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",a),()=>window.removeEventListener("resize",i))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,a=t-this.scale;this.currentPan.x-=o*a,this.currentPan.y-=r*a,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},H=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],L;async function M(){let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;L||(L=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs"));let t=L.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let i of e){i.removeAttribute("data-processed");let c=n.get(i);c&&(i.innerHTML=c)}let r=H.reduce((i,c)=>(i[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),i),{}),a=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:a?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let a=e[r],i=a.parentElement,c=i.querySelector(".clipboard-button"),u=i.querySelector(".expand-button"),v=window.getComputedStyle(c),w=c.offsetWidth+parseFloat(v.marginLeft||"0")+parseFloat(v.marginRight||"0");u.style.right=`calc(${w}px + 0.3rem)`,i.prepend(u);let l=i.querySelector("#mermaid-container");if(!l)return;let h=null,g=()=>{let E=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let x=a.querySelector("svg").cloneNode(!0);m.appendChild(x),l.classList.add("active"),E.style.cursor="grab",h=new p(E,m)},T=()=>{l.classList.remove("active"),h?.cleanup(),h=null};u.addEventListener("click",g),f(l,T),window.addCleanup(()=>{h?.cleanup(),u.removeEventListener("click",g)})}}document.addEventListener("nav",M);document.addEventListener("render",M);
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js?v=ed3f1e0fd9" type="module" data-persist="true"></script></html>

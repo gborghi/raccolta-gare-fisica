@@ -21,6 +21,13 @@ node scripts/patch-search-fork.mjs
 node scripts/patch-graph-fork.mjs
 node scripts/patch-tag-links-fork.mjs
 node scripts/rebuild-forks.mjs
+# site-cleanup has already dropped prove from staticgen/quesiti.json. The page
+# counts must match that file, not the pre-cleanup JSON written by preprocess.
+python3 scripts/build-statistiche.py \
+  --subject fisica \
+  --quesiti staticgen/quesiti.json \
+  --content content \
+  --out quartz/static/statistiche.json
 npx quartz build ${CONC:+--concurrency $CONC}
 
 mkdir -p public/static

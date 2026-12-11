@@ -62,7 +62,13 @@ jobs:
           NODE_OPTIONS: --max-old-space-size=12288
           PUBLISH: ${{ github.ref == 'refs/heads/main' && '1' || '0' }}
           OLIFIS_ASSETS_TOKEN: ${{ github.ref == 'refs/heads/main' && secrets.OLIFIS_ASSETS_TOKEN || '' }}
-        run: bash scripts/build-pages.sh
+        run: |
+          if [ ! -x "$RUNNER_TEMP/py/bin/python3" ]; then
+            python3 -m venv "$RUNNER_TEMP/py"
+            "$RUNNER_TEMP/py/bin/pip" install --disable-pip-version-check numpy
+          fi
+          export PATH="$RUNNER_TEMP/py/bin:$PATH"
+          bash scripts/build-pages.sh
       - name: Upload public/ (inspection)
         if: always()
         uses: actions/upload-artifact@v4

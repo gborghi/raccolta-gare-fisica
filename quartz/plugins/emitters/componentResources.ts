@@ -15,6 +15,8 @@ import pagedListScript from "../../components/scripts/pagedList.inline"
 import qlangScript from "../../components/scripts/qlang.inline"
 // @ts-ignore  SPA reader for prove/<stem>: one atom at a time, TOC, prev/next
 import atomRouterScript from "../../components/scripts/atomRouter.inline"
+// @ts-ignore  /statistiche: without this import the panels never enter postscript.js
+import statisticheScript from "../../components/scripts/statistiche.inline"
 import styles from "../../styles/custom.scss"
 import popoverStyle from "../../components/styles/popover.scss"
 import { BuildCtx } from "../../util/ctx"
@@ -281,6 +283,9 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   // no-ops or processes an atom that's about to be detached), and atomRouter's
   // own "atomrender" event re-pokes qlang correctly once the pane is live.
   componentResources.afterDOMLoaded.push(atomRouterScript)
+  // /statistiche: the loader only runs if this file is emitted into postscript.js.
+  // Must be before the SPA router, so its "nav" listener exists before the first dispatch.
+  componentResources.afterDOMLoaded.push(statisticheScript)
   // per-site i18n: rename the graph panel title "Vista grafico" -> "Vista grafo"
   componentResources.afterDOMLoaded.push(`
     document.addEventListener("nav", () => {

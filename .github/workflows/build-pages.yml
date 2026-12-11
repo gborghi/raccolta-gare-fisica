@@ -48,7 +48,11 @@ jobs:
         env:
           PREPROCESS_VAULT: ${{ github.workspace }}/olifis/raccolte gare di Fisica/Knowledge Graph
           NODE_OPTIONS: --max-old-space-size=4096
-        run: node preprocess.mjs
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install --disable-pip-version-check numpy
+          export PATH="$RUNNER_TEMP/py/bin:$PATH"
+          node preprocess.mjs
       - name: git identity
         run: |
           git config user.name "github-actions[bot]"

@@ -9,6 +9,7 @@ import { nfc, nfcIndex } from "./scripts/vault-paths.mjs"
 import { lookupStem as lookupStemRaw } from "./scripts/concept-lookup.mjs"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
+import { execFile } from "node:child_process"
 import matter from "gray-matter"
 import { stripLocalPdfLinks } from "./scripts/pdf-links.mjs"
 import { fixOptionBold, fixBoldSpacing, fixInlineTag } from "./scripts/bold-labels.mjs"
@@ -1135,6 +1136,35 @@ Conteggi sugli aggregatori già nel sito. Il filtro di paese, gara e anni sta ne
 <div id="statistiche"></div>
 `
   await fs.writeFile(path.join(CONTENT, "statistiche.md"), statistiche)
+  // Counts come from quesiti.json, not from a hand-written JSON. Quartz copies
+  // quartz/static/ into public/static/; a file dropped only in public/ is wiped.
+  const statOut = path.join(ROOT, "quartz", "static", "statistiche.json")
+  await fs.mkdir(path.dirname(statOut), { recursive: true })
+  await new Promise((res, rej) =>
+    execFile(
+      "python3",
+      [
+        path.join(ROOT, "scripts", "build-statistiche.py"),
+        "--subject",
+        "fisica",
+        "--quesiti",
+        STATIC_JSON,
+        "--content",
+        CONTENT,
+        "--out",
+        statOut,
+      ],
+      { timeout: 300000 },
+      (e, out, err) => {
+        if (e) {
+          rej(new Error(`build-statistiche: ${(err || e.message || "").trim()}`))
+          return
+        }
+        if (out && out.trim()) console.log(out.trim())
+        res()
+      },
+    ),
+  )
 
   console.log(`md written ${mdWritten}, assets copied ${assetsCopied}, indexed ${quesiti.length} quesiti, paginated ${pagedLists} concept lists, merged ${sibStats.merged} translation siblings (skipped: ${sibStats.sameLang} same-lang, ${sibStats.dupes} duplicate-lang, ${sibStats.noLang} no-lang)`)
   console.log(`translation back-links [[<translation_of>]] dropped: ${sibStats.backlinkBlocks} blocks, ${sibStats.backlinkLines} lines (${sibStats.backlinkNew} blocks changed vs the trailing-only rule)`)

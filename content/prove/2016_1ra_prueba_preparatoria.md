@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2016: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="2016_1ra_prueba_preparatoria"></div>
 

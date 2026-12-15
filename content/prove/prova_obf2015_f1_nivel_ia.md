@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2015: 1 quesito (Brasile). Argomenti principali: Conservation of Energy,
+  Fluid Mechanics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="prova_obf2015_f1_nivel_ia"></div>
 

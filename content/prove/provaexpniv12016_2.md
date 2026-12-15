@@ -19,6 +19,9 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2016 · Livello 1 · Sperimentale
+description: >-
+  Brasile 2016 · Livello 1 · Sperimentale: 16 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

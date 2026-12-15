@@ -3,6 +3,9 @@ title: OII 2003 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2003 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Rotational Dynamics, Astrophysics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="naz03t"></div>
 

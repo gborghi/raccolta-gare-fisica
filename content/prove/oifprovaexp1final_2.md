@@ -18,6 +18,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2016 · OIF Sperimentale 1
+description: 'Brasile 2016 · OIF Sperimentale 1: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

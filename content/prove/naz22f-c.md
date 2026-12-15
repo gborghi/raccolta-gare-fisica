@@ -3,6 +3,9 @@ title: OII 2022 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2022 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Oscillations & Waves, Electrostatics.
 ---
 <div class="atom-reader" data-prova="naz22f-c"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2012 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Thermodynamics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="ipho12t_problems_ita"></div>
 

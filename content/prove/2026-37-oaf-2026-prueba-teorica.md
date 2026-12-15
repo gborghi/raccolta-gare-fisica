@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2026: 3 quesiti. Argomenti principali: Astrophysics, Electrostatics,
+  Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2026-37-oaf-2026-prueba-teorica"></div>
 

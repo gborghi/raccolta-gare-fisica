@@ -3,6 +3,9 @@ title: INJSO 2013
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2013: 75 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="injso2013-q"></div>
 

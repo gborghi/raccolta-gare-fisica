@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2019: 1 quesito. Argomenti principali: Gravitation, Magnetism,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="examen2019"></div>
 

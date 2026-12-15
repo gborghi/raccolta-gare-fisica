@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina · Quaderno di meccanica: 40 quesiti (allenamento). Argomenti
+  principali: Newtonian Mechanics, Conservation of Energy, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_mecanica"></div>
 

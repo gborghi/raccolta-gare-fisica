@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Elettromagnetismo
+description: >-
+  BPhO 2005 Locale Round 1: 9 quesiti (UK). Argomenti principali: Newtonian
+  Mechanics, Circuits, Gravitation.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2005_qp"></div>
 

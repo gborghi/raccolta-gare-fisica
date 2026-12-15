@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2023 — Invitational Theory: 3 quesiti (International, Internazionale).
+  Argomenti principali: Electrostatics, Fluid Mechanics, Gravitation.
 ---
 <div class="atom-reader" data-prova="opho_2023_invitational_theory"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/hong-kong
   - comp/HKPhO
+description: >-
+  HKPhO 2014: 25 quesiti (Hong Kong, Nazionale). Argomenti principali: Newtonian
+  Mechanics, Gravitation, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="hkpho_2014"></div>
 

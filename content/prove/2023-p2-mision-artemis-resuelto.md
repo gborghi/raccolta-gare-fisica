@@ -19,6 +19,9 @@ tags:
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
 title: Spagna 2023 · Problema 2 Mision Artemis · Soluzioni
+description: >-
+  Spagna 2023 · Problema 2 Mision Artemis · Soluzioni: 1 quesito della Raccolta
+  Gare di Fisica.
 ---
 
 

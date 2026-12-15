@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2014: 14 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2014-asoe-physics-exam"></div>
 

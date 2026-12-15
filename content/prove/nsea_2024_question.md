@@ -3,6 +3,9 @@ title: NSEA 2024
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  NSEA 2024: 60 quesiti (India). Argomenti principali: Astrophysics,
+  Mathematics, Gravitation.
 ---
 <div class="atom-reader" data-prova="nsea_2024_question"></div>
 

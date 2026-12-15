@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2005 — Sperimentale: 4 quesiti (International, Internazionale). Argomenti
+  principali: Circuits, Modern-Quantum Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="problema-sperimentale"></div>
 

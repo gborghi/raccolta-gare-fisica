@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2006 — Teorica — Problema 2: 1 quesito (International, Internazionale).
+  Argomenti principali: Geometric Optics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="ipho-37.th2_final_ita"></div>
 

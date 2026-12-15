@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2015 USAPhO-2015-Solutions.pdf
 title: USAPhO 2015 · Soluzioni
+description: >-
+  USAPhO 2015 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2011; USAPhO 2017.
 ---
 
 

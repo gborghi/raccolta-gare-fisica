@@ -3,6 +3,9 @@ title: OII 1995 1° Livello Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1995 1° Livello Quiz: 41 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Oscillations & Waves, Circuits.
 ---
 <div class="atom-reader" data-prova="loc95-(2-files-merged)"></div>
 

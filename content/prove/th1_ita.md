@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2014 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="th1_ita"></div>
 

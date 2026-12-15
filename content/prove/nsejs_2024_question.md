@@ -3,6 +3,9 @@ title: NSEJS 2024
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  NSEJS 2024: 60 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="nsejs_2024_question"></div>
 

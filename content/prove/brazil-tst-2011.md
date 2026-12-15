@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Brazil 2011: 3 quesiti (Russia). Argomenti principali: Conservation of
+  Momentum, Electrostatics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="brazil-tst-2011"></div>
 

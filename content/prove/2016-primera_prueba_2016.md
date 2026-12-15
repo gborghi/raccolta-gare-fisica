@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: >-
+  Spagna 2016: 3 quesiti. Argomenti principali: Astrophysics, Conservation of
+  Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2016-primera_prueba_2016"></div>
 

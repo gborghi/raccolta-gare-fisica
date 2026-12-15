@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/sperim/naz22spe/FOGLIO RISPOSTE 2022 versione del
 title: OII Nazionale Sperimentale · Foglio risposte · Soluzioni
+description: >-
+  OII Nazionale Sperimentale · Foglio risposte · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a OII Nazionale
+  Sperimentale (FOGLIO RISPOSTE 2022 versione del 10-04-22 (soluzioni)).
 ---
 
 

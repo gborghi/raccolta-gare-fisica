@@ -3,6 +3,9 @@ title: OII 2001 Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2001 Nazionale Sperimentale: 5 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="naz01sp"></div>
 

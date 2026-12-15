@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Canada/all/2019 cap-2019-solutions-protected.pdf
 title: CAP 2019 · Soluzioni
+description: >-
+  CAP 2019 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a CAP 2019.
 ---
 
 

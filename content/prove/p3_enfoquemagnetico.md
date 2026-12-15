@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Elettromagnetismo
+description: >-
+  Spagna · Prova 3 · Focalizzazione magnetica: 6 quesiti. Argomenti principali:
+  Magnetism, Newtonian Mechanics, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="p3_enfoquemagnetico"></div>
 

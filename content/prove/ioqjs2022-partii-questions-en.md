@@ -3,6 +3,9 @@ title: IOQJS 2022 (Part II)
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  IOQJS 2022 (Part II): 19 quesiti (India). Argomenti principali: Biology,
+  Chemistry, Earth & Environmental Science.
 ---
 <div class="atom-reader" data-prova="ioqjs2022-partii-questions-en"></div>
 

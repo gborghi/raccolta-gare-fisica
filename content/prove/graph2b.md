@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2000 Internazionale Teorica: 1 quesito (International). Argomenti
+  principali: Modern-Quantum Physics, Thermodynamics — pagina graph2b.
 ---
 <div class="atom-reader" data-prova="graph2b"></div>
 

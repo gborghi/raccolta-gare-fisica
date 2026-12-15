@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2018 — Teorica: 1 quesito (International, Internazionale). Argomenti
+  principali: Magnetism, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="eupho18-th-ita"></div>
 

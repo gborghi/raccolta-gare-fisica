@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Nordic-Baltic 2024: 10 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="nbpho_2024_problems_v1.0"></div>
 

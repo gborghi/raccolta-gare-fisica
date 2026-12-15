@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Sperimentale — Q2 FR: 11 quesiti (International, Internazionale).
+  Argomenti principali: Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="ipho16---experiment-q2-fr---italiano"></div>
 

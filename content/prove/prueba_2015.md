@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2015: 6 quesiti. Argomenti principali: Circuits, Newtonian
+  Mechanics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2015"></div>
 

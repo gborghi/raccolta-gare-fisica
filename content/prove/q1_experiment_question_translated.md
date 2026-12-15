@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2011 — Sperimentale — Q1: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Electrostatics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="q1_experiment_question_translated"></div>
 

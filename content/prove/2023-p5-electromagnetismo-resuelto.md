@@ -17,6 +17,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
 title: Spagna 2023 · Problema 5 Electromagnetismo · Soluzioni
+description: >-
+  Spagna 2023 · Problema 5 Electromagnetismo · Soluzioni: 1 quesito della
+  Raccolta Gare di Fisica.
 ---
 
 

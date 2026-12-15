@@ -3,6 +3,9 @@ title: GaS 2025 Qualifica Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2025 Qualifica Quiz: 15 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="qualifica_2025t"></div>
 

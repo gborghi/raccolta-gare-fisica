@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 1992 Locale Quiz: 130 quesiti. Argomenti principali: Newtonian
+  Mechanics, Circuits, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_1992"></div>
 

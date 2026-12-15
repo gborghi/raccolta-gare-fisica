@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Elettromagnetismo
+description: >-
+  OBF 2011: 4 quesiti (Brasile). Argomenti principali: Magnetism,
+  Electromagnetism, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="obf2011_f3_9o_exp"></div>
 

@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Teorica — Problema 3: 1 quesito (International, Internazionale).
+  Argomenti principali: Gravitation, Oscillations & Waves, Wave Optics — pagina
+  th3.
 ---
 <div class="atom-reader" data-prova="th3"></div>
 

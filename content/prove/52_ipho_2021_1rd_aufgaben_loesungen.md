@@ -20,6 +20,7 @@ tags:
   - topic/wave-optics
   - topic/fluid-mechanics
 title: '[IPhO-DE 2021 Round 1]'
+description: '[IPhO-DE 2021 Round 1]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

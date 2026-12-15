@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Russia · Soluzioni · F=ma Mock: 25 quesiti. Argomenti principali: Newtonian
+  Mechanics, Conservation of Momentum, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="solswilliam"></div>
 

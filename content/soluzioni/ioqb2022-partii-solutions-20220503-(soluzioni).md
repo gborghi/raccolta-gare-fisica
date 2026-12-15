@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/IOQB2022-PartII-Solutions-20220503.pdf
 title: India 2022 · IOQB Parte II · Soluzioni
+description: >-
+  India 2022 · IOQB Parte II · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a India 2022 · IOQB Parte II.
 ---
 
 

@@ -3,6 +3,9 @@ title: Argentina 2014
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Argentina 2014: 4 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Momentum, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="2014_1er_prueba_preparatoria"></div>
 

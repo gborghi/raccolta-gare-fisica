@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2018: 9 quesiti. Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="final_theory_2018_i"></div>
 

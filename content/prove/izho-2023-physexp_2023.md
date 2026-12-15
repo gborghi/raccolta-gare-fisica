@@ -7,6 +7,7 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Wave Optics
+description: 'IZhO 2023: 1 quesito (Kazakhstan). Argomenti principali: Wave Optics.'
 ---
 <div class="atom-reader" data-prova="izho-2023-physexp_2023"></div>
 

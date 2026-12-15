@@ -3,6 +3,9 @@ title: INAO 2025
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO 2025: 12 quesiti (India). Argomenti principali: Astrophysics,
+  Gravitation, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inao2025-question"></div>
 

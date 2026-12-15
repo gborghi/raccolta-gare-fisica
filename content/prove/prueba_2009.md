@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2009: 3 quesiti. Argomenti principali: Circuits, Electromagnetism,
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="prueba_2009"></div>
 

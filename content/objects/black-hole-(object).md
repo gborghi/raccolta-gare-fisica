@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_black_hole
 tags:
   - graph/object
+description: >-
+  Oggetto: Black Hole. 53 problemi e quesiti della Raccolta Gare di Fisica in
+  cui compare questo oggetto.
 ---
 
 

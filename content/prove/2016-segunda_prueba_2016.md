@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: 'Spagna 2016: 1 quesito. Argomenti principali: Circuits, Thermodynamics.'
 ---
 <div class="atom-reader" data-prova="2016-segunda_prueba_2016"></div>
 

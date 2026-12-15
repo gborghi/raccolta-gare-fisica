@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2010 — Teorica — Problema 3: 4 quesiti (International, Internazionale).
+  Argomenti principali: Nuclear & Particle Physics, Modern-Quantum Physics,
+  Special Relativity.
 ---
 <div class="atom-reader" data-prova="th3ita"></div>
 

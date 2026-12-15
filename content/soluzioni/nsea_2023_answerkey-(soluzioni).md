@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/NSEA_2023_AnswerKey.pdf
 title: NSEA 2023 · Chiave delle risposte · Soluzioni
+description: >-
+  NSEA 2023 · Chiave delle risposte · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a NSEA 2023.
 ---
 
 

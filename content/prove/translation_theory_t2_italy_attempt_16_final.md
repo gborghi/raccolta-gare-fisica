@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Teorica — T2: 1 quesito (International, Internazionale). Argomenti
+  principali: Oscillations & Waves, Thermodynamics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="translation_theory_t2_italy_attempt_16_final"></div>
 

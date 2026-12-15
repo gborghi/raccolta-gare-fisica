@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/NSEC_2025_Solution.pdf
 title: India 2025 · NSEC · Soluzioni
+description: >-
+  India 2025 · NSEC · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2025 · INChO; India 2025 · NSEC.
 ---
 
 

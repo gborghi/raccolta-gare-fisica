@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2006: 16 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Momentum, Mathematics.
 ---
 <div class="atom-reader" data-prova="prova1afasenivel2a"></div>
 

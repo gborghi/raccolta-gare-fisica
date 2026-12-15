@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2010 — Teorica — Problema 2: 1 quesito (International, Internazionale).
+  Argomenti principali: Conservation of Energy, Fluid Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="th2ita"></div>
 

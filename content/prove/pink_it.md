@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2007 — Teorica — Pink: 4 quesiti (International, Internazionale).
+  Argomenti principali: Astrophysics, Gravitation, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="pink_it"></div>
 

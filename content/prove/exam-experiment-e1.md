@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2024 — Sperimentale — E1: 11 quesiti (International, Internazionale).
+  Argomenti principali: Thermodynamics, Circuits, Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="exam-experiment-e1"></div>
 

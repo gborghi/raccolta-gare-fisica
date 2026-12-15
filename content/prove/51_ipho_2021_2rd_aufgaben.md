@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fisica Moderna
+description: >-
+  IPhO 2021: 10 quesiti (Germania). Argomenti principali: Newtonian Mechanics,
+  Rotational Dynamics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="51_ipho_2021_2rd_aufgaben"></div>
 

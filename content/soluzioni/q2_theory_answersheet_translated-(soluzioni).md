@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int11tit/Q2_Theory_Answersheet_translated.pdf
 title: IPhO 2011 · Problema 2 · Teorica · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2011 · Problema 2 · Teorica · Foglio risposte · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a IPhO 2011 — Teorica — Q1;
+  IPhO 2011 — Teorica — Q2.
 ---
 
 

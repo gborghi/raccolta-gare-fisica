@@ -3,6 +3,9 @@ title: Spagna 2017
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna 2017: 3 quesiti. Argomenti principali: Gravitation, Electrostatics,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2017-prueba_teorica_2017"></div>
 

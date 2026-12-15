@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2014 — Utrecht: 10 quesiti (International, Universitario). Argomenti
+  principali: Modern-Quantum Physics, Mathematics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="plancks_2014"></div>
 

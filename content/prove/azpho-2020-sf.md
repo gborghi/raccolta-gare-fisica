@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Termodinamica
+description: >-
+  Azerbaijan 2020: 5 quesiti (Russia). Argomenti principali: Electrostatics,
+  Circuits, Gravitation.
 ---
 <div class="atom-reader" data-prova="azpho-2020-sf"></div>
 

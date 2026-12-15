@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/Australia
   - comp/ASOE
+description: >-
+  ASOE 2022 - Australian Science Olympiad Exam (Physics): 14 quesiti. Argomenti
+  principali: Newtonian Mechanics, Conservation of Energy, Conservation of
+  Momentum.
 ---
 <div class="atom-reader" data-prova="2022-asoe-physics-exam"></div>
 

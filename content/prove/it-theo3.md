@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2001 — Teorica — Problema 3: 1 quesito (International, Internazionale).
+  Argomenti principali: Electromagnetism, Fluid Mechanics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="it-theo3"></div>
 

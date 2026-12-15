@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Elettromagnetismo
+description: >-
+  OBF 2007: 9 quesiti (Brasile). Argomenti principali: Electromagnetism,
+  Electrostatics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2007_3fase_3serie_teorica"></div>
 

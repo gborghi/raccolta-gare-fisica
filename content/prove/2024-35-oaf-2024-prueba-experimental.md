@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2024: 1 quesito. Argomenti principali: Elasticity & Materials,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2024-35-oaf-2024-prueba-experimental"></div>
 

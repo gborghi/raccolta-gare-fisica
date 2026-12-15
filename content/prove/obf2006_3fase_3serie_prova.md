@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2006 · Fase 3 · 3ª serie: 8 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="obf2006_3fase_3serie_prova"></div>
 

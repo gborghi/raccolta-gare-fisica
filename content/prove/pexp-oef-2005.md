@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Ottica
+description: >-
+  Spagna 2005: 1 quesito. Argomenti principali: Fluid Mechanics, Newtonian
+  Mechanics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="pexp-oef-2005"></div>
 

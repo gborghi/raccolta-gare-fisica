@@ -15,6 +15,7 @@ tags:
   - paese/Brasile
   - comp/Brasil
 title: Brasile 2023 · Fase 1 · Soluzioni
+description: 'Brasile 2023 · Fase 1 · Soluzioni: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

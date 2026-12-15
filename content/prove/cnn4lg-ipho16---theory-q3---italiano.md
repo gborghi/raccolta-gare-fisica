@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Teorica — Q3: 1 quesito (International, Internazionale). Argomenti
+  principali: Electromagnetism, Nuclear & Particle Physics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="cnn4lg-ipho16---theory-q3---italiano"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2019 — Teorica — A3: 1 quesito (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-a3-italiano"></div>
 

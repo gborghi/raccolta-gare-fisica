@@ -3,6 +3,9 @@ title: OII 2010 2° Livello Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2010 2° Livello Quiz: 14 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="2liv10t"></div>
 

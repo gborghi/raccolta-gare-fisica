@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2019: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2019_1ra_prueba_preparatoria"></div>
 

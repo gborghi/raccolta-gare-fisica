@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2010: 10 quesiti (UK). Argomenti principali: Gravitation, Newtonian
+  Mechanics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="bpho_paper3_2010_qp"></div>
 

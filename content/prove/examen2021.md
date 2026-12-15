@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2021: 1 quesito. Argomenti principali: Electromagnetic Induction,
+  Magnetism, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="examen2021"></div>
 

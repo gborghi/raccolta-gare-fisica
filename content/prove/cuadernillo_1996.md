@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1996: 183 quesiti (Locale). Argomenti principali: Newtonian
+  Mechanics, Conservation of Energy, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_1996"></div>
 

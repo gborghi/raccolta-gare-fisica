@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Nordic-Baltic 2016: 10 quesiti. Argomenti principali: Newtonian Mechanics,
+  Circuits, Gravitation.
 ---
 <div class="atom-reader" data-prova="2016-nbpho16-eng"></div>
 

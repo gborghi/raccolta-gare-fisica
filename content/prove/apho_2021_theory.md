@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2021 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electromagnetism, Elasticity & Materials, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="apho_2021_theory"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Colombia
   - comp/Colomb
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Colombia 2005: 1 quesito. Argomenti principali: Fluid Mechanics, Newtonian
+  Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="selec2005"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2007: 3 quesiti. Argomenti principali: Circuits, Conservation of
+  Momentum, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="prueba_2007"></div>
 

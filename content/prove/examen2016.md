@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Elettromagnetismo
+description: >-
+  Spagna 2016: 1 quesito. Argomenti principali: Electrostatics, Newtonian
+  Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="examen2016"></div>
 

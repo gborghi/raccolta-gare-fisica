@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Indonesia 2019: 8 quesiti (Russia). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="indonesia-2019"></div>
 

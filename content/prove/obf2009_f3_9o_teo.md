@@ -3,6 +3,9 @@ title: OBF 2009
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2009: 8 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="obf2009_f3_9o_teo"></div>
 

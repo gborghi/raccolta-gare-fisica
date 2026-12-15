@@ -3,6 +3,9 @@ title: INJSO 2018
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2018: 42 quesiti (India). Argomenti principali: Chemistry, Biology,
+  Electrostatics.
 ---
 <div class="atom-reader" data-prova="injso2018-question"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Brazil 2013: 3 quesiti (Russia). Argomenti principali: Conservation of Energy,
+  Geometric Optics, Kinetic Theory.
 ---
 <div class="atom-reader" data-prova="brazil-tst-2013-1"></div>
 

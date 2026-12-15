@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale · Testo finale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale · Testo finale: 4 quesiti (Italia). Argomenti
+  principali: Magnetism, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="testo-finale"></div>
 

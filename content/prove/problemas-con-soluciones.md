@@ -16,6 +16,7 @@ tags:
   - topic/magnetism
   - topic/oscillations-e-waves
 title: '[OlimpFis-Jaen 2014 Fase Local]'
+description: '[OlimpFis-Jaen 2014 Fase Local]: prova (Spain) della Raccolta Gare di Fisica.'
 ---
 
 

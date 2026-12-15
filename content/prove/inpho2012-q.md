@@ -3,6 +3,9 @@ title: INPhO 2012
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2012: 5 quesiti (India). Argomenti principali: Conservation of Momentum,
+  Electromagnetic Induction, Electrostatics.
 ---
 <div class="atom-reader" data-prova="inpho2012-q"></div>
 

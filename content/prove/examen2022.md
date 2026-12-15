@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2022: 1 quesito. Argomenti principali: Electrostatics, Magnetism,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="examen2022"></div>
 

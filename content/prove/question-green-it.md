@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2007 — Sperimentale — Green: 1 quesito (International, Internazionale).
+  Argomenti principali: Geometric Optics, Modern-Quantum Physics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="question-green-it"></div>
 

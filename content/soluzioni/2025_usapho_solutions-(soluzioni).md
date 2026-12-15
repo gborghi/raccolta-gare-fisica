@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2025/2025_USAPhO_Solutions.pdf
 title: USAPhO 2025 · Soluzioni
+description: >-
+  USAPhO 2025 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2025.
 ---
 
 

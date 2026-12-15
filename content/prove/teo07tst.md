@@ -3,6 +3,9 @@ title: OII 2007 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2007 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Circuits, Electromagnetic Induction, Electrostatics.
 ---
 <div class="atom-reader" data-prova="teo07tst"></div>
 

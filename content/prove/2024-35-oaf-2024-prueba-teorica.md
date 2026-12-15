@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2024: 3 quesiti. Argomenti principali: Newtonian Mechanics, Circuits,
+  Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="2024-35-oaf-2024-prueba-teorica"></div>
 

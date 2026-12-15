@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_conducting_sphere
 tags:
   - graph/object
+description: >-
+  Oggetto: Conducting Sphere. 126 problemi e quesiti della Raccolta Gare di
+  Fisica in cui compare questo oggetto.
 ---
 
 

@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2005 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Conservation of Energy, Gravitation, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="problema1_i"></div>
 

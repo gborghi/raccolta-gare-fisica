@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2011: 15 quesiti (UK). Argomenti principali: Newtonian Mechanics,
+  Electrostatics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2011_s1"></div>
 

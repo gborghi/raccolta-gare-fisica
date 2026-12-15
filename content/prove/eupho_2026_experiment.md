@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2026 — Sperimentale: 7 quesiti (International, Internazionale).
+  Argomenti principali: Oscillations & Waves, Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="eupho_2026_experiment"></div>
 

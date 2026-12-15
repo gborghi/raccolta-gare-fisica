@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 Internazionale Teorica — IPhO16 - Theory Q1: 2 quesiti
+  (International). Argomenti principali: Newtonian Mechanics, Rotational
+  Dynamics, Gravitation.
 ---
 <div class="atom-reader" data-prova="ipho16---theory-q1---italiano"></div>
 

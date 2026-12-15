@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina · Quaderno di laboratorio: 17 quesiti (allenamento). Argomenti
+  principali: Thermodynamics, Fluid Mechanics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_laboratorio"></div>
 

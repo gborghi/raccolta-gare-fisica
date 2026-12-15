@@ -26,6 +26,9 @@ tags:
   - comp/IPhO-DE-R1
   - cluster/Ottica
 title: IPhO-DE-R1 2025 Round 1
+description: >-
+  IPhO-DE-R1 2025 Round 1: 5 quesiti (Deutschland) della Raccolta Gare di
+  Fisica.
 ---
 
 

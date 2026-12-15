@@ -3,6 +3,9 @@ title: OII 2023 1° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2023 1° Livello: 40 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Magnetism, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="1liv23t-fasc"></div>
 

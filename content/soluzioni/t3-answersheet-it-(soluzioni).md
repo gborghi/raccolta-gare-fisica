@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int15tit/T3-Answersheet-it.pdf
 title: IPhO 2015 · Teorica 3 · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2015 · Teorica 3 · Foglio risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2015 — Teorica — T1; IPhO 2015
+  — Teorica — T2.
 ---
 
 

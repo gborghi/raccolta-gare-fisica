@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2022: 2 quesiti. Argomenti principali: Conservation of Momentum, Newtonian
+  Mechanics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="2022_experiment_tst"></div>
 

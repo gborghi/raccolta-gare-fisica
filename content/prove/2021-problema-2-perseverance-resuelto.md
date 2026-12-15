@@ -19,6 +19,9 @@ tags:
   - comp/Spagna
   - cluster/Onde e Oscillazioni
 title: Spagna 2021 · Problema 2 perseverance · Soluzioni
+description: >-
+  Spagna 2021 · Problema 2 perseverance · Soluzioni: 1 quesito della Raccolta
+  Gare di Fisica.
 ---
 
 

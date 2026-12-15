@@ -3,6 +3,9 @@ title: IOQJS 2021 (Part II)
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  IOQJS 2021 (Part II): 21 quesiti (India). Argomenti principali: Biology,
+  Chemistry, Circuits.
 ---
 <div class="atom-reader" data-prova="ioqjs2021-partii-questions-en"></div>
 

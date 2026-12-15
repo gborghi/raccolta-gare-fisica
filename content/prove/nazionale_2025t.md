@@ -3,6 +3,9 @@ title: GaS 2025 Nazionale Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2025 Nazionale Quiz: 15 quesiti (Italia). Argomenti principali:
+  Oscillations & Waves, Newtonian Mechanics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="nazionale_2025t"></div>
 

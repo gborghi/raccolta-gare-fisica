@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/junior science/INJSO2023-Solution-20230215.pdf
 title: INJSO 2023 · Soluzioni
+description: >-
+  INJSO 2023 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INJSO 2023.
 ---
 
 

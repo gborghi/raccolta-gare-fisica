@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Sperimentale — E1: 1 quesito (International, Internazionale).
+  Argomenti principali: Thermodynamics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="translation_experiment_e1_italy_attempt_6_final"></div>
 

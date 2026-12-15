@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2017 — Sperimentale: 3 quesiti (International, Internazionale).
+  Argomenti principali: Circuits, Modern-Quantum Physics, Conservation of
+  Energy.
 ---
 <div class="atom-reader" data-prova="led2_ita"></div>
 

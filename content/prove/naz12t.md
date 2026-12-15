@@ -3,6 +3,9 @@ title: OII 2012 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2012 Nazionale Teorica: 17 quesiti (Italia). Argomenti principali:
+  Electromagnetic Induction, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="naz12t"></div>
 

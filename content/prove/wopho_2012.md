@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/WoPhO
+description: >-
+  WoPhO 2012: 10 quesiti (International, Internazionale). Argomenti principali:
+  Oscillations & Waves, Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="wopho_2012"></div>
 

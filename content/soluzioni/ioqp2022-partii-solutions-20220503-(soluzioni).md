@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/IOQP2022-PartII-Solutions-20220503.pdf
 title: IOQP 2022 (Part II) · Soluzioni
+description: >-
+  IOQP 2022 (Part II) · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IOQP 2022 (Part II).
 ---
 
 

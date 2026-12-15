@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2024: 4 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="examen2024"></div>
 

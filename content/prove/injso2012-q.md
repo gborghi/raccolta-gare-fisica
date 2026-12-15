@@ -3,6 +3,9 @@ title: INJSO 2012
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2012: 68 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Circuits.
 ---
 <div class="atom-reader" data-prova="injso2012-q"></div>
 

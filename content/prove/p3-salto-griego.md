@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2026: 1 quesito. Argomenti principali: Conservation of Momentum,
+  Newtonian Mechanics, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="p3-salto-griego"></div>
 

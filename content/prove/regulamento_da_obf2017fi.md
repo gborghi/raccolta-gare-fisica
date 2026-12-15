@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2017: 6 quesiti (Brasile). Argomenti principali: Mathematics,
+  Modern-Quantum Physics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="regulamento_da_obf2017fi"></div>
 

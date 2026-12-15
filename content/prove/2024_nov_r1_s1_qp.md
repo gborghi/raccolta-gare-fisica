@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/UK
   - cluster/Meccanica
+description: >-
+  UK 2024: 18 quesiti. Argomenti principali: Newtonian Mechanics, Circuits,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2024_nov_r1_s1_qp"></div>
 

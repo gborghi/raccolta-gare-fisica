@@ -3,6 +3,9 @@ title: Spagna 2018
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna 2018: 3 quesiti. Argomenti principali: Fluid Mechanics, Electrostatics,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2018-29_oaf_prueba_teorica"></div>
 

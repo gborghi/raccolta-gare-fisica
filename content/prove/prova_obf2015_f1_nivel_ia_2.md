@@ -27,6 +27,9 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2015 · Fase 1 · Livello I
+description: >-
+  OBF 2015 · Fase 1 · Livello I: 20 quesiti (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

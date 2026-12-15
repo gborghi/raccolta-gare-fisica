@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Ottica
+description: >-
+  Svizzera 2019: 1 quesito. Argomenti principali: Fluid Mechanics,
+  Order-of-Magnitude Estimation, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="final_experiment_2019_i"></div>
 

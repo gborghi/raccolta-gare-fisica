@@ -3,6 +3,9 @@ title: OII 2010 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2010 Nazionale Teorica: 20 quesiti (Italia). Argomenti principali:
+  Circuits, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="teo10sol"></div>
 

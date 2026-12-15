@@ -27,6 +27,7 @@ tags:
   - comp/Brasil
   - cluster/Elettromagnetismo
 title: Brasile 2017 · Fase 1 · Livello 3
+description: 'Brasile 2017 · Fase 1 · Livello 3: 20 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

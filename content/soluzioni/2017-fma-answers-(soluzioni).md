@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2017 Fma-Answers.pdf
 title: F=ma 2017 · Soluzioni
+description: >-
+  F=ma 2017 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a F=ma 2017.
 ---
 
 

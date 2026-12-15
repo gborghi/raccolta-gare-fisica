@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/OEF
   - cluster/Elettromagnetismo
+description: >-
+  OEF 2014 Locale Quiz: 3 quesiti (Spagna). Argomenti principali: Newtonian
+  Mechanics, Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="examen2014"></div>
 

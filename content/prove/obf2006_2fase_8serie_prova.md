@@ -3,6 +3,9 @@ title: OBF 2006 · Fase 2 · 8ª serie
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2006 · Fase 2 · 8ª serie: 8 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Thermodynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2006_2fase_8serie_prova"></div>
 

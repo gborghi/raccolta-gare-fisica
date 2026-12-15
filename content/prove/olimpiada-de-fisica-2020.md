@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2020: 4 quesiti. Argomenti principali: Newtonian Mechanics,
+  Gravitation, Magnetism.
 ---
 <div class="atom-reader" data-prova="olimpiada-de-fisica-2020"></div>
 

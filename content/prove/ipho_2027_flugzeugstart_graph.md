@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Meccanica
+description: >-
+  IPhO 2027 Round 1 Teorica: 1 quesito (Germania). Argomenti principali:
+  Newtonian Mechanics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="ipho_2027_flugzeugstart_graph"></div>
 

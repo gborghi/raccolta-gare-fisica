@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2024/2024_USAPhO_Solutions.pdf
 title: USAPhO 2024 · Soluzioni
+description: >-
+  USAPhO 2024 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2024.
 ---
 
 

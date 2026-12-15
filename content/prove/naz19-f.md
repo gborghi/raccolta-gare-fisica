@@ -3,6 +3,9 @@ title: OII 2019 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2019 Nazionale Teorica: 8 quesiti (Italia). Argomenti principali:
+  Conservation of Energy, Electromagnetism, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="naz19-f"></div>
 

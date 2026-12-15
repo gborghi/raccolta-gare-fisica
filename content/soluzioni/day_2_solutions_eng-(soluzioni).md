@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Russia/izho.kz/day_2_solutions_eng.pdf
 title: IZhO · Giorno 2 · Soluzioni
+description: >-
+  IZhO · Giorno 2 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IZhO 2010; IZhO 2011 (day_2_solutions_eng (soluzioni)).
 ---
 
 

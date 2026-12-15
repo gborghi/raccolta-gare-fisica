@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Elettromagnetismo
+description: 'Spagna 2012: 1 quesito. Argomenti principali: Circuits.'
 ---
 <div class="atom-reader" data-prova="2012-segunda_prueba_2012"></div>
 

@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale · Copertina e istruzioni
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale · Copertina e istruzioni: 3 quesiti (Italia).
+  Argomenti principali: Geometric Optics.
 ---
 <div class="atom-reader" data-prova="copoli14sp-def"></div>
 

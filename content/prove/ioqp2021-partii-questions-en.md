@@ -3,6 +3,9 @@ title: IOQP 2021 (Part II)
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  IOQP 2021 (Part II): 5 quesiti (India). Argomenti principali: Circuits,
+  Electromagnetism, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="ioqp2021-partii-questions-en"></div>
 

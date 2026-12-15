@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Onde e Oscillazioni
+description: >-
+  ASOE 2023: 48 quesiti (Australia). Argomenti principali: Oscillations & Waves,
+  Newtonian Mechanics, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="2023-asoe-physics-past-paper-asi"></div>
 

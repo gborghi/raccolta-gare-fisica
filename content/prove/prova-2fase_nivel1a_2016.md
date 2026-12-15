@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Fisica Moderna
+description: >-
+  Brasile 2016 · Fase 2 · Livello 1: 8 quesiti. Argomenti principali: Newtonian
+  Mechanics, Fluid Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="prova-2fase_nivel1a_2016"></div>
 

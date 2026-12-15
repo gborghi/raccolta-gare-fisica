@@ -3,6 +3,9 @@ title: INPhO 2024
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2024: 6 quesiti (India). Argomenti principali: Astrophysics,
+  Electromagnetic Induction, Electrostatics.
 ---
 <div class="atom-reader" data-prova="inpho2024-question"></div>
 

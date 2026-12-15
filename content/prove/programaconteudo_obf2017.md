@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2017: 6 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Order-of-Magnitude Estimation, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="programaconteudo_obf2017"></div>
 

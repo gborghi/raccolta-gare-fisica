@@ -3,6 +3,9 @@ title: OII 2010 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2010 Nazionale: 4 quesiti (Italia). Argomenti principali: Circuits,
+  Geometric Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="cp10nzt"></div>
 

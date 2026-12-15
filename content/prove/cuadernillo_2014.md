@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2014: 159 quesiti (Locale). Argomenti principali: Thermodynamics,
+  Newtonian Mechanics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_2014"></div>
 

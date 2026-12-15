@@ -3,6 +3,9 @@ title: INJSO 2009
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2009: 68 quesiti (India, Nazionale). Argomenti principali: Biology,
+  Chemistry, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="injso2009-q"></div>
 

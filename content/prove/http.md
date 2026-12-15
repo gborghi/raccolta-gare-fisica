@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Sperimentale: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Conservation of Momentum, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="http"></div>
 

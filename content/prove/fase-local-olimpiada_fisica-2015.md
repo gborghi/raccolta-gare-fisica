@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2015: 1 quesito. Argomenti principali: Gravitation, Magnetism,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="fase-local-olimpiada_fisica-2015"></div>
 

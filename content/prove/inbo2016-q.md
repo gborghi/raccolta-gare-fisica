@@ -22,6 +22,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2016 · INBO
+description: 'India 2016 · INBO: 15 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

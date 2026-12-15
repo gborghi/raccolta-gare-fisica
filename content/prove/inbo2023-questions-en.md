@@ -27,6 +27,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2023 · INBO
+description: 'India 2023 · INBO: 56 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Canada/all/2016-solutions-corrected-2018.pdf
 title: CAP · Soluzioni
+description: >-
+  CAP · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a CAP 2016; CAP 2018.
 ---
 
 

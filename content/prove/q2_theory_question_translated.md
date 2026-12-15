@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2011 — Teorica — Q2: 1 quesito (International, Internazionale). Argomenti
+  principali: Electrostatics, Fluid Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="q2_theory_question_translated"></div>
 

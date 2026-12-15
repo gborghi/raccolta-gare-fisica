@@ -23,6 +23,7 @@ tags:
   - comp/OEF
   - cluster/Meccanica
 title: OEF 2013 Locale Teorica
+description: 'OEF 2013 Locale Teorica: 3 quesiti (Spagna) della Raccolta Gare di Fisica.'
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2021: 2 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2021-enunciados_2021"></div>
 

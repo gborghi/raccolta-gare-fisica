@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2025 — Teorica — Q1: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Gravitation, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q1"></div>
 

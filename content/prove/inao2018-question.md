@@ -3,6 +3,9 @@ title: INAO 2018
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO 2018: 8 quesiti (India). Argomenti principali: Astrophysics, Gravitation,
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inao2018-question"></div>
 

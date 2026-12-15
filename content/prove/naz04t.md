@@ -3,6 +3,9 @@ title: OII 2004 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2004 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Electromagnetism, Electrostatics.
 ---
 <div class="atom-reader" data-prova="naz04t"></div>
 

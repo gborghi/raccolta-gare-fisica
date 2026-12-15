@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2014 — Teorica — costanti: 1 quesito (International, Internazionale).
+  Argomenti principali: Newtonian Mechanics, Oscillations & Waves,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="th_ita_lista_delle_costanti"></div>
 

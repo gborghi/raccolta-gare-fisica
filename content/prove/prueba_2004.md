@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Onde e Oscillazioni
+description: >-
+  Argentina 2004: 3 quesiti. Argomenti principali: Oscillations & Waves,
+  Circuits, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2004"></div>
 

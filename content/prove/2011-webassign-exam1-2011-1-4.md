@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2011: 25 quesiti. Argomenti principali: Newtonian Mechanics, Rotational
+  Dynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="2011-webassign-exam1-2011-1-4"></div>
 

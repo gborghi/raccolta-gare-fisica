@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2006 · Fase 2 · 1ª e 2ª serie: 20 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Conservation of Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2006_2fase_1-and-2serie_prova"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova 3 · Tra Barlow e Faraday: 1 quesito. Argomenti principali:
+  Electromagnetic Induction, Electrostatics, Magnetism.
 ---
 <div class="atom-reader" data-prova="p3_barlowfaraday"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2010 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Astrophysics, Circuits, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="apho_2010_theory"></div>
 

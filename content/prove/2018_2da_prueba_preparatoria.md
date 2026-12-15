@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Elettromagnetismo
+description: >-
+  Argentina 2018: 3 quesiti. Argomenti principali: Thermodynamics, Circuits,
+  Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="2018_2da_prueba_preparatoria"></div>
 

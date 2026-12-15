@@ -3,6 +3,9 @@ title: OBF 2009
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2009: 1 quesito (Brasile). Argomenti principali: Order-of-Magnitude
+  Estimation.
 ---
 <div class="atom-reader" data-prova="obf2009_f3_exp_9o"></div>
 

@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_transducer
 tags:
   - graph/object
+description: >-
+  Oggetto: Transducer. 2 problemi e quesiti della Raccolta Gare di Fisica in cui
+  compare questo oggetto.
 ---
 
 

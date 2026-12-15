@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/INPhO2024-Solution-20240220.pdf
 title: INPhO 2024 · Soluzioni
+description: >-
+  INPhO 2024 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INPhO 2024.
 ---
 
 

@@ -6,6 +6,9 @@ tags:
   - anno/na
   - paese/Spagna
   - comp/Spagna
+description: >-
+  Spagna · Prova sperimentale · Pendolo elastico: 10 quesiti. Argomenti
+  principali: Newtonian Mechanics, Oscillations & Waves, Gravitation.
 ---
 <div class="atom-reader" data-prova="pexp_penduloelastico"></div>
 

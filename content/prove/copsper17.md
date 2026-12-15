@@ -3,6 +3,9 @@ title: OII 2017 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2017 Nazionale: 5 quesiti (Italia). Argomenti principali: Magnetism,
+  Oscillations & Waves, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="copsper17"></div>
 

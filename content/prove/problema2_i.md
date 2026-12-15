@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2005 — Teorica — Problema 2: 7 quesiti (International, Internazionale).
+  Argomenti principali: Magnetism, Circuits, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="problema2_i"></div>
 

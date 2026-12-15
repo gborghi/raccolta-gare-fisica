@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Sperimentale — Problema 2 (fr): 1 quesito (International,
+  Internazionale). Argomenti principali: Order-of-Magnitude Estimation,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="sp2fr_2"></div>
 

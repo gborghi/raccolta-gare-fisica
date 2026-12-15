@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova 3 · Onde gravitazionali: 7 quesiti. Argomenti principali:
+  Astrophysics, Gravitation, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="p3_completo"></div>
 

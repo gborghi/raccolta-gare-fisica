@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Meccanica
+description: >-
+  Nordic-Baltic 2019: 8 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="2019-nbpho19_eng"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2024 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Astrophysics, Geometric Optics, Mathematics.
 ---
 <div class="atom-reader" data-prova="apho_2024_theory"></div>
 

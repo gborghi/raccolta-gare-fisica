@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Oscillations & Waves
+description: >-
+  IZhO 2017: 1 quesito (Kazakhstan). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="izho-2017-exp_eng"></div>
 

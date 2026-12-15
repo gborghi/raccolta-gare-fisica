@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/Frozen-solutions-INChO-2016.pdf
 title: India 2016 · INChO · Frozen · Soluzioni
+description: >-
+  India 2016 · INChO · Frozen · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a India 2016 · INChO.
 ---
 
 

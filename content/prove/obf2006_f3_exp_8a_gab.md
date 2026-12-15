@@ -19,6 +19,9 @@ tags:
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
 title: OBF 2006 · Fase 3 · 8ª serie · Sperimentale · Soluzioni
+description: >-
+  OBF 2006 · Fase 3 · 8ª serie · Sperimentale · Soluzioni: 5 quesiti (Brasile)
+  della Raccolta Gare di Fisica.
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fluidi
+description: >-
+  IPhO 2026 Locale Round 1: 1 quesito (Germania). Argomenti principali: Fluid
+  Mechanics, Modern-Quantum Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="ipho_2026_eisbohrkern_graph"></div>
 

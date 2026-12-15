@@ -19,6 +19,7 @@ tags:
   - comp/Spagna
   - cluster/Termodinamica
 title: Spagna 2026 · Soluzioni
+description: 'Spagna 2026 · Soluzioni: 14 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

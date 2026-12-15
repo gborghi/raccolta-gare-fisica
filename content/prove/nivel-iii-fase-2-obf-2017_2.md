@@ -24,6 +24,9 @@ tags:
   - comp/OBF
   - cluster/Elettromagnetismo
 title: OBF 2017 · Fase 2 · Livello III
+description: >-
+  OBF 2017 · Fase 2 · Livello III: 8 quesiti (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 1999: 3 quesiti. Argomenti principali: Rotational Dynamics,
+  Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="prueba_1999"></div>
 

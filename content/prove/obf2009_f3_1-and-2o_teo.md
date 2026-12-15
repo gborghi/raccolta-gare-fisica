@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2009: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="obf2009_f3_1-and-2o_teo"></div>
 

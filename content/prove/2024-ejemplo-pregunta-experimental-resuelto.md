@@ -20,6 +20,9 @@ tags:
   - comp/Spagna
   - cluster/Elettromagnetismo
 title: Spagna 2024 · Ejemplo pregunta experimental · Soluzioni
+description: >-
+  Spagna 2024 · Ejemplo pregunta experimental · Soluzioni: 1 quesito della
+  Raccolta Gare di Fisica.
 ---
 
 

@@ -3,6 +3,9 @@ title: OII Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Teorica: 3 quesiti (Italia). Argomenti principali: Oscillations
+  & Waves, Circuits, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="naz26t"></div>
 

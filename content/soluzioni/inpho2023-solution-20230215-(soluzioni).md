@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/INPhO2023-Solution-20230215.pdf
 title: INPhO 2023 · Soluzioni
+description: >-
+  INPhO 2023 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INPhO 2023.
 ---
 
 

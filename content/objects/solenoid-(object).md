@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_solenoid
 tags:
   - graph/object
+description: >-
+  Oggetto: Solenoid. 75 problemi e quesiti della Raccolta Gare di Fisica in cui
+  compare questo oggetto.
 ---
 
 

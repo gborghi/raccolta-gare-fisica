@@ -18,6 +18,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
 title: Spagna 2019 · Experimento plano inclinado · Soluzioni
+description: >-
+  Spagna 2019 · Experimento plano inclinado · Soluzioni: 2 quesiti della
+  Raccolta Gare di Fisica.
 ---
 
 

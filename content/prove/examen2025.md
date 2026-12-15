@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: >-
+  Spagna 2025: 4 quesiti. Argomenti principali: Newtonian Mechanics, Circuits,
+  Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="examen2025"></div>
 

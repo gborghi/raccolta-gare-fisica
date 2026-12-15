@@ -3,6 +3,9 @@ title: OBF 2014 Nível I
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2014 Nível I: 8 quesiti (Brasile). Argomenti principali: Elasticity &
+  Materials, Newtonian Mechanics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="obf2014_f2_niveli"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2025 — Teorica — Q3: 4 quesiti (International, Internazionale). Argomenti
+  principali: Thermodynamics, Fluid Mechanics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q3"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2022: 10 quesiti (Germania). Argomenti principali: Newtonian Mechanics,
+  Modern-Quantum Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="52_ipho_2022_2rd_aufgaben"></div>
 

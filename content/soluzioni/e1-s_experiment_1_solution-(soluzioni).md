@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int16sit/E1-S_Experiment_1_Solution.pdf
 title: IPhO 2016 · Sperimentale 1 · Soluzioni
+description: >-
+  IPhO 2016 · Sperimentale 1 · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a IPhO 2016 — Sperimentale — Q0; IPhO 2016 —
+  Sperimentale — Q1.
 ---
 
 

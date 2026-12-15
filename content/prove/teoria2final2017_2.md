@@ -25,6 +25,7 @@ tags:
   - comp/Brasil
   - cluster/Elettromagnetismo
 title: Brasile 2017 · Teorica 2
+description: 'Brasile 2017 · Teorica 2: 4 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

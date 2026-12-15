@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2021 — Teorica — A3: 1 quesito (International, Internazionale). Argomenti
+  principali: Modern-Quantum Physics, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="exam-theory-a3-italiano_2"></div>
 

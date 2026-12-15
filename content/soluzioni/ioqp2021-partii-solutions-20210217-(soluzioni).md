@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/IOQP2021-PartII-Solutions-20210217.pdf
 title: IOQP 2021 (Part II) · Soluzioni
+description: >-
+  IOQP 2021 (Part II) · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IOQP 2021 (Part II).
 ---
 
 

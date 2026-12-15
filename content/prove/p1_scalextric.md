@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Elettromagnetismo
+description: >-
+  Spagna · Prova 1 · Scalextric: 1 quesito. Argomenti principali: Circuits,
+  Newtonian Mechanics, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="p1_scalextric"></div>
 

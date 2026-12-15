@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Elettromagnetismo
+description: >-
+  Nordic-Baltic 2025: 9 quesiti. Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="nbpho_2025_problems_v1.0"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2013: 3 quesiti. Argomenti principali: Thermodynamics, Newtonian
+  Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="prueba_2013"></div>
 

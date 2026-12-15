@@ -4,7 +4,12 @@ tipo: topic
 concept_id: topic_organic_chemistry
 tags:
   - graph/topic
+description: >-
+  Argomento: Organic Chemistry. 29 problemi collegati nella Raccolta Gare di
+  Fisica.
 ---
+<img class="concept-icon" src="../static/concept-icons/organic-chemistry.svg" alt="" loading="lazy">
+
 
 
 *Topic* — quesiti collegati via backlink.

@@ -4,6 +4,9 @@ pdf: >-
   gare di altri paesi/India/junior
   science/IOQJS2022-PartII-Solutions-20220503.pdf
 title: IOQJS 2022 (Part II) · Soluzioni
+description: >-
+  IOQJS 2022 (Part II) · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a IOQJS 2022 (Part II).
 ---
 
 

@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int05sit/foglio risposte sperimentale.pdf
 title: IPhO 2005 · Foglio risposte · Sperimentale · Soluzioni
+description: >-
+  IPhO 2005 · Foglio risposte · Sperimentale · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2005 — Sperimentale.
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2011: 2 quesiti. Argomenti principali: Conservation of Energy,
+  Gravitation, Magnetism.
 ---
 <div class="atom-reader" data-prova="examen2011"></div>
 

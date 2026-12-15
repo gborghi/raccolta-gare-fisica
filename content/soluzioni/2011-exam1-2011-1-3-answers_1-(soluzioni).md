@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2011 exam1-2011-1-3-answers_1.pdf
 title: USA 2011 · Esame 1 · Soluzioni
+description: >-
+  USA 2011 · Esame 1 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a USAPhO 2011; USA 2011.
 ---
 
 

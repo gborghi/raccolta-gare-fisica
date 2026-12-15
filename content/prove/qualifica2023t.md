@@ -3,6 +3,9 @@ title: GaS 2023 Qualifica Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2023 Qualifica Teorica: 14 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Rotational Dynamics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="qualifica2023t"></div>
 

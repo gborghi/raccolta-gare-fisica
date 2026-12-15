@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Onde e Oscillazioni
+description: >-
+  IPhO 2024: 4 quesiti (Germania). Argomenti principali: Fluid Mechanics,
+  Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="ipho_2024_aufgabenblatt_web"></div>
 

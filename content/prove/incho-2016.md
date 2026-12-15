@@ -22,6 +22,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (chimica)
 title: India 2016 · INChO
+description: 'India 2016 · INChO: 5 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

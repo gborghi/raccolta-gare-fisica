@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2021 — Sperimentale — G1: 10 quesiti (International, Internazionale).
+  Argomenti principali: Circuits, Thermodynamics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-g1-italiano"></div>
 

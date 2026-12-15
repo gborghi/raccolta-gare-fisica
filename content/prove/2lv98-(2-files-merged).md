@@ -3,6 +3,9 @@ title: OII 1998 2° Livello Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1998 2° Livello Teorica: 4 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="2lv98-(2-files-merged)"></div>
 

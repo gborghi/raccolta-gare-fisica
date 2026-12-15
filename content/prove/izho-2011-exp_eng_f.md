@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Elasticity & Materials
+description: >-
+  IZhO 2011: 3 quesiti (Kazakhstan). Argomenti principali: Elasticity &
+  Materials, Newtonian Mechanics, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="izho-2011-exp_eng_f"></div>
 

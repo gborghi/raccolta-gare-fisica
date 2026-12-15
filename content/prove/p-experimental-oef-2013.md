@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: 'Spagna 2013: 1 quesito. Argomenti principali: Circuits, Electrostatics.'
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2013"></div>
 

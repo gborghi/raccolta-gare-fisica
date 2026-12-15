@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2016: 14 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Gravitation.
 ---
 <div class="atom-reader" data-prova="2016-asoe-physics-exam"></div>
 

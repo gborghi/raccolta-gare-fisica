@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Fisica Moderna
+description: >-
+  BPhO 2003 Locale Round 1: 10 quesiti (UK). Argomenti principali:
+  Modern-Quantum Physics, Oscillations & Waves, Astrophysics.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2003_qp"></div>
 

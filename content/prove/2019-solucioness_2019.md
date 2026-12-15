@@ -21,6 +21,7 @@ tags:
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
 title: Spagna 2019 · Soluzioni
+description: 'Spagna 2019 · Soluzioni: 3 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

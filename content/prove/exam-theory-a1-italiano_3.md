@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Teorica — A1: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Electromagnetism, Magnetism.
 ---
 <div class="atom-reader" data-prova="exam-theory-a1-italiano_3"></div>
 

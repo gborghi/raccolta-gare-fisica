@@ -4,6 +4,9 @@ pdf: >-
   gare di altri paesi/Nordic-Baltic/all/2021
   NBPhO_2021_with_solutions_and_grading_v4.pdf
 title: Nordic-Baltic 2021 · Soluzioni
+description: >-
+  Nordic-Baltic 2021 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a Nordic-Baltic 2021.
 ---
 
 

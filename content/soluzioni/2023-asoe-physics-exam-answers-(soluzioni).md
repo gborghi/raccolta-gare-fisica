@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2023-ASOE-Physics-Exam-Answers.pdf
 title: ASOE 2023 · Soluzioni
+description: >-
+  ASOE 2023 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a ASOE 2023.
 ---
 
 

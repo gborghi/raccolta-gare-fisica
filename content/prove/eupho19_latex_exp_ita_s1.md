@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2019 — Sperimentale: 6 quesiti (International, Internazionale).
+  Argomenti principali: Oscillations & Waves, Electromagnetism, Wave Optics.
 ---
 <div class="atom-reader" data-prova="eupho19_latex_exp_ita_s1"></div>
 

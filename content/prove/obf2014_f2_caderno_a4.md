@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2014: 1 quesito (Brasile). Argomenti principali: Astrophysics,
+  Gravitation.
 ---
 <div class="atom-reader" data-prova="obf2014_f2_caderno_a4"></div>
 

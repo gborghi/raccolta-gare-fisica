@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2006 · Fase 1 · 3ª serie: 20 quesiti (Brasile). Argomenti principali:
+  Thermodynamics, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2006_1fase_3serie_prova"></div>
 

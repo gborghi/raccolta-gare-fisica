@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: gare di altri paesi/Canada/all/2024_CAP_Exam_with_solutions_May62025.pdf
 title: CAP 2024 · Soluzioni
+description: >-
+  CAP 2024 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a CAP 2015; CAP 2016 (2024_CAP_Exam_with_solutions_May62025
+  (soluzioni)).
 ---
 
 

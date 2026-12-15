@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2008: 3 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="obf2008_3fase_2serie_prova_experimental"></div>
 

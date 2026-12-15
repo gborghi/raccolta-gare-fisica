@@ -3,6 +3,9 @@ title: IOQP 2022 (Part II)
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  IOQP 2022 (Part II): 5 quesiti (India). Argomenti principali: Oscillations &
+  Waves, Circuits, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="ioqp2022-partii-questions-en"></div>
 

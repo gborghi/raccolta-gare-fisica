@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/Frozen-solutions-INChO-2011.pdf
 title: India 2011 · INChO · Frozen · Soluzioni
+description: >-
+  India 2011 · INChO · Frozen · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a India 2011 · INChO.
 ---
 
 

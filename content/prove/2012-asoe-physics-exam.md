@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2012 Locale Quiz: 1 quesito (Australia). Argomenti principali: Newtonian
+  Mechanics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2012-asoe-physics-exam"></div>
 

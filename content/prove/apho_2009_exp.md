@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2009 — Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Oscillations & Waves, Magnetism, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="apho_2009_exp"></div>
 

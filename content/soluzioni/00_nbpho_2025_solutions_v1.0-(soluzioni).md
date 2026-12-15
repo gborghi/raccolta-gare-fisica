@@ -4,6 +4,9 @@ pdf: >-
   gare di altri
   paesi/Nordic-Baltic/all/NBPhO2025/00_NBPhO_2025_solutions_v1.0.pdf
 title: Nordic-Baltic 2025 · Soluzioni
+description: >-
+  Nordic-Baltic 2025 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a Nordic-Baltic 2025.
 ---
 
 

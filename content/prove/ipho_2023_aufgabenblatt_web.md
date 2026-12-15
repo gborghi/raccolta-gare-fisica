@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2023: 4 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Newtonian Mechanics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="ipho_2023_aufgabenblatt_web"></div>
 

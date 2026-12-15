@@ -3,6 +3,9 @@ title: INAO 2024
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO 2024: 5 quesiti (India). Argomenti principali: Astrophysics, Gravitation,
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inao2024-question"></div>
 

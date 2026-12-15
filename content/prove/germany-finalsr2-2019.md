@@ -3,6 +3,9 @@ title: Germany 2019
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Germany 2019: 10 quesiti (Russia). Argomenti principali: Circuits,
+  Thermodynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="germany-finalsr2-2019"></div>
 

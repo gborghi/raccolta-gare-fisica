@@ -3,6 +3,9 @@ title: OII 2009 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2009 Nazionale: 4 quesiti (Italia). Argomenti principali: Magnetism,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="cop09naz"></div>
 

@@ -21,6 +21,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2005
+description: 'India 2005: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

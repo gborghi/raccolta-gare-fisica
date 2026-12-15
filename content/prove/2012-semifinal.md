@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2012: 6 quesiti. Argomenti principali: Magnetism, Newtonian Mechanics,
+  Circuits.
 ---
 <div class="atom-reader" data-prova="2012-semifinal"></div>
 

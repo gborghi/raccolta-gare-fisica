@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2024 — Teorica — T2: 1 quesito (International, Internazionale). Argomenti
+  principali: Electrostatics, Modern-Quantum Physics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="exam-theory-t2"></div>
 

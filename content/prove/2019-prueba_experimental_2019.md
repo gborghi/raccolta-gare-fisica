@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: 'Spagna 2019: 1 quesito. Argomenti principali: Circuits, Geometric Optics.'
 ---
 <div class="atom-reader" data-prova="2019-prueba_experimental_2019"></div>
 

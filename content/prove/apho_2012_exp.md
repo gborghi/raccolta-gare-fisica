@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2012 — Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Circuits, Electromagnetic Induction, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="apho_2012_exp"></div>
 

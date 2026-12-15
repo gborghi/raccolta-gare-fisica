@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2009: 1 quesito (Brasile). Argomenti principali: Newtonian Mechanics,
+  Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="obf2009_f3_exp_1o"></div>
 

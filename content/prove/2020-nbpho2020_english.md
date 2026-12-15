@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Termodinamica
+description: >-
+  Nordic-Baltic 2020: 5 quesiti. Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2020-nbpho2020_english"></div>
 

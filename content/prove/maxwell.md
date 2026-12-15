@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Termodinamica
+description: >-
+  Russia · Distribuzione di Maxwell: 8 quesiti. Argomenti principali: Kinetic
+  Theory, Thermodynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="maxwell"></div>
 

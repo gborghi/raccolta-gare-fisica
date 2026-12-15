@@ -3,6 +3,9 @@ title: OII 2022 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2022 2° Livello: 3 quesiti (Italia). Argomenti principali: Astrophysics,
+  Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2liv22t-problemi"></div>
 

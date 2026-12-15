@@ -3,6 +3,9 @@ title: OII 2008 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2008 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Elasticity & Materials, Electrostatics.
 ---
 <div class="atom-reader" data-prova="teo08tst"></div>
 

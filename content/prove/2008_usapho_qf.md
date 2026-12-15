@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2008 Quarterfinal: 4 quesiti. Argomenti principali: Conservation of
+  Energy, Newtonian Mechanics, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2008_usapho_qf"></div>
 

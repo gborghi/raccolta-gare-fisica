@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2016 — Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Wave Optics, Modern-Quantum Physics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="apho_2016_exp"></div>
 

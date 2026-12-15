@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2015: 12 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2015_provan2_3fase"></div>
 

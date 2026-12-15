@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Teorica — A3: 1 quesito (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-a3-italian"></div>
 

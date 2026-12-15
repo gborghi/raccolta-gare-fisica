@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: 'Spagna 2017: 1 quesito. Argomenti principali: Oscillations & Waves.'
 ---
 <div class="atom-reader" data-prova="p2completo2017"></div>
 

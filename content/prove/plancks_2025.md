@@ -7,6 +7,9 @@ tags:
   - paese/International
   - comp/PLANCKS
   - tipo-gara/squadre
+description: >-
+  PLANCKS 2025 — Barcelona: 10 quesiti (International, Universitario). Argomenti
+  principali: Astrophysics, Gravitation, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="plancks_2025"></div>
 

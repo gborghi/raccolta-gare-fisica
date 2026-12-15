@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Newtonian Mechanics
+description: >-
+  IZhO 2012: 3 quesiti (Kazakhstan). Argomenti principali: Circuits,
+  Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="izho-2012-theory_eng_final"></div>
 

@@ -21,6 +21,7 @@ tags:
   - comp/Spagna
   - cluster/Termodinamica
 title: Spagna 2024 · Soluzioni
+description: 'Spagna 2024 · Soluzioni: 10 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

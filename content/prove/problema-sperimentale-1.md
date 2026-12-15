@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2009 — Sperimentale — Problema 1: 1 quesito (International,
+  Internazionale). Argomenti principali: Geometric Optics, Oscillations & Waves,
+  Wave Optics.
 ---
 <div class="atom-reader" data-prova="problema-sperimentale-1"></div>
 

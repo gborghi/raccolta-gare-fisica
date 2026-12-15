@@ -3,6 +3,9 @@ title: Argentina 2013
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Argentina 2013: 4 quesiti. Argomenti principali: Newtonian Mechanics, Rigid
+  Body Statics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2013_1er_prueba_preparatoria"></div>
 

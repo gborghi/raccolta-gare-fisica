@@ -3,6 +3,9 @@ title: OII 1994 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1994 Nazionale Teorica: 17 quesiti (Italia). Argomenti principali:
+  Geometric Optics, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="naz94sol"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2001: 4 quesiti (International, Internazionale). Argomenti principali:
+  Kinetic Theory, Circuits, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="it-theo1"></div>
 

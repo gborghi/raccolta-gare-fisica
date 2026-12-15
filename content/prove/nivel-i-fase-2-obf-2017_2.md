@@ -16,6 +16,7 @@ tags:
   - topic/thermodynamics
   - topic/gravitation
 title: OBF 2017 · Fase 2 · Livello I
+description: 'OBF 2017 · Fase 2 · Livello I: prova (Brasile) della Raccolta Gare di Fisica.'
 ---
 
 

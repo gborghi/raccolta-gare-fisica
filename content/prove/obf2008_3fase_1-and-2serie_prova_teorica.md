@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Termodinamica
+description: >-
+  OBF 2008: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2008_3fase_1-and-2serie_prova_teorica"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1995: 4 quesiti. Argomenti principali: Thermodynamics, Newtonian
+  Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="prueba_1995"></div>
 

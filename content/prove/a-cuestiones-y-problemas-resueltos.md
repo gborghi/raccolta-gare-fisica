@@ -19,6 +19,7 @@ tags:
   - topic/magnetism
   - topic/electromagnetism
 title: '[OFJaen]'
+description: '[OFJaen]: prova (Spain, Local/Provincial) della Raccolta Gare di Fisica.'
 ---
 
 

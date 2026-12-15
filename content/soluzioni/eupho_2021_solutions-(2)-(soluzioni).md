@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/eupho/teorica/euphoteo21/EuPhO_2021_Solutions (2).pdf
 title: EuPhO 2021 · Soluzioni
+description: >-
+  EuPhO 2021 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a EuPhO 2021 — Teorica.
 ---
 
 

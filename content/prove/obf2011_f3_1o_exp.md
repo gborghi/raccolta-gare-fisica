@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Elettromagnetismo
+description: >-
+  OBF 2011: 5 quesiti (Brasile). Argomenti principali: Electromagnetism,
+  Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="obf2011_f3_1o_exp"></div>
 

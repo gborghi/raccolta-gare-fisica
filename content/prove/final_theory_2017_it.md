@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2017: 9 quesiti. Argomenti principali: Newtonian Mechanics, Circuits,
+  Gravitation.
 ---
 <div class="atom-reader" data-prova="final_theory_2017_it"></div>
 

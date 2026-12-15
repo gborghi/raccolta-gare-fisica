@@ -3,6 +3,9 @@ title: OBF 2014
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2014: 12 quesiti (Brasile). Argomenti principali: Elasticity & Materials,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2014_f2_nivelii"></div>
 

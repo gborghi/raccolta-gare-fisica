@@ -3,6 +3,9 @@ title: OII 2001 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2001 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="naz01t"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2018: 6 quesiti. Argomenti principali: Circuits, Electrostatics,
+  Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2018"></div>
 

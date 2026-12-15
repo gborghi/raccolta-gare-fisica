@@ -7,6 +7,9 @@ tags:
   - paese/Canada
   - comp/CAP
   - cluster/Meccanica
+description: >-
+  CAP 2015: 28 quesiti (Canada). Argomenti principali: Newtonian Mechanics,
+  Geometric Optics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2015-cap-en-v7"></div>
 

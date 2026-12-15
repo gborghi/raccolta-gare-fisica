@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2017: 14 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2017-asoe-physics-exam"></div>
 

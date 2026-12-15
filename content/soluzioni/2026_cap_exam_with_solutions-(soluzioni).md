@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Canada/all/2026_CAP_Exam_with_solutions.pdf
 title: CAP 2026 · Soluzioni
+description: >-
+  CAP 2026 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a CAP 2015; CAP 2016.
 ---
 
 

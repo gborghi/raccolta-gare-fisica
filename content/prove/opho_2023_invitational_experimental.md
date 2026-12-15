@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2023 — Invitational Experimental: 5 quesiti (International,
+  Internazionale). Argomenti principali: Mathematics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="opho_2023_invitational_experimental"></div>
 

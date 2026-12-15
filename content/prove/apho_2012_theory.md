@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2012 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Astrophysics, Electromagnetic Induction, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="apho_2012_theory"></div>
 

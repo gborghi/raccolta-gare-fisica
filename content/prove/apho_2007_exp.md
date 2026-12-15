@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/Asia
   - comp/APhO
+description: >-
+  APhO 2007 - Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Thermodynamics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="apho_2007_exp"></div>
 

@@ -3,6 +3,9 @@ title: Argentina · Quaderno di termodinamica
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Argentina · Quaderno di termodinamica: 23 quesiti. Argomenti principali:
+  Thermodynamics, Kinetic Theory.
 ---
 <div class="atom-reader" data-prova="cuadernillo_termodinamica"></div>
 

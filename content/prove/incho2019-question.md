@@ -23,6 +23,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (chimica)
 title: India 2019 · INChO
+description: 'India 2019 · INChO: 5 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

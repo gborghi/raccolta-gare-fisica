@@ -3,6 +3,9 @@ title: GaS 2024 Allenamento Online
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2024 Allenamento Online: 15 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Conservation of Energy, Circuits.
 ---
 <div class="atom-reader" data-prova="all_albertini2024t"></div>
 

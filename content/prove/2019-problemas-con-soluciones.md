@@ -17,6 +17,7 @@ tags:
   - topic/gravitation
   - topic/astrophysics
 title: '[OFJaen 2019 Provincial]'
+description: '[OFJaen 2019 Provincial]: prova (Spain) della Raccolta Gare di Fisica.'
 ---
 
 

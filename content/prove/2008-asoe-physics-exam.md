@@ -3,6 +3,9 @@ title: ASOE 2008
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  ASOE 2008: 16 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Circuits, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2008-asoe-physics-exam"></div>
 

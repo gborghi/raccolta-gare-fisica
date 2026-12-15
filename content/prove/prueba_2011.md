@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2011: 3 quesiti. Argomenti principali: Electrostatics,
+  Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="prueba_2011"></div>
 

@@ -24,6 +24,7 @@ tags:
   - comp/Brasil
   - cluster/Fisica Moderna
 title: Brasile 2025 · Fase 2 · Livello 2
+description: 'Brasile 2025 · Fase 2 · Livello 2: 12 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

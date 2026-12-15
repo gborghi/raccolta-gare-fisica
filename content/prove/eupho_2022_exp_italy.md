@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2022 — Sperimentale: 3 quesiti (International, Internazionale).
+  Argomenti principali: Electromagnetism, Thermodynamics, Modern-Quantum
+  Physics.
 ---
 <div class="atom-reader" data-prova="eupho_2022_exp_italy"></div>
 

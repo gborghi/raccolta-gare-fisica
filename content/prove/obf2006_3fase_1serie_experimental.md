@@ -3,6 +3,9 @@ title: OBF 2006 · Fase 3 · 1ª serie · Sperimentale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2006 · Fase 3 · 1ª serie · Sperimentale: 4 quesiti (Brasile). Argomenti
+  principali: Rigid Body Statics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2006_3fase_1serie_experimental"></div>
 

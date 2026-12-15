@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2003 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Special Relativity, Electromagnetism, Gravitation.
 ---
 <div class="atom-reader" data-prova="apho_2003_theory"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2006: 1 quesito. Argomenti principali: Electromagnetic Induction,
+  Magnetism.
 ---
 <div class="atom-reader" data-prova="oifprovaexp2"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2010: 16 quesiti (UK). Argomenti principali: Newtonian Mechanics,
+  Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2010_s1"></div>
 

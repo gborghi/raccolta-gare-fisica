@@ -18,6 +18,9 @@ tags:
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
 title: OBF 2014 · Fase 2 · Caderno
+description: >-
+  OBF 2014 · Fase 2 · Caderno: 1 quesito (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

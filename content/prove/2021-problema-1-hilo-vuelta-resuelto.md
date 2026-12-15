@@ -18,6 +18,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
 title: Spagna 2021 · Problema 1 hilo vuelta · Soluzioni
+description: >-
+  Spagna 2021 · Problema 1 hilo vuelta · Soluzioni: 1 quesito della Raccolta
+  Gare di Fisica.
 ---
 
 

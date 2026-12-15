@@ -3,6 +3,9 @@ title: IOQA 2021 (Part II)
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  IOQA 2021 (Part II): 5 quesiti (India). Argomenti principali: Astrophysics,
+  Geometric Optics, Gravitation.
 ---
 <div class="atom-reader" data-prova="ioqa2021-partii-questions-en"></div>
 

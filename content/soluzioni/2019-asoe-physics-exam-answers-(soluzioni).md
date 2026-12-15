@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2019-asoe-physics-exam-answers.pdf
 title: ASOE 2019 · Soluzioni
+description: >-
+  ASOE 2019 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a ASOE 2019.
 ---
 
 

@@ -23,6 +23,7 @@ tags:
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
 title: Spagna 2010 · Soluzioni
+description: 'Spagna 2010 · Soluzioni: 5 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Fisica Moderna
+description: >-
+  Spagna 2023: 1 quesito. Argomenti principali: Electrostatics, Modern-Quantum
+  Physics.
 ---
 <div class="atom-reader" data-prova="2023-34-oaf-2023-prueba-experimental"></div>
 

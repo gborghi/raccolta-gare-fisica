@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Rotational Dynamics
+description: >-
+  IZhO 2020: 1 quesito (Kazakhstan). Argomenti principali: Newtonian Mechanics,
+  Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="izho-2020-exp_eng"></div>
 

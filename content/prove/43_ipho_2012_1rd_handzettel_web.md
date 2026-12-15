@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Ottica
+description: >-
+  IPhO 2012: 4 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="43_ipho_2012_1rd_handzettel_web"></div>
 

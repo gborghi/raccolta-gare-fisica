@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int22sit/IPhO-Experiment_solutions.pdf
 title: IPhO 2022 · Sperimentale · Soluzioni
+description: >-
+  IPhO 2022 · Sperimentale · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a IPhO 2022 — Sperimentale — A1; IPhO 2022 —
+  Sperimentale — A2.
 ---
 
 

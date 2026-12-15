@@ -26,6 +26,9 @@ tags:
   - comp/Argent
   - cluster/Meccanica
 title: Argentina 2018 Locale Quiz · Juegos 2
+description: >-
+  Argentina 2018 Locale Quiz · Juegos 2: 4 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

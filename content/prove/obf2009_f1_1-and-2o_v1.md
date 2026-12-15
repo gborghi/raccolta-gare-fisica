@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2009: 30 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2009_f1_1-and-2o_v1"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Elettromagnetismo
+description: >-
+  Brasile 2016: 4 quesiti. Argomenti principali: Electrostatics, Circuits,
+  Magnetism.
 ---
 <div class="atom-reader" data-prova="oifteoria2final2016"></div>
 

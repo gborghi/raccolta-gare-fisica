@@ -20,6 +20,7 @@ tags:
   - topic/electromagnetic-induction
   - topic/newtonian-mechanics
 title: '[IPhO-DE-2Rd 2017 Round 2]'
+description: '[IPhO-DE-2Rd 2017 Round 2]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

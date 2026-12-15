@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2010: 2 quesiti. Argomenti principali: Conservation of Energy,
+  Conservation of Momentum, Electrostatics.
 ---
 <div class="atom-reader" data-prova="examen2010"></div>
 

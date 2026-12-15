@@ -3,6 +3,9 @@ title: OII 2013 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2013 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Electrostatics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="naz13t"></div>
 

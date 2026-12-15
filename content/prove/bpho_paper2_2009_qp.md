@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2009 Locale Round 1: 5 quesiti (UK). Argomenti principali: Newtonian
+  Mechanics, Conservation of Energy, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2009_qp"></div>
 

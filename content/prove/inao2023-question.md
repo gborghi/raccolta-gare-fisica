@@ -3,6 +3,9 @@ title: INAO 2023
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO 2023: 6 quesiti (India). Argomenti principali: Astrophysics, Gravitation,
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inao2023-question"></div>
 

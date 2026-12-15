@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 5 quesiti (Italia). Argomenti principali:
+  Oscillations & Waves, Rotational Dynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="spe05tst"></div>
 

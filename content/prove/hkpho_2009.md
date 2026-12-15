@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/hong-kong
   - comp/HKPhO
+description: >-
+  HKPhO 2009: 25 quesiti (Hong Kong, Nazionale). Argomenti principali: Circuits,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="hkpho_2009"></div>
 

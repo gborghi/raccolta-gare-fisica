@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2008: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="obf2008_2fase_2-and-3serie_prova"></div>
 

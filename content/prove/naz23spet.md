@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 6 quesiti (Italia). Argomenti principali:
+  Circuits, Geometric Optics, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="naz23spet"></div>
 

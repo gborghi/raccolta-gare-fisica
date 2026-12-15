@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2015 — Teorica — T1: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Modern-Quantum Physics, Nuclear & Particle Physics.
 ---
 <div class="atom-reader" data-prova="t1-question-paper_it"></div>
 

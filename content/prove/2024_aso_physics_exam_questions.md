@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASO
   - cluster/Meccanica
+description: >-
+  ASO 2024 National: 6 quesiti (Australia). Argomenti principali: Newtonian
+  Mechanics, Rotational Dynamics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="2024_aso_physics_exam_questions"></div>
 

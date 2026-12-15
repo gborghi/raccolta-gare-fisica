@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2019: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Electrostatics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2019-prueba_teorica_2019"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Meccanica
+description: >-
+  Nordic-Baltic · Soluzioni: 8 quesiti. Argomenti principali: Newtonian
+  Mechanics, Geometric Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="e_s_l2"></div>
 

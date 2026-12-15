@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Sperimentale — Q2: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Electrostatics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="exam-experiment-q2-italiano_3"></div>
 

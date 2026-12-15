@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Elettromagnetismo
+description: >-
+  IZhO 2014: 7 quesiti (Kazakhstan). Argomenti principali: Circuits, Magnetism,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="eng1"></div>
 

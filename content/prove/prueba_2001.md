@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Fluidi
+description: >-
+  Argentina 2001: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="prueba_2001"></div>
 

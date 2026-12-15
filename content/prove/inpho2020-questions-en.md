@@ -3,6 +3,9 @@ title: INPhO 2020
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2020: 5 quesiti (India). Argomenti principali: Conservation of Momentum,
+  Electromagnetic Induction, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="inpho2020-questions-en"></div>
 

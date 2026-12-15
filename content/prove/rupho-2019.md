@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Russia 2019: 5 quesiti. Argomenti principali: Electrostatics, Newtonian
+  Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="rupho-2019"></div>
 

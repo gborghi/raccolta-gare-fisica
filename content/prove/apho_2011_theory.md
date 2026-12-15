@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2011 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Elasticity & Materials, Electromagnetic Induction, Magnetism.
 ---
 <div class="atom-reader" data-prova="apho_2011_theory"></div>
 

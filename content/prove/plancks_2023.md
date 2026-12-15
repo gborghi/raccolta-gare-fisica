@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2023 — Milan: 10 quesiti (International, Universitario). Argomenti
+  principali: Modern-Quantum Physics, Electromagnetism, Electrostatics.
 ---
 <div class="atom-reader" data-prova="plancks_2023"></div>
 

@@ -18,6 +18,9 @@ tags:
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
 title: OBF 2015 · Fase 3 · Foglio risposte Teorica
+description: >-
+  OBF 2015 · Fase 3 · Foglio risposte Teorica: 1 quesito (Brasile) della
+  Raccolta Gare di Fisica.
 ---
 
 

@@ -3,6 +3,9 @@ title: OII 2018 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2018 2° Livello: 13 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Oscillations & Waves, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="2liv18t"></div>
 

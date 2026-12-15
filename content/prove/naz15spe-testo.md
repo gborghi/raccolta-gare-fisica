@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 8 quesiti (Italia). Argomenti principali:
+  Geometric Optics, Wave Optics, Circuits.
 ---
 <div class="atom-reader" data-prova="naz15spe-testo"></div>
 

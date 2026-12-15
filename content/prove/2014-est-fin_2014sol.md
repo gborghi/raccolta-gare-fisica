@@ -28,6 +28,7 @@ tags:
   - comp/Nordic
   - cluster/Meccanica
 title: Nordic-Baltic 2014 · Soluzioni
+description: 'Nordic-Baltic 2014 · Soluzioni: 10 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

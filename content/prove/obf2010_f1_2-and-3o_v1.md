@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2010: 30 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Order-of-Magnitude Estimation, Astrophysics.
 ---
 <div class="atom-reader" data-prova="obf2010_f1_2-and-3o_v1"></div>
 

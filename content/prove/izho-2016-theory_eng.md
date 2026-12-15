@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Newtonian Mechanics
+description: >-
+  IZhO 2016: 3 quesiti (Kazakhstan). Argomenti principali: Electrostatics,
+  Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="izho-2016-theory_eng"></div>
 

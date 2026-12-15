@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/IOQC2022-PartII-Solutions-20220503.pdf
 title: India 2022 · IOQC Parte II · Soluzioni
+description: >-
+  India 2022 · IOQC Parte II · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a India 2022 · IOQC Parte II.
 ---
 
 

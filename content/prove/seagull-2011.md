@@ -3,6 +3,9 @@ title: Russia 2011
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Russia 2011: 6 quesiti. Argomenti principali: Astrophysics, Elasticity &
+  Materials, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="seagull-2011"></div>
 

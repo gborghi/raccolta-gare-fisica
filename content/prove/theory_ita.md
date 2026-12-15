@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2017 — Teorica: 1 quesito (International, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Kinetic Theory, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="theory_ita"></div>
 

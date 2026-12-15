@@ -21,6 +21,7 @@ tags:
   - topic/geometric-optics
   - topic/thermodynamics
 title: '[IPhO-DE-1Rd 2018 Round 1]'
+description: '[IPhO-DE-1Rd 2018 Round 1]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

@@ -3,6 +3,9 @@ title: INJSO 2014
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2014: 68 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="injso2014-q"></div>
 

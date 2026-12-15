@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2024 — Teorica — T1: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Conservation of Energy, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-t1"></div>
 

@@ -3,6 +3,9 @@ title: OBF 2006 · Fase 3 · 2ª serie · Sperimentale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2006 · Fase 3 · 2ª serie · Sperimentale: 1 quesito (Brasile). Argomenti
+  principali: Newtonian Mechanics, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="obf2006_3fase_2serie_experimental"></div>
 

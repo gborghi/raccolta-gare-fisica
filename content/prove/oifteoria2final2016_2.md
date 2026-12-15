@@ -23,6 +23,7 @@ tags:
   - comp/Brasil
   - cluster/Elettromagnetismo
 title: Brasile 2016 · OIF Teorica 2
+description: 'Brasile 2016 · OIF Teorica 2: 4 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

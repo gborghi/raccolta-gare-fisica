@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/NSEP_2024_AnswerKey.pdf
 title: NSEP 2024 · Chiave delle risposte · Soluzioni
+description: >-
+  NSEP 2024 · Chiave delle risposte · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a NSEP 2024.
 ---
 
 

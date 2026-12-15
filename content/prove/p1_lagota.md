@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova 1 · La goccia: 1 quesito. Argomenti principali: Fluid
+  Mechanics, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="p1_lagota"></div>
 

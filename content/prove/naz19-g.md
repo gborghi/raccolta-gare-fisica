@@ -3,6 +3,9 @@ title: OII 2019 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2019 Nazionale: 4 quesiti (Italia). Argomenti principali: Conservation of
+  Energy, Electromagnetic Induction, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="naz19-g"></div>
 

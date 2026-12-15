@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2006: 4 quesiti. Argomenti principali: Circuits, Conservation of
+  Momentum, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="oifteoria2"></div>
 

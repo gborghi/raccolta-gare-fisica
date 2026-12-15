@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2015: 3 quesiti (Germania). Argomenti principali: Thermodynamics,
+  Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="46_ipho_2015_1rd_handzettel_web"></div>
 

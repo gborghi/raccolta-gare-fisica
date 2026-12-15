@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2009 — Teorica — Problema 3: 6 quesiti (International, Internazionale).
+  Argomenti principali: Thermodynamics, Modern-Quantum Physics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="problema-teorico-3"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Gravitazione e Astrofisica
+description: >-
+  IPhO 2026: 4 quesiti (Germania). Argomenti principali: Conservation of Energy,
+  Electrostatics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="ipho_2026_aufgabenblatt_rund1"></div>
 

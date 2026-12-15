@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2015 — Sperimentale — E2: 9 quesiti (International, Internazionale).
+  Argomenti principali: Oscillations & Waves, Wave Optics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="final_question_paper_e_ii_2_1810_ita"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova sperimentale · Oscillazione di una sbarra: 9 quesiti. Argomenti
+  principali: Elasticity & Materials, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="p-experimental"></div>
 

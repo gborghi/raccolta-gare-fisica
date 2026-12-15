@@ -3,6 +3,9 @@ title: OII 2022 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2022 2° Livello: 10 quesiti (Italia). Argomenti principali: Conservation
+  of Energy, Electrostatics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2liv22t-quesiti"></div>
 

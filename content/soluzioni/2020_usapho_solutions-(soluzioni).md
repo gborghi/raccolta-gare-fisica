@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2020/2020_USAPhO_solutions.pdf
 title: USAPhO 2020 · Soluzioni
+description: >-
+  USAPhO 2020 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2020.
 ---
 
 

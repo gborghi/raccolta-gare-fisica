@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2016 exam1-2016-3-1-solutions.pdf
 title: USA 2016 · Esame 1 · Soluzioni
+description: >-
+  USA 2016 · Esame 1 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a USA 2016.
 ---
 
 

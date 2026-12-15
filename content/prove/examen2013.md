@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2013: 2 quesiti. Argomenti principali: Conservation of Energy,
+  Gravitation, Magnetism.
 ---
 <div class="atom-reader" data-prova="examen2013"></div>
 

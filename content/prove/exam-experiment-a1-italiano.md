@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2019 — Sperimentale — A1: 1 quesito (International, Internazionale).
+  Argomenti principali: Geometric Optics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-a1-italiano"></div>
 

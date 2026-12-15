@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/INAO2023-Solution-20230215.pdf
 title: INAO 2023 · Soluzioni
+description: >-
+  INAO 2023 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INAO 2023.
 ---
 
 

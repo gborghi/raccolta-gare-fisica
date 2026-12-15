@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Teorica — AT3: 1 quesito (International, Internazionale).
+  Argomenti principali: Astrophysics, Gravitation, Order-of-Magnitude
+  Estimation.
 ---
 <div class="atom-reader" data-prova="translation_theory_at3_italy_attempt_5_final"></div>
 

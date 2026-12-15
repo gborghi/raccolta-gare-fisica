@@ -3,6 +3,9 @@ title: OII 2023 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2023 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Conservation of Energy, Electrostatics, Magnetism.
 ---
 <div class="atom-reader" data-prova="naz23t"></div>
 

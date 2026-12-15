@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2014: 1 quesito (Brasile). Argomenti principali: Rotational Dynamics,
+  Thermodynamics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="obf2014_f1_nii_v1"></div>
 

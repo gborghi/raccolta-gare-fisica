@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 1997: 3 quesiti. Argomenti principali: Circuits, Conservation of
+  Momentum, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="prueba_1997"></div>
 

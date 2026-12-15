@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2010: 8 quesiti. Argomenti principali: Rotational Dynamics, Newtonian
+  Mechanics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2010"></div>
 

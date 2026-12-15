@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2018 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Circuits, Elasticity & Materials, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="apho_2018_theory"></div>
 

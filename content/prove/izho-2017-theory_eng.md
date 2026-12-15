@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Conservation of Momentum
+description: >-
+  IZhO 2017: 3 quesiti (Kazakhstan). Argomenti principali: Circuits,
+  Conservation of Momentum, Electrostatics.
 ---
 <div class="atom-reader" data-prova="izho-2017-theory_eng"></div>
 

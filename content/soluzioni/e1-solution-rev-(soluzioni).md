@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int23sit/E1-solution-rev.pdf
 title: IPhO 2023 · Sperimentale 1 · Soluzioni
+description: >-
+  IPhO 2023 · Sperimentale 1 · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a IPhO 2023 — Sperimentale — Q1; IPhO 2023 —
+  Sperimentale — Q2.
 ---
 
 

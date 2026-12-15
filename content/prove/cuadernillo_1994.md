@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 1994 Locale Quiz: 147 quesiti. Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="cuadernillo_1994"></div>
 

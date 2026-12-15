@@ -3,6 +3,9 @@ title: OII 2006 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2006 Nazionale Teorica: 17 quesiti (Italia). Argomenti principali:
+  Magnetism, Electrostatics, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="teo06sol"></div>
 

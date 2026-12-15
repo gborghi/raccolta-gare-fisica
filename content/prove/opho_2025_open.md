@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2025 — Open: 35 quesiti (International, Internazionale). Argomenti
+  principali: Thermodynamics, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="opho_2025_open"></div>
 

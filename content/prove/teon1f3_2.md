@@ -22,6 +22,9 @@ tags:
   - comp/Brasil
   - cluster/Fisica Moderna
 title: Brasile 2016 · Fase 3 · Livello 1 · Teorica
+description: >-
+  Brasile 2016 · Fase 3 · Livello 1 · Teorica: 8 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

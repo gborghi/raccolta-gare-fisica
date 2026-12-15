@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2008: 1 quesito (Brasile). Argomenti principali: Fluid Mechanics,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2008_1fase_1-and-2serie_prova"></div>
 

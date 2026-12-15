@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2015 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Magnetism, Modern-Quantum Physics, Earth & Environmental Science.
 ---
 <div class="atom-reader" data-prova="apho_2015_theory"></div>
 

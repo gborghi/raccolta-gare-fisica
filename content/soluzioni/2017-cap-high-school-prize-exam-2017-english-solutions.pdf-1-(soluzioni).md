@@ -4,6 +4,9 @@ pdf: >-
   gare di altri paesi/Canada/all/2017
   CAP-High-School-Prize-Exam-2017-English-solutions.pdf-1.pdf
 title: CAP 2017 · High school prize · Soluzioni
+description: >-
+  CAP 2017 · High school prize · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a CAP 2015; CAP 2016.
 ---
 
 

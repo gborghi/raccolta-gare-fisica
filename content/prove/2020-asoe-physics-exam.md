@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2020: 20 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Geometric Optics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="2020-asoe-physics-exam"></div>
 

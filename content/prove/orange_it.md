@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2007 — Teorica — Orange: 4 quesiti (International, Internazionale).
+  Argomenti principali: Electrostatics, Circuits, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="orange_it"></div>
 

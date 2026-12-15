@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2011 — Teorica — Q1: 4 quesiti (International, Internazionale). Argomenti
+  principali: Gravitation, Newtonian Mechanics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="q1_theory_question_translated"></div>
 

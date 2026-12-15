@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 1995 Locale Quiz: 115 quesiti. Argomenti principali: Newtonian
+  Mechanics, Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="cuadernillo_1995"></div>
 

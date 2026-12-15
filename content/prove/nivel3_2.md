@@ -28,6 +28,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2017 · Livello 3
+description: 'Brasile 2017 · Livello 3: 8 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

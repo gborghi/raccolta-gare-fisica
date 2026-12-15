@@ -3,6 +3,9 @@ title: OII 2015 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2015 Nazionale: 1 quesito (Italia). Argomenti principali: Conservation of
+  Energy, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="naz15fr-p3"></div>
 

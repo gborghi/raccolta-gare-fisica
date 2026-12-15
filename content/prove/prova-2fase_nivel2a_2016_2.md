@@ -27,6 +27,7 @@ tags:
   - comp/Brasil
   - cluster/Termodinamica
 title: Brasile 2016 · Fase 2 · Livello 2
+description: 'Brasile 2016 · Fase 2 · Livello 2: 12 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

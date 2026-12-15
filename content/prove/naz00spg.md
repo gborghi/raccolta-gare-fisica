@@ -3,6 +3,9 @@ title: OII 2000 Nazionale Sperimentale · Griglia di valutazione
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2000 Nazionale Sperimentale · Griglia di valutazione: 1 quesito (Italia).
+  Argomenti principali: Newtonian Mechanics, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="naz00spg"></div>
 

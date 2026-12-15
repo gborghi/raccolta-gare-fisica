@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Romania 2019: 9 quesiti (Russia). Argomenti principali: Magnetism,
+  Electromagnetic Induction, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="ropho-2019"></div>
 

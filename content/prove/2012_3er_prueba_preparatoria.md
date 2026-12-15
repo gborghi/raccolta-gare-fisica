@@ -3,6 +3,9 @@ title: Argentina 2012
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Argentina 2012: 4 quesiti. Argomenti principali: Magnetism, Electromagnetism,
+  Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="2012_3er_prueba_preparatoria"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2015: 4 quesiti (Germania). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="46_ipho_2015_2rd_aufgaben"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2023: 20 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Gravitation.
 ---
 <div class="atom-reader" data-prova="obf-2023-f1-njr"></div>
 

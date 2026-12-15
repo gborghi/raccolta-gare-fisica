@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2026 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Fluid Mechanics, Magnetism.
 ---
 <div class="atom-reader" data-prova="eupho_2026_theory"></div>
 

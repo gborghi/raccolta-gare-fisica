@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2005 — Teorica — Problema 3: 5 quesiti (International, Internazionale).
+  Argomenti principali: Gravitation, Newtonian Mechanics, Modern-Quantum
+  Physics.
 ---
 <div class="atom-reader" data-prova="problema3_i"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Oscillations & Waves
+description: >-
+  IZhO 2018: 3 quesiti (Kazakhstan). Argomenti principali: Circuits, Geometric
+  Optics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="izho-2018-theory_eng"></div>
 

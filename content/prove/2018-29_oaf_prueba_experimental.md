@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2018: 1 quesito. Argomenti principali: Electromagnetism, Magnetism,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2018-29_oaf_prueba_experimental"></div>
 

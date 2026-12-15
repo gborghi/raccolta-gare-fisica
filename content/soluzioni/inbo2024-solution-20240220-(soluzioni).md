@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/INBO2024-Solution-20240220.pdf
 title: India 2024 · INBO · Soluzioni
+description: >-
+  India 2024 · INBO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2024 · INBO; India 2024 · NSEB.
 ---
 
 

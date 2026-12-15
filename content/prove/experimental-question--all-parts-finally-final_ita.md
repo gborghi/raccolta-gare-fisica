@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2006 — Sperimentale: 1 quesito (International, Internazionale). Argomenti
+  principali: Geometric Optics, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="experimental-question--all-parts-finally-final_ita"></div>
 

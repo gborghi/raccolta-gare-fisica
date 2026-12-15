@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2011: 7 quesiti (UK). Argomenti principali: Newtonian Mechanics,
+  Modern-Quantum Physics, Circuits.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2011_s2"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2010 — Sperimentale — Problema 2: 1 quesito (International,
+  Internazionale). Argomenti principali: Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="experimentalproblem2ita"></div>
 

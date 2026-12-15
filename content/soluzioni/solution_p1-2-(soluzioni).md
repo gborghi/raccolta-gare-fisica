@@ -4,6 +4,9 @@ pdf: >-
   gare di altri
   paesi/Svizzera/Nazionale/Final_2019_Solutions/Final_2019_Solutions/solution_P1-2.pdf
 title: Svizzera 2019 · Problema 1 · Soluzioni
+description: >-
+  Svizzera 2019 · Problema 1 · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a Svizzera 2019.
 ---
 
 

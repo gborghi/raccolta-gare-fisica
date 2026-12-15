@@ -3,6 +3,9 @@ title: INAO 2020
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO 2020: 7 quesiti (India). Argomenti principali: Astrophysics, Gravitation,
+  Mathematics.
 ---
 <div class="atom-reader" data-prova="inao2020-questions-en"></div>
 

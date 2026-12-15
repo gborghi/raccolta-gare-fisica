@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2005: 3 quesiti. Argomenti principali: Fluid Mechanics, Circuits,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2005"></div>
 

@@ -19,6 +19,9 @@ tags:
   - comp/Spagna
   - cluster/Fisica Moderna
 title: Spagna 2021 · Problema 3 espectrografo · Soluzioni
+description: >-
+  Spagna 2021 · Problema 3 espectrografo · Soluzioni: 1 quesito della Raccolta
+  Gare di Fisica.
 ---
 
 

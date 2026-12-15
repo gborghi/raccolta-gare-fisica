@@ -31,6 +31,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2016 · Fase 1 · Livello 3
+description: 'Brasile 2016 · Fase 1 · Livello 3: 24 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

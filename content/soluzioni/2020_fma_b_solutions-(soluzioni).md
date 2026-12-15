@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2020/2020_Fma_B_Solutions.pdf
 title: F=ma 2020 · Esame B · Soluzioni
+description: >-
+  F=ma 2020 · Esame B · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a F=ma 2020.
 ---
 
 

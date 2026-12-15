@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Ottica
+description: >-
+  Spagna 2014: 1 quesito. Argomenti principali: Fluid Mechanics, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="2014-segunda_prueba_2014"></div>
 

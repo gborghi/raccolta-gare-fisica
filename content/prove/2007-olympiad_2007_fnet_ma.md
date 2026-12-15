@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2007: 38 quesiti. Argomenti principali: Newtonian Mechanics, Rotational
+  Dynamics, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2007-olympiad_2007_fnet_ma"></div>
 

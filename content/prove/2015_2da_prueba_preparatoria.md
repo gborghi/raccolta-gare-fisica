@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Elettromagnetismo
+description: >-
+  Argentina 2015: 4 quesiti. Argomenti principali: Thermodynamics, Circuits,
+  Magnetism.
 ---
 <div class="atom-reader" data-prova="2015_2da_prueba_preparatoria"></div>
 

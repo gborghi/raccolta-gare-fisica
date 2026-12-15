@@ -4,6 +4,10 @@ pdf: >-
   Gara individuale/nazionale/sperim/naz14spe/griglia di valutazione 27-03-14
   .pdf
 title: OII Nazionale Sperimentale · Griglia di valutazione · Soluzioni
+description: >-
+  OII Nazionale Sperimentale · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a OII Nazionale
+  Sperimentale · Copertina e istruzioni; OII Nazionale Sperimentale.
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2022: 12 quesiti. Argomenti principali: Gravitation, Newtonian Mechanics,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2022_theory_tst"></div>
 

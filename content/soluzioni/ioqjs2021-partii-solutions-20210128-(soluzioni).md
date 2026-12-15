@@ -4,6 +4,9 @@ pdf: >-
   gare di altri paesi/India/junior
   science/IOQJS2021-PartII-Solutions-20210128.pdf
 title: IOQJS 2021 (Part II) · Soluzioni
+description: >-
+  IOQJS 2021 (Part II) · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a IOQJS 2021 (Part II).
 ---
 
 

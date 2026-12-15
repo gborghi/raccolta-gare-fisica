@@ -7,6 +7,9 @@ tags:
   - paese/Canada
   - comp/CAP
   - cluster/Meccanica
+description: >-
+  CAP 2019: 28 quesiti (Canada). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2019-cap-exam-2019-final-corrected"></div>
 

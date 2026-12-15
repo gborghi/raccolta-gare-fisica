@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2008: 8 quesiti (Brasile). Argomenti principali: Oscillations & Waves,
+  Geometric Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2008_3fase_3serie_prova_teorica"></div>
 

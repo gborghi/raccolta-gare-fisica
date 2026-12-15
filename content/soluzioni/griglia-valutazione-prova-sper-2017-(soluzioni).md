@@ -4,6 +4,10 @@ pdf: >-
   Gara individuale/nazionale/sperim/naz17spe/griglia valutazione prova sper
   2017.pdf
 title: OII 2017 Nazionale · Griglia di valutazione · Sperimentale · Soluzioni
+description: >-
+  OII 2017 Nazionale · Griglia di valutazione · Sperimentale · Soluzioni:
+  documento di soluzioni della Raccolta Gare di Fisica, collegato a OII 2017
+  Nazionale.
 ---
 
 

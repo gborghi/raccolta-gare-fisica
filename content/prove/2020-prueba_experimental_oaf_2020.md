@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: 'Spagna 2020: 1 quesito. Argomenti principali: Oscillations & Waves.'
 ---
 <div class="atom-reader" data-prova="2020-prueba_experimental_oaf_2020"></div>
 

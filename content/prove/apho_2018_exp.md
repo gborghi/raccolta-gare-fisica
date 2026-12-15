@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2018 — Sperimentale: 1 quesito (Asia, Internazionale). Argomenti
+  principali: Circuits, Magnetism.
 ---
 <div class="atom-reader" data-prova="apho_2018_exp"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2019: 3 quesiti. Argomenti principali: Electrostatics, Kinetic
+  Theory, Magnetism.
 ---
 <div class="atom-reader" data-prova="2019_2da_prueba_preparatoria"></div>
 

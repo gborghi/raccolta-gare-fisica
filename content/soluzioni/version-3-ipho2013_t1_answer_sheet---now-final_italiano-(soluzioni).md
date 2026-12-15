@@ -4,6 +4,10 @@ pdf: >-
   Gara individuale/ipho/teorica/int13tit/Version 3 IPhO2013_T1_answer_sheet -
   now
 title: IPhO 2013 · Teorica 1 · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2013 · Teorica 1 · Foglio risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2013 — Teorica — T1; IPhO 2013
+  — Teorica — T2.
 ---
 
 

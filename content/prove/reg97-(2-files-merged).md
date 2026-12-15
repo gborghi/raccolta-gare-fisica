@@ -3,6 +3,9 @@ title: OII 1997 2° Livello Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1997 2° Livello Teorica: 4 quesiti (Italia). Argomenti principali:
+  Electrostatics, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="reg97-(2-files-merged)"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2013 — Sperimentale — E1: 1 quesito (International, Internazionale).
+  Argomenti principali: Geometric Optics, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="version-4-ipho2013_e1_italiano"></div>
 

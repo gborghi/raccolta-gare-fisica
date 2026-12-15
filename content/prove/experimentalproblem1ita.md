@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2010 — Sperimentale — Problema 1: 10 quesiti (International,
+  Internazionale). Argomenti principali: Elasticity & Materials, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="experimentalproblem1ita"></div>
 

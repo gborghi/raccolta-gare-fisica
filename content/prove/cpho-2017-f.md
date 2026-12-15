@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Gravitazione e Astrofisica
+description: >-
+  China 2017: 8 quesiti (Russia). Argomenti principali: Conservation of Energy,
+  Electromagnetism, Gravitation.
 ---
 <div class="atom-reader" data-prova="cpho-2017-f"></div>
 

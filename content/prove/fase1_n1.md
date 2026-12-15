@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2024: 20 quesiti. Argomenti principali: Newtonian Mechanics, Fluid
+  Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="fase1_n1"></div>
 

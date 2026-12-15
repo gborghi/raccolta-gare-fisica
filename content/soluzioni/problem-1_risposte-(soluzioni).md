@@ -4,6 +4,9 @@ pdf: >-
   Gara individuale/ipho/teorica/int08tit/Documents and
   Settings/Dennis/Desktop/ipho2008/ipho08th/itath1/Problem
 title: IPhO 2008 · Problema · Soluzioni
+description: >-
+  IPhO 2008 · Problema · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a IPhO 2008 — Teorica — Problema 1.
 ---
 
 

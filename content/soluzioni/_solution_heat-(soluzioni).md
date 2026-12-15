@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int19sit/__MACOSX/._Solution_Heat.pdf
 title: IPhO 2019 · Heat · Soluzioni
+description: >-
+  IPhO 2019 · Heat · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica.
 ---
 
 

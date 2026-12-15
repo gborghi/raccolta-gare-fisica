@@ -3,6 +3,9 @@ title: INJSO 2011
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2011: 68 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="injso2011-q"></div>
 

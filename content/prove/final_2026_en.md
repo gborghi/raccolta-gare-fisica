@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2026: 11 quesiti. Argomenti principali: Oscillations & Waves,
+  Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="final_2026_en"></div>
 

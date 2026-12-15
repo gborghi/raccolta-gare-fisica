@@ -3,6 +3,9 @@ title: Brasile 2017
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Brasile 2017: 8 quesiti. Argomenti principali: Circuits, Thermodynamics,
+  Electrostatics.
 ---
 <div class="atom-reader" data-prova="provaexpfinal2017"></div>
 

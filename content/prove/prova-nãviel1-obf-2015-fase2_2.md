@@ -25,6 +25,9 @@ tags:
   - comp/OBF
   - cluster/Fisica Moderna
 title: OBF 2015 · Fase 2 · Livello 1
+description: >-
+  OBF 2015 · Fase 2 · Livello 1: 8 quesiti (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

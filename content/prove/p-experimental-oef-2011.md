@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2011: 3 quesiti. Argomenti principali: Magnetism, Oscillations & Waves,
+  Circuits.
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2011"></div>
 

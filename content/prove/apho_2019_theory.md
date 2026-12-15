@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2019 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electromagnetism, Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="apho_2019_theory"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2017 · Fase 2 · Livello II: 12 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Conservation of Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="nivel-ii-fase-2-obf-2017-i"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Canada
   - comp/CAP
   - cluster/Meccanica
+description: >-
+  CAP 2016: 27 quesiti (Canada). Argomenti principali: Newtonian Mechanics,
+  Geometric Optics, Gravitation.
 ---
 <div class="atom-reader" data-prova="2016-cap-2016-final-3-en"></div>
 

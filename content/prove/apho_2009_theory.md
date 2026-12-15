@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2009 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Circuits, Electromagnetic Induction, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="apho_2009_theory"></div>
 

@@ -3,6 +3,7 @@ title: OBF 2008
 tipo: prova
 tags:
   - kg/prova
+description: 'OBF 2008: 1 quesito (Brasile). Argomenti principali: Oscillations & Waves.'
 ---
 <div class="atom-reader" data-prova="obf2008_3fase_1serie_prova_experimental"></div>
 

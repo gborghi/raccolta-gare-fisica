@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/INAO2025-Solution-20250221.pdf
 title: INAO 2025 · Soluzioni
+description: >-
+  INAO 2025 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INAO 2025.
 ---
 
 

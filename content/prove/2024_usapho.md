@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USAPhO
   - cluster/Meccanica
+description: >-
+  USAPhO 2024: 1 quesito. Argomenti principali: Astrophysics, Circuits,
+  Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="2024_usapho"></div>
 

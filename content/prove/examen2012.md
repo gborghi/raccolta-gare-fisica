@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2012: 2 quesiti. Argomenti principali: Newtonian Mechanics,
+  Electrostatics, Gravitation.
 ---
 <div class="atom-reader" data-prova="examen2012"></div>
 

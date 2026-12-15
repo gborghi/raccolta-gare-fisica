@@ -20,6 +20,9 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2014 · Fase 1 · Livello II
+description: >-
+  OBF 2014 · Fase 1 · Livello II: 2 quesiti (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

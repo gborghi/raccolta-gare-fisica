@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Gravitazione e Astrofisica
+description: >-
+  IPhO 2025: 4 quesiti (Germania). Argomenti principali: Astrophysics, Circuits,
+  Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="ipho_2025_aufgabenblatt_web"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Onde e Oscillazioni
+description: >-
+  IPhO 2018: 4 quesiti (Germania). Argomenti principali: Conservation of
+  Momentum, Geometric Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="49_ipho_2018_1rd_handzettel_web"></div>
 

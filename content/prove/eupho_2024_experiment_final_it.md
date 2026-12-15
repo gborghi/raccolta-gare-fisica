@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2024 — Sperimentale: 5 quesiti (International, Internazionale).
+  Argomenti principali: Elasticity & Materials, Newtonian Mechanics,
+  Electrostatics.
 ---
 <div class="atom-reader" data-prova="eupho_2024_experiment_final_it"></div>
 

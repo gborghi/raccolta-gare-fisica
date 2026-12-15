@@ -27,6 +27,9 @@ tags:
   - comp/OBF
   - cluster/Fisica Moderna
 title: OBF 2014 · Fase 3 · Livello III · Teorica
+description: >-
+  OBF 2014 · Fase 3 · Livello III · Teorica: 8 quesiti (Brasile) della Raccolta
+  Gare di Fisica.
 ---
 
 

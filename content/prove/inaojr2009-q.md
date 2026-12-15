@@ -3,6 +3,9 @@ title: INAO Junior 2009
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO Junior 2009: 19 quesiti (India). Argomenti principali: Astrophysics,
+  Mathematics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="inaojr2009-q"></div>
 

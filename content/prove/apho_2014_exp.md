@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2014 — Sperimentale: 1 quesito (Asia, Internazionale). Argomenti
+  principali: Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="apho_2014_exp"></div>
 

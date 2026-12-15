@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2019: 3 quesiti. Argomenti principali: Conservation of Momentum,
+  Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="long_questions_2019_i"></div>
 

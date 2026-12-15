@@ -3,6 +3,9 @@ title: GaS 2024 Nazionale Finale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2024 Nazionale Finale: 15 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="nazionale2024t"></div>
 

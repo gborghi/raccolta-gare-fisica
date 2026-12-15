@@ -3,6 +3,9 @@ title: OII 2018 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2018 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="naz18t"></div>
 

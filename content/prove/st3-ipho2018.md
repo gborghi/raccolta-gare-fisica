@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Teorica — T3: 1 quesito (International, Internazionale). Argomenti
+  principali: Circuits, Fluid Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="st3-ipho2018"></div>
 

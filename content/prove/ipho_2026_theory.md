@@ -7,6 +7,9 @@ tags:
   - paese/International
   - comp/IPhO
   - tipo-gara/individuale
+description: >-
+  IPhO 2026 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Conservation of Momentum, Electrostatics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="ipho_2026_theory"></div>
 

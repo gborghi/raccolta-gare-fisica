@@ -3,6 +3,9 @@ title: Spagna 2015
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna 2015: 1 quesito. Argomenti principali: Circuits, Modern-Quantum
+  Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="pexp-oef-2015"></div>
 

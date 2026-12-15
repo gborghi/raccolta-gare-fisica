@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: >-
+  Spagna · Prova 3 · Oscillatore elettromagnetico: 1 quesito. Argomenti
+  principali: Circuits, Electromagnetic Induction, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="p3_osciladorem"></div>
 

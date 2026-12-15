@@ -17,6 +17,9 @@ tags:
   - comp/Brasil
   - cluster/Gravitazione e Astrofisica
 title: Brasile 2017 · Livello 1 · Sperimentale
+description: >-
+  Brasile 2017 · Livello 1 · Sperimentale: 8 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

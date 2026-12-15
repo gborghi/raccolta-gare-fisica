@@ -21,6 +21,9 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2015 Nazionale Sperimentale · Fase 3 · Livello 2 · Foglio risposte
+description: >-
+  OBF 2015 Nazionale Sperimentale · Fase 3 · Livello 2 · Foglio risposte: 11
+  quesiti (Brasile) della Raccolta Gare di Fisica.
 ---
 
 

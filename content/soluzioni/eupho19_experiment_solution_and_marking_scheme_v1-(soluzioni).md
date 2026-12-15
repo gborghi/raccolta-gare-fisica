@@ -4,6 +4,10 @@ pdf: >-
   Gara
   individuale/eupho/sperimentale/euphospe19/EuPhO19_experiment_solution_and_marking_scheme_v1.pdf
 title: EuPhO 2019 · Sperimentale · Griglia di valutazione · Soluzioni
+description: >-
+  EuPhO 2019 · Sperimentale · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a EuPhO 2019 —
+  Sperimentale.
 ---
 
 

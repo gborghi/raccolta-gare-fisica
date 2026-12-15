@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Teorica — Q0: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="ipho16---theory-q0---italiano"></div>
 

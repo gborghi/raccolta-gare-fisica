@@ -4,6 +4,9 @@ pdf: >-
   Gara
   individuale/eupho/sperimentale/euphospe20/EuPhO20_experiment_Solutions.pdf
 title: EuPhO 2020 · Sperimentale · Soluzioni
+description: >-
+  EuPhO 2020 · Sperimentale · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a EuPhO 2020 — Sperimentale.
 ---
 
 

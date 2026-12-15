@@ -31,6 +31,9 @@ tags:
   - comp/IPhO-DE-2Rd-2021
   - cluster/Meccanica
 title: IPhO-DE-2Rd-2021 2021 Round 2
+description: >-
+  IPhO-DE-2Rd-2021 2021 Round 2: 10 quesiti (Germany) della Raccolta Gare di
+  Fisica.
 ---
 
 

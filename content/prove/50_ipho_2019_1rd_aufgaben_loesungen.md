@@ -17,6 +17,7 @@ tags:
   - topic/fluid-mechanics
   - topic/elasticity-e-materials
 title: '[IPhO-DE 2019 Round 1]'
+description: '[IPhO-DE 2019 Round 1]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

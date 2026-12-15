@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2018 Locale Quiz: 4 quesiti. Argomenti principali: Circuits,
+  Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="juegos_2018_final_1"></div>
 

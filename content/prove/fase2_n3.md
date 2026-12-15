@@ -6,6 +6,9 @@ tags:
   - anno/2024
   - paese/Brasile
   - comp/Brasil
+description: >-
+  Brasile 2024: 8 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="fase2_n3"></div>
 

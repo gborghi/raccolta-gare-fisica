@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Sperimentale — A2: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-a2-italiano_3"></div>
 

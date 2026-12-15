@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2015: 8 quesiti (Brasile). Argomenti principali: Order-of-Magnitude
+  Estimation.
 ---
 <div class="atom-reader" data-prova="obf2015_provaexperimentalnivel1_3fase"></div>
 

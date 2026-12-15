@@ -7,6 +7,9 @@ tags:
   - paese/Giappone
   - comp/Giappo
   - cluster/Meccanica
+description: >-
+  Giappone: 41 quesiti. Argomenti principali: Thermodynamics, Newtonian
+  Mechanics, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="physics-olympiad-basic-to-advanced-giappone"></div>
 

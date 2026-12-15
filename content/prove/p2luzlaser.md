@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna · Prova 2 · Luce laser: 1 quesito. Argomenti principali: Modern-Quantum
+  Physics, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="p2luzlaser"></div>
 

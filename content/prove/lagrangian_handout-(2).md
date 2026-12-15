@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  F=ma: 13 quesiti (Russia). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="lagrangian_handout-(2)"></div>
 

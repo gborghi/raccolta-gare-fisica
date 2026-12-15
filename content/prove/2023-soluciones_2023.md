@@ -20,6 +20,7 @@ tags:
   - comp/Spagna
   - cluster/Ottica
 title: Spagna 2023 · Soluzioni
+description: 'Spagna 2023 · Soluzioni: 3 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

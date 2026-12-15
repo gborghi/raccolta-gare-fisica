@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2017: 25 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Mathematics.
 ---
 <div class="atom-reader" data-prova="provaniel2fase1final2017b"></div>
 

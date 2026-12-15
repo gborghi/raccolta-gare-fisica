@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2013: 3 quesiti. Argomenti principali: Conservation of Energy,
+  Electrostatics, Gravitation.
 ---
 <div class="atom-reader" data-prova="2013-primera_prueba_2013"></div>
 

@@ -4,6 +4,9 @@ pdf: >-
   gare di altri
   paesi/Svizzera/Nazionale/final_2017_solutions/swisspho2017_solutions/HallProbe_solution.pdf
 title: Svizzera 2017 · Hall probe · Soluzioni
+description: >-
+  Svizzera 2017 · Hall probe · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica.
 ---
 
 

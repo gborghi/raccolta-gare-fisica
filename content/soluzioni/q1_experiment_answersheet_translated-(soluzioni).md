@@ -4,6 +4,10 @@ pdf: >-
   Gara
   individuale/ipho/sperimentale/int11sit/Q1_Experiment_Answersheet_translated.pdf
 title: IPhO 2011 · Problema 1 · Sperimentale · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2011 · Problema 1 · Sperimentale · Foglio risposte · Soluzioni: documento
+  di soluzioni della Raccolta Gare di Fisica, collegato a IPhO 2011 —
+  Sperimentale — Q1; IPhO 2011 — Sperimentale — Q2.
 ---
 
 

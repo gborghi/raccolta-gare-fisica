@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova 1 · Torre di perdigoni: 5 quesiti. Argomenti principali: Fluid
+  Mechanics, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="p1_completo"></div>
 

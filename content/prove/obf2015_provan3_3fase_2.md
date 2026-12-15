@@ -25,6 +25,9 @@ tags:
   - comp/OBF
   - cluster/Elettromagnetismo
 title: OBF 2015 · Fase 3 · Livello 3
+description: >-
+  OBF 2015 · Fase 3 · Livello 3: 8 quesiti (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

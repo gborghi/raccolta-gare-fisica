@@ -4,6 +4,9 @@ pdf: >-
   Gara
   individuale/eupho/teorica/euphoteo19/EuPhO19_theory_solutions_and_marking_schemes_v1.pdf
 title: EuPhO 2019 · Teorica · Griglia di valutazione · Soluzioni
+description: >-
+  EuPhO 2019 · Teorica · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a EuPhO 2019 — Teorica.
 ---
 
 

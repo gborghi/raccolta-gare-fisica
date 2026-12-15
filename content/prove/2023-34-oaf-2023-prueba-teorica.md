@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Fisica Moderna
+description: >-
+  Spagna 2023: 3 quesiti. Argomenti principali: Oscillations & Waves, Newtonian
+  Mechanics, Nuclear & Particle Physics.
 ---
 <div class="atom-reader" data-prova="2023-34-oaf-2023-prueba-teorica"></div>
 

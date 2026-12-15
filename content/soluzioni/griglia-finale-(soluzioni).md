@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/sperim/naz09spe/griglia finale.pdf
 title: OII · Griglia di valutazione · Soluzioni
+description: >-
+  OII · Griglia di valutazione · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a OII 2009 Nazionale; OII Nazionale
+  Sperimentale · Testo finale.
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Ottica
+description: >-
+  IPhO 2025: 10 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Magnetism, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="55_ipho_2025_2rd_aufg_lsg_web_20241126"></div>
 

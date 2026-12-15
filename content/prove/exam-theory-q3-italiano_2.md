@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2021 — Teorica — Q3: 1 quesito (International, Internazionale). Argomenti
+  principali: Kinetic Theory, Modern-Quantum Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q3-italiano_2"></div>
 

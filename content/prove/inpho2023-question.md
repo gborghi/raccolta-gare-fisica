@@ -3,6 +3,9 @@ title: INPhO 2023
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2023: 5 quesiti (India). Argomenti principali: Electrostatics, Geometric
+  Optics, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="inpho2023-question"></div>
 

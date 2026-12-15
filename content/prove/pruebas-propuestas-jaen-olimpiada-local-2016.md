@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: >-
+  Spagna 2016: 7 quesiti. Argomenti principali: Newtonian Mechanics,
+  Electrostatics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="pruebas-propuestas-jaen-olimpiada-local-2016"></div>
 

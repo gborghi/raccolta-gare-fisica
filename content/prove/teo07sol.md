@@ -3,6 +3,9 @@ title: OII 2007 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2007 Nazionale Teorica: 19 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="teo07sol"></div>
 

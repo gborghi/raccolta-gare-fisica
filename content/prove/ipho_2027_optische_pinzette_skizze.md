@@ -6,6 +6,9 @@ tags:
   - anno/2027
   - paese/Germania
   - comp/IPhO
+description: >-
+  IPhO 2027: 3 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Modern-Quantum Physics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="ipho_2027_optische_pinzette_skizze"></div>
 

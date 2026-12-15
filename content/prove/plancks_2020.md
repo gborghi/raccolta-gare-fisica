@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2020 — London: 9 quesiti (International, Universitario). Argomenti
+  principali: Modern-Quantum Physics, Circuits, Mathematics.
 ---
 <div class="atom-reader" data-prova="plancks_2020"></div>
 

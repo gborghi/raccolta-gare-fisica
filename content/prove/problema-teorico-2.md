@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2009 — Teorica — Problema 2: 9 quesiti (International, Internazionale).
+  Argomenti principali: Modern-Quantum Physics, Conservation of Momentum,
+  Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="problema-teorico-2"></div>
 

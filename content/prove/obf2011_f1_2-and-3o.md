@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Termodinamica
+description: >-
+  OBF 2011: 1 quesito (Brasile). Argomenti principali: Circuits, Newtonian
+  Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="obf2011_f1_2-and-3o"></div>
 

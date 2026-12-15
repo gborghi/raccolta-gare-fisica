@@ -3,6 +3,9 @@ title: OII 2016 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2016 Nazionale: 3 quesiti (Italia). Argomenti principali: Conservation of
+  Momentum, Electromagnetism, Kinetic Theory.
 ---
 <div class="atom-reader" data-prova="naz16teog"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Elettromagnetismo
+description: >-
+  IPhO · Soluzioni · scelta multipla: 55 quesiti (Germania). Argomenti
+  principali: Newtonian Mechanics, Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="ipho_mc_aufgaben_lsg"></div>
 
@@ -1395,8 +1398,8 @@ Il grafico seguente mostra l'ampiezza $I$ del corrente nel circuito come funzion
 Quale dei seguenti diagrammi di circuito rappresenta correttamente il circuito utilizzato?
 
 - **A.** $R$, $C$, $L$ in serie
-- **B.** $R$ in series with a parallel connection of $L$ and $C$
-- **C.** $R$ in parallel connection with $L$ and $C$ in series
+- **B.** $R$ in serie con il parallelo di $L$ e $C$
+- **C.** $R$ in parallelo con $L$ e $C$ in serie
 - **D.** $R$ in serie con $C$, in parallelo con $L$
 
 **Topic:** [[Circuits]], [[Oscillations & Waves]]

@@ -7,6 +7,9 @@ tags:
   - paese/Repubblica Ceca
   - comp/Fyziklani
   - tipo-gara/squadre
+description: >-
+  Fyziklání 2026: 59 quesiti (Repubblica Ceca, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Rotational Dynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="fyziklani_2026"></div>
 

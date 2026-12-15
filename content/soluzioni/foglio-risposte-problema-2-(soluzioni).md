@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int09tit/foglio risposte problema 2.pdf
 title: IPhO 2009 · Foglio risposte · Problema 2 · Soluzioni
+description: >-
+  IPhO 2009 · Foglio risposte · Problema 2 · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2009 — Teorica — Problema 1;
+  IPhO 2009 — Teorica — Problema 2.
 ---
 
 

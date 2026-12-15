@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2016: 6 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="prueba_2016"></div>
 

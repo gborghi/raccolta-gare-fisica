@@ -17,6 +17,7 @@ tags:
   - topic/fluid-mechanics
   - topic/oscillations-e-waves
 title: '[IPhO-DE 2015 Round 2]'
+description: '[IPhO-DE 2015 Round 2]: prova (Germania) della Raccolta Gare di Fisica.'
 ---
 
 

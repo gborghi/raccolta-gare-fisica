@@ -4,6 +4,9 @@ pdf: >-
   Gara
   individuale/eupho/sperimentale/euphospe25/EuPhO_2025_experiment_solutions.pdf
 title: EuPhO 2025 · Sperimentale · Soluzioni
+description: >-
+  EuPhO 2025 · Sperimentale · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a EuPhO 2025 — Sperimentale.
 ---
 
 

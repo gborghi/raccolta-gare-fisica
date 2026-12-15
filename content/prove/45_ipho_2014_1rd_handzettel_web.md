@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Ottica
+description: >-
+  IPhO 2014: 3 quesiti (Germania). Argomenti principali: Circuits, Geometric
+  Optics, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="45_ipho_2014_1rd_handzettel_web"></div>
 

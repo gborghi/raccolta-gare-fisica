@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2011: 3 quesiti. Argomenti principali: Rotational Dynamics, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="2011_exp2_traegheitsmoment_i"></div>
 

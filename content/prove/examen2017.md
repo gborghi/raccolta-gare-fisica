@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2017: 1 quesito. Argomenti principali: Electromagnetic Induction,
+  Electrostatics, Gravitation.
 ---
 <div class="atom-reader" data-prova="examen2017"></div>
 

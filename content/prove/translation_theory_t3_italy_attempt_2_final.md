@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Teorica — T3: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Gravitation, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="translation_theory_t3_italy_attempt_2_final"></div>
 

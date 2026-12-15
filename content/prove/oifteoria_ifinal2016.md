@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2016: 4 quesiti. Argomenti principali: Conservation of Energy,
+  Elasticity & Materials, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="oifteoria_ifinal2016"></div>
 

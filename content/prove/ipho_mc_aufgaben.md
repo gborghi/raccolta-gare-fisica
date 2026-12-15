@@ -3,6 +3,9 @@ title: IPhO · Quesiti a scelta multipla
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  IPhO · Quesiti a scelta multipla: 55 quesiti (Germania). Argomenti principali:
+  Thermodynamics, Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="ipho_mc_aufgaben"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2007: 1 quesito. Argomenti principali: Magnetism, Oscillations & Waves,
+  Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2007"></div>
 

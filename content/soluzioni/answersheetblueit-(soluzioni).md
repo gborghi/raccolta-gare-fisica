@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int07tit/AnswerSheetblueit.pdf
 title: IPhO 2007 · Foglio risposte · Blu · Soluzioni
+description: >-
+  IPhO 2007 · Foglio risposte · Blu · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a IPhO 2007; IPhO 2007 — Teorica — Orange.
 ---
 
 

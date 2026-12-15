@@ -3,6 +3,9 @@ title: Spagna 2017
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna 2017: 1 quesito. Argomenti principali: Electrostatics, Magnetism,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2017-prueba_experimental_2017"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/WoPhO
+description: >-
+  WoPhO 2013: 10 quesiti (International, Internazionale). Argomenti principali:
+  Electromagnetism, Electrostatics, Magnetism.
 ---
 <div class="atom-reader" data-prova="wopho_2013"></div>
 

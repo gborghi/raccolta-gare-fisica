@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Fisica Moderna
+description: >-
+  Spagna 2017: 8 quesiti. Argomenti principali: Conservation of Energy,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="p1completo2017"></div>
 

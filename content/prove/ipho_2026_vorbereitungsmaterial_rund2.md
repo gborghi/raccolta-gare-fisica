@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Onde e Oscillazioni
+description: >-
+  IPhO 2026: 12 quesiti (Germania). Argomenti principali: Oscillations & Waves,
+  Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="ipho_2026_vorbereitungsmaterial_rund2"></div>
 

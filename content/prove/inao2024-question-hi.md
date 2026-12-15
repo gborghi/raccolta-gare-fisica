@@ -7,6 +7,7 @@ tags:
   - paese/India
   - comp/INAO
   - cluster/Onde e Oscillazioni
+description: 'INAO 2024: 5 quesiti (India).'
 ---
 <div class="atom-reader" data-prova="inao2024-question-hi"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2015 — Sperimentale — E1: 7 quesiti (International, Internazionale).
+  Argomenti principali: Geometric Optics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="final_question_paper_e_i_it"></div>
 

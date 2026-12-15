@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/UK
   - cluster/Meccanica
+description: >-
+  UK 2024: 1 quesito. Argomenti principali: Astrophysics, Circuits,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2024_nov_r1_s2_qp"></div>
 

@@ -26,6 +26,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2025 · Fase 1 · Livello 2
+description: 'Brasile 2025 · Fase 1 · Livello 2: 20 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

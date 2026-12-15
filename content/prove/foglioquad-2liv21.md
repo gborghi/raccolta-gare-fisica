@@ -3,6 +3,9 @@ title: OII 2021 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2021 2° Livello: 13 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Circuits, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="foglioquad-2liv21"></div>
 

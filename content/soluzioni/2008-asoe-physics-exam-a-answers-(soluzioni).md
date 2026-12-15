@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2008-asoe-physics-exam-a-answers.pdf
 title: ASOE 2008 · Esame A · Soluzioni
+description: >-
+  ASOE 2008 · Esame A · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a ASOE 2008.
 ---
 
 

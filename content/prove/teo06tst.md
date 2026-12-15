@@ -3,6 +3,9 @@ title: OII 2006 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2006 Nazionale: 4 quesiti (Italia). Argomenti principali: Circuits,
+  Conservation of Energy, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="teo06tst"></div>
 

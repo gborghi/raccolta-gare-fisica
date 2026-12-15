@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2006 · Fase 1 · 8ª serie: 20 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Fluid Mechanics, Gravitation.
 ---
 <div class="atom-reader" data-prova="obf2006_1fase_8serie_prova"></div>
 

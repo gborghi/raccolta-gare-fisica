@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/INAO2017-Solution-20170215.pdf
 title: INAO 2017 · Soluzioni
+description: >-
+  INAO 2017 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INAO 2018; INAO 2019.
 ---
 
 

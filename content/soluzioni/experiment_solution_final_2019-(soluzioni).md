@@ -4,6 +4,9 @@ pdf: >-
   gare di altri
   paesi/Svizzera/Nazionale/Final_2019_Solutions/Final_2019_Solutions/experiment_solution_final_2019.pdf
 title: Svizzera 2019 · Sperimentale · Soluzioni
+description: >-
+  Svizzera 2019 · Sperimentale · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a Svizzera 2019.
 ---
 
 

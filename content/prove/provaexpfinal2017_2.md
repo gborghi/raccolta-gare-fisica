@@ -12,6 +12,7 @@ tags:
   - kg/prova
   - topic/circuits
 title: Brasile 2017 · Sperimentale
+description: 'Brasile 2017 · Sperimentale: prova della Raccolta Gare di Fisica.'
 ---
 
 

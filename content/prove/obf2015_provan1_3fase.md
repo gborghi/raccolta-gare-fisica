@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2015: 8 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="obf2015_provan1_3fase"></div>
 

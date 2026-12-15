@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Elettromagnetismo
+description: >-
+  Nordic-Baltic 2014 · Testo: 10 quesiti. Argomenti principali: Newtonian
+  Mechanics, Circuits, Magnetism.
 ---
 <div class="atom-reader" data-prova="2014-est-fin_2014eng"></div>
 

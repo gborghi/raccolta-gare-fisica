@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2001 — Sperimentale: 1 quesito (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Geometric Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="it-exp_2"></div>
 

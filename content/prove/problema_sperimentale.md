@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2008 — Sperimentale: 2 quesiti (International, Internazionale). Argomenti
+  principali: Circuits, Thermodynamics, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="problema_sperimentale"></div>
 

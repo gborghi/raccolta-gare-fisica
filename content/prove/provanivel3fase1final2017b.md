@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Elettromagnetismo
+description: >-
+  Brasile 2017: 20 quesiti. Argomenti principali: Newtonian Mechanics,
+  Mathematics, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="provanivel3fase1final2017b"></div>
 

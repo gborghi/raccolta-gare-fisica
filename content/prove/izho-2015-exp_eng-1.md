@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Circuits
+description: >-
+  IZhO 2015: 1 quesito (Kazakhstan). Argomenti principali: Circuits,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="izho-2015-exp_eng-1"></div>
 

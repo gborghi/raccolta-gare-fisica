@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2017: 3 quesiti (Germania). Argomenti principali: Thermodynamics,
+  Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="48_ipho_2017_1rd_handzettel_web"></div>
 

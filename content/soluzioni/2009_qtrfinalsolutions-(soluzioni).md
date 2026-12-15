@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2009_QtrFinalSolutions.pdf
 title: USA 2009 · Quarti di finale · Soluzioni
+description: >-
+  USA 2009 · Quarti di finale · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a USA 2009.
 ---
 
 

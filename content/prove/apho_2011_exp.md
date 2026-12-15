@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2011 — Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Circuits, Electromagnetic Induction, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="apho_2011_exp"></div>
 

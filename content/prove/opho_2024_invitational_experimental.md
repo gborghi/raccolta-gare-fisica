@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2024 — Invitational Experimental: 1 quesito (International,
+  Internazionale). Argomenti principali: Magnetism, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="opho_2024_invitational_experimental"></div>
 

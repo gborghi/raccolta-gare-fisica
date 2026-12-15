@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/teorica/naz2021th/Naz21T-griglia.pdf
 title: OII 2021 Nazionale Teorica · Griglia di valutazione · Soluzioni
+description: >-
+  OII 2021 Nazionale Teorica · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a OII 2021 Nazionale
+  Teorica.
 ---
 
 

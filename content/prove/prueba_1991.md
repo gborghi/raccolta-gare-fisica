@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1991: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="prueba_1991"></div>
 

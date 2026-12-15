@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USAPhO
   - cluster/Meccanica
+description: >-
+  USAPhO 2025: 6 quesiti. Argomenti principali: Oscillations & Waves, Newtonian
+  Mechanics, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="2025_usapho"></div>
 

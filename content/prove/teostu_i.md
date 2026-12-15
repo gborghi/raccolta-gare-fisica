@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 1999 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Conservation of Energy, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="teostu_i"></div>
 

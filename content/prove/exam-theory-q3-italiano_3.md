@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Teorica — Q3: 1 quesito (International, Internazionale). Argomenti
+  principali: Elasticity & Materials, Oscillations & Waves, Special Relativity.
 ---
 <div class="atom-reader" data-prova="exam-theory-q3-italiano_3"></div>
 

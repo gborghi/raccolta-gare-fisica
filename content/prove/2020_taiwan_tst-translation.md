@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Taiwan 2020: 14 quesiti (Russia). Argomenti principali: Oscillations & Waves,
+  Electromagnetism, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2020_taiwan_tst-translation"></div>
 

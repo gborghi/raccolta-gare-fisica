@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2019 — Teorica — Q2: 3 quesiti (International, Internazionale). Argomenti
+  principali: Electromagnetism, Oscillations & Waves, Electrostatics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q2-italiano"></div>
 

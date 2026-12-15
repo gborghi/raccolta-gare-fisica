@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Fisica Moderna
+description: >-
+  Brasile 2006: 8 quesiti. Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="teon1f3"></div>
 

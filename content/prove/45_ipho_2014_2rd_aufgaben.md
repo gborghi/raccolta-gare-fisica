@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fisica Moderna
+description: >-
+  IPhO 2014: 4 quesiti (Germania). Argomenti principali: Fluid Mechanics,
+  Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="45_ipho_2014_2rd_aufgaben"></div>
 

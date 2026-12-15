@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/INPhO2017-Solution-20170215.pdf
 title: INPhO 2017 · Soluzioni
+description: >-
+  INPhO 2017 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INPhO 2020; INPhO 2024.
 ---
 
 

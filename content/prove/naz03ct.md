@@ -3,6 +3,9 @@ title: OII 2003 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2003 Nazionale Teorica: 1 quesito (Italia). Argomenti principali:
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="naz03ct"></div>
 

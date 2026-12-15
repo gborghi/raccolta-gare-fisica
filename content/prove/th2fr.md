@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Teorica — Problema 2 (fr): 1 quesito (International,
+  Internazionale). Argomenti principali: Electromagnetism, Electrostatics,
+  Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="th2fr"></div>
 

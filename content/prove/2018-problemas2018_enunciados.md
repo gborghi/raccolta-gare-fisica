@@ -3,6 +3,9 @@ title: OEF-Salamanca 2018 Round 1 (Fase Local)
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OEF-Salamanca 2018 Round 1 (Fase Local): 3 quesiti (Spain). Argomenti
+  principali: Newtonian Mechanics, Elasticity & Materials, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2018-problemas2018_enunciados"></div>
 

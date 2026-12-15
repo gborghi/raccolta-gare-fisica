@@ -23,6 +23,7 @@ tags:
   - comp/Spagna
   - cluster/Termodinamica
 title: Spagna 2016 · Soluzioni
+description: 'Spagna 2016 · Soluzioni: 3 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

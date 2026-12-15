@@ -3,6 +3,9 @@ title: NSEA 2023
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  NSEA 2023: 60 quesiti (India). Argomenti principali: Astrophysics,
+  Mathematics, Gravitation.
 ---
 <div class="atom-reader" data-prova="nsea_2023_question"></div>
 

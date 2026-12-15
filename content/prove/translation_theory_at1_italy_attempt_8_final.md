@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Teorica — AT1: 1 quesito (International, Internazionale).
+  Argomenti principali: Astrophysics, Fluid Mechanics, Gravitation.
 ---
 <div class="atom-reader" data-prova="translation_theory_at1_italy_attempt_8_final"></div>
 

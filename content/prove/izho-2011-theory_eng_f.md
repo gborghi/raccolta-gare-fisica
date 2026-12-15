@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Electromagnetism
+description: >-
+  IZhO 2011: 3 quesiti (Kazakhstan). Argomenti principali: Kinetic Theory,
+  Circuits, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="izho-2011-theory_eng_f"></div>
 

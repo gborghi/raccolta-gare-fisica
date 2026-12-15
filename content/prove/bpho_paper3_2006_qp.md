@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2006: 5 quesiti (UK). Argomenti principali: Modern-Quantum Physics,
+  Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="bpho_paper3_2006_qp"></div>
 

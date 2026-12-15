@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Brazil 2013: 4 quesiti (Russia). Argomenti principali: Astrophysics,
+  Modern-Quantum Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="brazil-tst-2013-3"></div>
 

@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/IOQC2021-PartII-Solutions-20210413.pdf
 title: India 2021 · IOQC Parte II · Soluzioni
+description: >-
+  India 2021 · IOQC Parte II · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a India 2021 · IOQC Parte II.
 ---
 
 

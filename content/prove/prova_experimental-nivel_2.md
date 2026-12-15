@@ -17,6 +17,9 @@ tags:
   - comp/Brasil
   - cluster/Gravitazione e Astrofisica
 title: Brasile 2006 · Livello 2 · Sperimentale
+description: >-
+  Brasile 2006 · Livello 2 · Sperimentale: 8 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

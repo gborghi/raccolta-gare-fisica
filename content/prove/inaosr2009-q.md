@@ -3,6 +3,9 @@ title: INAO Senior 2009
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO Senior 2009: 19 quesiti (India). Argomenti principali: Mathematics,
+  Astrophysics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inaosr2009-q"></div>
 

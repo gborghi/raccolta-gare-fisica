@@ -7,6 +7,7 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Gravitazione e Astrofisica
+description: 'Brasile 2006: 8 quesiti. Argomenti principali: Order-of-Magnitude Estimation.'
 ---
 <div class="atom-reader" data-prova="prova_experimental-nivel_1"></div>
 

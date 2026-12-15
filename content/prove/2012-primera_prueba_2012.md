@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2012: 3 quesiti. Argomenti principali: Fluid Mechanics, Conservation of
+  Momentum, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="2012-primera_prueba_2012"></div>
 

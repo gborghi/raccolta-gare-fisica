@@ -4,6 +4,10 @@ pdf: >-
   Gara individuale/nazionale/sperim/naz15spe/FOGLIO RISPOSTE (con numerazione
   delle
 title: OII Nazionale Sperimentale · Foglio risposte · Soluzioni
+description: >-
+  OII Nazionale Sperimentale · Foglio risposte · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a OII Nazionale
+  Sperimentale.
 ---
 
 

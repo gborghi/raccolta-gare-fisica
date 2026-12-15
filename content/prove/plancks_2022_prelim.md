@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2022 — UK&Ireland Preliminary: 10 quesiti (International,
+  Universitario). Argomenti principali: Oscillations & Waves, Fluid Mechanics,
+  Mathematics.
 ---
 <div class="atom-reader" data-prova="plancks_2022_prelim"></div>
 

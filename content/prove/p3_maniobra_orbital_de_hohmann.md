@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2025: 1 quesito. Argomenti principali: Astrophysics, Gravitation,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="p3_maniobra_orbital_de_hohmann"></div>
 

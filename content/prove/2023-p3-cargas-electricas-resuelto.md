@@ -17,6 +17,9 @@ tags:
   - comp/Spagna
   - cluster/Termodinamica
 title: Spagna 2023 · Problema 3 Cargas electricas · Soluzioni
+description: >-
+  Spagna 2023 · Problema 3 Cargas electricas · Soluzioni: 1 quesito della
+  Raccolta Gare di Fisica.
 ---
 
 

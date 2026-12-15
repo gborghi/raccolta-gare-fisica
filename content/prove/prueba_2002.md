@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2002: 3 quesiti. Argomenti principali: Fluid Mechanics, Geometric
+  Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2002"></div>
 

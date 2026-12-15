@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2011: 186 quesiti (Locale). Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="cuadernillo_2011"></div>
 

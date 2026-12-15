@@ -3,6 +3,7 @@ title: INPhO 2009
 tipo: prova
 tags:
   - graph/prova
+description: 'INPhO 2009: 1 quesito (India). Argomenti principali: Thermodynamics.'
 ---
 <div class="atom-reader" data-prova="inpho2009-q"></div>
 

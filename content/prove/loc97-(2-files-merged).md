@@ -3,6 +3,9 @@ title: OII 1997 1° Livello Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1997 1° Livello Quiz: 40 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="loc97-(2-files-merged)"></div>
 

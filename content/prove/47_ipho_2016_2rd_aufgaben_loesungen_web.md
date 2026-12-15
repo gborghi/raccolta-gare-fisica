@@ -23,6 +23,7 @@ tags:
   - comp/IPhO-DE-2Rd
   - cluster/Meccanica
 title: IPhO-DE-2Rd 2016 Round 2
+description: 'IPhO-DE-2Rd 2016 Round 2: 3 quesiti (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

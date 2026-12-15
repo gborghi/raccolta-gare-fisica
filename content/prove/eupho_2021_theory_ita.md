@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2021 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Geometric Optics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="eupho_2021_theory_ita"></div>
 

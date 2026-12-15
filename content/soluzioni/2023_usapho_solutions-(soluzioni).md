@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2023/2023_USAPhO_Solutions.pdf
 title: USAPhO 2023 · Soluzioni
+description: >-
+  USAPhO 2023 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2023.
 ---
 
 

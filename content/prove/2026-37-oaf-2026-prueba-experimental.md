@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2026: 1 quesito. Argomenti principali: Conservation of Energy,
+  Conservation of Momentum, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2026-37-oaf-2026-prueba-experimental"></div>
 

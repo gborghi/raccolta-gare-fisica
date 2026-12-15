@@ -7,6 +7,9 @@ tags:
   - paese/Italia
   - comp/Anacleto
   - cluster/Fluidi
+description: >-
+  Anacleto 2023 Nazionale Sperimentale: 2 quesiti (Italia). Argomenti
+  principali: Fluid Mechanics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="anainlab_2023"></div>
 

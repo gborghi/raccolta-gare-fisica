@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/F=ma
   - cluster/Meccanica
+description: >-
+  F=ma 2020: 25 quesiti (Russia). Argomenti principali: Newtonian Mechanics,
+  Rotational Dynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="mockfma-2020"></div>
 

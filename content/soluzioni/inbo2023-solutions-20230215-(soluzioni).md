@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/INBO2023-Solutions-20230215.pdf
 title: India 2023 · INBO · Soluzioni
+description: >-
+  India 2023 · INBO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2023 · INBO; India 2023 · NSEB.
 ---
 
 

@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_puck
 tags:
   - graph/object
+description: >-
+  Oggetto: Puck. 1 problemi e quesiti della Raccolta Gare di Fisica in cui
+  compare questo oggetto.
 ---
 
 

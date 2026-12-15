@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Elettromagnetismo
+description: >-
+  BPhO 2002: 6 quesiti (UK). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Circuits.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2002_qp"></div>
 

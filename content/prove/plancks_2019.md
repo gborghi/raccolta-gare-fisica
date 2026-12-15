@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2019 — Odense: 10 quesiti (International, Universitario). Argomenti
+  principali: Thermodynamics, Modern-Quantum Physics, Gravitation.
 ---
 <div class="atom-reader" data-prova="plancks_2019"></div>
 

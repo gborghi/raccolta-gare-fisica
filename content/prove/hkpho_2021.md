@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/hong-kong
   - comp/HKPhO
+description: >-
+  HKPhO 2021: 28 quesiti (Hong Kong, Nazionale). Argomenti principali: Newtonian
+  Mechanics, Conservation of Momentum, Gravitation.
 ---
 <div class="atom-reader" data-prova="hkpho_2021"></div>
 

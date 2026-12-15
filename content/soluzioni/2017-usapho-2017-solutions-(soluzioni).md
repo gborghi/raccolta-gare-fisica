@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2017 USAPhO-2017-Solutions.pdf
 title: USAPhO 2017 · Soluzioni
+description: >-
+  USAPhO 2017 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2017.
 ---
 
 

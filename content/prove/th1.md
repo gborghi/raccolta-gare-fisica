@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Electromagnetic Induction, Electrostatics,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="th1"></div>
 

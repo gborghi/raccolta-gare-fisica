@@ -25,6 +25,9 @@ tags:
   - comp/IPhO-DE-2017-R1
   - cluster/Termodinamica
 title: IPhO-DE-2017-R1 2017 Round 1
+description: >-
+  IPhO-DE-2017-R1 2017 Round 1: 5 quesiti (Germany) della Raccolta Gare di
+  Fisica.
 ---
 
 

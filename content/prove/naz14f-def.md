@@ -3,6 +3,9 @@ title: OII 2014 Nazionale Teorica · Foglio risposte
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2014 Nazionale Teorica · Foglio risposte: 3 quesiti (Italia). Argomenti
+  principali: Circuits, Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="naz14f-def"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2025 — Sperimentale: 6 quesiti (International, Internazionale).
+  Argomenti principali: Circuits, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="eupho_2025_experiment"></div>
 

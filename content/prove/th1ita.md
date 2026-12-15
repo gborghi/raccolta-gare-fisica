@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2010 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Conservation of Energy, Electrostatics, Oscillations &
+  Waves.
 ---
 <div class="atom-reader" data-prova="th1ita"></div>
 

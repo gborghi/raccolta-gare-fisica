@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Hungary 2018: 3 quesiti (Russia). Argomenti principali: Rotational Dynamics,
+  Electromagnetic Induction, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="eotvos-2018"></div>
 

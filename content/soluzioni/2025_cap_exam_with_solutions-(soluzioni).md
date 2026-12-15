@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Canada/all/2025_CAP_Exam_with_solutions.pdf
 title: CAP 2025 · Soluzioni
+description: >-
+  CAP 2025 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a CAP 2015; CAP 2016.
 ---
 
 

@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int21sit/Exp2_Solution.pdf
 title: IPhO 2021 · Sperimentale 2 · Soluzioni
+description: >-
+  IPhO 2021 · Sperimentale 2 · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a IPhO 2021 — Sperimentale — A1; IPhO 2021 —
+  Sperimentale — A2.
 ---
 
 

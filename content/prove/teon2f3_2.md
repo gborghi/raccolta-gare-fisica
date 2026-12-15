@@ -27,6 +27,9 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2016 · Fase 3 · Livello 2 · Teorica
+description: >-
+  Brasile 2016 · Fase 3 · Livello 2 · Teorica: 12 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

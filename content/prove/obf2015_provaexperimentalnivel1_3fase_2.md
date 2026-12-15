@@ -19,6 +19,9 @@ tags:
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
 title: OBF 2015 · Fase 3 · Livello 1 · Sperimentale
+description: >-
+  OBF 2015 · Fase 3 · Livello 1 · Sperimentale: 8 quesiti (Brasile) della
+  Raccolta Gare di Fisica.
 ---
 
 

@@ -27,6 +27,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (chimica)
 title: India 2008
+description: 'India 2008: 9 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

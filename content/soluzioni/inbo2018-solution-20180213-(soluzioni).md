@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/INBO2018-Solution-20180213.pdf
 title: India 2018 · INBO · Soluzioni
+description: >-
+  India 2018 · INBO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2018 · INBO.
 ---
 
 

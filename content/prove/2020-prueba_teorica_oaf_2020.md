@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2020: 3 quesiti. Argomenti principali: Electrostatics, Fluid Mechanics,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2020-prueba_teorica_oaf_2020"></div>
 

@@ -3,6 +3,9 @@ title: OBF 2011
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2011: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="obf2011_f2_2-and-3o_a4"></div>
 

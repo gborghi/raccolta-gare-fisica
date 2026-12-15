@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Newtonian Mechanics
+description: >-
+  IZhO 2019: 3 quesiti (Kazakhstan). Argomenti principali: Circuits,
+  Electrostatics, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="izho-2019-theory_eng"></div>
 

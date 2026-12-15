@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2006: 8 quesiti. Argomenti principali: Newtonian Mechanics, Rigid Body
+  Statics, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="nivel3"></div>
 

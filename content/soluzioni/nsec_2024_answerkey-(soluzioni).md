@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/NSEC_2024_AnswerKey.pdf
 title: India 2024 · NSEC · Chiave delle risposte · Soluzioni
+description: >-
+  India 2024 · NSEC · Chiave delle risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a India 2024 · INChO; India 2024 ·
+  NSEC.
 ---
 
 

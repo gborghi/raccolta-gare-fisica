@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Termodinamica
+description: >-
+  Russia 2017: 5 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="rupho-2017"></div>
 

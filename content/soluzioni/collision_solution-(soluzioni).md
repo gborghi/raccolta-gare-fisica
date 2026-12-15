@@ -4,6 +4,9 @@ pdf: >-
   gare di altri
   paesi/Svizzera/Nazionale/final_2017_solutions/swisspho2017_solutions/Collision_Solution.pdf
 title: Svizzera 2017 · Collision · Soluzioni
+description: >-
+  Svizzera 2017 · Collision · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica.
 ---
 
 

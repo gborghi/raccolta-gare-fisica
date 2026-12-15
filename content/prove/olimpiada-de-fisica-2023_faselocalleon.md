@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2023: 3 quesiti. Argomenti principali: Conservation of Energy,
+  Conservation of Momentum, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="olimpiada-de-fisica-2023_faselocalleon"></div>
 

@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/junior science/INJSO2017-Solution-20170215.pdf
 title: INJSO 2017 · Soluzioni
+description: >-
+  INJSO 2017 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INJSO 2017.
 ---
 
 

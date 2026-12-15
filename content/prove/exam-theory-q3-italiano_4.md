@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2023 — Teorica — Q3: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Fluid Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="exam-theory-q3-italiano_4"></div>
 

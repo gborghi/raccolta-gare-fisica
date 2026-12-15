@@ -7,6 +7,7 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Oscillations & Waves
+description: 'IZhO 2026 — Istruzioni cronometro: 1 quesito (Kazakhstan).'
 ---
 <div class="atom-reader" data-prova="instruction_stopwatch_eng"></div>
 

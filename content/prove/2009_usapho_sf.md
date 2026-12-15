@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2009 Semifinal: 6 quesiti. Argomenti principali: Conservation of
+  Energy, Conservation of Momentum, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="2009_usapho_sf"></div>
 

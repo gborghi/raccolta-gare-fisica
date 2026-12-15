@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2010 — Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Magnetism, Modern-Quantum Physics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="apho_2010_exp"></div>
 

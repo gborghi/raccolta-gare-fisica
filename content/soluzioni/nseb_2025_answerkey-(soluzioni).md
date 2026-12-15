@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/NSEB_2025_AnswerKey.pdf
 title: India 2025 · NSEB · Chiave delle risposte · Soluzioni
+description: >-
+  India 2025 · NSEB · Chiave delle risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a India 2025 · INBO; India 2025 ·
+  NSEB.
 ---
 
 

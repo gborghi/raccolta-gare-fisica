@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int23sit/E2_solution_marking_scheme.pdf
 title: IPhO 2023 · Sperimentale 2 · Griglia di valutazione · Soluzioni
+description: >-
+  IPhO 2023 · Sperimentale 2 · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a IPhO 2023 — Sperimentale
+  — Q1; IPhO 2023 — Sperimentale — Q2.
 ---
 
 

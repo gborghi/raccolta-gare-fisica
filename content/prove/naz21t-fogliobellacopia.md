@@ -3,6 +3,9 @@ title: OII 2021 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2021 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Astrophysics, Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="naz21t-fogliobellacopia"></div>
 

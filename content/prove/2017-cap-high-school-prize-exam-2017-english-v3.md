@@ -3,6 +3,9 @@ title: '[CAP-HS 2017 National Prize Exam]'
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  [CAP-HS 2017 National Prize Exam]: 28 quesiti (Canada). Argomenti principali:
+  Newtonian Mechanics, Geometric Optics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2017-cap-high-school-prize-exam-2017-english-v3"></div>
 

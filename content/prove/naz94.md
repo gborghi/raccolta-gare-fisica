@@ -3,6 +3,9 @@ title: OII 1994 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1994 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="naz94"></div>
 

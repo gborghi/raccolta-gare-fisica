@@ -7,6 +7,9 @@ tags:
   - paese/Italia
   - comp/Anacleto
   - cluster/Meccanica
+description: >-
+  Anacleto 2025 Nazionale Sperimentale: 7 quesiti (Italia). Argomenti
+  principali: Rigid Body Statics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="anainlab_2025"></div>
 

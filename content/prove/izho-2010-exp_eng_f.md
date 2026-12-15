@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Fluid Mechanics
+description: >-
+  IZhO 2010: 1 quesito (Kazakhstan). Argomenti principali: Elasticity &
+  Materials, Fluid Mechanics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="izho-2010-exp_eng_f"></div>
 

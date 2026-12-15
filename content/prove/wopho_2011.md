@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/WoPhO
+description: >-
+  WoPhO 2011: 10 quesiti (International, Internazionale). Argomenti principali:
+  Oscillations & Waves, Newtonian Mechanics, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="wopho_2011"></div>
 

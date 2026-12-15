@@ -18,6 +18,9 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2023 · Problema sperimentale Varilla · Soluzioni
+description: >-
+  Spagna 2023 · Problema sperimentale Varilla · Soluzioni: 1 quesito della
+  Raccolta Gare di Fisica.
 ---
 
 

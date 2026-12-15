@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2014 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Astrophysics, Earth & Environmental Science, Gravitation.
 ---
 <div class="atom-reader" data-prova="apho_2014_theory"></div>
 

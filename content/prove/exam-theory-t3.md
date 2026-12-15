@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2024 — Teorica — T3: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Gravitation, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-t3"></div>
 

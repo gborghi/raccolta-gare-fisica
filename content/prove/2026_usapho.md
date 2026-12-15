@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USAPhO
   - tipo-gara/individuale
+description: >-
+  USAPhO 2026: 7 quesiti (Nazionale). Argomenti principali: Mathematics,
+  Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2026_usapho"></div>
 

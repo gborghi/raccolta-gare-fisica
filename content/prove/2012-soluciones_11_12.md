@@ -21,6 +21,7 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2012 · Soluzioni
+description: 'Spagna 2012 · Soluzioni: 4 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

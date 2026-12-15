@@ -20,6 +20,7 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2020 · Soluzioni
+description: 'Spagna 2020 · Soluzioni: 3 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

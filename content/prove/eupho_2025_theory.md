@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2025 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Electromagnetism, Geometric Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="eupho_2025_theory"></div>
 

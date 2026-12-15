@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2022: 4 quesiti. Argomenti principali: Electromagnetic Induction,
+  Gravitation, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="olimpiada-de-fisica-2022"></div>
 

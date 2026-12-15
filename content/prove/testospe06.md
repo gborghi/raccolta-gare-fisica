@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 1 quesito (Italia). Argomenti principali:
+  Circuits, Magnetism.
 ---
 <div class="atom-reader" data-prova="testospe06"></div>
 

@@ -30,6 +30,7 @@ tags:
   - comp/Brasil
   - cluster/Gravitazione e Astrofisica
 title: Brasile 2025 · Fase 1 · Livello 3
+description: 'Brasile 2025 · Fase 1 · Livello 3: 20 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

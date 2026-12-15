@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2011: 4 quesiti (Germania). Argomenti principali: Elasticity & Materials,
+  Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="42_ipho_2011_2rd_aufgaben"></div>
 

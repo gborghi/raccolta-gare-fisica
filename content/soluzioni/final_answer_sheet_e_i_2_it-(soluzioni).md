@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int15sit/FINAL_Answer_Sheet_E_I_2_IT.pdf
 title: IPhO 2015 · Foglio risposte · Sperimentale I · Soluzioni
+description: >-
+  IPhO 2015 · Foglio risposte · Sperimentale I · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a IPhO 2015 — Sperimentale
+  — E2; IPhO 2015 — Sperimentale — E1.
 ---
 
 

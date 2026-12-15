@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2015 — Leiden: 10 quesiti (International, Universitario). Argomenti
+  principali: Modern-Quantum Physics, Fluid Mechanics, Mathematics.
 ---
 <div class="atom-reader" data-prova="plancks_2015"></div>
 

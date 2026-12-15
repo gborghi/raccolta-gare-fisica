@@ -3,6 +3,9 @@ title: OBF 2010
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2010: 8 quesiti (Brasile). Argomenti principali: Conservation of Energy,
+  Oscillations & Waves, Electrostatics.
 ---
 <div class="atom-reader" data-prova="obf2010_f3_3ano_teo"></div>
 

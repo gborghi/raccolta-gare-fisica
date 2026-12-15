@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2014: 1 quesito. Argomenti principali: Geometric Optics,
+  Order-of-Magnitude Estimation, Wave Optics.
 ---
 <div class="atom-reader" data-prova="pexp-oef-2014"></div>
 

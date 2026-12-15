@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2025: 1 quesito. Argomenti principali: Electromagnetic Induction,
+  Modern-Quantum Physics, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="final_2025_en"></div>
 

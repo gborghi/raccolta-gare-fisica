@@ -7,6 +7,7 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: 'Spagna 2015: 1 quesito. Argomenti principali: Geometric Optics, Wave Optics.'
 ---
 <div class="atom-reader" data-prova="2015-segunda_prueba_2015"></div>
 

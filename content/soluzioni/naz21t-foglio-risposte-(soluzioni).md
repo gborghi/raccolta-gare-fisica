@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/teorica/naz2021th/Naz21T-foglio risposte.pdf
 title: OII 2021 Nazionale Teorica · Foglio risposte · Soluzioni
+description: >-
+  OII 2021 Nazionale Teorica · Foglio risposte · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a OII 2021 Nazionale
+  Teorica.
 ---
 
 

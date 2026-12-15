@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2008: 25 quesiti. Argomenti principali: Newtonian Mechanics, Conservation
+  of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2008-olympiad_2008_fnet_ma"></div>
 

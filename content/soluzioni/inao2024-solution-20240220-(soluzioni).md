@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/INAO2024-Solution-20240220.pdf
 title: INAO 2024 · Soluzioni
+description: >-
+  INAO 2024 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INAO 2024.
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Circuits
+description: >-
+  IZhO 2012: 1 quesito (Kazakhstan). Argomenti principali: Circuits,
+  Electromagnetism, Electrostatics.
 ---
 <div class="atom-reader" data-prova="izho-2012-exp_eng_final"></div>
 

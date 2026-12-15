@@ -18,6 +18,7 @@ tags:
   - topic/thermodynamics
   - topic/rigid-body-statics
 title: '[IPhO-DE 2023 Round 1]'
+description: '[IPhO-DE 2023 Round 1]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

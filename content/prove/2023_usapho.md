@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USAPhO
   - cluster/Meccanica
+description: >-
+  USAPhO 2023: 2 quesiti. Argomenti principali: Thermodynamics, Electromagnetic
+  Induction, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2023_usapho"></div>
 

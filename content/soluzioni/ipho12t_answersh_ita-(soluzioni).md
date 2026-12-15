@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int12tit/ipho12t_answersh_ITA.pdf
 title: IPhO 2012 · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2012 · Foglio risposte · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a IPhO 2012 — Teorica.
 ---
 
 

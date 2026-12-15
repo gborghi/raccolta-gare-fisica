@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2016 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Astrophysics, Magnetism, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="apho_2016_theory"></div>
 

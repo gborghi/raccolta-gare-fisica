@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Onde e Oscillazioni
+description: >-
+  IPhO 2011: 3 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="42_ipho_2011_1rd_handzettel_web"></div>
 

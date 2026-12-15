@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/hong-kong
   - comp/HKPhO
+description: >-
+  HKPhO 2012 — Junior: 16 quesiti (Hong Kong). Argomenti principali: Newtonian
+  Mechanics, Gravitation, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="hkpho_2012_jl"></div>
 

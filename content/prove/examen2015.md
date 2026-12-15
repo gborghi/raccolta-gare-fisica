@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2015: 9 quesiti. Argomenti principali: Oscillations & Waves,
+  Gravitation, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="examen2015"></div>
 

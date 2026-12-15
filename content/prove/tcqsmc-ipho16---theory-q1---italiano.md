@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Teorica — Q1: 1 quesito (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Oscillations & Waves, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="tcqsmc-ipho16---theory-q1---italiano"></div>
 

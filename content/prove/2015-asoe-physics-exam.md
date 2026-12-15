@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2015: 14 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="2015-asoe-physics-exam"></div>
 

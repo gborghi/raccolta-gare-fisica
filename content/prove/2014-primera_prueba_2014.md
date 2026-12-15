@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2014: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Electrostatics, Gravitation.
 ---
 <div class="atom-reader" data-prova="2014-primera_prueba_2014"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2005 — Sperimentale: 2 quesiti (Asia, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Geometric Optics, Mathematics.
 ---
 <div class="atom-reader" data-prova="apho_2005_exp"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Teorica — Q2: 1 quesito (International, Internazionale). Argomenti
+  principali: Circuits, Electromagnetic Induction, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="vvisov-ipho16---theory-q2---italiano"></div>
 

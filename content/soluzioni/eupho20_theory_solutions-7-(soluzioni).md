@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/eupho/teorica/euphoteo20/EuPhO20_Theory_Solutions-7.pdf
 title: EuPhO 2020 · Teorica · Soluzioni
+description: >-
+  EuPhO 2020 · Teorica · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a EuPhO 2020 — Teorica.
 ---
 
 

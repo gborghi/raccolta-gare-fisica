@@ -4,6 +4,9 @@ pdf: >-
   Gara individuale/ipho/sperimentale/int06sit/Experimental - Answer
   Sheet-final_ITA.pdf
 title: IPhO 2006 · Sperimentale · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2006 · Sperimentale · Foglio risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2006 — Sperimentale.
 ---
 
 

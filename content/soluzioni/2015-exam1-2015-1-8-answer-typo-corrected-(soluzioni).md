@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2015 exam1-2015-1-8-answer-typo-corrected.pdf
 title: USA 2015 · Esame 1 · Soluzioni
+description: >-
+  USA 2015 · Esame 1 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a USA 2015.
 ---
 
 

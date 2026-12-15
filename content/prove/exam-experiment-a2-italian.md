@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Sperimentale — A2: 1 quesito (International, Internazionale).
+  Argomenti principali: Elasticity & Materials, Order-of-Magnitude Estimation,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-a2-italian"></div>
 

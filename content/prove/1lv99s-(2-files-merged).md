@@ -3,6 +3,9 @@ title: OII 1999 1° Livello Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1999 1° Livello Quiz: 39 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Electrostatics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="1lv99s-(2-files-merged)"></div>
 

@@ -17,6 +17,9 @@ tags:
   - comp/OII
   - cluster/Meccanica
 title: OII 2015 2° Livello · Soluzioni
+description: >-
+  OII 2015 2° Livello · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a OII 2015 2° Livello.
 ---
 
 

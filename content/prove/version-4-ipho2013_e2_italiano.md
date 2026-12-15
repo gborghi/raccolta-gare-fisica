@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2013 — Sperimentale — E2: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Electrostatics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="version-4-ipho2013_e2_italiano"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2025 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Thermodynamics, Earth & Environmental Science, Gravitation.
 ---
 <div class="atom-reader" data-prova="apho_2025_theory"></div>
 

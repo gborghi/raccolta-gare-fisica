@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/IOQA2021-PartII-Solutions-20210217.pdf
 title: IOQA 2021 (Part II) · Soluzioni
+description: >-
+  IOQA 2021 (Part II) · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IOQA 2021 (Part II).
 ---
 
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2022: 3 quesiti. Argomenti principali: Oscillations & Waves,
+  Conservation of Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2022-33_oaf_2022_prueba_teorica"></div>
 

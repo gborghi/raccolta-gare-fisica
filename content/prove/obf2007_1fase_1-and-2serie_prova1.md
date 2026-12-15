@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2007: 30 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="obf2007_1fase_1-and-2serie_prova1"></div>
 

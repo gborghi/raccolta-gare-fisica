@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int07tit/AnswerSheetorange.pdf
 title: IPhO 2007 · Foglio risposte · Arancione · Soluzioni
+description: >-
+  IPhO 2007 · Foglio risposte · Arancione · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2007; IPhO 2007 — Teorica —
+  Orange.
 ---
 
 

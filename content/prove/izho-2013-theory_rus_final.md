@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Newtonian Mechanics
+description: >-
+  IZhO 2013: 3 quesiti (Kazakhstan). Argomenti principali: Newtonian Mechanics,
+  Electromagnetic Induction, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="izho-2013-theory_rus_final"></div>
 

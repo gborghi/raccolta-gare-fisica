@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2021 — Teorica — G0: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Electrostatics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-g0-italiano_2"></div>
 

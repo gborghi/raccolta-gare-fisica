@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2025: 1 quesito. Argomenti principali: Circuits, Electrostatics,
+  Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="2025-36-oaf-2025-prueba-experimental"></div>
 

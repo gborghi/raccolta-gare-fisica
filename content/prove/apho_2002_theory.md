@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2002 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Kinetic Theory, Magnetism, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="apho_2002_theory"></div>
 

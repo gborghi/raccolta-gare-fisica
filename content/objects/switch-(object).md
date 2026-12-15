@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_switch
 tags:
   - graph/object
+description: >-
+  Oggetto: Switch. 183 problemi e quesiti della Raccolta Gare di Fisica in cui
+  compare questo oggetto.
 ---
 
 

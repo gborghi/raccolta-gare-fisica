@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Brazil 2018: 7 quesiti (Russia). Argomenti principali: Electrostatics,
+  Modern-Quantum Physics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="brtst-2018"></div>
 

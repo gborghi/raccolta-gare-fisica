@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2020: 3 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2020_2da_prueba_preparatoria"></div>
 

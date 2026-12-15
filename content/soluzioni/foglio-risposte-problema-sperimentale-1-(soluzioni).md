@@ -4,6 +4,10 @@ pdf: >-
   Gara individuale/ipho/sperimentale/int09sit/foglio risposte problema
   sperimentale
 title: IPhO 2009 · Foglio risposte · Problema sperimentale · Soluzioni
+description: >-
+  IPhO 2009 · Foglio risposte · Problema sperimentale · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a IPhO 2009 — Sperimentale;
+  IPhO 2009 — Sperimentale — Problema 1.
 ---
 
 

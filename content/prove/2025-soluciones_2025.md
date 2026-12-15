@@ -21,6 +21,7 @@ tags:
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
 title: Spagna 2025 · Soluzioni
+description: 'Spagna 2025 · Soluzioni: 12 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

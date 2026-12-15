@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2007: 3 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Gravitation.
 ---
 <div class="atom-reader" data-prova="obf2007_2fase_8serie_prova"></div>
 

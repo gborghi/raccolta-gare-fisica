@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2013 — Sperimentale: 1 quesito (Asia, Internazionale). Argomenti
+  principali: Circuits, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="apho_2013_exp"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2007: 4 quesiti (International, Internazionale). Argomenti principali:
+  Thermodynamics, Gravitation, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="blue_it"></div>
 

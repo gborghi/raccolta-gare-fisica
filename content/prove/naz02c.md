@@ -3,6 +3,9 @@ title: OII 2002 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2002 Nazionale Teorica: 1 quesito (Italia). Argomenti principali:
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="naz02c"></div>
 

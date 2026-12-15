@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2023 — Teorica: 1 quesito (International, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Geometric Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="eupho23_th_ita"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2013: 6 quesiti. Argomenti principali: Fluid Mechanics, Newtonian
+  Mechanics, Magnetism.
 ---
 <div class="atom-reader" data-prova="2013-semifinal"></div>
 

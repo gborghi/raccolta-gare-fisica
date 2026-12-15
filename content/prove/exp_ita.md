@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2014 — Sperimentale: 21 quesiti (International, Internazionale).
+  Argomenti principali: Wave Optics, Elasticity & Materials, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="exp_ita"></div>
 

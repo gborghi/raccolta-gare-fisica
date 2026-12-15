@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2012-asoe-physics-exam-answers.pdf
 title: ASOE 2012 Locale Quiz · Soluzioni
+description: >-
+  ASOE 2012 Locale Quiz · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a ASOE 2012 Locale Quiz.
 ---
 
 

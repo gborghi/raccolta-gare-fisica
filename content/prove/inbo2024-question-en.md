@@ -24,6 +24,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2024 · INBO
+description: 'India 2024 · INBO: prova della Raccolta Gare di Fisica.'
 ---
 
 

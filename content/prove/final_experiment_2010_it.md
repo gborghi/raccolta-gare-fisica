@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2010: 1 quesito. Argomenti principali: Modern-Quantum Physics,
+  Thermodynamics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="final_experiment_2010_it"></div>
 

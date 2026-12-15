@@ -15,6 +15,7 @@ tags:
   - paese/Brasile
   - comp/Brasil
 title: Brasile 2006 · 1° posto
+description: 'Brasile 2006 · 1° posto: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

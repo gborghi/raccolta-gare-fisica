@@ -3,6 +3,9 @@ title: OII 2008 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2008 2° Livello: 1 quesito (Italia). Argomenti principali: Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="errata"></div>
 

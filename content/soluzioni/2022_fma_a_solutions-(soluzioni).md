@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2022/2022_Fma_A_Solutions.pdf
 title: F=ma 2022 · Esame A · Soluzioni
+description: >-
+  F=ma 2022 · Esame A · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a F=ma 2022.
 ---
 
 

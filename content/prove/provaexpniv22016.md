@@ -7,6 +7,7 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Elettromagnetismo
+description: 'Brasile 2016: 11 quesiti. Argomenti principali: Circuits.'
 ---
 <div class="atom-reader" data-prova="provaexpniv22016"></div>
 

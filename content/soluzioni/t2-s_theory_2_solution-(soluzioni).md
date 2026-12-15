@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int16tit/T2-S_Theory_2_Solution.pdf
 title: IPhO 2016 · Teorica 2 · Soluzioni
+description: >-
+  IPhO 2016 · Teorica 2 · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a IPhO 2016 — Teorica — Q0; IPhO 2016 Internazionale
+  Teorica — IPhO16 - Theory Q1.
 ---
 
 

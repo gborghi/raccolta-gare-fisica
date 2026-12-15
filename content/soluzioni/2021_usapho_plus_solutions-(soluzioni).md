@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2021/2021_USAPhO_plus_Solutions.pdf
 title: USAPhO 2021 · Plus · Soluzioni
+description: >-
+  USAPhO 2021 · Plus · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a USAPhO 2021.
 ---
 
 

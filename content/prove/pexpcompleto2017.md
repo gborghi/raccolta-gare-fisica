@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2017: 1 quesito. Argomenti principali: Elasticity & Materials,
+  Oscillations & Waves, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="pexpcompleto2017"></div>
 

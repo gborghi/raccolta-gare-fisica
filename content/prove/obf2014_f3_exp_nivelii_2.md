@@ -21,6 +21,9 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2014 · Fase 3 · Livello II · Sperimentale
+description: >-
+  OBF 2014 · Fase 3 · Livello II · Sperimentale: 1 quesito (Brasile) della
+  Raccolta Gare di Fisica.
 ---
 
 

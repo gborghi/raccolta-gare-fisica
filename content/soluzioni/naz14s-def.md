@@ -17,6 +17,9 @@ tags:
   - comp/OII
   - cluster/Meccanica
 title: OII 2014 Nazionale Teorica · Soluzioni
+description: >-
+  OII 2014 Nazionale Teorica · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a OII 2014 Nazionale Teorica.
 ---
 
 

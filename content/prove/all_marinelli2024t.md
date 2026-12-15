@@ -3,6 +3,9 @@ title: GaS 2024 Allenamento Online
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2024 Allenamento Online: 12 quesiti (Italia). Argomenti principali:
+  Rotational Dynamics, Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="all_marinelli2024t"></div>
 

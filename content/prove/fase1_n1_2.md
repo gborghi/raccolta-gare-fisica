@@ -27,6 +27,7 @@ tags:
   - comp/Brasil
   - cluster/Termodinamica
 title: Brasile 2025 · Fase 1 · Livello 1
+description: 'Brasile 2025 · Fase 1 · Livello 1: 20 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

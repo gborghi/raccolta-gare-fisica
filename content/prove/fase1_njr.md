@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Termodinamica
+description: >-
+  Brasile 2025: 20 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="fase1_njr"></div>
 

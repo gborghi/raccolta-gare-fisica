@@ -7,6 +7,7 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Ottica
+description: 'OBF 2010: 10 quesiti (Brasile). Argomenti principali: Geometric Optics.'
 ---
 <div class="atom-reader" data-prova="obf2010_f3_9ano_exp"></div>
 

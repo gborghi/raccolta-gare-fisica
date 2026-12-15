@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2022: 1 quesito. Argomenti principali: Astrophysics, Gravitation,
+  Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="2022-33_oaf_2022_prueba_experimental"></div>
 

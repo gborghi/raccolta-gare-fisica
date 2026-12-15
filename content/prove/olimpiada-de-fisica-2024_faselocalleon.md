@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2024: 4 quesiti. Argomenti principali: Conservation of Energy,
+  Newtonian Mechanics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="olimpiada-de-fisica-2024_faselocalleon"></div>
 

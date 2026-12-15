@@ -6,6 +6,9 @@ tags:
   - anno/na
   - paese/Spagna
   - comp/Spagna
+description: >-
+  Spagna · Prova sperimentale · Il raggio dell'arcobaleno: 7 quesiti. Argomenti
+  principali: Geometric Optics, Wave Optics.
 ---
 <div class="atom-reader" data-prova="pexp"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2011 — Sperimentale — Q2: 1 quesito (International, Internazionale).
+  Argomenti principali: Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="q2_experiment_question_translated"></div>
 

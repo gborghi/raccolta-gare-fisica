@@ -18,6 +18,9 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2023 · Problema 1 Polea con dinamometro · Soluzioni
+description: >-
+  Spagna 2023 · Problema 1 Polea con dinamometro · Soluzioni: 1 quesito della
+  Raccolta Gare di Fisica.
 ---
 
 

@@ -3,6 +3,9 @@ title: OII 2014 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2014 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Circuits, Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="naz14t-def"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2019: 4 quesiti. Argomenti principali: Newtonian Mechanics,
+  Electromagnetism, Gravitation.
 ---
 <div class="atom-reader" data-prova="olimpiada-de-fisica-2019"></div>
 

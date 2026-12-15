@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2021 — Teorica — Q2: 1 quesito (International, Internazionale). Argomenti
+  principali: Circuits, Electrostatics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="exam-theory-q2-italiano_2"></div>
 

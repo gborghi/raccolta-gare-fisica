@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2015 — Teorica — T3: 4 quesiti (International, Internazionale). Argomenti
+  principali: Nuclear & Particle Physics, Thermodynamics, Conservation of
+  Momentum.
 ---
 <div class="atom-reader" data-prova="t3-question-paper-it"></div>
 

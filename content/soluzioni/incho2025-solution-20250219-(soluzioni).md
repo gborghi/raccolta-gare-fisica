@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/INChO2025-Solution-20250219.pdf
 title: India 2025 · INChO · Soluzioni
+description: >-
+  India 2025 · INChO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2025 · INChO; India 2025 · NSEC.
 ---
 
 

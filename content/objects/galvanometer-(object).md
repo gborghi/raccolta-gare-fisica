@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_galvanometer
 tags:
   - graph/object
+description: >-
+  Oggetto: Galvanometer. 127 problemi e quesiti della Raccolta Gare di Fisica in
+  cui compare questo oggetto.
 ---
 
 

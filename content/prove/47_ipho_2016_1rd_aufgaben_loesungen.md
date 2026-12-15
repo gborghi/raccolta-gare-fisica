@@ -16,6 +16,7 @@ tags:
   - topic/rigid-body-statics
   - topic/electrostatics
 title: '[IPhO-DE 2016 Round 1]'
+description: '[IPhO-DE 2016 Round 1]: prova (Deutschland) della Raccolta Gare di Fisica.'
 ---
 
 

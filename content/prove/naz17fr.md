@@ -3,6 +3,9 @@ title: OII 2017 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2017 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Astrophysics, Conservation of Energy, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="naz17fr"></div>
 

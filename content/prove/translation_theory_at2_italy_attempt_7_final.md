@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Teorica — AT2: 1 quesito (International, Internazionale).
+  Argomenti principali: Newtonian Mechanics, Order-of-Magnitude Estimation,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="translation_theory_at2_italy_attempt_7_final"></div>
 

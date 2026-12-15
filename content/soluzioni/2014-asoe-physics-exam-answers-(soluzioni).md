@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2014-asoe-physics-exam-answers.pdf
 title: ASOE 2014 · Soluzioni
+description: >-
+  ASOE 2014 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a ASOE 2014.
 ---
 
 

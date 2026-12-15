@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2004 — Domanda Teorica 3: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="itath3fr"></div>
 

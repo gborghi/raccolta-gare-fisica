@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2008: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="obf2008_2fase_1-and-8serie_prova"></div>
 

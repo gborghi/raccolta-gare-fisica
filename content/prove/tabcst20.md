@@ -3,6 +3,9 @@ title: OII 2011 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2011 Nazionale Teorica: 1 quesito (Italia). Argomenti principali:
+  Newtonian Mechanics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="tabcst20"></div>
 

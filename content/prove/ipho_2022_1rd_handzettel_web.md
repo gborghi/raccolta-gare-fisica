@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fisica Moderna
+description: >-
+  IPhO 2022: 4 quesiti (Germania). Argomenti principali: Newtonian Mechanics,
+  Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="ipho_2022_1rd_handzettel_web"></div>
 

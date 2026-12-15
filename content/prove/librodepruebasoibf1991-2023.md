@@ -7,6 +7,9 @@ tags:
   - paese/iberoamericana
   - comp/iberoa
   - cluster/Meccanica
+description: >-
+  Iberoamericana 1991: 120 quesiti. Argomenti principali: Newtonian Mechanics,
+  Modern-Quantum Physics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="librodepruebasoibf1991-2023"></div>
 

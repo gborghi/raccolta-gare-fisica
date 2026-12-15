@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/IPhO
   - cluster/Elettromagnetismo
+description: >-
+  IPhO 2000 Internazionale Teorica: 1 quesito (International). Argomenti
+  principali: Circuits, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="graph1"></div>
 

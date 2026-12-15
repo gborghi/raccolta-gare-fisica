@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1993: 3 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_1993"></div>
 

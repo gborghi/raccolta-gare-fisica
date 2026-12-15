@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Teorica — Problema 1 (fr): 1 quesito (International,
+  Internazionale). Argomenti principali: Electrostatics, Newtonian Mechanics,
+  Nuclear & Particle Physics.
 ---
 <div class="atom-reader" data-prova="th1fr"></div>
 

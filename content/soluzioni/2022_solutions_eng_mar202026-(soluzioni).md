@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Canada/all/2022_solutions_eng_mar202026.pdf
 title: CAP 2022 · Soluzioni
+description: >-
+  CAP 2022 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a CAP 2022 (2022_solutions_eng_mar202026 (soluzioni)).
 ---
 
 

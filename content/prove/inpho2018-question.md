@@ -3,6 +3,9 @@ title: INPhO 2018
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2018: 7 quesiti (India). Argomenti principali: Circuits, Conservation of
+  Momentum, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="inpho2018-question"></div>
 

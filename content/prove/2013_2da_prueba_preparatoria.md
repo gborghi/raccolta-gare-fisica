@@ -3,6 +3,9 @@ title: Argentina 2013
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Argentina 2013: 3 quesiti. Argomenti principali: Circuits, Magnetism,
+  Electromagnetism.
 ---
 <div class="atom-reader" data-prova="2013_2da_prueba_preparatoria"></div>
 

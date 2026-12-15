@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2004 Locale Round 1: 9 quesiti (UK). Argomenti principali: Circuits,
+  Geometric Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2004_qp"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Italia
   - comp/Anacleto
   - cluster/Meccanica
+description: >-
+  Anacleto 2024 Nazionale Sperimentale: 3 quesiti (Italia). Argomenti
+  principali: Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="anainlab_2024"></div>
 

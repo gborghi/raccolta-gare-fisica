@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2015 — Teorica — T2: 1 quesito (International, Internazionale). Argomenti
+  principali: Geometric Optics, Modern-Quantum Physics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="t2-question-paper-it"></div>
 

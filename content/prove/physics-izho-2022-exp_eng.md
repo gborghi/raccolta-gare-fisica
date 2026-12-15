@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Gravitazione e Astrofisica
+description: >-
+  IZhO 2022: 2 quesiti (Kazakhstan). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="physics-izho-2022-exp_eng"></div>
 

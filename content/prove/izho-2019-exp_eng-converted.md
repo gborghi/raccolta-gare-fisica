@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Circuits
+description: >-
+  IZhO 2019: 1 quesito (Kazakhstan). Argomenti principali: Circuits, Wave
+  Optics.
 ---
 <div class="atom-reader" data-prova="izho-2019-exp_eng-converted"></div>
 

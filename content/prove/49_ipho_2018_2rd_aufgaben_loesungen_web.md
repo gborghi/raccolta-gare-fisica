@@ -23,6 +23,9 @@ tags:
   - comp/IPhO-DE-2Rd-2018
   - cluster/Fluidi
 title: IPhO-DE-2Rd-2018 2018 Round 2
+description: >-
+  IPhO-DE-2Rd-2018 2018 Round 2: 3 quesiti (Deutschland) della Raccolta Gare di
+  Fisica.
 ---
 
 

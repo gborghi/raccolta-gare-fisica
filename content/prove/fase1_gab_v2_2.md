@@ -17,6 +17,7 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2024 Locale Round 1
+description: 'OBF 2024 Locale Round 1: 1 quesito (Brasile) della Raccolta Gare di Fisica.'
 ---
 
 

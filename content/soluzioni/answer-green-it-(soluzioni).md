@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int07sit/Answer-Green-it.pdf
 title: IPhO 2007 · Verde · Soluzioni
+description: >-
+  IPhO 2007 · Verde · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IPhO 2007 — Sperimentale — Green.
 ---
 
 

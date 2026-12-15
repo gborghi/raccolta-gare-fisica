@@ -3,6 +3,9 @@ title: OII 2000 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2000 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali: Fluid
+  Mechanics, Thermodynamics, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="naz00th"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: >-
+  Brasile 2006: 25 quesiti. Argomenti principali: Newtonian Mechanics,
+  Mathematics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="prova1afasenivel1a"></div>
 

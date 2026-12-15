@@ -18,6 +18,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2006 · 2° posto
+description: 'Brasile 2006 · 2° posto: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

@@ -3,6 +3,9 @@ title: OII 1999 2° Livello Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1999 2° Livello Teorica: 3 quesiti (Italia). Argomenti principali:
+  Electrostatics, Kinetic Theory, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2lv99s-(2-files-merged)"></div>
 

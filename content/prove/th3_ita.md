@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2014 — Teorica — Problema 3: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Electromagnetism, Electrostatics.
 ---
 <div class="atom-reader" data-prova="th3_ita"></div>
 

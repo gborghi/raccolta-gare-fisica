@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2008 — Teorica — Problema 2: 6 quesiti (International, Internazionale).
+  Argomenti principali: Special Relativity, Geometric Optics, Nuclear & Particle
+  Physics.
 ---
 <div class="atom-reader" data-prova="itath2"></div>
 

@@ -3,6 +3,9 @@ title: OII 2016 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2016 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Electromagnetic Induction, Magnetism.
 ---
 <div class="atom-reader" data-prova="naz16teof-1-3"></div>
 

@@ -26,6 +26,9 @@ tags:
   - paese/Brasile
   - comp/OBF
 title: OBF 2014 · Fase 1 · Livello II · Soluzioni
+description: >-
+  OBF 2014 · Fase 1 · Livello II · Soluzioni: 25 quesiti (Brasile) della
+  Raccolta Gare di Fisica.
 ---
 
 

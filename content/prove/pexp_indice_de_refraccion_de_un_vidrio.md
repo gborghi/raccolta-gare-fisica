@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2025: 8 quesiti. Argomenti principali: Geometric Optics,
+  Electrostatics.
 ---
 <div class="atom-reader" data-prova="pexp_indice_de_refraccion_de_un_vidrio"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2020: 6 quesiti. Argomenti principali: Newtonian Mechanics,
+  Gravitation, Astrophysics.
 ---
 <div class="atom-reader" data-prova="prueba_2020"></div>
 

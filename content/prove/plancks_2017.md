@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2017 — Graz: 10 quesiti (International, Universitario). Argomenti
+  principali: Modern-Quantum Physics, Mathematics, Kinetic Theory.
 ---
 <div class="atom-reader" data-prova="plancks_2017"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Elettromagnetismo
+description: >-
+  Nordic-Baltic 2017: 10 quesiti. Argomenti principali: Circuits,
+  Electromagnetism, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2017-nbpho17_eng"></div>
 

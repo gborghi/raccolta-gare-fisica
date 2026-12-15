@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2006 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Gravitation, Modern-Quantum Physics, Oscillations &
+  Waves.
 ---
 <div class="atom-reader" data-prova="ipho-37.th1_final_ita"></div>
 

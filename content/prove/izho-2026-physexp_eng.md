@@ -7,6 +7,7 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Rotational Dynamics
+description: 'IZhO 2026: 1 quesito (Kazakhstan). Argomenti principali: Rotational Dynamics.'
 ---
 <div class="atom-reader" data-prova="izho-2026-physexp_eng"></div>
 

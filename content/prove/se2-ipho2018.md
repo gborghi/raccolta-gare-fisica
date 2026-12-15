@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Sperimentale — E2: 1 quesito (International, Internazionale).
+  Argomenti principali: Elasticity & Materials, Oscillations & Waves, Wave
+  Optics.
 ---
 <div class="atom-reader" data-prova="se2-ipho2018"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2023 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Fluid Mechanics, Electromagnetism, Gravitation.
 ---
 <div class="atom-reader" data-prova="apho_2023_theory"></div>
 

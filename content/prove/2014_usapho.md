@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2014: 6 quesiti. Argomenti principali: Newtonian Mechanics, Special
+  Relativity, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2014_usapho"></div>
 

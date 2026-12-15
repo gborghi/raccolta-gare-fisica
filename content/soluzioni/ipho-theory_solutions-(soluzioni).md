@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int22tit/IPhO-Theory_solutions.pdf
 title: IPhO 2022 · Teorica · Soluzioni
+description: >-
+  IPhO 2022 · Teorica · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IPhO 2022 — Teorica — A1; IPhO 2022 — Teorica — A2.
 ---
 
 

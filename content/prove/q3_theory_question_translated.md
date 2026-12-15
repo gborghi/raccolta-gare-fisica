@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2011 — Teorica — Q3: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Conservation of Momentum, Electrostatics.
 ---
 <div class="atom-reader" data-prova="q3_theory_question_translated"></div>
 

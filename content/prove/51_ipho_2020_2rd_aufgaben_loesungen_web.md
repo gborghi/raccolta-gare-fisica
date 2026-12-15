@@ -28,6 +28,9 @@ tags:
   - comp/IPhO-DE-2Rd-2020
   - cluster/Ottica
 title: IPhO-DE-2Rd-2020 2020 Round 2
+description: >-
+  IPhO-DE-2Rd-2020 2020 Round 2: 10 quesiti (Germany) della Raccolta Gare di
+  Fisica.
 ---
 
 

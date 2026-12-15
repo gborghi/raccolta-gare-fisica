@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2024_ASO_Physics_Exam_with_Answers.pdf
 title: ASO 2024 · Soluzioni
+description: >-
+  ASO 2024 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a ASOE 2007; ASOE 2008.
 ---
 
 

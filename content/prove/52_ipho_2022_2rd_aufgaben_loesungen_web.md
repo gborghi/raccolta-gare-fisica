@@ -32,6 +32,9 @@ tags:
   - comp/IPhO-DE-R2
   - cluster/Meccanica
 title: IPhO-DE-R2 2022 Round 2
+description: >-
+  IPhO-DE-R2 2022 Round 2: 10 quesiti (Deutschland) della Raccolta Gare di
+  Fisica.
 ---
 
 

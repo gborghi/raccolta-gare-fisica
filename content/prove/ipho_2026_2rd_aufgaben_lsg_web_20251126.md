@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fisica Moderna
+description: >-
+  IPhO 2026: 9 quesiti (Germania). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="ipho_2026_2rd_aufgaben_lsg_web_20251126"></div>
 

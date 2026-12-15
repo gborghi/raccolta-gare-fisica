@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/INPhO2019-Solution-20190219.pdf
 title: INPhO 2019 · Soluzioni
+description: >-
+  INPhO 2019 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INPhO 2019.
 ---
 
 

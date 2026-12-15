@@ -3,6 +3,9 @@ title: INJSO 2010
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2010: 68 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Mathematics.
 ---
 <div class="atom-reader" data-prova="injso2010-q"></div>
 

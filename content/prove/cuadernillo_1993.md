@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 1993 Locale Quiz: 84 quesiti. Argomenti principali: Newtonian
+  Mechanics, Circuits, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_1993"></div>
 

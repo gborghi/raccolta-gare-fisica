@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2019 — Sperimentale — Q2: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Electromagnetic Induction, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-q2-italiano"></div>
 

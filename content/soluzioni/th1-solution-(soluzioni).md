@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int21tit/Th1-Solution.pdf
 title: IPhO 2021 · Teorica 1 · Soluzioni
+description: >-
+  IPhO 2021 · Teorica 1 · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a IPhO 2021 — Teorica — A1; IPhO 2021 — Teorica — A2.
 ---
 
 

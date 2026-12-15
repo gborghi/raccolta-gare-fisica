@@ -28,6 +28,9 @@ tags:
   - comp/Brasil
   - cluster/Elettromagnetismo
 title: Brasile 2016 · Fase 3 · Livello 3 · Teorica
+description: >-
+  Brasile 2016 · Fase 3 · Livello 3 · Teorica: 8 quesiti della Raccolta Gare di
+  Fisica.
 ---
 
 

@@ -22,6 +22,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (chimica)
 title: India 2021 · IOQC Parte II
+description: 'India 2021 · IOQC Parte II: 5 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2004 — Sperimentale: 1 quesito (International, Internazionale). Argomenti
+  principali: Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="itaspefr"></div>
 

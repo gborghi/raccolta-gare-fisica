@@ -3,6 +3,9 @@ title: INPhO 2011
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2011: 7 quesiti (India). Argomenti principali: Electromagnetism,
+  Oscillations & Waves, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="inpho2011-q"></div>
 

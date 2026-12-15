@@ -3,6 +3,9 @@ title: OII 1998 1° Livello Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1998 1° Livello Quiz: 38 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="1lv98-(2-files-merged)"></div>
 

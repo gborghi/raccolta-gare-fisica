@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2026 Round 1 Teorica: 1 quesito (Germania). Argomenti principali:
+  Order-of-Magnitude Estimation, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="ipho_2026_eisbohrkern_graph_delta18o"></div>
 

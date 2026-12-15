@@ -3,6 +3,9 @@ title: Spagna 2017
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna 2017: 1 quesito. Argomenti principali: Gravitation, Magnetism,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="p3completo2017"></div>
 

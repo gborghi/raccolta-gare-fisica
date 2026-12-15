@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2017: 6 quesiti. Argomenti principali: Electrostatics, Fluid
+  Mechanics, Gravitation.
 ---
 <div class="atom-reader" data-prova="prueba_2017"></div>
 

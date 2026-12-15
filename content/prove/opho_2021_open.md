@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2021 — Open: 35 quesiti (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Conservation of Energy, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="opho_2021_open"></div>
 

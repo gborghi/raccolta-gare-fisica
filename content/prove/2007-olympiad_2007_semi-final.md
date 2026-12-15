@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2007: 6 quesiti. Argomenti principali: Electrostatics, Circuits,
+  Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="2007-olympiad_2007_semi-final"></div>
 

@@ -3,6 +3,9 @@ title: Spagna · Prova 2 · Induzione
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna · Prova 2 · Induzione: 1 quesito. Argomenti principali: Electromagnetic
+  Induction, Magnetism, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="p2_induccion"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Newtonian Mechanics
+description: >-
+  IZhO 2010: 3 quesiti (Kazakhstan). Argomenti principali: Rotational Dynamics,
+  Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="izho-2010-theory_eng_f"></div>
 

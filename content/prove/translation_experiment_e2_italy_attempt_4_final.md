@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Sperimentale — E2: 1 quesito (International, Internazionale).
+  Argomenti principali: Fluid Mechanics, Magnetism, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="translation_experiment_e2_italy_attempt_4_final"></div>
 

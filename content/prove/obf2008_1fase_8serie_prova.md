@@ -3,6 +3,9 @@ title: OBF 2008
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2008: 20 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Gravitation.
 ---
 <div class="atom-reader" data-prova="obf2008_1fase_8serie_prova"></div>
 

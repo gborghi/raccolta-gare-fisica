@@ -7,6 +7,9 @@ tags:
   - paese/Canada
   - comp/CAP
   - cluster/Meccanica
+description: >-
+  CAP 2018: 29 quesiti (Canada). Argomenti principali: Newtonian Mechanics,
+  Order-of-Magnitude Estimation, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2018-cap-2018-v6_protected"></div>
 

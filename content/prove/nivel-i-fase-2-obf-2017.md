@@ -3,6 +3,9 @@ title: OBF 2017 · Fase 2 · Livello I
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2017 · Fase 2 · Livello I: 8 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Conservation of Energy, Gravitation.
 ---
 <div class="atom-reader" data-prova="nivel-i-fase-2-obf-2017"></div>
 

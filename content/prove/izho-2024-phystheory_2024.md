@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Rotational Dynamics
+description: >-
+  IZhO 2024: 3 quesiti (Kazakhstan). Argomenti principali: Circuits, Geometric
+  Optics, Gravitation.
 ---
 <div class="atom-reader" data-prova="izho-2024-phystheory_2024"></div>
 

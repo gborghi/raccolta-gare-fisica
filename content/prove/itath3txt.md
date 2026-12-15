@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2004 — Teorica — Problema 3: 1 quesito (International, Internazionale).
+  Argomenti principali: Electrostatics, Newtonian Mechanics, Oscillations &
+  Waves.
 ---
 <div class="atom-reader" data-prova="itath3txt"></div>
 

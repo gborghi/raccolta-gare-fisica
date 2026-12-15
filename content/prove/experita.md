@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Sperimentale: 2 quesiti (International, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="experita"></div>
 

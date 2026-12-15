@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2009: 15 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2009-asoe-physics-exam"></div>
 

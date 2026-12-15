@@ -3,6 +3,9 @@ title: OII 2004 Nazionale
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OII 2004 Nazionale: 4 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Conservation of Energy, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="naz04r"></div>
 

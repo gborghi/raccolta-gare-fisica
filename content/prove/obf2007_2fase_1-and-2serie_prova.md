@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Termodinamica
+description: >-
+  OBF 2007: 19 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="obf2007_2fase_1-and-2serie_prova"></div>
 

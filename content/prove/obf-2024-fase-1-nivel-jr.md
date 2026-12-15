@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Termodinamica
+description: >-
+  OBF 2024: 20 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Fluid Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="obf-2024-fase-1-nivel-jr"></div>
 

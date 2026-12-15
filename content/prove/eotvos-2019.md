@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Termodinamica
+description: >-
+  Hungary 2019: 3 quesiti (Russia). Argomenti principali: Circuits,
+  Electromagnetic Induction, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="eotvos-2019"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Rotational Dynamics
+description: >-
+  IZhO 2026: 3 quesiti (Kazakhstan). Argomenti principali: Circuits, Geometric
+  Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="izho-2026-phystheory_eng"></div>
 

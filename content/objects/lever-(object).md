@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_lever
 tags:
   - graph/object
+description: >-
+  Oggetto: Lever. 116 problemi e quesiti della Raccolta Gare di Fisica in cui
+  compare questo oggetto.
 ---
 
 

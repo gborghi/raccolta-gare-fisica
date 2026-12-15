@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2015 — Sperimentale: 1 quesito (Asia, Internazionale). Argomenti
+  principali: Circuits, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="apho_2015_exp"></div>
 

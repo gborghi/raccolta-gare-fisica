@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Elettromagnetismo
+description: >-
+  OBF 2017 · Fase 2 · Livello III: 8 quesiti (Brasile). Argomenti principali:
+  Circuits, Conservation of Energy, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="nivel-iii-fase-2-obf-2017"></div>
 

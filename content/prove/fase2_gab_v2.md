@@ -19,6 +19,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2023 · Fase 2 · Soluzioni
+description: 'Brasile 2023 · Fase 2 · Soluzioni: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

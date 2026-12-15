@@ -3,6 +3,9 @@ title: GaS 2026 Locale Squadre
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2026 Locale Squadre: 13 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="allenamento_lefilandieresanvitotagliamento_2026t"></div>
 

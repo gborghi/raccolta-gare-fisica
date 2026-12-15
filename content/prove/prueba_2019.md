@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2019: 7 quesiti (Nazionale). Argomenti principali: Thermodynamics,
+  Kinetic Theory, Circuits.
 ---
 <div class="atom-reader" data-prova="prueba_2019"></div>
 

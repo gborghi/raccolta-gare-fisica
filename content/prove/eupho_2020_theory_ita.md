@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2020 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Electromagnetic Induction, Electromagnetism, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="eupho_2020_theory_ita"></div>
 

@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 7 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Oscillations & Waves, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="naz21spe-foglioquad21spe"></div>
 

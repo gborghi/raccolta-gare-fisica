@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2013 exam1-2013-solutions.pdf
 title: USA 2013 · Esame 1 · Soluzioni
+description: >-
+  USA 2013 · Esame 1 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a USA 2013.
 ---
 
 

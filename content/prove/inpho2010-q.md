@@ -3,6 +3,9 @@ title: INPhO 2010
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2010: 6 quesiti (India). Argomenti principali: Conservation of Momentum,
+  Electromagnetic Induction, Electrostatics.
 ---
 <div class="atom-reader" data-prova="inpho2010-q"></div>
 

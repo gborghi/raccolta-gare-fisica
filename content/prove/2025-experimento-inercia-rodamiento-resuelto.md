@@ -20,6 +20,9 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2025 · Experimento Inercia rodamiento · Soluzioni
+description: >-
+  Spagna 2025 · Experimento Inercia rodamiento · Soluzioni: 1 quesito della
+  Raccolta Gare di Fisica.
 ---
 
 

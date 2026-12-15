@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna · Prima circolare · fase locale: 1 quesito. Argomenti principali:
+  Electromagnetism, Gravitation, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="primera-circular-fase-local"></div>
 

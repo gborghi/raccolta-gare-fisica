@@ -25,6 +25,7 @@ tags:
   - comp/Nordic
   - cluster/Meccanica
 title: Nordic-Baltic 2016 · Soluzioni
+description: 'Nordic-Baltic 2016 · Soluzioni: 5 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

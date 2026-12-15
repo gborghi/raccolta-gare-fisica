@@ -6,6 +6,10 @@ tags:
   - anno/2022
   - comp/phods-mock
   - cluster/Meccanica
+description: >-
+  PhODS Mock F=ma 2022 (simulazione non ufficiale): 25 quesiti (internazionale
+  (online)). Argomenti principali: Newtonian Mechanics, Rotational Dynamics,
+  Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2022_phods_mock_f_ma"></div>
 

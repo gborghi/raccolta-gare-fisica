@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Sperimentale — Q2: 1 quesito (International, Internazionale).
+  Argomenti principali: Elasticity & Materials, Fluid Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-q2-italian"></div>
 

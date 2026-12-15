@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Teorica — A1: 1 quesito (International, Internazionale). Argomenti
+  principali: Gravitation, Newtonian Mechanics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="exam-theory-a1-italian"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2015 · Fase 2 · Livello 3: 8 quesiti (Brasile). Argomenti principali:
+  Circuits, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="prova-nãviel3-obf-2015-fase2"></div>
 

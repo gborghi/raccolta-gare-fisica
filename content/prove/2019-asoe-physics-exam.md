@@ -7,6 +7,9 @@ tags:
   - paese/Australia
   - comp/ASOE
   - cluster/Meccanica
+description: >-
+  ASOE 2019: 14 quesiti (Australia). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2019-asoe-physics-exam"></div>
 

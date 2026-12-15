@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - tipo-gara/individuale
+description: >-
+  NBPhO 2026: 11 quesiti (Nordic-Baltic, Internazionale). Argomenti principali:
+  Fluid Mechanics, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="nbpho_2026"></div>
 

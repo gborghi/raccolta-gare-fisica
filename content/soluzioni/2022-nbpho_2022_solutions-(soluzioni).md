@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Nordic-Baltic/all/2022 NBPhO_2022_solutions.pdf
 title: Nordic-Baltic 2022 · Soluzioni
+description: >-
+  Nordic-Baltic 2022 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a Nordic-Baltic 2022.
 ---
 
 

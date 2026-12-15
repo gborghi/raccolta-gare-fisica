@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2000 — Sperimentale — Problema 2: 1 quesito (International,
+  Internazionale). Argomenti principali: Circuits, Magnetism, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="sp2"></div>
 

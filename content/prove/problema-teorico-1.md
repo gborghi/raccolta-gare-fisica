@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2009 — Teorica — Problema 1: 4 quesiti (International, Internazionale).
+  Argomenti principali: Gravitation, Rotational Dynamics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="problema-teorico-1"></div>
 

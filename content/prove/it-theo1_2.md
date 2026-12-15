@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2001 — Teorica — Problema 1: 4 quesiti (International, Internazionale).
+  Argomenti principali: Kinetic Theory, Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="it-theo1_2"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Elettromagnetismo
+description: >-
+  IPhO 2025: 10 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Magnetism, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="55_ipho_2025_2rd_aufgaben"></div>
 

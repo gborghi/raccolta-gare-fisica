@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/INBO2025-Solution-20250219.pdf
 title: India 2025 · INBO · Soluzioni
+description: >-
+  India 2025 · INBO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2025 · INBO; India 2025 · NSEB.
 ---
 
 

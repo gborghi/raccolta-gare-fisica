@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Teorica — T1: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Gravitation, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="st1-ipho2018"></div>
 

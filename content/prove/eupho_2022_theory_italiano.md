@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2022 — Teorica: 1 quesito (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Magnetism, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="eupho_2022_theory_italiano"></div>
 

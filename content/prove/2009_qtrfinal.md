@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Gravitazione e Astrofisica
+description: >-
+  USA 2009: 4 quesiti. Argomenti principali: Astrophysics, Circuits,
+  Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="2009_qtrfinal"></div>
 

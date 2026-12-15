@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2024 — Sperimentale — E2: 1 quesito (International, Internazionale).
+  Argomenti principali: Geometric Optics, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-e2"></div>
 

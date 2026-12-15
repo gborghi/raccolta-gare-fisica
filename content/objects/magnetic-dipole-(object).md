@@ -4,6 +4,9 @@ tipo: object
 concept_id: object_magnetic_dipole
 tags:
   - graph/object
+description: >-
+  Oggetto: Magnetic Dipole. 57 problemi e quesiti della Raccolta Gare di Fisica
+  in cui compare questo oggetto.
 ---
 
 

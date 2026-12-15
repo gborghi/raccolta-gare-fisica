@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1996: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Circuits, Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="prueba_1996"></div>
 

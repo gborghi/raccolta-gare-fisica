@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2011: 1 quesito. Argomenti principali: Conservation of Momentum,
+  Rotational Dynamics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="final_theory_2011_it"></div>
 

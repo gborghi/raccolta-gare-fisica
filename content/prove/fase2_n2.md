@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Onde e Oscillazioni
+description: >-
+  Brasile 2024: 12 quesiti. Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="fase2_n2"></div>
 

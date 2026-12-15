@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2020 — Sperimentale: 2 quesiti (International, Internazionale).
+  Argomenti principali: Newtonian Mechanics, Electrostatics, Oscillations &
+  Waves.
 ---
 <div class="atom-reader" data-prova="eupho20_experiment_ita"></div>
 

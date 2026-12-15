@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1998: 3 quesiti. Argomenti principali: Thermodynamics, Circuits,
+  Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="prueba_1998"></div>
 

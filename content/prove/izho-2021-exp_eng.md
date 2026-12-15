@@ -7,6 +7,7 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Oscillations & Waves
+description: 'IZhO 2021: 1 quesito (Kazakhstan). Argomenti principali: Oscillations & Waves.'
 ---
 <div class="atom-reader" data-prova="izho-2021-exp_eng"></div>
 

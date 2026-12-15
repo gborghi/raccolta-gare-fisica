@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2025 — Sperimentale: 1 quesito (Asia, Internazionale). Argomenti
+  principali: Circuits, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="apho_2025_exp"></div>
 

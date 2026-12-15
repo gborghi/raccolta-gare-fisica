@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2015 · Fase 2 · Livello 2: 12 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Thermodynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="prova-nivel2-obf-2015-fase2"></div>
 

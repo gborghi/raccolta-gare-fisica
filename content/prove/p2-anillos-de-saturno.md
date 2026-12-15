@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2026: 1 quesito. Argomenti principali: Astrophysics, Gravitation,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="p2-anillos-de-saturno"></div>
 

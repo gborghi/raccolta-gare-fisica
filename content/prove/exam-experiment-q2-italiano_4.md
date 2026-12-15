@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2023 — Sperimentale — Q2: 2 quesiti (International, Internazionale).
+  Argomenti principali: Geometric Optics, Wave Optics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="exam-experiment-q2-italiano_4"></div>
 

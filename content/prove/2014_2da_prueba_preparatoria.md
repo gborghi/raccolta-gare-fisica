@@ -3,6 +3,9 @@ title: Argentina 2014
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Argentina 2014: 5 quesiti. Argomenti principali: Thermodynamics, Elasticity &
+  Materials, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2014_2da_prueba_preparatoria"></div>
 

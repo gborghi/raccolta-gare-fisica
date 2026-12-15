@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Elettromagnetismo
+description: >-
+  OBF 2015: 8 quesiti (Brasile). Argomenti principali: Circuits, Electrostatics,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2015_provan3_3fase"></div>
 

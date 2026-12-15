@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2006 — Sperimentale: 1 quesito (Asia, Internazionale). Argomenti
+  principali: Mathematics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="apho_2006_exp"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2023: 4 quesiti. Argomenti principali: Astrophysics, Electromagnetism,
+  Electrostatics.
 ---
 <div class="atom-reader" data-prova="examen2023"></div>
 

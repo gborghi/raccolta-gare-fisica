@@ -7,6 +7,9 @@ tags:
   - paese/Hong Kong
   - comp/HKPhO
   - tipo-gara/individuale
+description: >-
+  HKPhO 2024: 24 quesiti (Hong Kong, Nazionale). Argomenti principali: Newtonian
+  Mechanics, Conservation of Energy, Gravitation.
 ---
 <div class="atom-reader" data-prova="hkpho_2024"></div>
 

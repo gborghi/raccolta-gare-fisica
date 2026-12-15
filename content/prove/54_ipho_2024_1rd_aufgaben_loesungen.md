@@ -18,6 +18,7 @@ tags:
   - topic/oscillations-e-waves
   - topic/thermodynamics
 title: '[IPhO-DE 2024 Round 1]'
+description: '[IPhO-DE 2024 Round 1]: prova (Deutschland) della Raccolta Gare di Fisica.'
 ---
 
 

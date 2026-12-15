@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2000: 4 quesiti (Nazionale). Argomenti principali: Thermodynamics,
+  Circuits, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2000"></div>
 

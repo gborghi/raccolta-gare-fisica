@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2020: 1 quesito. Argomenti principali: Electrostatics, Gravitation,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="examen2020"></div>
 

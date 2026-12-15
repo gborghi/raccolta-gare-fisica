@@ -3,6 +3,9 @@ title: OII 2002 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2002 Nazionale Teorica: 4 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Oscillations & Waves, Circuits.
 ---
 <div class="atom-reader" data-prova="naz02t"></div>
 

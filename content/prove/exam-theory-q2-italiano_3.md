@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Teorica — Q2: 1 quesito (International, Internazionale). Argomenti
+  principali: Geometric Optics, Modern-Quantum Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q2-italiano_3"></div>
 

@@ -22,6 +22,9 @@ tags:
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
 title: OBF 2006 · Fase 3 · 8ª serie · Soluzioni
+description: >-
+  OBF 2006 · Fase 3 · 8ª serie · Soluzioni: 8 quesiti (Brasile) della Raccolta
+  Gare di Fisica.
 ---
 
 

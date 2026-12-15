@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2013 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electromagnetism, Electrostatics, Gravitation.
 ---
 <div class="atom-reader" data-prova="apho_2013_theory"></div>
 

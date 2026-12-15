@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/junior science/INJSO2020-Solutions-20200220.pdf
 title: INJSO 2020 · Soluzioni
+description: >-
+  INJSO 2020 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INJSO 2020.
 ---
 
 

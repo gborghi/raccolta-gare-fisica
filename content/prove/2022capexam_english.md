@@ -7,6 +7,9 @@ tags:
   - paese/Canada
   - comp/CAP
   - cluster/Meccanica
+description: >-
+  CAP 2022: 28 quesiti (Canada). Argomenti principali: Newtonian Mechanics,
+  Conservation of Momentum, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="2022capexam_english"></div>
 

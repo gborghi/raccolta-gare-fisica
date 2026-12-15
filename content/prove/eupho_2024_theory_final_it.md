@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2024 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Rotational Dynamics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="eupho_2024_theory_final_it"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Oscillations & Waves
+description: >-
+  IZhO 2021: 3 quesiti (Kazakhstan). Argomenti principali: Oscillations & Waves,
+  Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="izho-2021-theory_eng"></div>
 
@@ -74,6 +77,7 @@ Il circuito elettrico mostrato schematicamente nella figura è costituito da tre
 **Topic:** [[Oscillations & Waves]], [[Fluid Mechanics]], [[Circuits]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **1.1) con ω₁² = k/m, ω₂² = 2g/l, ω₃² = k/(ρsl): (ω₁² − ω²)(ω₂² − ω²) = ω²ω₃², da cui ω₁,₂² = [ω₁² + ω₂² + ω₃² ∓ √((ω₁² + ω₂² + ω₃²)² − 4ω₁²ω₂²)]/2; frequenze possibili ω₁ = 5.19 s⁻¹ e ω₂ = 12.07 s⁻¹ (valori numerici come stampati nella soluzione ufficiale; il moto è la somma delle due oscillazioni armoniche) · 1.2) H = 2√(σ/(ρ₀g)), m = (ρ₀ − ρ)a²h + 2a²√(σρ₀/g) = 52.6 g · 1.3) I_max = C₁U₀√(C₃/(L(C₁ + C₂)(C₁ + C₂ + C₃))), U_min = C₁(C₁ + C₂ − C₃)U₀/((C₁ + C₂)(C₁ + C₂ + C₃))**
 
 
 
@@ -190,6 +194,7 @@ Determinare le costanti $\beta_1$, $\beta_2$ e $\beta_3$. Calcolare il valore nu
 **Topic:** [[Thermodynamics]], [[Electrostatics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Coulomb's Law (metodo)|Coulomb's Law]], [[Statistical Averaging (metodo)|Statistical Averaging]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **2.1) a = n^(−1/3) = 8.51·10⁻¹² m · 2.2) Γ = W_p/E_T = e²/(4πε₀ a k_B T) = 111 · 2.3) ρ = −e/V = −6e/(πa³) = −(6/π)ne = −4.95·10¹⁴ C/m³ · 2.4) E = e/(4πε₀r²) + ρr/(3ε₀); φ(a/4) − φ(a/2) = 5e/(16πε₀a) = 211 V · 2.5) ω_p = √(2ne²/(πmε₀)) = 2.94·10¹⁶ s⁻¹ · 2.6) A = √(k_BT/m)/ω_p = 2.85·10⁻¹³ m ≪ a · 2.7) U = 3Nk_BT − 9e²N^(4/3)/(20πε₀V^(1/3)): α₁ = 3k_BT, α₂ = −9e²/(20πε₀) · 2.8) ΔU_c = 2W − W′ = (2^(2/3) − 1)·9e²n^(1/3)/(10πε₀) = 5.72·10⁻¹⁷ J · 2.9) (∂U/∂V)_T = T(∂P/∂T)_V − P · 2.10) P = N k_BT/V − 3e²N^(4/3)/(20πε₀V^(4/3)): β₁ = k_BT, β₂ = −3e²/(20πε₀), β₃ = 4/3; P = −2.59·10¹⁶ Pa (negativa: la pressione totale comprende anche quella della componente elettronica)**
 
 
 
@@ -392,3 +397,4 @@ Per evitare l'insorgere di impulsi "extra" durante il processo di trasmissione d
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Wave Equation (metodo)|Wave Equation]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
+**Risposta:** **3.1) k = 2π/λ, ω = 2π/T · 3.2) c = ω/k · 3.3) famiglia di piani equidistanti perpendicolari al vettore d'onda k (figura non riportata) · 3.4) E = E₀ cos(ωt − kx cos θ − ky sin θ + φ) · 3.5) E = 2E₀ cos((Δω/2)t − (Δk/2)x) cos(ω₀t − k₀x) ≡ A₀(x,t) cos(ω₀t − k₀x), con inviluppo A₀(x,t) = 2E₀ cos((Δω/2)t − (Δk/2)x) · 3.6) τ = 2π/Δω, τΔν = 1 · 3.7) L = 2π/Δk · 3.8) v_p = ω₀/k₀ ≈ ω/k · 3.9) v_g = Δω/Δk · 3.10) ω = kc, v_p = v_g = c · 3.11) k_y = mπ/a, m = 1, 2, 3, … · 3.12) E = E₁ + E₂ = 2E₀′ cos(ωt − k₀x cos θ) cos(k₀y sin θ + φ), con E₀ = 2E₀′ e φ = −π/2 · 3.13) k_x = k₀ cos θ, k_y = k₀ sin θ · 3.14) sin θ_m = mλ/(2a) · 3.15) v_p = c/√(1 − (mλ/(2a))²) (maggiore di c) · 3.16) v = v_g = c√(1 − (mλ/(2a))²) = c cos θ_m · 3.17) X = cτ/(1/√(1 − (λ/a)²) − 1/√(1 − (λ/(2a))²)) ≈ 1.4 cτ · 3.18) un solo modo si propaga se a/λ < 1**

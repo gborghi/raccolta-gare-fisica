@@ -4,6 +4,9 @@ pdf: >-
   Gara
   individuale/eupho/sperimentale/euphospe22/EuPhO_2022_Solutions_MarkingScheme.pdf
 title: EuPhO 2022 · Griglia di valutazione · Soluzioni
+description: >-
+  EuPhO 2022 · Griglia di valutazione · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a EuPhO 2022 — Sperimentale.
 ---
 
 

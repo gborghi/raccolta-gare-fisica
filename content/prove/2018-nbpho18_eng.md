@@ -7,6 +7,9 @@ tags:
   - paese/Nordic-Baltic
   - comp/Nordic
   - cluster/Meccanica
+description: >-
+  Nordic-Baltic 2018: 9 quesiti. Argomenti principali: Electromagnetism,
+  Circuits, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="2018-nbpho18_eng"></div>
 

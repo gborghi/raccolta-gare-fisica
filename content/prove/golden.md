@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Russia · Il rapporto aureo: 16 quesiti. Argomenti principali: Newtonian
+  Mechanics, Circuits, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="golden"></div>
 

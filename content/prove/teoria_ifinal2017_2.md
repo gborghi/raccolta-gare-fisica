@@ -24,6 +24,7 @@ tags:
   - comp/Brasil
   - cluster/Termodinamica
 title: Brasile 2017 · Teorica I
+description: 'Brasile 2017 · Teorica I: 4 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

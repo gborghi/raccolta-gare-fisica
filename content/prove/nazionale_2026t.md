@@ -3,6 +3,9 @@ title: GaS 2026 Nazionale Squadre
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2026 Nazionale Squadre: 15 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Conservation of Energy, Electrostatics.
 ---
 <div class="atom-reader" data-prova="nazionale_2026t"></div>
 

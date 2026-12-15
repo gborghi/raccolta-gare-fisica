@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Meccanica
+description: >-
+  Argentina 2014: 6 quesiti. Argomenti principali: Fluid Mechanics, Rotational
+  Dynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="prueba_2014"></div>
 

@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2003 — Teorica — Problema 3: 1 quesito (International, Internazionale).
+  Argomenti principali: Geometric Optics, Nuclear & Particle Physics, Special
+  Relativity.
 ---
 <div class="atom-reader" data-prova="ipho03-ita-th3"></div>
 

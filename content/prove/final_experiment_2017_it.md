@@ -3,6 +3,7 @@ title: Svizzera 2017
 tipo: prova
 tags:
   - kg/prova
+description: 'Svizzera 2017: 3 quesiti. Argomenti principali: Newtonian Mechanics.'
 ---
 <div class="atom-reader" data-prova="final_experiment_2017_it"></div>
 

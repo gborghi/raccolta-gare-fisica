@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Elettromagnetismo
+description: >-
+  Argentina 1992: 3 quesiti. Argomenti principali: Circuits, Fluid Mechanics,
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="prueba_1992"></div>
 

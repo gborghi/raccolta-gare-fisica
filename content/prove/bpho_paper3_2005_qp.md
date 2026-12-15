@@ -3,6 +3,9 @@ title: BPhO 2005
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  BPhO 2005: 4 quesiti (UK). Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="bpho_paper3_2005_qp"></div>
 

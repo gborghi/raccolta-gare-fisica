@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2006 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Fluid Mechanics, Kinetic Theory, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="apho_2006_theory"></div>
 

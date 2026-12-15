@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2023 — Sperimentale: 2 quesiti (International, Internazionale).
+  Argomenti principali: Electromagnetism, Geometric Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="eupho_2023_experiment_translation_ita_exp"></div>
 

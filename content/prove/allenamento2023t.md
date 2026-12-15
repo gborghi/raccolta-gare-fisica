@@ -3,6 +3,9 @@ title: GaS 2023 Allenamento Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2023 Allenamento Teorica: 12 quesiti (Italia). Argomenti principali:
+  Circuits, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="allenamento2023t"></div>
 

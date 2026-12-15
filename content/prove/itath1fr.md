@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2004 — Teorica — Problema 1 (fr): 1 quesito (International,
+  Internazionale). Argomenti principali: Circuits, Electrostatics, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="itath1fr"></div>
 

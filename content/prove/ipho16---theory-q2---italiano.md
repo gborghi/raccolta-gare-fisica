@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Teorica — Q2: 11 quesiti (International, Internazionale).
+  Argomenti principali: Circuits, Oscillations & Waves, Electrostatics.
 ---
 <div class="atom-reader" data-prova="ipho16---theory-q2---italiano"></div>
 

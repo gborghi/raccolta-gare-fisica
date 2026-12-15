@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Onde e Oscillazioni
+description: >-
+  OBF 2010: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Momentum, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="obf2010_f2_2-and-3o_a4"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2001 — Teorica — Problema 2: 1 quesito (International, Internazionale).
+  Argomenti principali: Astrophysics, Gravitation, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="it-theo2"></div>
 

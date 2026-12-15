@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Nordic-Baltic/all/2020 NBPhO-2020-solutions-grading.pdf
 title: Nordic-Baltic 2020 · Soluzioni
+description: >-
+  Nordic-Baltic 2020 · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a Nordic-Baltic 2020.
 ---
 
 

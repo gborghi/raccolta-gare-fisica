@@ -3,6 +3,9 @@ title: OII 2012 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2012 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Conservation of Momentum, Electromagnetic Induction, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="naz12f"></div>
 

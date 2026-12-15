@@ -14,6 +14,9 @@ tags:
   - comp/phods-mock
   - cluster/Meccanica
 title: PhODS Mock F=ma 2022 (simulazione non ufficiale)
+description: >-
+  PhODS Mock F=ma 2022 (simulazione non ufficiale): prova (internazionale
+  (online)) della Raccolta Gare di Fisica.
 ---
 
 

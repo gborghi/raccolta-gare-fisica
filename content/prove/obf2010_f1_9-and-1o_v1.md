@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2010: 30 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="obf2010_f1_9-and-1o_v1"></div>
 

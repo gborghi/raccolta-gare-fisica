@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int24tit/solutions-theory-T2.pdf
 title: IPhO 2024 · Teorica 2 · Soluzioni
+description: >-
+  IPhO 2024 · Teorica 2 · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a IPhO 2024 — Teorica — T1; IPhO 2024 — Teorica — T2.
 ---
 
 

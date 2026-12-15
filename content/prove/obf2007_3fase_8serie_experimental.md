@@ -3,6 +3,9 @@ title: OBF 2007
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2007: 2 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2007_3fase_8serie_experimental"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Italia
   - comp/Anacleto
   - cluster/Ottica
+description: >-
+  Anacleto 2022 Nazionale Sperimentale: 3 quesiti (Italia). Argomenti
+  principali: Newtonian Mechanics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="anainlab_2022"></div>
 

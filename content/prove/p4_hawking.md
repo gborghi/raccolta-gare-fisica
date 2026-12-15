@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: >-
+  Spagna · Prova 4 · Radiazione di Hawking: 1 quesito. Argomenti principali:
+  Gravitation, Modern-Quantum Physics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="p4_hawking"></div>
 

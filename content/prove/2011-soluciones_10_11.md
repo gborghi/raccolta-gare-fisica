@@ -23,6 +23,7 @@ tags:
   - comp/Spagna
   - cluster/Termodinamica
 title: Spagna 2011 · Soluzioni
+description: 'Spagna 2011 · Soluzioni: 5 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

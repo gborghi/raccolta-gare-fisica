@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2019_USAPHO_revised-solutions.pdf
 title: USAPhO 2019 · Soluzioni
+description: >-
+  USAPhO 2019 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a USAPhO 2019 1° Livello Quiz; USAPhO 2019 Nazionale Teorica.
 ---
 
 

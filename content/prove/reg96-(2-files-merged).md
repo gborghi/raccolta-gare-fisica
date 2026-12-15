@@ -3,6 +3,9 @@ title: OII 1996 2° Livello Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 1996 2° Livello Teorica: 4 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Thermodynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="reg96-(2-files-merged)"></div>
 

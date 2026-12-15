@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Elettromagnetismo
+description: >-
+  Brasile 2017: 4 quesiti. Argomenti principali: Circuits, Electromagnetic
+  Induction, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="teoria2final2017"></div>
 

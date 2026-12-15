@@ -3,6 +3,9 @@ title: OII 2004 Nazionale Sperimentale · Griglia di valutazione
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2004 Nazionale Sperimentale · Griglia di valutazione: 1 quesito (Italia).
+  Argomenti principali: Geometric Optics.
 ---
 <div class="atom-reader" data-prova="naz04spg"></div>
 

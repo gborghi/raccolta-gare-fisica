@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2006: 1 quesito. Argomenti principali: Circuits, Conservation of
+  Energy, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="pexp-oef-2006"></div>
 

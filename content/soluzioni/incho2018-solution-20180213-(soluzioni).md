@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/INChO2018-Solution-20180213.pdf
 title: India 2018 · INChO · Soluzioni
+description: >-
+  India 2018 · INChO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2018 · INChO.
 ---
 
 

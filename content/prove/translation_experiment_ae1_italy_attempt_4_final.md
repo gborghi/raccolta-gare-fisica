@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Sperimentale — AE1: 1 quesito (International, Internazionale).
+  Argomenti principali: Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="translation_experiment_ae1_italy_attempt_4_final"></div>
 

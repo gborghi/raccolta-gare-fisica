@@ -20,6 +20,9 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2017 · Problemas Olimpiada · Soluzioni
+description: >-
+  Spagna 2017 · Problemas Olimpiada · Soluzioni: 9 quesiti della Raccolta Gare
+  di Fisica.
 ---
 
 

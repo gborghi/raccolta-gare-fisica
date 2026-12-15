@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2010 Semifinal: 6 quesiti. Argomenti principali: Rotational Dynamics,
+  Electromagnetic Induction, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="2010_usapho_sf"></div>
 

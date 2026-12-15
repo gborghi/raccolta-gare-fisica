@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2010: 6 quesiti. Argomenti principali: Circuits, Newtonian Mechanics,
+  Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="2010_semifinal"></div>
 

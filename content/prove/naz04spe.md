@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 3 quesiti (Italia). Argomenti principali:
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="naz04spe"></div>
 

@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int19sit/Solution_Heat.pdf
 title: IPhO 2019 · Heat · Soluzioni
+description: >-
+  IPhO 2019 · Heat · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a IPhO 2019 — Sperimentale — E2 appendice; IPhO 2019 —
+  Sperimentale — A1.
 ---
 
 

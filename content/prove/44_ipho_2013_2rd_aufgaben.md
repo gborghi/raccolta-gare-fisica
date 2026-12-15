@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Onde e Oscillazioni
+description: >-
+  IPhO 2013: 4 quesiti (Germania). Argomenti principali: Fluid Mechanics,
+  Circuits, Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="44_ipho_2013_2rd_aufgaben"></div>
 

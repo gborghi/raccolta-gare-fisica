@@ -4,6 +4,9 @@ pdf: >-
   gare di altri
   paesi/Svizzera/Nazionale/final_2017_solutions/swisspho2017_solutions/Relativity_solution.pdf
 title: Svizzera 2017 · Relativity · Soluzioni
+description: >-
+  Svizzera 2017 · Relativity · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica.
 ---
 
 

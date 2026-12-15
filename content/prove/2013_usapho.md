@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2013: 6 quesiti. Argomenti principali: Conservation of Energy,
+  Electromagnetism, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2013_usapho"></div>
 

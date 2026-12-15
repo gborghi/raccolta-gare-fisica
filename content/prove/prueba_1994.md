@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1994: 3 quesiti. Argomenti principali: Thermodynamics, Circuits,
+  Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_1994"></div>
 

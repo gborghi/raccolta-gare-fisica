@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2024 — Open: 35 quesiti (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Mathematics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="opho_2024_open"></div>
 

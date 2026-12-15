@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/USA/all/2019_Fma_A_solution.pdf
 title: F=ma 2019 · Esame A · Soluzioni
+description: >-
+  F=ma 2019 · Esame A · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a F=ma 2010; F=ma 2017.
 ---
 
 

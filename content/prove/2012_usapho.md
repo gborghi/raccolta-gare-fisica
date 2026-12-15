@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2012: 6 quesiti. Argomenti principali: Electromagnetic Induction,
+  Electromagnetism, Gravitation.
 ---
 <div class="atom-reader" data-prova="2012_usapho"></div>
 

@@ -3,6 +3,9 @@ title: OBF 2014 'III'
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2014 'III': 8 quesiti (Brasile). Argomenti principali: Electrostatics,
+  Wave Optics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2014_f2_niveliii"></div>
 
@@ -171,22 +174,22 @@ $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} =
 
 <div class="qlang-split" data-lang="it"></div>
 
-Si desidera imballare sfere rigide della stessa dimensione. Per semplificare il problema di Kepler, considera **dischi identici** (ad esempio, monete di raggio $R$) e determina la densità massima di imballaggio per due arrangiamenti:
+Si desidera impacchettare sfere rigide della stessa dimensione. Per semplificare il problema di Keplero, considera **dischi identici** (ad esempio monete di raggio $R$) e determina la massima densità di impacchettamento per due disposizioni:
 
-- (a) **Settimanti**  i dischi sono disposti in file esistenti;
-- (b) **Packing quadrato**  i dischi sono disposti in file quadrate.
+- (a) **Impacchettamento esagonale** — i dischi sono disposti in file esagonali;
+- (b) **Impacchettamento quadrato** — i dischi sono disposti in file quadrate.
 
-Per ogni sistema calcola **densità di imballaggio** $\eta$, definita come frazione dell'area totale occupata dai dischi.
+Per ciascuna disposizione calcola la **densità di impacchettamento** $\eta$, definita come la frazione dell'area totale occupata dai dischi.
 
-> *Dice:* Nel caso esagonale, la cellula primaria è una longhezza con lato $2R$ e angolo interno $60°$; contiene l'equivalente di 1 disco. Nel caso quadrato, la cellula primitiva è un quadrato laterale $2R$; contiene anche l'equivalente di 1 disco.
+> *Suggerimento:* nel caso esagonale la cella primitiva è un rombo di lato $2R$ e angolo interno $60°$; contiene l'equivalente di 1 disco. Nel caso quadrato la cella primitiva è un quadrato di lato $2R$; contiene anch'essa l'equivalente di 1 disco.
 
 $$\eta_\text{hex} = \frac{\pi}{2\sqrt{3}} \approx 0{,}91 \qquad \eta_\text{sq} = \frac{\pi}{4} \approx 0{,}79$$
 
 ---
 
-> **Context  Diffrazione di Bragg**
+> **Contesto — Diffrazione di Bragg**
 >
-Nel 1912 Max von Laue mostrò che un solido cristallino può essere utilizzato come rete di difrazione per radiazioni elettromagnetiche con lunghezze d'onda paragonabili alla separazione tra gli ioni. W. H. Bragg e W. L. Bragg ha mostrato che i raggi x si diffondono da piani di Bragg paralleli nel cristallo; il modello di difrazione permette di determinare la struttura cristallina.
+> Nel 1912 Max von Laue mostrò che un solido cristallino può essere usato come reticolo di diffrazione per radiazioni elettromagnetiche con lunghezze d'onda paragonabili alla distanza tra gli ioni. W. H. Bragg e W. L. Bragg mostrarono che i raggi X vengono diffusi da **piani di Bragg** paralleli all'interno del cristallo; la figura di diffrazione permette di determinare la struttura cristallina.
 
 ---
 
@@ -317,21 +320,21 @@ b) Para que valores de $\theta$ os raios refletidos produzirão **interferência
 
 <div class="qlang-split" data-lang="it"></div>
 
-La figura mostra i raggi x incidenti e riflessi dagli elettroni negli atomi contenuti nei piani di Bragg (separazione $d$ tra piani consecutivi). L'angolo di incidenza misurato rispetto al piano è $\theta$.
+La figura mostra i raggi X incidenti e riflessi dagli elettroni degli atomi contenuti nei piani di Bragg (distanza $d$ tra piani consecutivi). L'angolo di incidenza misurato rispetto al piano è $\theta$.
 
-a) Calcolare la differenza di percorso $\overline{ABC}$ tra i raggi riflessi nei due piani.
+a) Calcola la differenza di cammino $\overline{ABC}$ tra i raggi riflessi nei due piani.
 
-b) Per quali valori $\theta$ i raggi riflessi producono **interferenza costruttiva**?
+b) Per quali valori di $\theta$ i raggi riflessi producono **interferenza costruttiva**?
 
-> *Condizione di Bragg:* interferenza costruttiva si verifica quando
+> *Condizione di Bragg:* si ha interferenza costruttiva quando
 > $$2d\sin\theta = n\lambda, \qquad n = 1, 2, 3, \ldots$$
-> dove $\lambda$ è la lunghezza d'onda dei raggi x.
+> dove $\lambda$ è la lunghezza d'onda dei raggi X.
 
 ---
 
-> **Context  Calcio (Questioni 68)**
+> **Contesto — Calcio (Quesiti 6–8)**
 >
-> Le seguenti domande riguardano la Coppa del Mondo 2014 tenutasi in Brasile.
+> I quesiti seguenti riguardano i Mondiali di calcio del 2014, svoltisi in Brasile.
 
 ---
 
@@ -465,13 +468,13 @@ Da análise do vídeo (<http://www.youtube.com/watch?v=nNc-YiUzi2g>) estima-se q
 
 <div class="qlang-split" data-lang="it"></div>
 
-Na Copa do Mundo de 1970 ficou famoso **"o gol que Pelé não fez"**: no jogo Brasil–Tchecoslováquia em Guadalajara, Pelé chutou de alguns metros atrás da linha central do campo, com o goleiro fora da baliza. La palla è passata vicino al barello e è caduta a pochi metri dal fondo.
+Ai Mondiali del 1970 divenne famoso **«il gol che Pelé non fece»**: nella partita Brasile–Cecoslovacchia a Guadalajara, Pelé tirò da alcuni metri oltre la linea di metà campo, con il portiere fuori dalla porta. La palla passò vicino al palo e cadde alcuni metri oltre la linea di fondo.
 
-Da análise do vídeo (<http://www.youtube.com/watch?v=nNc-YiUzi2g>) estima-se que a bola viajou por $t \approx 3\,\text{s}$. Google Maps stima una portata di $x \approx 60\,\text{m}$.
+Dall'analisi del video (<http://www.youtube.com/watch?v=nNc-YiUzi2g>) si stima che la palla sia rimasta in volo per $t \approx 3\,\text{s}$. Da Google Maps si stima una gittata di $x \approx 60\,\text{m}$.
 
-**Con questi dati, determinare la velocità iniziale $v_0$ e l'angolo di lancio $\alpha$.** Sprezzare la resistenza dell'aria e considerare la trajectoria come una curva piana.
+**Con questi dati, determina la velocità iniziale $v_0$ e l'angolo di lancio $\alpha$.** Trascura la resistenza dell'aria e considera la traiettoria come una curva piana.
 
-> *Ricorda:* nel lancio oblique senza resistenza all'aria,
+> *Promemoria:* nel lancio obliquo senza resistenza dell'aria,
 > $$x = v_0 \cos\alpha \cdot t, \qquad t_\text{voo} = \frac{2\,v_0\sin\alpha}{g}.$$
 
 ---

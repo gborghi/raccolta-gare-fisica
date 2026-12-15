@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2012 — Sperimentale: 9 quesiti (International, Internazionale). Argomenti
+  principali: Circuits, Geometric Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="ipho_problem_sheet_experimental---ita"></div>
 

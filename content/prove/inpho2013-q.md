@@ -3,6 +3,9 @@ title: INPhO 2013
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2013: 7 quesiti (India). Argomenti principali: Electromagnetism,
+  Electrostatics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inpho2013-q"></div>
 

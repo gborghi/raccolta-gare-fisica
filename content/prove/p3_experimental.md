@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Elettromagnetismo
+description: >-
+  Spagna · Prova 3 · Campo magnetico terrestre: 9 quesiti. Argomenti principali:
+  Magnetism.
 ---
 <div class="atom-reader" data-prova="p3_experimental"></div>
 

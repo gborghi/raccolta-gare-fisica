@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Gravitazione e Astrofisica
+description: >-
+  IPhO 2027: 4 quesiti (Germania). Argomenti principali: Electrostatics, Fluid
+  Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="ipho_2027_aufgabenblatt_rund1"></div>
 

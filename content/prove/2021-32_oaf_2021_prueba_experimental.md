@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Gravitazione e Astrofisica
+description: >-
+  Spagna 2021: 1 quesito. Argomenti principali: Electromagnetism, Geometric
+  Optics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="2021-32_oaf_2021_prueba_experimental"></div>
 

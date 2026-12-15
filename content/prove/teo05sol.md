@@ -3,6 +3,9 @@ title: OII 2005 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2005 Nazionale Teorica: 11 quesiti (Italia). Argomenti principali:
+  Magnetism, Rotational Dynamics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="teo05sol"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2024 — Invitational Theory: 4 quesiti (International, Internazionale).
+  Argomenti principali: Oscillations & Waves, Astrophysics, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="opho_2024_invitational_theory"></div>
 

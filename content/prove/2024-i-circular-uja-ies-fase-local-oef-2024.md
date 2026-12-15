@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2024: 1 quesito. Argomenti principali: Gravitation, Magnetism,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2024-i-circular-uja-ies-fase-local-oef-2024"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 1997: 179 quesiti (Locale). Argomenti principali: Newtonian
+  Mechanics, Circuits, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="cuadernillo_1997"></div>
 

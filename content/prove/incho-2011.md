@@ -24,6 +24,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (chimica)
 title: India 2011 · INChO
+description: 'India 2011 · INChO: 6 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2005 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electromagnetism, Magnetism, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="apho_2005_theory"></div>
 

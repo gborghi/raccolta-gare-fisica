@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Teorica — A2: 1 quesito (International, Internazionale). Argomenti
+  principali: Magnetism, Nuclear & Particle Physics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="exam-theory-a2-italian"></div>
 

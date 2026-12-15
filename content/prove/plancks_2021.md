@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2021 — Porto: 12 quesiti (International, Universitario). Argomenti
+  principali: Magnetism, Modern-Quantum Physics, Astrophysics.
 ---
 <div class="atom-reader" data-prova="plancks_2021"></div>
 

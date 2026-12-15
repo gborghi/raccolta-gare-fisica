@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/Solutions-INChO-2008.pdf
 title: India 2008 · INChO · Soluzioni
+description: >-
+  India 2008 · INChO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2008.
 ---
 
 

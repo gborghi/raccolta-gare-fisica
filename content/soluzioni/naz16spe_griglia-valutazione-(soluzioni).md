@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/sperim/naz16spe/Naz16spe_griglia valutazione.pdf
 title: OII Nazionale Sperimentale · Griglia di valutazione · Soluzioni
+description: >-
+  OII Nazionale Sperimentale · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a OII Nazionale
+  Sperimentale (Naz16spe_griglia valutazione (soluzioni)).
 ---
 
 

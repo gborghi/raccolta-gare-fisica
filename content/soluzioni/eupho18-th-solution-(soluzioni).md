@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: Gara individuale/eupho/teorica/euphoteo18/eupho18-th-solution.pdf
 title: EuPhO 2018 · Teorica · Soluzioni
+description: >-
+  EuPhO 2018 · Teorica · Soluzioni: documento di soluzioni della Raccolta Gare
+  di Fisica, collegato a EuPhO 2018 — Teorica.
 ---
 
 

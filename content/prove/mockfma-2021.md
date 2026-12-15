@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/F=ma
   - cluster/Meccanica
+description: >-
+  F=ma 2021: 25 quesiti (Russia). Argomenti principali: Newtonian Mechanics,
+  Rotational Dynamics, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="mockfma-2021"></div>
 

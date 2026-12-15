@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2013 — Teorica — T1: 1 quesito (International, Internazionale). Argomenti
+  principali: Newtonian Mechanics, Nuclear & Particle Physics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="version-3-ipho2013_t1_italiano"></div>
 

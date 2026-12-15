@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2010: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="obf2010_f3_1-and-2ano_teo"></div>
 

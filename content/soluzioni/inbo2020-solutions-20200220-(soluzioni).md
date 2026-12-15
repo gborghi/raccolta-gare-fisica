@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/biologia/INBO2020-Solutions-20200220.pdf
 title: India 2020 · INBO · Soluzioni
+description: >-
+  India 2020 · INBO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2020 · INBO.
 ---
 
 

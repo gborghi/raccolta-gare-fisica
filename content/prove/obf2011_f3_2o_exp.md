@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2011: 4 quesiti (Brasile). Argomenti principali: Circuits, Geometric
+  Optics.
 ---
 <div class="atom-reader" data-prova="obf2011_f3_2o_exp"></div>
 

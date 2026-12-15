@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USAPhO
   - cluster/Meccanica
+description: >-
+  USAPhO 2022: 6 quesiti. Argomenti principali: Electrostatics,
+  Electromagnetism, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2022_usapho"></div>
 

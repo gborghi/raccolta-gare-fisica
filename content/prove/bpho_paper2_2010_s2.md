@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2010: 6 quesiti (UK). Argomenti principali: Oscillations & Waves,
+  Circuits, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2010_s2"></div>
 

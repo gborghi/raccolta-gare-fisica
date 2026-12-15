@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/INChO2024-Solution-20240220.pdf
 title: India 2024 · INChO · Soluzioni
+description: >-
+  India 2024 · INChO · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a India 2024 · INChO; India 2024 · NSEC.
 ---
 
 

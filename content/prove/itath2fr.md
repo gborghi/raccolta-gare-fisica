@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2004 — Teorica — Problema 2 (fr): 5 quesiti (International,
+  Internazionale). Argomenti principali: Thermodynamics, Fluid Mechanics,
+  Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="itath2fr"></div>
 

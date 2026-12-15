@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova 2 · La materia della Via Lattea: 1 quesito. Argomenti
+  principali: Astrophysics, Gravitation, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="p2_materiavialactea"></div>
 

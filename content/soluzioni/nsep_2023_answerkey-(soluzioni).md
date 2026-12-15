@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/NSEP_2023_AnswerKey.pdf
 title: NSEP 2023 · Chiave delle risposte · Soluzioni
+description: >-
+  NSEP 2023 · Chiave delle risposte · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a NSEP 2023.
 ---
 
 

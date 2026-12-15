@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Russia 2018: 5 quesiti. Argomenti principali: Newtonian Mechanics, Circuits,
+  Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="rupho-2018"></div>
 

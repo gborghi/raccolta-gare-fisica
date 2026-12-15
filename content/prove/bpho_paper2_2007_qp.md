@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Elettromagnetismo
+description: >-
+  BPhO 2007 Locale Round 1: 7 quesiti (UK). Argomenti principali: Circuits,
+  Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="bpho_paper2_2007_qp"></div>
 

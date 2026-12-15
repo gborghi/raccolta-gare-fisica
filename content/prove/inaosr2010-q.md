@@ -3,6 +3,9 @@ title: INAO Senior 2010
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INAO Senior 2010: 19 quesiti (India). Argomenti principali: Astrophysics,
+  Mathematics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="inaosr2010-q"></div>
 

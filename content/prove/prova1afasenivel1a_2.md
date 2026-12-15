@@ -26,6 +26,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2016 · Fase 1 · Livello 1
+description: 'Brasile 2016 · Fase 1 · Livello 1: 25 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

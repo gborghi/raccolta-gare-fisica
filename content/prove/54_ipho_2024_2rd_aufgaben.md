@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fisica Moderna
+description: >-
+  IPhO 2024: 10 quesiti (Germania). Argomenti principali: Fluid Mechanics,
+  Newtonian Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="54_ipho_2024_2rd_aufgaben"></div>
 

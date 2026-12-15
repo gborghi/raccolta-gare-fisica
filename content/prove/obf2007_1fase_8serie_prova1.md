@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2007: 20 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="obf2007_1fase_8serie_prova1"></div>
 

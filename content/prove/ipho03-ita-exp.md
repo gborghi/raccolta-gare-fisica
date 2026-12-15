@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2003 — Sperimentale: 13 quesiti (International, Internazionale).
+  Argomenti principali: Wave Optics, Geometric Optics, Circuits.
 ---
 <div class="atom-reader" data-prova="ipho03-ita-exp"></div>
 

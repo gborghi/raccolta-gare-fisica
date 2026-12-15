@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/chimica/NSEC_2023_AnswerKey.pdf
 title: India 2023 · NSEC · Chiave delle risposte · Soluzioni
+description: >-
+  India 2023 · NSEC · Chiave delle risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a India 2023 · INChO; India 2023 ·
+  NSEC.
 ---
 
 

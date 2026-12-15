@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2010: 9 quesiti (Brasile). Argomenti principali: Geometric Optics,
+  Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="obf2010_f3_1ano_exp"></div>
 

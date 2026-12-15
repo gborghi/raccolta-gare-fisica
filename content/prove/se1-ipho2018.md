@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Sperimentale — E1: 1 quesito (International, Internazionale).
+  Argomenti principali: Circuits, Elasticity & Materials, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="se1-ipho2018"></div>
 

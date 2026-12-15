@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Elettromagnetismo
+description: >-
+  Spagna 2008: 18 quesiti. Argomenti principali: Circuits, Electromagnetic
+  Induction, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2008"></div>
 

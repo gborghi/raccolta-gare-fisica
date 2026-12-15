@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Gravitation
+description: >-
+  IZhO 2020: 3 quesiti (Kazakhstan). Argomenti principali: Circuits,
+  Electromagnetic Induction, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="izho-2020-theory_eng"></div>
 

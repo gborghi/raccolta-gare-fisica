@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2019: 4 quesiti (Germania). Argomenti principali: Thermodynamics,
+  Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="50_ipho_2019_1rd_handzettel_web"></div>
 

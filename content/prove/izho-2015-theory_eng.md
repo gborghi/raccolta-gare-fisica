@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Newtonian Mechanics
+description: >-
+  IZhO 2015: 3 quesiti (Kazakhstan). Argomenti principali: Thermodynamics,
+  Electromagnetic Induction, Electrostatics.
 ---
 <div class="atom-reader" data-prova="izho-2015-theory_eng"></div>
 

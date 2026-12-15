@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Fisica Moderna
+description: >-
+  Argentina 2008: 3 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="prueba_2008"></div>
 

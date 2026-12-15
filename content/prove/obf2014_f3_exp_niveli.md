@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2014: 4 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="obf2014_f3_exp_niveli"></div>
 

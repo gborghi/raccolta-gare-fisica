@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2003: 4 quesiti (UK). Argomenti principali: Newtonian Mechanics,
+  Astrophysics, Circuits.
 ---
 <div class="atom-reader" data-prova="bpho_paper3_2003_qp"></div>
 

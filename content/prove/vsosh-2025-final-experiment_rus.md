@@ -3,6 +3,10 @@ title: '[VsOSh 2025 Final Experimental]'
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  [VsOSh 2025 Final Experimental]: 5 quesiti (Russia, Final (Заключительный
+  этап) — Experimental round). Argomenti principali: Circuits, Electrostatics,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="vsosh-2025-final-experiment_rus"></div>
 

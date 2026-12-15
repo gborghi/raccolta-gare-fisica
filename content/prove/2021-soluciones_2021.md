@@ -21,6 +21,7 @@ tags:
   - comp/Spagna
   - cluster/Fisica Moderna
 title: Spagna 2021 · Soluzioni
+description: 'Spagna 2021 · Soluzioni: 2 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

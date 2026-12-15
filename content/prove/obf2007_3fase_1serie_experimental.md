@@ -3,6 +3,9 @@ title: OBF 2007
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  OBF 2007: 9 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Rigid Body Statics.
 ---
 <div class="atom-reader" data-prova="obf2007_3fase_1serie_experimental"></div>
 

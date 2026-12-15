@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Onde e Oscillazioni
+description: >-
+  Svizzera 2025: 1 quesito. Argomenti principali: Circuits, Electromagnetic
+  Induction, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="final_2025_de"></div>
 

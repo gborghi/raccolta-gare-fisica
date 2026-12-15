@@ -17,6 +17,9 @@ tags:
   - topic/conservation-of-momentum
   - topic/thermodynamics
 title: OBF 2014 · Fase 2 · Livello III
+description: >-
+  OBF 2014 · Fase 2 · Livello III: prova (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

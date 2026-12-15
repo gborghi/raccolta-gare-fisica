@@ -16,6 +16,9 @@ tags:
   - paese/Argentina
   - comp/Argent
 title: Argentina 2018 · Juegos 1 · Soluzioni
+description: >-
+  Argentina 2018 · Juegos 1 · Soluzioni: 1 quesito della Raccolta Gare di
+  Fisica.
 ---
 
 

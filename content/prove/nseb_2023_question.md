@@ -26,6 +26,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (biologia)
 title: India 2023 · NSEB
+description: 'India 2023 · NSEB: 60 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

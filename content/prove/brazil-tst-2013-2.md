@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Brazil 2013: 3 quesiti (Russia). Argomenti principali: Magnetism, Conservation
+  of Energy, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="brazil-tst-2013-2"></div>
 

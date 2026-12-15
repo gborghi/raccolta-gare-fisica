@@ -15,6 +15,9 @@ tags:
   - paese/Brasile
   - comp/OBF
 title: OBF 2014 · Fase 1 · Livello 1 · Soluzioni
+description: >-
+  OBF 2014 · Fase 1 · Livello 1 · Soluzioni: 1 quesito (Brasile) della Raccolta
+  Gare di Fisica.
 ---
 
 

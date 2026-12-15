@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2003 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Conservation of Energy, Newtonian Mechanics,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="ipho03-ita-th1"></div>
 

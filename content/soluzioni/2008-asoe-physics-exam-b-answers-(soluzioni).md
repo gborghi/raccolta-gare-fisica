@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/Australia/all/2008-asoe-physics-exam-b-answers.pdf
 title: ASOE 2008 · Esame B · Soluzioni
+description: >-
+  ASOE 2008 · Esame B · Soluzioni: documento di soluzioni della Raccolta Gare di
+  Fisica, collegato a ASOE 2008.
 ---
 
 

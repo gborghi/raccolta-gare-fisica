@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2026: 1 quesito. Argomenti principali: Gravitation, Magnetism,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2026-i-circular-fase-local-olimpiada-de-fisica"></div>
 

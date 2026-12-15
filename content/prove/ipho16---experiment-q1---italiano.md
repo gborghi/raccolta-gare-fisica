@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Sperimentale — Q1: 5 quesiti (International, Internazionale).
+  Argomenti principali: Circuits, Electrostatics, Elasticity & Materials.
 ---
 <div class="atom-reader" data-prova="ipho16---experiment-q1---italiano"></div>
 

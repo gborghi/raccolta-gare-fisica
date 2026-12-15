@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/USA
   - comp/USAPhO
+description: >-
+  USAPhO 2009 Quarterfinal: 4 quesiti. Argomenti principali: Astrophysics,
+  Circuits, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2009_usapho_qf"></div>
 

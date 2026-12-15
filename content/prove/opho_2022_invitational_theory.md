@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2022 — Invitational Theory: 5 quesiti (International, Internazionale).
+  Argomenti principali: Kinetic Theory, Thermodynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="opho_2022_invitational_theory"></div>
 

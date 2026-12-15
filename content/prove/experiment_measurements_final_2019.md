@@ -6,6 +6,9 @@ tags:
   - anno/2019
   - paese/Svizzera
   - comp/Svizze
+description: >-
+  Svizzera 2019: 1 quesito. Argomenti principali: Fluid Mechanics,
+  Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="experiment_measurements_final_2019"></div>
 

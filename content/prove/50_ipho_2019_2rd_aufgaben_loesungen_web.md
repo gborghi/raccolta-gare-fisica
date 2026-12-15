@@ -23,6 +23,7 @@ tags:
   - topic/thermodynamics
   - topic/astrophysics
 title: '[IPhO-DE-2Rd 2019 Round 2]'
+description: '[IPhO-DE-2Rd 2019 Round 2]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

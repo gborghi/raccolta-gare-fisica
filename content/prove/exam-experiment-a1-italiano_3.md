@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Sperimentale — A1: 1 quesito (International, Internazionale).
+  Argomenti principali: Gravitation, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-experiment-a1-italiano_3"></div>
 

@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2006 — Teorica — Problema 3: 16 quesiti (International, Internazionale).
+  Argomenti principali: Order-of-Magnitude Estimation, Thermodynamics, Wave
+  Optics.
 ---
 <div class="atom-reader" data-prova="ipho-37.th3_final_ita"></div>
 

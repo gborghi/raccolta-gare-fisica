@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Ottica
+description: >-
+  IPhO 2013: 3 quesiti (Germania). Argomenti principali: Geometric Optics,
+  Conservation of Energy, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="44_ipho_2013_1rd_handzettel_web"></div>
 

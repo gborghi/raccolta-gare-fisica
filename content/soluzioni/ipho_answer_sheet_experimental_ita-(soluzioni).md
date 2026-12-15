@@ -4,6 +4,9 @@ pdf: >-
   Gara
   individuale/ipho/sperimentale/int12sit/IPhO_Answer_Sheet_Experimental_ITA.pdf
 title: IPhO 2012 · Foglio risposte · Sperimentale · Soluzioni
+description: >-
+  IPhO 2012 · Foglio risposte · Sperimentale · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2012 — Sperimentale.
 ---
 
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/PLANCKS
+description: >-
+  PLANCKS 2024 — Dublin: 10 quesiti (International, Universitario). Argomenti
+  principali: Mathematics, Modern-Quantum Physics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="plancks_2024"></div>
 

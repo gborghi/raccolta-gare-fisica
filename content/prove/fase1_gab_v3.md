@@ -19,6 +19,7 @@ tags:
   - comp/Brasil
   - cluster/Ottica
 title: Brasile 2025 · Fase 1 · Soluzioni
+description: 'Brasile 2025 · Fase 1 · Soluzioni: 1 quesito della Raccolta Gare di Fisica.'
 ---
 
 

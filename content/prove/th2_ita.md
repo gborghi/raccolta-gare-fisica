@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2014 — Teorica — Problema 2: 1 quesito (International, Internazionale).
+  Argomenti principali: Fluid Mechanics, Kinetic Theory, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="th2_ita"></div>
 

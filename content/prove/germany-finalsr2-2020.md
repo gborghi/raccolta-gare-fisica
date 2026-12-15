@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Onde e Oscillazioni
+description: >-
+  Germany 2020: 10 quesiti (Russia). Argomenti principali: Geometric Optics,
+  Nuclear & Particle Physics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="germany-finalsr2-2020"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2026: 8 quesiti. Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Rotational Dynamics.
 ---
 <div class="atom-reader" data-prova="p1-railes-del-ferrocarril"></div>
 

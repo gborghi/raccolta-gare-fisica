@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/fisica/all/NSEP_2025_Solution.pdf
 title: NSEP 2025 · Soluzioni
+description: >-
+  NSEP 2025 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a NSEP 2025.
 ---
 
 

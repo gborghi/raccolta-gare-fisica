@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2013: 25 quesiti. Argomenti principali: Newtonian Mechanics, Conservation
+  of Energy, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2013-exam1-2013-1-6-unlocked"></div>
 

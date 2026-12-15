@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2019 — Teorica — Q1: 1 quesito (International, Internazionale). Argomenti
+  principali: Conservation of Energy, Newtonian Mechanics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="exam-theory-q1-italiano"></div>
 

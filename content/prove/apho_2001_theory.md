@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/Asia
   - comp/APhO
+description: >-
+  APhO 2001 - Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electromagnetism, Gravitation, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="apho_2001_theory"></div>
 

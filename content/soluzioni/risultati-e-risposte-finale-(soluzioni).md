@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/sperim/naz09spe/risultati e risposte finale.pdf
 title: OII · Risultati · Risposte · Soluzioni
+description: >-
+  OII · Risultati · Risposte · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a OII 2009 Nazionale; OII Nazionale Sperimentale ·
+  Testo finale.
 ---
 
 

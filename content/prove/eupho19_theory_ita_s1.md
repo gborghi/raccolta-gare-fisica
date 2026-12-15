@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2019 — Teorica: 3 quesiti (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Newtonian Mechanics, Electromagnetism.
 ---
 <div class="atom-reader" data-prova="eupho19_theory_ita_s1"></div>
 

@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2004 — Teorica — Problema 1: 1 quesito (International, Internazionale).
+  Argomenti principali: Conservation of Energy, Electrostatics, Newtonian
+  Mechanics.
 ---
 <div class="atom-reader" data-prova="itath1txt"></div>
 

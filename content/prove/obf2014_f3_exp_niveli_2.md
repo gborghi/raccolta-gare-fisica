@@ -20,6 +20,9 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2014 · Fase 3 · Livello I · Sperimentale
+description: >-
+  OBF 2014 · Fase 3 · Livello I · Sperimentale: 4 quesiti (Brasile) della
+  Raccolta Gare di Fisica.
 ---
 
 

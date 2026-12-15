@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Fisica Moderna
+description: >-
+  Brasile 2016 · Fase 2 · Livello 3: 8 quesiti. Argomenti principali:
+  Conservation of Energy, Fluid Mechanics, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="prova-2fase_nivel3a_2016"></div>
 

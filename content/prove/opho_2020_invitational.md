@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2020 — Invitational: 10 quesiti (International, Internazionale).
+  Argomenti principali: Astrophysics, Gravitation, Kinetic Theory.
 ---
 <div class="atom-reader" data-prova="opho_2020_invitational"></div>
 

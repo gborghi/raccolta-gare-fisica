@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2021 — Teorica — Q1: 1 quesito (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q1-italiano_2"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/USA
   - comp/USA
   - cluster/Meccanica
+description: >-
+  USA 2008: 7 quesiti. Argomenti principali: Oscillations & Waves, Circuits,
+  Electrostatics.
 ---
 <div class="atom-reader" data-prova="2008-olympiad_2008_semi-final"></div>
 

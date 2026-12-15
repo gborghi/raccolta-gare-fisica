@@ -3,6 +3,9 @@ title: IOQA 2022 (Part II)
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  IOQA 2022 (Part II): 5 quesiti (India). Argomenti principali: Astrophysics,
+  Gravitation, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="ioqa2022-partii-questions-en"></div>
 

@@ -7,6 +7,7 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Gravitazione e Astrofisica
+description: 'IZhO 2011: 1 quesito (Kazakhstan).'
 ---
 <div class="atom-reader" data-prova="problems-en"></div>
 

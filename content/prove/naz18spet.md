@@ -3,6 +3,9 @@ title: OII Nazionale Sperimentale
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII Nazionale Sperimentale: 4 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Elasticity & Materials, Circuits.
 ---
 <div class="atom-reader" data-prova="naz18spet"></div>
 

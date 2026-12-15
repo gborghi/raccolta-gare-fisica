@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2013 — Teorica — T3: 5 quesiti (International, Internazionale). Argomenti
+  principali: Fluid Mechanics, Newtonian Mechanics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="version-5-ipho2013_t3_italiano"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Geometric Optics
+description: >-
+  IZhO 2013: 1 quesito (Kazakhstan). Argomenti principali: Geometric Optics,
+  Wave Optics.
 ---
 <div class="atom-reader" data-prova="izho-2013-exp_rus_final"></div>
 

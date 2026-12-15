@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Gravitazione e Astrofisica
+description: >-
+  IPhO 2018: 3 quesiti (Germania). Argomenti principali: Circuits, Fluid
+  Mechanics, Magnetism.
 ---
 <div class="atom-reader" data-prova="49_ipho_2018_2rd_aufgaben_print"></div>
 

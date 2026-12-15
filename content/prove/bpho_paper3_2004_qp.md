@@ -7,6 +7,9 @@ tags:
   - paese/UK
   - comp/BPhO
   - cluster/Meccanica
+description: >-
+  BPhO 2004: 4 quesiti (UK). Argomenti principali: Circuits, Fluid Mechanics,
+  Gravitation.
 ---
 <div class="atom-reader" data-prova="bpho_paper3_2004_qp"></div>
 

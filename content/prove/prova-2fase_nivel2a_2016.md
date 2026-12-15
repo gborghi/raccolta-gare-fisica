@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Termodinamica
+description: >-
+  Brasile 2016 · Fase 2 · Livello 2: 12 quesiti. Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="prova-2fase_nivel2a_2016"></div>
 

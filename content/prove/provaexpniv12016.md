@@ -7,6 +7,7 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Meccanica
+description: 'Brasile 2016: 16 quesiti. Argomenti principali: Circuits.'
 ---
 <div class="atom-reader" data-prova="provaexpniv12016"></div>
 

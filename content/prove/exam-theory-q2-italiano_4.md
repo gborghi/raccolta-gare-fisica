@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2023 — Teorica — Q2: 1 quesito (International, Internazionale). Argomenti
+  principali: Gravitation, Nuclear & Particle Physics, Special Relativity.
 ---
 <div class="atom-reader" data-prova="exam-theory-q2-italiano_4"></div>
 

@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/Asia
   - comp/APhO
+description: >-
+  APhO 2007 - Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electrostatics, Geometric Optics, Modern-Quantum Physics.
 ---
 <div class="atom-reader" data-prova="apho_2007_theory"></div>
 

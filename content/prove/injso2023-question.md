@@ -3,6 +3,9 @@ title: INJSO 2023
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2023: 35 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="injso2023-question"></div>
 

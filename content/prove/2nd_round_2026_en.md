@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2026: 25 quesiti. Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2nd_round_2026_en"></div>
 

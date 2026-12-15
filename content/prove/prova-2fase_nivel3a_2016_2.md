@@ -26,6 +26,7 @@ tags:
   - comp/Brasil
   - cluster/Fisica Moderna
 title: Brasile 2016 · Fase 2 · Livello 3
+description: 'Brasile 2016 · Fase 2 · Livello 3: 8 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

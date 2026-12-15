@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int08tit/itath2 foglio risposte.pdf
 title: IPhO 2008 · Teorica 2 · Foglio risposte · Soluzioni
+description: >-
+  IPhO 2008 · Teorica 2 · Foglio risposte · Soluzioni: documento di soluzioni
+  della Raccolta Gare di Fisica, collegato a IPhO 2008 — Teorica — Problema 3;
+  IPhO 2008 — Teorica — Problema 2.
 ---
 
 

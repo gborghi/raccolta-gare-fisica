@@ -3,6 +3,9 @@ title: OII 2024 1° Livello Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2024 1° Livello Quiz: 40 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Newtonian Mechanics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="1liv24t"></div>
 

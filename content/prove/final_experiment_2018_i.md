@@ -3,6 +3,9 @@ title: Svizzera 2018
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Svizzera 2018: 4 quesiti. Argomenti principali: Circuits, Thermodynamics,
+  Electromagnetism.
 ---
 <div class="atom-reader" data-prova="final_experiment_2018_i"></div>
 

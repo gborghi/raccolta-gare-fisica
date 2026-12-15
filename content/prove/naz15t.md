@@ -3,6 +3,9 @@ title: OII 2015 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2015 Nazionale Teorica: 1 quesito (Italia). Argomenti principali:
+  Geometric Optics, Oscillations & Waves, Wave Optics.
 ---
 <div class="atom-reader" data-prova="naz15t"></div>
 

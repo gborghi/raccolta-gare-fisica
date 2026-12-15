@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2025 — Invitational Part II: 2 quesiti (International, Internazionale).
+  Argomenti principali: Newtonian Mechanics, Fluid Mechanics, Special
+  Relativity.
 ---
 <div class="atom-reader" data-prova="opho_2025_invitational_part_ii"></div>
 

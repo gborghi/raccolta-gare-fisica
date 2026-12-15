@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2024: 8 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Order-of-Magnitude Estimation, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="obf-2024-f2-njr"></div>
 

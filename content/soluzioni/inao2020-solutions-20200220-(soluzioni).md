@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/astronomia/INAO2020-Solutions-20200220.pdf
 title: INAO 2020 · Soluzioni
+description: >-
+  INAO 2020 · Soluzioni: documento di soluzioni della Raccolta Gare di Fisica,
+  collegato a INAO 2020.
 ---
 
 

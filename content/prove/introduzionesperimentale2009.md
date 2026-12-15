@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2009 — Sperimentale: 2 quesiti (International, Internazionale). Argomenti
+  principali: Wave Optics, Electromagnetism, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="introduzionesperimentale2009"></div>
 

@@ -25,6 +25,9 @@ tags:
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
 title: OBF 2014 · Fase 3 · Livello II · Teorica
+description: >-
+  OBF 2014 · Fase 3 · Livello II · Teorica: 16 quesiti (Brasile) della Raccolta
+  Gare di Fisica.
 ---
 
 

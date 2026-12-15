@@ -22,6 +22,9 @@ tags:
   - comp/OBF
   - cluster/Meccanica
 title: OBF 2017 · Fase 2 · Livello II
+description: >-
+  OBF 2017 · Fase 2 · Livello II: 12 quesiti (Brasile) della Raccolta Gare di
+  Fisica.
 ---
 
 

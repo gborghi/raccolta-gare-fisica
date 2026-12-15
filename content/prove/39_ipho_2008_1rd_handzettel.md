@@ -7,6 +7,7 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Ottica
+description: 'IPhO 2008: 1 quesito (Germania). Argomenti principali: Geometric Optics.'
 ---
 <div class="atom-reader" data-prova="39_ipho_2008_1rd_handzettel"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Onde e Oscillazioni
+description: >-
+  Spagna 2012: 9 quesiti. Argomenti principali: Modern-Quantum Physics,
+  Circuits.
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2012"></div>
 

@@ -25,6 +25,7 @@ tags:
   - comp/Brasil
   - cluster/Meccanica
 title: Brasile 2016 · OIF Teorica I
+description: 'Brasile 2016 · OIF Teorica I: 4 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

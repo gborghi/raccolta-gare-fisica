@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2008 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Electrostatics, Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="apho_2008_theory"></div>
 

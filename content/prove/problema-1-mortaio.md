@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2008 — Teorica — Problema 1: 3 quesiti (International, Internazionale).
+  Argomenti principali: Rotational Dynamics, Newtonian Mechanics, Conservation
+  of Energy.
 ---
 <div class="atom-reader" data-prova="problema-1-mortaio"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2021: 3 quesiti. Argomenti principali: Astrophysics, Newtonian
+  Mechanics, Electrostatics.
 ---
 <div class="atom-reader" data-prova="2021-32_oaf_2021_prueba_teorica"></div>
 

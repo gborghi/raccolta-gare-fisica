@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2018: 1 quesito. Argomenti principali: Electrostatics, Gravitation,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="examen2018"></div>
 

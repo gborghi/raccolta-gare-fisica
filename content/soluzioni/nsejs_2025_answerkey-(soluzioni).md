@@ -2,6 +2,9 @@
 tipo: soluzione
 pdf: gare di altri paesi/India/junior science/NSEJS_2025_AnswerKey.pdf
 title: NSEJS 2025 · Chiave delle risposte · Soluzioni
+description: >-
+  NSEJS 2025 · Chiave delle risposte · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a NSEJS 2025.
 ---
 
 

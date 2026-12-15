@@ -7,6 +7,9 @@ tags:
   - paese/Argentina
   - comp/Argent
   - cluster/Termodinamica
+description: >-
+  Argentina 2010: 3 quesiti. Argomenti principali: Circuits, Conservation of
+  Energy, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="prueba_2010"></div>
 

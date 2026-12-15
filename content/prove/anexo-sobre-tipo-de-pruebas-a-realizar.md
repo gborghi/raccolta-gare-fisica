@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Termodinamica
+description: >-
+  Spagna · Allegato · esempi di quesiti: 6 quesiti. Argomenti principali:
+  Newtonian Mechanics, Electrostatics, Circuits.
 ---
 <div class="atom-reader" data-prova="anexo-sobre-tipo-de-pruebas-a-realizar"></div>
 

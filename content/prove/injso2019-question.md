@@ -3,6 +3,9 @@ title: INJSO 2019
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2019: 38 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Geometric Optics.
 ---
 <div class="atom-reader" data-prova="injso2019-question"></div>
 

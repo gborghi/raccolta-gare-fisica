@@ -6,6 +6,9 @@ tags:
   - anno/2015
   - paese/Argentina
   - comp/Argent
+description: >-
+  Argentina 2015: 3 quesiti. Argomenti principali: Newtonian Mechanics,
+  Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="2015_1er_prueba_preparatoria"></div>
 

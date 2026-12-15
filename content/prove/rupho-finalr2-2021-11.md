@@ -7,6 +7,9 @@ tags:
   - paese/Russia
   - comp/Russia
   - cluster/Meccanica
+description: >-
+  Russia 2021: 5 quesiti. Argomenti principali: Newtonian Mechanics, Circuits,
+  Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="rupho-finalr2-2021-11"></div>
 

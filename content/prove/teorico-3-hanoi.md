@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2008 — Teorica — Problema 3: 5 quesiti (International, Internazionale).
+  Argomenti principali: Fluid Mechanics, Thermodynamics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="teorico-3-hanoi"></div>
 

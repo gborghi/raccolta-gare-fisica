@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/sperimentale/int10sit/AnswerSheets_ExpProblem1ITA.pdf
 title: IPhO 2010 · Foglio risposte · Sperimentale · Problema 1 · Soluzioni
+description: >-
+  IPhO 2010 · Foglio risposte · Sperimentale · Problema 1 · Soluzioni: documento
+  di soluzioni della Raccolta Gare di Fisica, collegato a IPhO 2010 —
+  Sperimentale — Problema 1; IPhO 2010 — Sperimentale — Problema 2.
 ---
 
 

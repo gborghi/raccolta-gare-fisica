@@ -3,6 +3,9 @@ title: OII 2024 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2024 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Oscillations & Waves, Conservation of Energy, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="naz24t"></div>
 

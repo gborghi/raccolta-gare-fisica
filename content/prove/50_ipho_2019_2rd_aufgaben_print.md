@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Fisica Moderna
+description: >-
+  IPhO 2019: 13 quesiti (Germania). Argomenti principali: Circuits,
+  Thermodynamics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="50_ipho_2019_2rd_aufgaben_print"></div>
 

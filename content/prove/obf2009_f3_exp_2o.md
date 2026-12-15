@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Termodinamica
+description: >-
+  OBF 2009: 1 quesito (Brasile). Argomenti principali: Kinetic Theory,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="obf2009_f3_exp_2o"></div>
 

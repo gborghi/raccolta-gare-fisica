@@ -21,6 +21,7 @@ tags:
   - topic/gravitation
   - topic/geometric-optics
 title: OBF 2014 · Fase 2 · Livello II
+description: 'OBF 2014 · Fase 2 · Livello II: prova (Brasile) della Raccolta Gare di Fisica.'
 ---
 
 

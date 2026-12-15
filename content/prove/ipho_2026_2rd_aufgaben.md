@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Termodinamica
+description: >-
+  IPhO 2026: 9 quesiti (Germania). Argomenti principali: Newtonian Mechanics,
+  Thermodynamics, Astrophysics — pagina ipho_2026_2rd_aufgaben.
 ---
 <div class="atom-reader" data-prova="ipho_2026_2rd_aufgaben"></div>
 

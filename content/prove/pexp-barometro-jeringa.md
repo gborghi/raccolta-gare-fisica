@@ -6,6 +6,9 @@ tags:
   - anno/2026
   - paese/Spagna
   - comp/Spagna
+description: >-
+  Spagna 2026: 11 quesiti. Argomenti principali: Fluid Mechanics,
+  Thermodynamics, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="pexp-barometro-jeringa"></div>
 

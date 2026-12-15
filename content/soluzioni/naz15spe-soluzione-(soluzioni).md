@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/nazionale/sperim/naz15spe/Naz15Spe-soluzione.pdf
 title: OII Nazionale Sperimentale · Soluzioni
+description: >-
+  OII Nazionale Sperimentale · Soluzioni: documento di soluzioni della Raccolta
+  Gare di Fisica, collegato a OII Nazionale Sperimentale (Naz15Spe-soluzione
+  (soluzioni)).
 ---
 
 

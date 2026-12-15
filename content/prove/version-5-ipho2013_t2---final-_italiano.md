@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2013 — Teorica — T2: 1 quesito (International, Internazionale). Argomenti
+  principali: Electrostatics, Oscillations & Waves, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="version-5-ipho2013_t2---final-_italiano"></div>
 

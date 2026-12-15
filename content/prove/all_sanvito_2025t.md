@@ -3,6 +3,9 @@ title: GaS 2025 Allenamento Quiz
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  GaS 2025 Allenamento Quiz: 13 quesiti (Italia). Argomenti principali:
+  Newtonian Mechanics, Fluid Mechanics, Gravitation.
 ---
 <div class="atom-reader" data-prova="all_sanvito_2025t"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Germania
   - comp/IPhO
   - cluster/Onde e Oscillazioni
+description: >-
+  IPhO 2016: 3 quesiti (Germania). Argomenti principali: Electromagnetism, Fluid
+  Mechanics, Magnetism.
 ---
 <div class="atom-reader" data-prova="47_ipho_2016_2rd_aufgaben_korr"></div>
 

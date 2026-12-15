@@ -3,6 +3,9 @@ title: Spagna · Prova 2 · Cannone a rotaie
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  Spagna · Prova 2 · Cannone a rotaie: 1 quesito. Argomenti principali:
+  Electromagnetism, Gravitation, Magnetism.
 ---
 <div class="atom-reader" data-prova="p2_completo"></div>
 

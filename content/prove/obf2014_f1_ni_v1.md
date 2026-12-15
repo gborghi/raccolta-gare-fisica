@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2014: 20 quesiti (Brasile). Argomenti principali: Conservation of Energy,
+  Fluid Mechanics, Order-of-Magnitude Estimation.
 ---
 <div class="atom-reader" data-prova="obf2014_f1_ni_v1"></div>
 

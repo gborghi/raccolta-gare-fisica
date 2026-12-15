@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/Brasil
   - cluster/Termodinamica
+description: >-
+  Brasile 2017: 4 quesiti. Argomenti principali: Astrophysics, Circuits,
+  Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="teoria_ifinal2017"></div>
 

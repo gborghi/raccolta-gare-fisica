@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2014: 8 quesiti (Brasile). Argomenti principali: Geometric Optics,
+  Oscillations & Waves, Astrophysics.
 ---
 <div class="atom-reader" data-prova="obf2014_f3_teo_niveliii"></div>
 

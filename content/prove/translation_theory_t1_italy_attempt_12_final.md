@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2017 — Teorica — T1: 1 quesito (International, Internazionale). Argomenti
+  principali: Astrophysics, Gravitation, Kinetic Theory.
 ---
 <div class="atom-reader" data-prova="translation_theory_t1_italy_attempt_12_final"></div>
 

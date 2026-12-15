@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2015 · Fase 2 · Livello 1: 8 quesiti (Brasile). Argomenti principali:
+  Newtonian Mechanics, Conservation of Energy, Astrophysics.
 ---
 <div class="atom-reader" data-prova="prova-nãviel1-obf-2015-fase2"></div>
 

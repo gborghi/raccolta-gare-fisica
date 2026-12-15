@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2006 · Fase 3 · 8ª serie · Sperimentale: 5 quesiti (Brasile). Argomenti
+  principali: Newtonian Mechanics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="obf2006_f3_8a_exp"></div>
 

@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2010: 1 quesito. Argomenti principali: Fluid Mechanics, Gravitation,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="final_theory_2010_it"></div>
 

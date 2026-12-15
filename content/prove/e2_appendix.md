@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2019 — Sperimentale — E2 appendice: 2 quesiti (International,
+  Internazionale). Argomenti principali: Thermodynamics, Electromagnetic
+  Induction.
 ---
 <div class="atom-reader" data-prova="e2_appendix"></div>
 

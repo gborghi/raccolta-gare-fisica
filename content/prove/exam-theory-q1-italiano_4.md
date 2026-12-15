@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2023 — Teorica — Q1: 1 quesito (International, Internazionale). Argomenti
+  principali: Electrostatics, Kinetic Theory, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q1-italiano_4"></div>
 

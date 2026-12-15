@@ -3,6 +3,9 @@ title: '[VsOSh 2025 Final]'
 tipo: prova
 tags:
   - kg/prova
+description: >-
+  [VsOSh 2025 Final]: 15 quesiti (Russia, Final (Заключительный этап)).
+  Argomenti principali: Newtonian Mechanics, Electrostatics, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="vsosh-2025-final-theory_rus"></div>
 

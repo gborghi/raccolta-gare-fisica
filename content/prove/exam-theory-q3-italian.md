@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2018 — Teorica — Q3: 1 quesito (International, Internazionale). Argomenti
+  principali: Circuits, Elasticity & Materials, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="exam-theory-q3-italian"></div>
 

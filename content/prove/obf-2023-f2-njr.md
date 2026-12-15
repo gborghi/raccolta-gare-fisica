@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Fisica Moderna
+description: >-
+  OBF 2023: 8 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Fluid Mechanics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="obf-2023-f2-njr"></div>
 

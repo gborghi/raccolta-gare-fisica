@@ -3,6 +3,9 @@ title: INPhO 2025
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INPhO 2025: 5 quesiti (India). Argomenti principali: Electromagnetic
+  Induction, Geometric Optics, Magnetism.
 ---
 <div class="atom-reader" data-prova="inpho2025_question"></div>
 

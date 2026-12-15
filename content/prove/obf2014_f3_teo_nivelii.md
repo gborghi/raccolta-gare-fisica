@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Gravitazione e Astrofisica
+description: >-
+  OBF 2014: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Gravitation, Astrophysics.
 ---
 <div class="atom-reader" data-prova="obf2014_f3_teo_nivelii"></div>
 

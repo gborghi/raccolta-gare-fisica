@@ -15,6 +15,7 @@ tags:
   - topic/conservation-of-energy
   - topic/newtonian-mechanics
 title: OBF 2014 · Fase 2 · Livello I
+description: 'OBF 2014 · Fase 2 · Livello I: prova (Brasile) della Raccolta Gare di Fisica.'
 ---
 
 

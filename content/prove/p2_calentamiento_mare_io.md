@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna · Prova 2 · Riscaldamento mareale di Io: 9 quesiti. Argomenti
+  principali: Elasticity & Materials, Gravitation, Thermodynamics.
 ---
 <div class="atom-reader" data-prova="p2_calentamiento_mare_io"></div>
 

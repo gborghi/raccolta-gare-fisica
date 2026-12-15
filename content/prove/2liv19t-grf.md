@@ -3,6 +3,9 @@ title: OII 2019 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2019 2° Livello: 1 quesito (Italia). Argomenti principali: Kinetic Theory,
+  Thermodynamics.
 ---
 <div class="atom-reader" data-prova="2liv19t-grf"></div>
 

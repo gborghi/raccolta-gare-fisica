@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/OPhO
+description: >-
+  OPhO 2025 — Invitational Part I: 3 quesiti (International, Internazionale).
+  Argomenti principali: Fluid Mechanics, Astrophysics, Geometric Optics.
 ---
 <div class="atom-reader" data-prova="opho_2025_invitational_part_i"></div>
 

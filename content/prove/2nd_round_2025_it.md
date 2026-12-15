@@ -7,6 +7,9 @@ tags:
   - paese/Svizzera
   - comp/Svizze
   - cluster/Meccanica
+description: >-
+  Svizzera 2025: 24 quesiti. Argomenti principali: Electrostatics, Newtonian
+  Mechanics, Fluid Mechanics.
 ---
 <div class="atom-reader" data-prova="2nd_round_2025_it"></div>
 

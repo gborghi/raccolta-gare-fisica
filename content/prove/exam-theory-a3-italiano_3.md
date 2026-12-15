@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2022 — Teorica — A3: 1 quesito (International, Internazionale). Argomenti
+  principali: Elasticity & Materials, Gravitation, Order-of-Magnitude
+  Estimation.
 ---
 <div class="atom-reader" data-prova="exam-theory-a3-italiano_3"></div>
 

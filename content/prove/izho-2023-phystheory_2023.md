@@ -7,6 +7,9 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Thermodynamics
+description: >-
+  IZhO 2023: 3 quesiti (Kazakhstan). Argomenti principali: Circuits,
+  Electrostatics, Gravitation.
 ---
 <div class="atom-reader" data-prova="izho-2023-phystheory_2023"></div>
 

@@ -3,6 +3,9 @@ title: OII 2015 1° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2015 1° Livello: 40 quesiti (Italia). Argomenti principali: Newtonian
+  Mechanics, Thermodynamics, Conservation of Energy.
 ---
 <div class="atom-reader" data-prova="1liv15t-def"></div>
 

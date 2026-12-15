@@ -6,6 +6,9 @@ tags:
   - anno/2013
   - paese/Spagna
   - comp/Spagna
+description: >-
+  Spagna 2013: 1 quesito. Argomenti principali: Elasticity & Materials,
+  Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="2013-segunda_prueba_2013"></div>
 

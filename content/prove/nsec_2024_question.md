@@ -29,6 +29,7 @@ tags:
 fuori_corpus: 'true'
 fuori_corpus_motivo: non-fisica (chimica)
 title: India 2024 · NSEC
+description: 'India 2024 · NSEC: 60 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

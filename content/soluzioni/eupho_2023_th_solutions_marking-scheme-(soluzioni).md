@@ -4,6 +4,9 @@ pdf: >-
   Gara individuale/eupho/teorica/euphoteo23/EuPhO_2023_Th_solutions_marking
   scheme.pdf
 title: EuPhO 2023 · Teorica · Griglia di valutazione · Soluzioni
+description: >-
+  EuPhO 2023 · Teorica · Griglia di valutazione · Soluzioni: documento di
+  soluzioni della Raccolta Gare di Fisica, collegato a EuPhO 2023 — Teorica.
 ---
 
 

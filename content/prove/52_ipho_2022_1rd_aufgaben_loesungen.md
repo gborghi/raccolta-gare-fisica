@@ -19,6 +19,7 @@ tags:
   - topic/oscillations-e-waves
   - topic/geometric-optics
 title: '[IPhO-DE 2022 Round 1]'
+description: '[IPhO-DE 2022 Round 1]: prova (Germany) della Raccolta Gare di Fisica.'
 ---
 
 

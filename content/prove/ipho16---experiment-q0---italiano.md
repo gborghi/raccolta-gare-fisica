@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2016 — Sperimentale — Q0: 2 quesiti (International, Internazionale).
+  Argomenti principali: Circuits, Electrostatics, Oscillations & Waves.
 ---
 <div class="atom-reader" data-prova="ipho16---experiment-q0---italiano"></div>
 

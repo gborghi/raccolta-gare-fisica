@@ -19,6 +19,7 @@ tags:
   - comp/Spagna
   - cluster/Meccanica
 title: Spagna 2017 · Soluzioni
+description: 'Spagna 2017 · Soluzioni: 3 quesiti della Raccolta Gare di Fisica.'
 ---
 
 

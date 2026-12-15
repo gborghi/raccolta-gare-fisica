@@ -3,6 +3,9 @@ title: OII 2005 Nazionale Teorica
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2005 Nazionale Teorica: 3 quesiti (Italia). Argomenti principali:
+  Astrophysics, Circuits, Electromagnetic Induction.
 ---
 <div class="atom-reader" data-prova="teo05tst"></div>
 

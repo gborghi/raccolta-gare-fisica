@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/asia
   - comp/APhO
+description: >-
+  APhO 2004 — Teorica: 3 quesiti (Asia, Internazionale). Argomenti principali:
+  Geometric Optics, Kinetic Theory, Mathematics.
 ---
 <div class="atom-reader" data-prova="apho_2004_theory"></div>
 

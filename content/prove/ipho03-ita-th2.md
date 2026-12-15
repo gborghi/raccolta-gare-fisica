@@ -5,6 +5,10 @@ tags:
   - kg/prova
   - paese/international
   - comp/IPhO
+description: >-
+  IPhO 2003 — Teorica — Problema 2: 6 quesiti (International, Internazionale).
+  Argomenti principali: Oscillations & Waves, Elasticity & Materials,
+  Electromagnetism.
 ---
 <div class="atom-reader" data-prova="ipho03-ita-th2"></div>
 

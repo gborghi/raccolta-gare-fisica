@@ -2,6 +2,10 @@
 tipo: soluzione
 pdf: Gara individuale/ipho/teorica/int23tit/solutions-theory-Q1-revised.pdf
 title: IPhO 2023 · Teorica · Problema 1 · Soluzioni
+description: >-
+  IPhO 2023 · Teorica · Problema 1 · Soluzioni: documento di soluzioni della
+  Raccolta Gare di Fisica, collegato a IPhO 2023 — Teorica — Q1; IPhO 2023 —
+  Teorica — Q2.
 ---
 
 

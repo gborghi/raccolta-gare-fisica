@@ -7,6 +7,9 @@ tags:
   - paese/Spagna
   - comp/Spagna
   - cluster/Meccanica
+description: >-
+  Spagna 2009: 1 quesito. Argomenti principali: Fluid Mechanics, Oscillations &
+  Waves.
 ---
 <div class="atom-reader" data-prova="p-experimental-oef-2009"></div>
 

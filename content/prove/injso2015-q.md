@@ -3,6 +3,9 @@ title: INJSO 2015
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  INJSO 2015: 42 quesiti (India). Argomenti principali: Biology, Chemistry,
+  Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="injso2015-q"></div>
 

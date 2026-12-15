@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/international
   - comp/EuPhO
+description: >-
+  EuPhO 2018 — Sperimentale: 1 quesito (International, Internazionale).
+  Argomenti principali: Fluid Mechanics, Kinetic Theory, Wave Optics.
 ---
 <div class="atom-reader" data-prova="eupho18-exp-ita"></div>
 

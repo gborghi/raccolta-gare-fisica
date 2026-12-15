@@ -7,6 +7,7 @@ tags:
   - paese/Kazakhstan
   - comp/IZhO
   - cluster/Oscillations & Waves
+description: 'IZhO 2024: 1 quesito (Kazakhstan). Argomenti principali: Oscillations & Waves.'
 ---
 <div class="atom-reader" data-prova="izho-2024-physexp_2024"></div>
 

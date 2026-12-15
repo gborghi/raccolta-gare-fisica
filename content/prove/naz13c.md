@@ -3,6 +3,9 @@ title: OII 2013 Nazionale Sperimentale · Copertina e istruzioni
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2013 Nazionale Sperimentale · Copertina e istruzioni: 8 quesiti (Italia).
+  Argomenti principali: Electromagnetism, Newtonian Mechanics, Circuits.
 ---
 <div class="atom-reader" data-prova="naz13c"></div>
 

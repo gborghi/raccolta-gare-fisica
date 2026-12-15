@@ -5,6 +5,9 @@ tags:
   - kg/prova
   - paese/Nordic-Baltic
   - comp/Nordic
+description: >-
+  Nordic-Baltic 2023: 9 quesiti. Argomenti principali: Circuits, Elasticity &
+  Materials, Newtonian Mechanics.
 ---
 <div class="atom-reader" data-prova="2023-nbpho_2023_problems"></div>
 

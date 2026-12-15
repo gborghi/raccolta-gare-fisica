@@ -3,6 +3,9 @@ title: OII 2015 2° Livello
 tipo: prova
 tags:
   - graph/prova
+description: >-
+  OII 2015 2° Livello: 13 quesiti (Italia). Argomenti principali:
+  Thermodynamics, Rotational Dynamics, Circuits.
 ---
 <div class="atom-reader" data-prova="2liv15t-def"></div>
 

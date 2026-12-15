@@ -7,6 +7,9 @@ tags:
   - paese/Brasile
   - comp/OBF
   - cluster/Meccanica
+description: >-
+  OBF 2011: 16 quesiti (Brasile). Argomenti principali: Newtonian Mechanics,
+  Oscillations & Waves, Conservation of Momentum.
 ---
 <div class="atom-reader" data-prova="obf2011_f3_1-and-2o"></div>
 

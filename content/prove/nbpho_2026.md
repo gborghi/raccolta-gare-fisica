@@ -133,11 +133,83 @@ Il centro di una lente sottile convergente si muove lungo una circonferenza, men
 
 Nei compiti di costruzione, traccia la costruzione sul foglio fornito con la figura, descrivi i passaggi e spiega perché la costruzione funziona.
 
-![[NBPhO_2026_S1_fig1.png]] ![[NBPhO_2026_S1_fig2.png]]
-
 **Risposta:** costruzione geometrica — vedi la soluzione ufficiale
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(2 punti)* Sia $\Gamma$ la circonferenza descritta dal centro della lente. Un raggio di luce che parte da $P$ e passa per il centro $O$ della lente non viene deviato, quindi prosegue in linea retta fino all'immagine di $P$ in quell'istante. Mentre $O$ percorre $\Gamma$, il raggio non deviato per $P$ e $O$ descrive una famiglia di rette passanti per $P$, e la sua intersezione con la curva immagine $P'$ dà l'immagine attuale. Le *posizioni angolari estreme* di questa famiglia corrispondono a $O$ nei punti di tangenza di $\Gamma$ visti da $P$, cioè alle rette uscenti da $P$ tangenti a $\Gamma$. In questi istanti estremi il punto immagine corrispondente su $P'$ è quello in cui la retta uscente da $P$ è tangente alla curva $P'$.
+
+Quindi: da $P$ si tracciano le due rette tangenti alla curva $P'$, che chiamiamo $\ell_1^P, \ell_2^P$, con punti di tangenza $A$ e $B$ sulla curva $P'$. Esse sono tangenti a $\Gamma$. Si ripete da $Q$, tracciando le due rette tangenti a $Q'$, che chiamiamo $\ell_1^Q, \ell_2^Q$, con punti di tangenza $C$ e $D$ sulla curva $Q'$. Anche queste sono tangenti a $\Gamma$. Quattro rette tangenti determinano la circonferenza $\Gamma$: per esempio, il centro di $\Gamma$ sta nell'intersezione delle bisettrici degli angoli formati da due qualsiasi coppie di queste tangenti (perché ogni bisettrice è il luogo dei punti equidistanti da due rette). Si proietta perpendicolarmente questo centro su una qualsiasi tangente per ottenere il raggio e si traccia $\Gamma$.
+
+![[NBPhO_2026_S1_fig1.png]]
+
+**Criteri di valutazione:**
+
+-   Riconoscere che un raggio da $P$ attraverso il centro $O$ della lente non viene deviato **0,2 punti**
+
+-   Riconoscere che le tangenti da $P$ alla curva $P'$ sono tangenti a $\Gamma$ **0,8 punti**
+
+-   Idea di costruzione di $\Gamma$ corretta e dettagliata \[a partire da (almeno tre del)le quattro rette tangenti\] **0,5 punti**
+
+-   Costruzione eseguita correttamente (cioè la circonferenza costruita sul foglio è vicina a quella effettiva) **0,5 punti**
+
+    -   Assegnati solo se la costruzione corrisponde a un'idea corretta
+
+    -   È importante che la circonferenza intersechi $P'$ e non $Q'$
+
+**ii)** *(4 punti)* Si fissa un punto qualsiasi $O$ su $\Gamma$. Basta trovare un altro punto della lente per tracciare il piano della lente in questa posizione. A questo scopo cerchiamo di identificare le immagini di $P$ e $Q$ per questa scelta del centro della lente.
+
+Si traccia la retta per $P$ e $O$; prolungata, essa interseca la curva $P'$, eventualmente in due punti. Bisogna determinare quale intersezione corrisponde alla posizione $O$ della lente. Si usano la continuità e il fatto che le immagini sono reali: mentre $O$ si muove con continuità lungo $\Gamma$, l'immagine si muove con continuità su $P'$, e la corrispondenza delle tangenti del punto (i) associa regioni di $\Gamma$ a regioni di $P'$. (Inoltre, vicino a un'intersezione di $P'$ con $\Gamma$, il punto $O$ corrispondente deve essere l'intersezione *lontana* della retta $PO$ con $\Gamma$: l'intersezione vicina porterebbe l'oggetto nella regione focale, rendendo l'immagine virtuale.) Questo scioglie l'ambiguità e identifica $P^\star \in P'$ come immagine attuale di $P$. Per $Q$ il procedimento di identificazione appena descritto non funziona, perché $Q$ non interseca $\Gamma$ e quindi l'intersezione con la regione focale (a priori non conosciamo la distanza focale) non è garantita. Conviene perciò scegliere il punto $O$ in modo che $QO$ sia tangente a $Q'$: in questo caso c'è un solo punto valido ($C$ o $D$). In figura $O$ è scelto in modo che $QO$ coincida con $QD$; allora $P^\star$ è l'intersezione più vicina di $PO$ con $P'$.
+
+Ora abbiamo: l'oggetto $P$ con immagine $P^\star$ e l'oggetto $Q$ con immagine $D$, attraverso una lente con centro in $O$. Con due oggetti e le loro immagini reali date da una lente convergente, la lente si può ricostruire. Supponiamo che un raggio di luce parta da $P$ verso $Q$. Poiché $P^\star$ e $D$ sono le immagini di $P$ e $Q$ (e la lente è ideale), il raggio deve rifrangersi nella lente lungo la retta $P^\star D$. Quindi le rette $PQ$ e $P^\star D$ si intersecano sul piano della lente, individuando un altro punto $E$ del piano della lente. Dunque $OE$ è il piano della lente nell'istante in cui il centro della lente è in $O$, ed è quindi parallelo al piano della lente in ogni istante.
+
+![[NBPhO_2026_S1_fig2.png]]
+
+**Criteri di valutazione:**
+
+-   Idea: scegliere un $O$ specifico con l'intento di trovarne la coppia di immagini per individuare il piano della lente **0,5 punti**
+
+-   Argomentazione corretta del fatto che i punti immagine e i punti oggetto bastano per trovare il piano della lente (ad es. analizzando $PQ$ come un raggio che si rifrange lungo una retta passante per i punti immagine) **0,5 punti**
+
+-   Giustificazione della corrispondenza tra regioni di $\Gamma$ e una curva immagine ($P'$ o $Q'$) **1 punto**
+
+    -   Usa la continuità del moto (per dividere la curva immagine in regioni corrispondenti a regioni di $\Gamma'$) **0,5 punti**
+
+        -   Assegnati solo se è menzionata esplicitamente o usata implicitamente in un ragionamento corretto per associare un punto di $\Gamma$ alla sua unica immagine reale in un caso non banale
+
+    -   Usa un ragionamento corretto per associare un punto di $\Gamma$ alla sua unica immagine reale **0,5 punti**
+
+-   Identificazione del punto immagine corretto su $P'$ (o su $Q'$, caso non banale) **1 punto**
+
+    -   Punto corretto senza giustificazione o con giustificazione debole **0,5 punti**
+
+-   Scelta del punto $O$ in modo che l'immagine su $Q'$ (o $P'$) sia nel punto di tangenza (in alternativa, un'argomentazione corretta per trovare il punto corretto sull'altra curva immagine $Q'$ (o $P'$)) **0,5 punti**
+
+    -   Questo punto si assegna per aver trovato, con giustificazione, il punto sull'altra curva (in relazione alle voci 3 e 4). In alternativa, se lo studente ha identificato un solo punto su una sola curva usando solo la tangenza, si danno 0,5 punti per questo e nulla per le voci 3 e 4.
+
+-   Costruzione eseguita correttamente (coerente con passaggi dettagliati verso una costruzione corretta) **0,5 punti**
+
+**NB!** A causa di diagrammi disegnati in modo impreciso, può sembrare che esista una posizione $O$ della lente in cui $Q$ ha immagine nell'intersezione di $Q'$ e $P$ in una delle sue tangenti $P'$. In questo caso l'identificazione dei punti $P'$ e $Q'$ dà in totale 2 punti (invece di 1,5 punti), che sostituiscono le voci 3–5 dello schema precedente. Inoltre si assegnano $-$0,5 punti per un diagramma disegnato in modo impreciso. Cioè in questo caso il punteggio massimo è 3.
+
+**Criteri di valutazione (sostituiscono le voci 3–5)**
+
+-   Trovare $O$ con due punti banali **2 punti**
+
+-   Nessun punto per la costruzione eseguita correttamente (a causa dell'imprecisione)
+
+*Soluzione 2.* Il problema si può risolvere anche con la formula delle lenti. Si prendono le rette tangenti (o due rette qualsiasi per cui si sappia identificare i punti). Si prendono l'angolo $\varphi$ fra queste rette e gli angoli $\alpha$ e $\beta$ con cui l'asse ottico (perpendicolare alla lente) le interseca. Per geometria elementare $\varphi = \alpha + \beta$ (l'equazione esatta dipende dalle definizioni). Le posizioni rilevanti della lente $O_1$ e $O_2$ dividono una retta in segmenti di lunghezza $a$ e $b$ e l'altra in segmenti $c$ e $d$. Allora l'equazione delle lenti dà $1/f = 1/(a\cos\alpha) + 1/(b\cos\alpha) = 1/(c\cos\beta) + 1/(d\cos\beta)$ (che compaia il coseno o il seno dipende dalle definizioni). Abbiamo così due equazioni e due incognite. Si può quindi ricavare $\alpha$ (o $\beta$) e tracciare una retta parallela con un goniometro.
+
+**Criteri di valutazione:**
+
+-   Punti immagine identificati correttamente (banali, oppure non banali con giustificazione) **0,5**
+
+-   Formula delle lenti scritta in termini di **lunghezze misurate** (proiettate correttamente) **0,5**
+
+-   Angolo/direzione ricavati correttamente (tutto o niente) **2,5**
+
+-   Costruzioni eseguite correttamente (gli angoli corrispondono) (assegnato solo se l'angolo è calcolato correttamente) **0,5**
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Ray Tracing (metodo)|Ray Tracing]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]]
@@ -299,11 +371,130 @@ Un circuito ha quattro nodi $A$, $B$, $E$, $D$. Tra $A$ ed $E$ è applicato un g
 
 ![[NBPhO_2026_Q2_fig1.png]]
 
-![[NBPhO_2026_S2_fig1.png]]
-
 **Risposta:** $|V_{PB}| = \dfrac{V}{3}\sqrt{\dfrac{2}{|\tan\alpha|}}$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+Poniamo $V_E = 0$ e $V_A = V$ (fasore). Consideriamo il ramo RC: poiché $R_1$ e $C$ sono percorsi dalla stessa corrente, le loro tensioni stanno nel rapporto delle impedenze $Z_C/Z_{R_1} = 1/(\mathrm{i}\omega R_1 C) = -\mathrm{i}/(\omega R_1 C)$. Il fattore $-\mathrm{i}$ è una rotazione di $90^\circ$ in senso *orario* nel piano dei fasori, quindi $V_{BE}$ è $V_{AB}$ ruotato di $90^\circ$ in senso orario: in particolare $V_{AB} \perp V_{BE}$, e $V_B$ sta nel semipiano inferiore ($\operatorname{Im} V_B < 0$).
+
+Per il ramo RL, $Z_L/Z_{R_2} = \mathrm{i}\omega L/R_2$: il fattore $\mathrm{i}$ è una rotazione di $90^\circ$ in senso *antiorario*, quindi $V_{DE}$ è $V_{AD}$ ruotato di $90^\circ$ in senso antiorario, da cui $V_{AD} \perp V_{DE}$ e $V_D$ nel semipiano superiore ($\operatorname{Im} V_D > 0$).
+
+Per il teorema di Talete applicato a ciascun ramo, sia $V_B$ sia $V_D$ stanno sulla circonferenza di diametro $\overline{AE}$ (centro $V/2$, raggio $V/2$), su semicirconferenze opposte.
+
+![[NBPhO_2026_S2_fig1.png]]
+
+L'oscilloscopio mostra $V_{PB}$ sull'asse $x$ e $V_{PD}$ sull'asse $y$; la figura di Lissajous degenera in un segmento quando questi fasori sono paralleli o antiparalleli, cioè, in modo equivalente, quando $P$, $B$, $D$ sono allineati nel piano dei fasori. Poiché $V_B$ e $V_D$ stanno da parti opposte rispetto all'asse reale e $V_P$ è reale (una frazione di $V$), $V_P$ sta *fra* di essi sulla retta, quindi $V_{PB}$ e $V_{PD}$ sono antiparalleli. Il segmento visualizzato ha dunque pendenza negativa e
+
+$$|\tan\alpha| = \frac{|V_{PD}|}{|V_{PB}|}.$$
+
+Il potenziometro è diviso 1:2 da sinistra a destra; a seconda dell'orientazione ciò dà $V_P = V/3$ oppure $V_P = 2V/3$. La potenza del punto $P$ rispetto alla circonferenza di Talete,
+
+$$\operatorname{pow}(P) = V_P(V_P - V),$$
+
+vale $-2V^2/9$ in *entrambi* i casi (per la simmetria della funzione quadratica rispetto a $V_P = V/2$). Poiché $P$ è interno alla circonferenza e la retta $BPD$ la taglia in due punti,
+
+$$|PB| \cdot |PD| = |\operatorname{pow}(P)| = \frac{2V^2}{9}.$$
+
+Combinando con $|\tan\alpha| = |V_{PD}|/|V_{PB}|$:
+
+$$|V_{PB}|^2 |\tan\alpha| = \frac{2V^2}{9},$$
+
+$$\boxed{|V_{PB}| = \frac{V}{3}\sqrt{\frac{2}{|\tan\alpha|}}\,.}$$
+
+**Criteri di valutazione:** (6 punti in totale)
+
+-   Mostrare che $V_{AB} \perp V_{BE}$ **0,5 punti**
+
+-   Mostrare che $V_{AD} \perp V_{DE}$ **0,5 punti**
+
+-   Riconoscere correttamente che $V_B$ sta nel semipiano inferiore ($\operatorname{Im} V_B < 0$) ($\operatorname{Im} V_B > 0$ se $V_A = 0$) **0,3 punti**
+
+-   Riconoscere correttamente che $V_D$ sta nel semipiano superiore ($\operatorname{Im} V_D > 0$) ($\operatorname{Im} V_D < 0$ se $V_A = 0$) **0,3 punti**
+
+-   Riconoscere che $V_B$ sta su una circonferenza con $\overline{AE}$ come corda **0,3 punti**
+
+-   Riconoscere che $V_D$ sta su una circonferenza con $\overline{AE}$ come corda **0,3 punti**
+
+-   Riconoscere $\overline{AE}$ come diametro della circonferenza (comune) **0,3 punti**
+
+-   Riconoscere che la degenerazione della figura di Lissajous richiede $B$, $P$, $D$ allineati nel piano dei fasori **1,5 punti**
+
+-   Applicare la potenza del punto in $V_P$ per ottenere $|PB| \cdot |PD| = 2V^2/9$ **1,0 punti**
+
+-   Mettere correttamente in relazione $|\tan\alpha|$ con il rapporto delle ampiezze di tensione $|V_{PD}|/|V_{PB}|$ (solo se si considerano i fasori) **0,5 punti**
+
+-   Combinare con il risultato della potenza del punto per ottenere la risposta finale **0,5 punti**
+
+Poiché la condizione *il segmento forma un angolo $\alpha$ con l'asse $x$* poteva essere intesa in modi diversi, non sono stati tolti punti a chi non si è accorto che la pendenza è negativa o ha usato $\tan\alpha$ senza valore assoluto.
+
+**Soluzione alternativa (metodo puramente algebrico, con le impedenze, per chi non individua la circonferenza di Talete).** Si mette a massa il nodo $E$ e si scrive $V_A = V$. I partitori di tensione in $B$ e $D$ danno
+
+$$V_B = \frac{V}{1+\mathrm{i}\omega R_1 C}, \qquad V_D = \frac{V}{1-\mathrm{i}R_2/(\omega L)},$$
+
+e il cursore resistivo dà $V_P = 2V/3$ (oppure $V/3$; la risposta non dipende da questa scelta). Introduciamo i parametri adimensionali $u = \omega R_1 C$ e $w = R_2/(\omega L)$, così che
+
+$$V_B = \frac{V(1-\mathrm{i}u)}{1+u^2}, \qquad V_D = \frac{V(1+\mathrm{i}w)}{1+w^2}.$$
+
+Prendendo $V_P = 2V/3$, scriviamo $V_{PB}/V = X_B + \mathrm{i}Y_B$ e $V_{PD}/V = X_D + \mathrm{i}Y_D$:
+
+$$X_B = \frac{2u^2-1}{3(1+u^2)}, \qquad Y_B = \frac{u}{1+u^2},$$
+
+$$X_D = \frac{2w^2-1}{3(1+w^2)}, \qquad Y_D = -\frac{w}{1+w^2}.$$
+
+La curva di Lissajous degenera in un segmento se e solo se $V_{PB}/V_{PD}$ è reale, cioè $X_B Y_D - Y_B X_D = 0$. Sostituendo e semplificando si ottiene
+
+$$(u + w)(2uw - 1) = 0,$$
+
+quindi (poiché $u,w > 0$) la condizione di ponte è $uw = 1/2$, cioè $R_1R_2C = L/2$. La pendenza del segmento visualizzato è uguale al rapporto dei fasori (ora entrambi reali), che conviene calcolare dalle parti immaginarie:
+
+$$\tan\alpha = \frac{Y_D}{Y_B} = -\frac{w(1+u^2)}{u(1+w^2)}.$$
+
+Sostituendo $w = 1/(2u)$ si ha
+
+$$
+\tan\alpha = -\frac{2(1+u^2)}{1+4u^2}, \quad \text{quindi} \quad \frac{1+4u^2}{1+u^2} = \frac{2}{|\tan\alpha|}.
+\tag{†}
+$$
+
+L'ampiezza fra $B$ e $P$ si ricava da $X_B^2 + Y_B^2$:
+
+$$\frac{|V_{PB}|^2}{V^2} = \frac{(2u^2-1)^2 + 9u^2}{9(1+u^2)^2}$$
+
+$$= \frac{(4u^2+1)(1+u^2)}{9(1+u^2)^2} = \frac{4u^2+1}{9(1+u^2)}.$$
+
+Usando ($\dagger$):
+
+$$\boxed{|V_{PB}| = \frac{V}{3}\sqrt{\frac{4u^2+1}{1+u^2}} = \frac{V}{3}\sqrt{\frac{2}{|\tan\alpha|}}\,.}$$
+
+**Criteri di valutazione (soluzione alternativa):** 6 punti in totale
+
+-   Calcolare correttamente $V_B$ come fasore **0,5 punti**
+
+-   Calcolare correttamente $V_D$ come fasore **0,5 punti**
+
+-   Riconoscere che $V_P = 2V/3$ (oppure $V/3$) **0,3 punti**
+
+-   Scrivere $V_{PB}/V$ e $V_{PD}/V$ nella forma $X + \mathrm{i}Y$ con parti reale e immaginaria esplicite **0,5 punti**
+
+-   Riconoscere che la curva di Lissajous degenera in un segmento se e solo se $V_{PB}/V_{PD}$ è reale (cioè $X_B Y_D - Y_B X_D = 0$, o condizione equivalente) **0,7 punti**
+
+-   Ricavare correttamente la condizione di ponte $R_1 R_2 C = L/2$ (in modo equivalente $uw = 1/2$) **0,5 punti**
+
+-   Esprimere $\tan\alpha$ in funzione di $u$ e $w$ (o di parametri equivalenti) **0,5 punti**
+
+-   Sostituire la condizione di ponte per scrivere $\tan\alpha$ in funzione della sola $u$ **0,5 punti**
+
+-   Calcolare correttamente $|V_{PB}|^2$ in funzione di $u$ (prima della fattorizzazione) **0,7 punti**
+
+-   Riconoscere la fattorizzazione $4u^4 + 5u^2 + 1 = (4u^2 + 1)(1 + u^2)$ che semplifica $|V_{PB}|^2$ **0,8 punti**
+
+-   Eliminare $u$ usando l'espressione di $\tan\alpha$ **0,3 punti**
+
+-   Ottenere la risposta finale $|V_{PB}| = (V/3)\sqrt{2/|\tan\alpha|}$ **0,2 punti**
+
+Chi arriva alla forma finale corretta per una qualsiasi delle due strade riceve il punteggio pieno. Gli errori algebrici possono far perdere i punti della fase corrispondente, ma si può conservare un punteggio parziale se l'impostazione complessiva è giusta.
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -446,11 +637,103 @@ Un'altalena è collegata a un perno orizzontale da aste rigide, così che può r
 
 **iii)** *(4,5 punti)* Trova quante volte Kirill deve rialzarsi prima che l'altalena compia per la prima volta il giro completo. Calcola il risultato per $a = 2{,}5\,\mathrm{m}$, $b = 3{,}0\,\mathrm{m}$, $\omega_0 = 1{,}0\,\mathrm{rad/s}$ e $g = 10\,\mathrm{m/s^2}$.
 
-![[NBPhO_2026_S3_fig1.png]] ![[NBPhO_2026_S3_fig2.png]]
-
 **Risposta:** iii) $N = 6$ volte ($N \ge \tfrac23\ln4/\ln1{,}2 \approx 5{,}07$)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(1,5 punti)* Partendo dal basso con $|\omega| = \omega_0$, Kirill (in piedi, raggio $a$) sale oscillando; $|\omega|$ diminuisce gradualmente fino a $0$ nel punto di inversione, dopo un quarto di periodo $T_a/4 = (\pi/2)\sqrt{a/g}$. Nel punto di inversione Kirill si accovaccia (raggio $a \to b$, nessun effetto sul grafico perché $\omega = 0$). Ritornando indietro accovacciato, $|\omega|$ cresce gradualmente da $0$ a $\eta_1$ (vedi la parte c; $\eta_1 = \omega_0\sqrt{a/b} < \omega_0$) dopo un quarto di periodo $T_b/4 = (\pi/2)\sqrt{b/g}$, che è *più lungo* del primo perché $b > a$. Nel punto più basso Kirill si alza in piedi: $|\omega|$ *salta* da $\eta_1$ a $\omega_1 = \eta_1(b/a)^2 = \omega_0(b/a)^{3/2} > \omega_0$. La seconda metà del periodo ripete lo schema con le nuove ampiezze $\omega_1$, $\eta_2 = \omega_1\sqrt{a/b} > \omega_0$, $\omega_2 = \omega_0(b/a)^3$.
+
+Il grafico deve quindi mostrare:
+
+-   archi regolari durante l'oscillazione, cuspidi nel punto più basso (salti) e andamento regolare nei punti di inversione;
+
+-   gli archi «da accovacciato» che durano più di quelli «in piedi»;
+
+-   la crescita dei picchi successivi.
+
+**Parte (i): velocità angolare in funzione del tempo, primo periodo completo.**
+
+![[NBPhO_2026_S3_fig1.png]]
+
+*Parte (i): grafico qualitativo di $|\omega|$ (o di $\omega$ con segno) in funzione di $t$:*
+
+-   Archi approssimativamente sinusoidali fra i salti **0,3 punti**
+
+-   Salti istantanei nei valori massimi di $\omega$ (nel punto più basso dell'oscillazione, quando si alza in piedi) **0,6 punti**
+
+-   Ampiezza minore negli archi «da accovacciato», o in modo equivalente quarto di periodo più lungo mentre $r = b$ **0,3 punti**
+
+-   Crescita complessiva del picco di $\omega$ nel periodo **0,3 punti**
+
+Un grafico di $\omega$ con segno (invece di $|\omega|$) riceve il punteggio pieno se la curva corrisponde correttamente alle etichette degli assi e tutte le altre caratteristiche qualitative sono conservate. Non indicare correttamente $|\omega|$, dove necessario, comporta una detrazione di 0,5 punti. Lo stesso vale se non si completa il periodo completo della prima oscillazione.
+
+**ii)** *(2 punti)* La traiettoria nel piano $(\alpha, \omega)$ è composta da archi di curve di fase di tipo pendolo per due raggi, $a$ e $b$. Ogni semioscillazione descrive un arco della curva di conservazione dell'energia per il raggio corrispondente. Gli alzamenti in piedi in $\alpha = 0$ appaiono come *segmenti verticali* in cui $|\omega|$ salta da $\eta_i$ a $\omega_i = \eta_i(b/a)^2$. Gli accovacciamenti nei punti di inversione ($\omega = 0$) appaiono come transizioni regolari (l'arco di raggio $a$ incontra l'arco di raggio $b$ tangenzialmente in $\omega = 0$).
+
+Il moto è una spirale verso l'esterno: ogni ciclo completo riporta Kirill in $\alpha = 0$ con un $|\omega|$ maggiore. Quando $\omega$ nel punto più basso (in piedi, raggio $a$) supera per la prima volta $\omega_{\min} = 2\sqrt{g/a}$, l'arco successivo in salita non si chiude: raggiunge $\alpha = \pi$ con $\omega > 0$ e prosegue oltre la sommità. È la curva aperta del grafico.
+
+**Parte (ii): diagramma di fase ($\omega$ in funzione di $\varphi$), prime tre semioscillazioni.**
+
+![[NBPhO_2026_S3_fig2.png]]
+
+Caratteristiche essenziali per la valutazione:
+
+-   archi a forma di lente, di tipo pendolo (non ellissi);
+
+-   segmenti verticali solo in $\alpha = 0$ (alzamenti in piedi), raccordo regolare nei punti di inversione (accovacciamenti);
+
+-   la spirale cresce verso l'esterno;
+
+-   la curva aperta finale passa oltre la sommità con $\omega$ non nulla.
+
+Non usare il diagramma di fase velocità angolare–angolo comporta una detrazione di 0,5 punti dal totale della parte ii).
+
+Non si richiede che il numero di giri della spirale coincida con la risposta effettiva $N$ calcolata nella parte (c).
+
+*Parte (ii): grafico qualitativo del diagramma di fase $\omega$ in funzione di $\varphi$:*
+
+-   Archi ellittici per i cicli di piccola ampiezza (iniziali), con gli archi in piedi ($r = a$) visibilmente più alti (più ripidi in $\omega$) di quelli da accovacciato ($r = b$) **0,5 punti**
+
+-   La traiettoria passa *con continuità* per i punti di inversione ($\omega = 0$): nessun salto nel massimo di $|\varphi|$ **0,3 punti**
+
+-   Salti verticali in $\varphi = 0$ (quando si alza in piedi nel punto più basso): $\omega$ salta di un fattore $(b/a)^2$ **0,4 punti**
+
+-   Crescita complessiva: ogni ciclo successivo racchiude il precedente, a spirale verso l'esterno **0,4 punti**
+
+-   L'ultimo semiciclo passa oltre la sommità: la traiettoria attraversa $\varphi = \pm\pi$ con $\omega$ ancora non nulla (nessun punto di inversione in questo tratto) **0,4 punti**
+
+**iii)** *(4,5 punti)* **Fattore di crescita per ogni alzata in piedi.** Sia $\omega_i$ la velocità angolare subito dopo la $i$-esima alzata in piedi (nel punto più basso, in piedi, raggio $a$); sia $\eta_i$ la velocità angolare subito prima di quell'alzata (nel punto più basso, accovacciato, raggio $b$).
+
+Conservazione dell'energia nella salita (in piedi, raggio $a$) fino al punto di inversione all'angolo $\alpha$: $$\tfrac12(\omega_i a)^2 = ga(1-\cos\alpha) \implies \omega_i^2 a = 2g(1-\cos\alpha).$$ Nel punto di inversione $\omega = 0$, quindi l'accovacciamento ($a \to b$) lascia invariati $\alpha$ e $\omega$. Nella discesa (accovacciato, raggio $b$): $$\tfrac12(\eta_{i+1} b)^2 = gb(1-\cos\alpha) \implies \eta_{i+1}^2 b = 2g(1-\cos\alpha).$$ Uguagliando: $\eta_{i+1} = \omega_i\sqrt{a/b}$. L'alzata in piedi è un moto puramente radiale, quindi il momento angolare rispetto al perno si conserva: $\eta_{i+1} b^2 = \omega_{i+1} a^2$, da cui $$\frac{\omega_{i+1}}{\omega_i} = \sqrt{\frac{a}{b}}\cdot\frac{b^2}{a^2} = \left(\frac{b}{a}\right)^{3/2}.$$ Dopo $N$ alzate in piedi, $\omega_N = \omega_0 (b/a)^{3N/2}$.
+
+**Velocità angolare minima per il giro completo.** Le aste sono rigide, quindi la condizione per raggiungere la sommità è semplicemente che l'energia cinetica nel punto più basso basti a sollevare Kirill di $2a$: $$\tfrac12(\omega_{\min} a)^2 = 2ga \implies \omega_{\min} = 2\sqrt{g/a}.$$
+
+**Conteggio.** Kirill compie per la prima volta il giro completo quando $\omega_N \ge \omega_{\min}$, cioè $$N \ge \frac{2}{3}\,\frac{\ln(\omega_{\min}/\omega_0)}{\ln(b/a)}.$$
+
+**Calcolo numerico.** Con $a = 2.5\,\mathrm{m}$, $b = 3.0\,\mathrm{m}$, $\omega_0 = 1.0\,\mathrm{rad/s}$, $g = 10\,\mathrm{m/s^2}$: $$\begin{gathered}
+    b/a = 1.2, \quad (b/a)^{3/2} \approx 1.3145, \\
+    \omega_{\min} = 2\sqrt{10/2.5} = 4\,\mathrm{rad/s}, \\
+    N \ge \frac{2}{3}\cdot\frac{\ln 4}{\ln 1.2} = \frac{2}{3}\cdot\frac{1.386}{0.1823} \approx 5.07 \implies \boxed{N = 6}\,.
+  \end{gathered}$$
+
+Verifica: $\omega_5 = 1.2^{7.5} \approx 3.93$ rad/s (appena insufficiente); $\omega_6 = 1.2^9 \approx 5.16$ rad/s (supera $\omega_{\min}$). Quindi Kirill compie il giro completo nella salita che segue la sua *sesta* alzata in piedi.
+
+**Criteri di valutazione (parte c):**
+
+-   Conservazione del momento angolare durante l'alzata in piedi **0,7 punti**
+
+-   Conservazione dell'energia durante l'oscillazione **0,7 punti**
+
+-   Fattore di crescita $(b/a)^{3/2}$ per ogni alzata in piedi **0,7 punti**
+
+-   Velocità angolare minima $\omega_{\min}^2 = 4g/a$ perché l'altalena ad aste rigide compia il giro oltre la sommità **0,8 punti**
+
+-   Disuguaglianza corretta per la condizione di giro completo ($\omega_N \ge         \omega_{\min}$ dopo la $N$-esima alzata in piedi) **0,4 punti**
+
+-   Risoluzione della disuguaglianza per $N$ usando la legge di crescita $\omega_N =         \omega_0(b/a)^{3N/2}$, che dà **0,7 punti** $$N \ge \log[4g/(a\omega_0^2)]/[3\log(b/a)]$$
+
+-   Risposta numerica $N = 6$ **0,5 punti**
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Rotational Dynamics]], [[Oscillations & Waves]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -659,11 +942,165 @@ Una perlina è infilata su un'asta rigida senza attrito. L'asta ruota con veloci
 
 ![[NBPhO_2026_Q4_fig1.png]]
 
-![[NBPhO_2026_S4_fig1.png]] ![[NBPhO_2026_S4_fig2.png]]
-
 **Risposta:** ii) $R = g/(4\omega^2)$; iii) $k > m\omega^2$, $R = \dfrac{mg}{2|2m\omega^2-k|}$; iv) $\Omega = \tfrac95\omega$, $g = d\omega^2/2$, $a_E = 5d\omega^2$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(1 punto)* *Soluzione 1 di Eero Ristolainen:* La perlina deve passare per l'origine (asse di rotazione). Altrimenti la perlina resterebbe «da una parte dell'asta», e quindi nel punto più basso della traiettoria la forza esercitata dall'asta non potrebbe essere del tutto verticale e quello non potrebbe essere il punto più basso. Quindi la perlina deve passare per l'origine nel punto più basso della traiettoria, che corrisponde all'asta orizzontale. Questo basta per tracciare il grafico: la traiettoria è una circonferenza di raggio $R$ con centro in $(0, R)$.
+
+![[NBPhO_2026_S4_fig1.png]]
+
+*Soluzione 2:* Il grafico si può ottenere anche dalla soluzione 4 della parte ii.
+
+-   Grafico corretto **1 punto**
+
+    -   Grafico altrimenti corretto ma senza assi **0,5 punti**.
+
+**ii)** *(1 punto)*
+
+*Soluzione 1 di Eppu Leinonen:* Perché la perlina resti sull'asta, la sua velocità perpendicolare all'asta deve essere uguale alla velocità dell'asta in quel punto. Nel punto più alto la perlina non ha velocità radiale. Quindi nel punto più alto $v = 2R\omega$. D'altra parte, nel punto più alto $a = g$ (dalla legge di Newton) e dall'accelerazione centripeta $a = v^2/R$ si ricava $R = g/(4\omega^2)$.
+
+*Soluzione 2 di Eero Ristolainen ed Eppu Leinonen:* Il moto circolare deve essere uniforme, perché l'asta compie un moto circolare uniforme. Una dimostrazione formale diretta segue dal teorema dell'angolo alla circonferenza. L'angolo della perlina misurato dal centro della circonferenza è il doppio dell'angolo misurato dall'origine, che sta sulla circonferenza. Quest'ultimo varia con velocità $\omega$, perché la retta corrispondente è l'asta, quindi il primo deve variare con $2\omega$. Quindi l'accelerazione centripeta della perlina è $a = \dfrac{v^2}{R}$. Nel punto più alto la velocità è $2R\omega$ e l'accelerazione è dovuta solo alla gravità e vale $g$. Quindi $R = g/(4\omega^2)$.
+
+**Criteri di valutazione (soluzioni 1 e 2 o simili):**
+
+-   Riconosce che la velocità della perlina normale all'asta è la velocità dell'asta (implicitamente o esplicitamente) OPPURE un argomento valido per il moto circolare uniforme con $2\omega$ **0,2 punti**
+
+-   $v = 2R\omega$ nel punto più alto **0,2 punti**
+
+-   Nel punto più alto $a = g$ **0,2 punti**
+
+-   $a = v^2/R$ **0,2 punti**
+
+-   Risposta corretta **0,2 punti**
+
+*Soluzione 3 di Eero Ristolainen:* Il centro del moto è $(0, R/2)$ e la velocità angolare è $2\omega$, perché la perlina descrive una circonferenza su entrambi i lati dell'asta. Quindi le coordinate della perlina in funzione del tempo sono $$\bigl(R\sin(2\omega t),\, R\bigl(\tfrac{1}{2} + \cos(2\omega t)\bigr)\bigr) =$$ $$\bigl(4R\sin(\omega t)\cos(\omega t),\, 4R\sin(\omega t)\sin(\omega t)\bigr) =
+  \bigl(f(t)\cos(\omega t),\, f(t)\sin(\omega t)\bigr),$$ dove $f(t) = 4R\sin(\omega t)$ è la posizione della perlina misurata dall'asse di rotazione (tenendo conto del verso). Nel riferimento dell'asta l'equazione del moto è $$\ddot f = g\sin(\omega t) + \omega^2 f,$$ perché la forza di Coriolis è perpendicolare alla direzione del moto ed è bilanciata dall'asta. Sostituendo l'espressione precedente si ottiene la risposta.
+
+*Nota (fonte): il PDF ufficiale scrive qui il centro $(0, R/2)$; la geometria delle altre soluzioni dà $(0, R)$. Testo riportato come nel PDF.*
+
+**Criteri di valutazione:**
+
+-   Un argomento valido per il moto circolare uniforme con $2\omega$ **0,2 punti**
+
+-   Parametrizzazione della circonferenza in funzione dell'angolo ($\theta$) e di $R$ **0,2 punti**
+
+-   Equazione del moto corretta nel riferimento rotante **0,2 punti**
+
+-   Spiega perché la forza di Coriolis non conta **0,2 punti**
+
+-   Risposta corretta **0,2 punti**
+
+*Soluzione 4 di Eppu Leinonen ed Eero Ristolainen:* Passiamo al riferimento solidale con l'asta in rotazione. Poiché la perlina si muove in questo riferimento rotante, subisce una forza di Coriolis. Questa però è perpendicolare alla velocità, che è vincolata lungo l'asta. Quindi non influisce sull'equazione del moto della perlina e si può trascurare. Sia $r$ la coordinata della perlina lungo l'asta (con il segno che ne indica il verso). Allora l'equazione del moto lungo l'asta è $$\ddot r = \omega^2 r - g\sin(\omega t).$$ Si ottiene un'equazione differenziale lineare non omogenea del secondo ordine $$\ddot r - \omega^2 r = -g\sin(\omega t).$$ La soluzione generale è la somma della soluzione generale del problema omogeneo e di una soluzione qualsiasi del problema non omogeneo. La soluzione omogenea è $$r_h = A e^{\omega t} + B e^{-\omega t}.$$ Una soluzione particolare si può indovinare sostituendo $C\sin(\omega t)$. Si ottiene per $C$ l'equazione $2C\omega^2 = g$, quindi $C = g/(2\omega^2)$. La soluzione generale è dunque $$r = \frac{g}{2\omega^2}\sin(\omega t) + A e^{\omega t} + B e^{-\omega t},$$ che può essere periodica (in un tempo finito) solo se $A = B = 0$; questo determina le condizioni iniziali (che sono uniche) perché la perlina abbia una traiettoria circolare. Nel riferimento del laboratorio: $$\vec r(t) = r(t)\,\hat u(t) = \frac{g}{2\omega^2}\sin\omega t\,(\cos\omega t, \sin\omega t)
+  = \frac{g}{4\omega^2}(\sin 2\omega t,\, 1 - \cos 2\omega t).$$ È una circonferenza di raggio $R = g/(4\omega^2)$ con centro in $(0, R)$ (che dà anche la soluzione della parte i).
+
+**Criteri di valutazione:**
+
+-   Equazione del moto corretta nel riferimento rotante **0,2 punti**
+
+-   Afferma implicitamente o esplicitamente che la soluzione generale dell'equazione differenziale è la somma della soluzione omogenea e di quella particolare **0,2 punti**
+
+-   Soluzione omogenea corretta **0,1 punti**
+
+-   Soluzione particolare corretta **0,2 punti**
+
+-   Afferma che la soluzione omogenea corrispondente al moto periodico è nulla **0,1 punti**
+
+-   Risposta corretta **0,2 punti**
+
+**iii)** *(2 punti)* *Soluzione 1 di Jaan Kalda, Eero Ristolainen ed Eppu Leinonen.* Con la molla l'equazione del moto diventa $$\ddot r = (\omega^2 - \omega_0^2)\,r - g\sin\omega t, \quad \text{dove } \omega_0^2 = k/m.$$
+
+**Stabilità.** Le perturbazioni $\delta r$ rispetto alla soluzione particolare periodica obbediscono all'equazione omogenea $\delta\ddot r = (\omega^2 - \omega_0^2)\,\delta r$. Se $\omega_0^2 > \omega^2$ (cioè $k > m\omega^2$), si tratta di un moto armonico semplice di frequenza $\sqrt{\omega_0^2 - \omega^2}$: le perturbazioni restano limitate e l'orbita è *stabile*. Se $\omega_0^2 < \omega^2$, le perturbazioni crescono esponenzialmente: *instabile*. Il criterio di stabilità è $$k > m\omega^2.$$ Il termine centrifugo agisce come una rigidità efficace destabilizzante $-m\omega^2$, che la molla deve vincere.
+
+Come nella soluzione 2 della parte ii, consideriamo di nuovo il punto più alto della traiettoria. La velocità è ancora $v = 2R\omega$, ma ora l'accelerazione è $a = g + 2Rk$. Risolvendo si ottiene $R = \dfrac{mg}{2(2m\omega^2 - k)}$. Se il raggio risulta negativo, la traiettoria circolare si trova semplicemente sotto l'origine, quindi possiamo prendere il modulo del raggio trovato, ottenendo il risultato finale: $$R = \frac{mg}{2\,|2m\omega^2 - k|}.$$
+
+*Nota (fonte): nel PDF compare «$a = g + 2Rk$» senza la massa; dimensionalmente servirebbe $2Rk/m$. Riportato come nel PDF.*
+
+**Criteri di valutazione:**
+
+-   Equazione del moto che include la molla **0,2 punti**
+
+-   Idea di considerare spostamenti (piccoli) per analizzare la stabilità **0,3 punti**
+
+-   Individuazione dell'equazione omogenea che governa le perturbazioni **0,5 punti**
+
+-   Criterio di stabilità corretto $k > m\omega^2$ **0,3 punti**
+
+-   Equazioni corrette per l'accelerazione e la velocità nel punto più alto della traiettoria **0,5 punti**
+
+-   Formula corretta del raggio $R = mg/[2|2m\omega^2 - k|]$ **0,2 punti**
+
+*Soluzione 2 di Jaan Kalda (per trovare il raggio).* La soluzione particolare è di nuovo (come nella soluzione 4 della parte ii) $r_p = A'\sin\omega t$:
+
+$$-\omega^2 A' = (\omega^2 - \omega_0^2)A' - g$$
+
+$$\Rightarrow\quad A' = \frac{g}{2\omega^2 - \omega_0^2} = \frac{mg}{2m\omega^2 - k}.$$
+
+L'orbita corrispondente nel riferimento del laboratorio è, come in (b), una circonferenza di raggio $|A'|/2$, che dà il risultato della soluzione 1. Per $m\omega^2 < k < 2m\omega^2$ l'ampiezza $A'$ è positiva e la circonferenza sta sopra l'asse (come nelle parti a, b); per $k = 2m\omega^2$ l'ampiezza forzata diverge (risonanza della forzante: l'orbita circolare limitata cessa di esistere); per $k > 2m\omega^2$ l'ampiezza è negativa, cioè la circonferenza si ribalta sotto l'asse, ma resta stabile. **Criteri di valutazione:**
+
+-   Calcolo dell'ampiezza $A'$ della soluzione particolare **0,5 punti**
+
+-   Formula corretta del raggio $R = mg/[2|2m\omega^2 - k|]$ **0,2 punti**
+
+*Soluzione 2 di Eppu Leinonen.* In alternativa, seguendo la soluzione 4 della parte ii, si può trovare la soluzione generale di questa equazione differenziale. Ora però la soluzione omogenea è una somma di esponenziali reali se $\omega^2 - \omega_0^2 > 0$, caso instabile, e una somma di sinusoidi se $\omega^2 - \omega_0^2 < 0$, caso stabile. La soluzione particolare si può poi indovinare come nella soluzione precedente.
+
+**iv)** *(4 punti)* *Soluzione di Eero Ristolainen ed Eppu Leinonen*
+
+Ora l'equazione del moto nel riferimento dell'asta è: $$\ddot f = g\sin(\omega t) + a_E\sin((\Omega - \omega)t + \phi) + \omega^2 f.$$ Scriviamo $\Omega' = \Omega - \omega$ per la velocità angolare del campo elettrico nel riferimento dell'asta. Dalla figura si vede che $f(t)$ è la somma di due componenti periodiche $f(t) = f_1(t) + f_2(t)$. Inoltre, la linearità dell'equazione differenziale dà $$\ddot f_1 - \omega^2 f_1 = g\sin(\omega t), \qquad
+  \ddot f_2 - \omega^2 f_2 = a_E\sin(\Omega' t + \phi).$$ La prima è soddisfatta esattamente dalla stessa soluzione di prima (ricavata come nella soluzione 2 della parte), $f_1 = \dfrac{g}{2\omega^2}\sin(\omega t)$. Per la seconda proviamo una soluzione della forma $f_2 = A\sin(\Omega' t + \phi)$, che dà $A = a_E/(\Omega'^2 + \omega^2)$.
+
+Vediamo che la soluzione è periodica. Sia $T_f$ il suo periodo. Allora deve valere $T_f = nT_{f_1} = pT_{f_2}$ con $n$ e $p$ interi positivi, dove $T_{f_1}$ e $T_{f_2}$ sono rispettivamente i periodi di $f_1$ e $f_2$. Notiamo che la figura è *quasi* simmetrica rispetto all'asse $x$, il che si discosta enormemente dalla soluzione con la sola $f_1$. Quindi l'ampiezza di $f_2$ deve prevalere su quella di $f_1$. Perciò i cambi di segno di $f_2$ corrispondono ai cappi della figura, che sono 8. Poiché la funzione seno cambia segno due volte in un periodo, si ottiene $4T_{f_2} = T_f = nT_{f_1}$.
+
+Perché il moto raggiunga due volte la stessa semiretta (uscente dall'origine; un esempio è tratteggiato nella figura qui sotto) serve un tempo $T_{f_1}/2$ (l'asta ha compiuto mezzo giro). Dal grafico si legge che nel tempo $\approx 3T_{f_2}/4$ (rosso + blu) la perlina percorre una distanza minore che nel tempo $T_{f_1}$ (rosso + blu + arancione). Analogamente nel tempo $\approx T_{f_2}$ (rosso + blu + arancione + il resto del nero fino all'asse orizzontale) la perlina percorre più che nel tempo $T_{f_1}$ (rosso + blu + arancione).
+
+![[NBPhO_2026_S4_fig2.png]]
+
+Si ottengono quindi le disuguaglianze $$\tfrac{4}{3}\,T_{f_1} > T_{f_2} > T_{f_1},$$ che danno $$\tfrac{4}{3} > \tfrac{n}{4} > 1$$ la cui unica soluzione è $n = 5$. Cioè si ottiene $$\Omega' = \tfrac{4}{5}\omega \iff \Omega = \tfrac{9}{5}\omega.$$ (Lo si può ricavare anche dal fatto che ci sono 4 cappi corrispondenti a 5 intersezioni con l'asse $y$, che corrispondono all'asta verticale. Questo dà automaticamente $\Omega' = 4/5\,\omega$.)
+
+La simmetria per riflessione rispetto all'asse $y$ nella figura (la traiettoria è parallela all'asse $x$ nei punti estremi sull'asse $y$) impone che il campo elettrico sia verticale quando la perlina si trova nei punti estremi sull'asse $y$. Quindi gli spostamenti corrispondenti in questi punti $y$ estremi devono sommarsi in modo costruttivo o distruttivo. Cioè la distanza massima dall'origine verso l'alto $|f|_t$ e quella verso il basso $|f|_b$ corrispondono ai casi $$|f|_b = \frac{a_E}{\omega^2 + \Omega'^2} - \frac{g}{2\omega^2}, \qquad
+  |f|_t = \frac{a_E}{\omega^2 + \Omega'^2} + \frac{g}{2\omega^2}.$$ (La giustificazione formale è che in questi punti estremi $\dot f_1 + \dot f_2 = 0$ ed entrambi i contributi sono proporzionali a una sinusoide, quindi $\ddot f_1$ e $\ddot f_2$ sono «ortogonali» negli stessi punti. Quindi, poiché la gravità è parallela all'asta, $\ddot f_2$ è nel suo estremo e quindi $\dot f_1 = 0$. Quindi $\dot f_2 = 0$ e perciò il contributo di $\ddot f_2$ deve essere nel suo estremo. Ciò implica che il campo elettrico è parallelo o antiparallelo all'asta in questi punti estremi. Ora $f_1, f_2 \propto \ddot f_1, f_2$ (perché entrambi sono ortogonali a $\dot f_1, \dot f_2$) e quindi in questi punti estremi sull'asse $y$ si ha $|f|_b = |f_2| - |f_1|$ e $|f|_t = |f_2| + |f_1|$.)
+
+Misurando $$|f|_b \approx 2.8d, \qquad |f|_t \approx 3.3d$$ e risolvendo si ottiene $$g = \frac{d\omega^2}{2}, \qquad a_E = 5d\omega^2.$$
+
+**Criteri di valutazione:**
+
+-   Equazione del moto che include il campo elettrico **0,1 punti**
+
+-   Scrivere $f(t) = f_1(t) + f_2(t)$ **0,1 punti**
+
+-   Ricavare $f_1 = \frac{g}{2\omega^2}\sin(\omega t)$ **0,2 punti**
+
+-   Proporre $f_2 = A\sin(\Omega' t + \phi)$ **0,2 punti**
+
+-   Trovare $A = a_E/(\Omega'^2 + \omega^2)$ **0,2 punti**
+
+-   Capire, con un ragionamento adeguato, che $f_2$ prevale **0,5 punti**
+
+-   Notare la periodicità **0,2 punti**
+
+-   $T_f = nT_{f_1} = pT_{f_2}$ **0,2 punti**
+
+-   Trovare dalla figura una disuguaglianza abbastanza restrittiva per $n$ (o $p$) (o qualsiasi altro procedimento valido per trovare $n$) **0,8 punti**
+
+    -   Per un'idea corretta (nel caso sia eseguita in modo sbagliato) **0,2 punti**
+
+-   $n = 5$ **0,1 punti**
+
+-   $\Omega = \tfrac{9}{5}\omega$ **0,2 punti**
+
+-   Ricavare con una spiegazione ragionevole che il campo elettrico è diretto lungo l'asse $y$ quando la perlina raggiunge la $y$ estrema **0,5 punti**
+
+-   Scrivere $|f|_b$ e $|f|_t$ come differenza/somma delle ampiezze di $f_1$ e $f_2$ **0,3 punti**
+
+-   Ricavare $g$ e $a_E$ **0,1 punti**
+
+-   $g \approx d\omega^2/2$ e $a_E \approx 5d\omega^2$ **0,3 punti**
+
+    -   0,1 punti per un solo risultato corretto.
+
+    -   $g \in [0.30, 0.70]\,d\omega^2$, $a_E \in [4.8, 5.2]\,d\omega^2$
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -864,7 +1301,133 @@ A temperatura ambiente la tensione di vapore saturo del dodecano è molto minore
 
 **Risposta:** sperimentale — ad es. $p_\mathrm{sat} \approx 2{,}6\,\mathrm{kPa}$ a $22\,^\circ\mathrm{C}$ (vedi la soluzione ufficiale)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**Idea principale.** Usare una bolla d'aria sigillata come manometro. Se riusciamo a intrappolare una piccola bolla d'aria in un punto del tubo, ne annotiamo la lunghezza iniziale $l_0$ a pressione atmosferica e poi riduciamo la pressione nella bolla, la lunghezza della bolla aumenta. Poiché la sezione del tubo è uniforme, la pressione della bolla è determinata dalla legge dei gas ideali (espansione isoterma): $$p_{\mathrm{bubble}} = p_{\mathrm{atm}} \cdot \frac{l_0}{l_1}.$$
+
+Se riduciamo la pressione della bolla d'aria tirando lo stantuffo della siringa, il dodecano trasmette la pressione ridotta dalla bolla d'aria, lungo il tubo, fino all'interfaccia acqua–dodecano dentro la siringa. Quando la pressione lì scende a $p_{\mathrm{sat}}$, all'interfaccia il vapore acqueo comincia a formare bolle, che crescono e si uniscono. A quel punto tirare ancora la siringa non riduce più la pressione della bolla d'aria: ogni ulteriore calo di pressione è subito compensato da altro vapore che evapora all'interfaccia. Quindi, quando la bolla d'aria smette di crescere mentre si tira la siringa, si ha $p_{\mathrm{bubble}} = p_{\mathrm{sat}}$ (più una piccola correzione idrostatica se il tubo non è disposto orizzontalmente; vedi sotto).
+
+**Perché il dodecano?** Il dodecano fa da pistone incomprimibile e non volatile fra la siringa e la bolla d'aria. Il dodecano è idrofobo, non si scioglie in acqua e ha una pressione di vapore trascurabile a temperatura ambiente (come detto nel testo). È anche più leggero dell'acqua, quindi in qualsiasi configurazione di quiete l'acqua resta sotto il dodecano.
+
+Il testo avverte che l'acqua non deve toccare la superficie interna del tubo, perché tracce d'acqua vengono adsorbite sulla parete di plastica. Quando poi la pressione nel tubo scende sotto $p_{\mathrm{sat}}$, queste tracce adsorbite bollono, formando una serie di piccole bolle distribuite lungo il tubo. Anche ognuna di queste bolle si espande durante la misura, aggiungendo volume incontrollato alla colonna di gas e falsando il rapporto fra $l_0$ e $l_1$. Riempiendo il tubo di dodecano *prima* di introdurre l'acqua, la superficie interna viene prebagnata con un liquido idrofobo che tiene l'acqua lontana dalla parete.
+
+**Progetto.** Il tubo deve contenere dodecano che lo riempie dall'estremità della siringa fino a una piccola bolla d'aria di lunghezza iniziale $l_0 \approx 15\,\mathrm{mm}$ all'estremità lontana (chiusa con lo spillo metallico). L'acqua sta nella siringa stessa, non nel tubo. La bolla d'aria non può essere troppo piccola (la lettura della lunghezza iniziale diventa imprecisa) né troppo grande: durante la misura si espande di un fattore $\approx 40$ (perché $p_{\mathrm{atm}}/p_{\mathrm{sat}} \approx 101/2.6 \approx 39$ a temperatura ambiente), quindi una bolla iniziale di $15\,\mathrm{mm}$ si espande fino a $\approx 0.6\,\mathrm{m}$, che sta comodamente in un tubo di $1.5\,\mathrm{m}$. Altre bolle d'aria eventualmente presenti nel tubo o nella siringa si espanderebbero anch'esse durante la misura, falsando il risultato o rendendo impossibile raggiungere $p_{\mathrm{sat}}$ entro la corsa completa dello stantuffo.
+
+Nota sull'orientazione: la colonna di dodecano ha densità $\approx 750\,\frac{\mathrm{kg}}{\mathrm{m}^3}$, quindi una colonna verticale di dodecano di $1.5\,\mathrm{m}$ produce una differenza di pressione idrostatica $\rho g h \approx 11\,\mathrm{kPa}$, parecchie volte maggiore della $p_{\mathrm{sat}} \approx 2.6\,\mathrm{kPa}$ da misurare. Il tubo deve quindi essere disposto orizzontalmente, altrimenti la correzione idrostatica dominerà il risultato.
+
+**Preparazione.**
+
+-   Collegare la siringa al tubo.
+
+-   Immergere l'estremità lontana del tubo nel contenitore del dodecano e tirare lo stantuffo; il dodecano riempie il tubo.
+
+-   Sollevare l'estremità lontana del tubo fuori dal dodecano e aspirare una piccola quantità d'aria, formando all'estremità lontana una bolla d'aria di lunghezza iniziale $l_0 \approx 15\,\mathrm{mm}$.
+
+-   Chiudere ermeticamente l'estremità lontana del tubo con lo spillo metallico.
+
+-   Scollegare la siringa (tenendo fermo lo stantuffo, così che non entri aria nella siringa dall'estremità aperta).
+
+-   Aspirare nella siringa una piccola quantità d'acqua ($\sim 1\,\mathrm{mL}$).
+
+-   Ricollegare la siringa al tubo (una piccola bolla d'aria nel raccordo Luer è tollerabile, ma va ridotta al minimo).
+
+A questo punto, dall'estremità della siringa a quella lontana: siringa (con acqua) — interfaccia acqua–dodecano vicino al raccordo Luer — dodecano che riempie il tubo — bolla d'aria all'estremità lontana — chiusura con lo spillo metallico.
+
+**Misura.**
+
+-   Disporre il tubo orizzontalmente per evitare qualsiasi correzione idrostatica nella colonna di dodecano.
+
+-   Misurare la lunghezza iniziale della bolla $l_0$. Annotare la pressione atmosferica $p_{\mathrm{atm}}$ e la temperatura ambiente $T_{\mathrm{room}}$ fornite dal sorvegliante.
+
+-   Tirare lentamente lo stantuffo. La bolla cresce mentre la pressione scende. Continuare finché la bolla smette di crescere (il limite in cui $p_{\mathrm{bubble}} = p_{\mathrm{sat}}$). Bloccare lo stantuffo in questa posizione.
+
+-   Misurare la lunghezza finale della bolla $l_1$.
+
+Valori tipici: $l_0 \approx 15\,\mathrm{mm}$, $l_1$ da $\approx 400\,\mathrm{mm}$ a $800\,\mathrm{mm}$ (a seconda della temperatura ambiente; a $T = 22\,^\circ\mathrm{C}$, $p_{\mathrm{sat}} \approx 2.6\,\mathrm{kPa}$ dà $l_1/l_0 \approx 101/2.6 \approx 39$, quindi $l_1 \approx 580\,\mathrm{mm}$).
+
+**Calcolo.** Dalla legge dei gas ideali a temperatura costante, $$p_{\mathrm{sat}} = p_{\mathrm{atm}} \cdot \frac{l_0}{l_1}.$$ Con $l_0 = 14.5\,\mathrm{mm}$, $l_1 = 660\,\mathrm{mm}$, $p_{\mathrm{atm}} = 101\,\mathrm{kPa}$: $$p_{\mathrm{sat}} = 101 \cdot \frac{14.5}{660} \approx 2.2\,\mathrm{kPa}.$$
+
+**Fonte dominante di errore sistematico.** Saturazione incompleta: l'acqua impiega tempo a evaporare all'interfaccia dentro la siringa, e se lo stantuffo viene tirato troppo in fretta la pressione scende temporaneamente sotto $p_{\mathrm{sat}}$ (vapore sovrasaturo). La $l_1$ misurata è allora maggiore del suo vero valore di equilibrio, e si sottostima $p_{\mathrm{sat}}$. Rimedio: tirare lentamente e attendere che la bolla si stabilizzi prima di annotare $l_1$.
+
+Una fonte secondaria è l'aria residua: dal raccordo Luer, dall'aria disciolta nel dodecano o da tracce d'acqua adsorbite sulla parete del tubo (se il prebagnamento con il dodecano è stato imperfetto). Queste si comportano come gas aggiuntivo nella bolla d'aria e riducono artificialmente la $p_{\mathrm{sat}}$ apparente. Una preparazione accurata (riempire il tubo di dodecano prima che entri l'acqua, tenere l'interfaccia acqua–dodecano dentro la siringa ed evitare aria nel raccordo Luer) la riduce al minimo.
+
+**Criteri di valutazione per metodi simili alla soluzione ufficiale, che non richiedono di conoscere la pressione parziale dell'acqua nell'aria della stanza. (8 punti in totale)**
+
+Per i metodi che richiedono di conoscere la pressione parziale dell'acqua nell'aria della stanza, vedere lo schema alternativo.
+
+*Parte (i): descrizione del procedimento e del principio (2 punti).*
+
+-   Idea principale: usare la bolla d'aria come manometro **0,5 punti**
+
+-   Riconoscere che $p_{\mathrm{bubble}} = p_{\mathrm{sat}}$ quando la bolla smette di crescere mentre si tira la siringa **0,5 punti**
+
+-   Ruolo corretto del dodecano: fa da pistone; pressione di vapore trascurabile; impedisce all'acqua di bagnare le pareti del tubo **0,6 punti**
+
+-   Applicazione della legge dei gas ideali (o di una relazione isoterma pressione–volume equivalente) per legare le lunghezze iniziale e finale della bolla alle pressioni **0,4 punti**
+
+*Parte (ii): esecuzione delle misure (4 punti).*
+
+-   Preparazione corretta del tubo: il dodecano riempie tutto il tubo, piccola bolla d'aria all'estremità lontana, acqua nella siringa **1,0 punti**
+
+-   Scelta corretta della lunghezza iniziale della bolla (circa da $10\,\mathrm{mm}$ a $20\,\mathrm{mm}$) **0,5 punti**
+
+-   Documentazione dei passaggi di preparazione con una sequenza chiara **0,5 punti**
+
+-   Tabella delle grandezze misurate $l_0$ e $l_1$ **0,8 punti**
+
+-   Annotazione della pressione atmosferica $p_{\mathrm{atm}}$ e della temperatura ambiente $T_{\mathrm{room}}$ **0,2 punti**
+
+-   Trazione lenta della siringa / attesa della stabilizzazione **0,6 punti**
+
+-   Tubo disposto orizzontalmente (o correzione applicata se verticale) **0,4 punti**
+
+*Parte (iii): determinazione di $p_{\mathrm{sat}}$ ed errore sistematico (2 punti).*
+
+-   Calcolo corretto di $p_{\mathrm{sat}}$ da $l_0$, $l_1$, $p_{\mathrm{atm}}$ **0,4 punti**
+
+-   Risultato entro un fattore 1,5 dal valore atteso per la $T_{\mathrm{room}}$ misurata **1,2 punti**
+
+-   *Altrimenti*, entro un fattore 2 dal valore atteso **0,6 punti**
+
+-   *Altrimenti*, entro un fattore 3 dal valore atteso **0,3 punti**
+
+-   Individuazione della saturazione incompleta (o di una fonte sistematica dominante comparabile) **0,4 punti**
+
+(Le tre fasce di tolleranza si escludono a vicenda: si assegna solo la fascia più alta in cui ricade il risultato.)
+
+**Criteri di valutazione (metodi che dipendono dalla conoscenza della pressione parziale dell'umidità nell'aria della stanza). (Al massimo 5,6 punti su 8 punti totali.)**
+
+In sintesi, queste soluzioni avevano un'estremità «asciutta» del tubo lungo, un po' di dodecano nel mezzo a fare da pistone, e all'altra estremità del tubo la siringa con un po' d'acqua dentro. Con il tempo l'acqua nella siringa evapora (portando la pressione parziale dell'acqua dalla pressione del vapore acqueo ambiente della stanza alla pressione di vapore saturo), spostando il pistone di dodecano verso l'estremità asciutta.
+
+Se l'estremità asciutta del tubo lungo era sigillata, servono ipotesi aggiuntive, che vanno giustificate esplicitamente.
+
+*Parte (i): descrizione del procedimento e del principio (2 punti).*
+
+-   Affermare esplicitamente che il risultato è inferiore alla vera pressione di vapore saturo dell'acqua, perché l'aria della stanza (e quindi anche l'estremità vicina della siringa dove l'acqua evapora) contiene già vapore acqueo **1,6 punti**
+
+-   Applicazione della legge dei gas ideali **0,4 punti**
+
+*Parte (ii): esecuzione delle misure e calcolo delle espressioni (massimo 3,2 punti su 4).*
+
+Per chiarezza, chiamiamo $p$ la pressione dell'aria della stanza, $x$ la lunghezza dalla fine del dodecano fino all'estremità (asciutta) del tubo e $V_{\mathrm{TOT}}$ il volume dell'intera metà del sistema che va dal dodecano al lato della siringa. Analogamente, chiamiamo $p_{\mathrm{new}}$, $x_{\mathrm{new}}$ e $V_{\mathrm{TOT,new}}$ la nuova pressione, la nuova lunghezza e il nuovo volume, dopo che la pressione del vapore acqueo ha raggiunto la saturazione dal lato della siringa.
+
+-   Scrivere $p_{\mathrm{sat}} = p\left(\frac{x}{x_{\mathrm{new}}} - 1\right)$ se l'estremità asciutta è sigillata (oppure $p_{\mathrm{sat}} = p\left(\frac{V_{\mathrm{TOT,new}}}{V_{\mathrm{TOT}}} - 1\right)$ se l'estremità asciutta è lasciata aperta) **1 punto**
+
+-   Se si afferma **esplicitamente** come/perché $p_{\mathrm{new}} \approx p + p_{\mathrm{sat}}$, perché $\frac{x}{x_{\mathrm{new}}} \gg \frac{V_{\mathrm{TOT,new}}}{V_{\mathrm{TOT}}}$ o qualcosa di simile (assegnato automaticamente se l'estremità asciutta è stata lasciata aperta) **1 punto**
+
+-   Documentazione dei passaggi di preparazione con una sequenza chiara **0,3 punti**
+
+-   Annotazione della pressione atmosferica $p_{\mathrm{atm}}$ e della temperatura ambiente $T_{\mathrm{room}}$ **0,2 punti**
+
+-   Attesa della stabilizzazione **0,3 punti**
+
+-   Tubo disposto orizzontalmente (o correzione applicata se verticale) **0,4 punti**
+
+*Parte (iii): individuazione di un errore sistematico con origine diversa dalla pressione del vapore acqueo dell'aria della stanza (massimo 0,4 punti su 2).*
+
+-   Individuazione della saturazione incompleta (o di una fonte sistematica dominante comparabile) **0,4 punti**
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Thermodynamics]], [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -987,7 +1550,75 @@ Una fune è gettata sopra una sbarra orizzontale per trazioni, posta ad altezza 
 
 **Risposta:** i) $u = v/\sin\alpha$; ii) $|\ddot x| = \dfrac{v^2}{H}\cot^3\alpha$; iii) $\alpha_0 = \arctan\sqrt[4]{v^2/(gH)}$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(1 punto)* Poniamo la sbarra nell'origine di un sistema di coordinate in cui $x$ è la distanza orizzontale dalla sbarra al peso lungo il pavimento e $H$ è l'altezza della sbarra dal pavimento. La lunghezza del tratto di fune fra la sbarra e il peso è $$L = \sqrt{x^2 + H^2}, \qquad \sin\alpha = x/L.$$
+
+**Metodo 1 (inestensibilità / proiezione delle velocità).** Poiché la fune è inestensibile, le componenti delle velocità dei suoi due estremi *lungo la direzione della fune* devono coincidere: alla velocità con cui un estremo si allontana da un punto della fune deve corrispondere la stessa velocità con cui l'altro estremo vi si avvicina. La mano di chi tira tira la fune lungo la propria direzione con velocità $v$, quindi la fune si accorcia con rapidità $v$. Il peso si muove orizzontalmente verso la sbarra con velocità $u$; la componente della sua velocità lungo la fune (che forma l'angolo $\alpha$ con la verticale, quindi l'angolo $\frac{\pi}{2}-\alpha$ con il pavimento) è $u\sin\alpha$. Uguagliando: $$u\sin\alpha = v \quad\Longrightarrow\quad \boxed{u = \frac{v}{\sin\alpha}}\,.$$
+
+**Metodo 2 (derivazione implicita).** Derivando $L^2 = x^2 + H^2$ rispetto al tempo: $$L\dot{L} = x\dot{x}.$$ Con $\dot{L} = -v$ (il tratto si accorcia con rapidità costante) e $\sin\alpha = x/L$: $$\dot{x} = -\frac{Lv}{x} = -\frac{v}{\sin\alpha},$$ $$u = |\dot{x}| = \frac{v}{\sin\alpha}.$$
+
+**Criteri di valutazione (Metodo 1).**
+
+-   Riconoscere che le componenti delle velocità degli estremi della fune lungo la direzione della fune devono coincidere (inestensibilità della fune) **0,4 punti**
+
+-   Individuare la proiezione $u\sin\alpha$ della velocità del peso lungo la fune **0,3 punti**
+
+-   Risposta finale $u = v/\sin\alpha$ **0,3 punti**
+
+**Criteri di valutazione (Metodo 2).**
+
+-   Impostare $L^2 = x^2 + H^2$ con $\dot{L} = -v$ **0,3 punti**
+
+-   Derivare correttamente ottenendo $L\dot{L} = x\dot{x}$ **0,4 punti**
+
+-   Risposta finale $u = v/\sin\alpha$ **0,3 punti**
+
+**ii)** *(1 punto)* **Metodo 1 (proseguendo da $L\dot{L} = x\dot{x}$).** Si deriva di nuovo, con $\dot{L} = -v$ costante (quindi $\ddot{L} = 0$): $$\dot{L}^2 = \dot{x}^2 + x\ddot{x},$$ $$\ddot{x} = \frac{v^2 - \dot{x}^2}{x} = \frac{v^2 - u^2}{x}.$$ Poiché $u^2 > v^2$, si ha $\ddot{x} < 0$: il peso accelera verso la sbarra. Con $u = v/\sin\alpha$ e $x = H\tan\alpha$: $$|\ddot{x}| = \frac{u^2 - v^2}{x} = \frac{v^2(1-\sin^2\alpha)/\sin^2\alpha}{H\tan\alpha},$$ $$|\ddot{x}| = \boxed{\frac{v^2}{H}\cot^3\alpha}\,.$$
+
+-   Derivare correttamente un risultato sbagliato della parte precedente **0,5 punti**.
+
+**Metodo 2 (derivazione diretta di $u = v/\sin\alpha$).** L'angolo $\alpha$ varia nel tempo mentre il peso scivola; introduciamo $\omega = -\dot{\alpha}$ (positiva mentre $\alpha$ diminuisce). La posizione del peso è $x = H\tan\alpha$, quindi la sua velocità è $$u = -\dot{x} = -\frac{H}{\cos^2\alpha}\,\dot{\alpha} = \frac{H\omega}{\cos^2\alpha}.$$ Combinando con $u = v/\sin\alpha$: $$\omega = \frac{u\cos^2\alpha}{H} = \frac{v\cos^2\alpha}{H\sin\alpha}.$$ Derivando $u = v/\sin\alpha$ rispetto al tempo: $$\dot{u} = -\frac{v\cos\alpha}{\sin^2\alpha}\,\dot{\alpha} = \frac{v\omega\cos\alpha}{\sin^2\alpha}.$$ Sostituendo $\omega$: $$|\ddot{x}| = \dot{u} = \frac{v\cos\alpha}{\sin^2\alpha}\cdot\frac{v\cos^2\alpha}{H\sin\alpha} = \boxed{\frac{v^2}{H}\cot^3\alpha}\,.$$
+
+**Criteri di valutazione (Metodo 1).**
+
+-   Derivare $L\dot{L} = x\dot{x}$ ottenendo $\ddot{x} = (v^2 - u^2)/x$ **0,5 punti**
+
+-   Sostituire $u$ e $x$ ottenendo la risposta finale $a = (v^2/H)\cot^3\alpha$ **0,5 punti**
+
+**Criteri di valutazione (Metodo 2).**
+
+-   Introdurre $\omega = -\dot{\alpha}$ come velocità angolare della direzione della fune **0,2 punti**
+
+-   Legare la velocità del peso a $\omega$: $u = H\omega/\cos^2\alpha$ **0,2 punti**
+
+-   Ricavare $\omega = v\cos^2\alpha/(H\sin\alpha)$ da $u = v/\sin\alpha$ **0,2 punti**
+
+-   Derivare $u = v/\sin\alpha$ ottenendo $\dot{u} = v\omega\cos\alpha/\sin^2\alpha$ **0,2 punti**
+
+-   Sostituire $\omega$ e ottenere la risposta finale $a = (v^2/H)\cot^3\alpha$ **0,2 punti**
+
+**iii)** *(3 punti)* Finché il peso è sul pavimento, l'unica forza orizzontale che agisce su di esso è la componente orizzontale della tensione della fune $T\sin\alpha$, diretta verso la sbarra. Seconda legge di Newton in direzione orizzontale: $$T\sin\alpha = M|\ddot{x}| = \frac{Mv^2\cos^3\alpha}{H\sin^3\alpha},$$ $$T = \frac{Mv^2\cos^3\alpha}{H\sin^4\alpha}.$$ In verticale, $T\cos\alpha + N = Mg$, dove $N$ è la forza normale del pavimento. Il peso si stacca quando $N = 0$, cioè $T\cos\alpha_0 = Mg$: $$\frac{Mv^2\cos^4\alpha_0}{H\sin^4\alpha_0} = Mg,$$ $$\tan^4\alpha_0 = \frac{v^2}{gH},$$ $$\boxed{\alpha_0 = \arctan\sqrt[4]{\frac{v^2}{gH}}}\,.$$
+
+**Criteri di valutazione.**
+
+-   Riconoscere che l'unica forza orizzontale sul peso è $T\sin\alpha$ **0,3 punti**
+
+-   Scrivere la seconda legge di Newton in orizzontale: $T\sin\alpha = M|\ddot{x}|$ **0,3 punti**
+
+-   Sostituire l'espressione di $|\ddot{x}|$ della parte (ii) **0,2 punti**
+
+-   Isolare $T$ ottenendo $T = Mv^2\cos^3\alpha/(H\sin^4\alpha)$ **0,2 punti**
+
+-   Impostare correttamente l'equilibrio delle forze verticali $T\cos\alpha + N = Mg$ **0,5 punti**
+
+-   Condizione di distacco corretta $N = 0$, cioè $T\cos\alpha_0 = Mg$ **0,5 punti**
+
+-   Passaggi algebrici fino a $\tan^4\alpha_0 = v^2/(gH)$ **0,5 punti**
+
+-   Risposta finale $\alpha_0 = \arctan\sqrt[4]{v^2/(gH)}$ **0,5 punti**
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1048,18 +1679,139 @@ Una pompa di potenza utile $P = 250\,\mathrm{W}$ è usata per annaffiare un giar
 
 **iii)** *(3 punti)* Il giardiniere pulisce gli attrezzi dirigendo il getto d'acqua sulle superfici sporche. Dove il getto colpisce la superficie la pressione supera quella atmosferica; è questa sovrapressione a rimuovere lo sporco. Per pulire meglio il giardiniere monta una lancia regolata in modalità getto stretto, così che la sezione di uscita sia $f = 15\,\%$ della sezione del tubo. Di che fattore cambia la portata volumetrica $Q$? Di che fattore cambia la sovrapressione sulla superficie sporca? Trova entrambi con un'accuratezza dell'$1\,\%$. Puoi usare metodi numerici.
 
-![[NBPhO_2026_S7_p2.png]] ![[NBPhO_2026_S7_p3.png]]
-
 **Risposta:** i) $R = \rho v D/\mu$; ii) turbolento; iii) $Q'/Q \approx 0{,}88$, sovrapressione $\times 35$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+*Soluzione di Ralf Robert Paabo e Jaan Kalda.*
+
+**i)** *(1,5 punti)* **Soluzione 1 (direttamente dalle scale di resistenza del testo).** Il testo dà la resistenza laminare per unità di area come $F_L \sim \mu v/D$ (il gradiente di velocità alla parete è dell'ordine di $v/D$). La resistenza turbolenta per unità di area è $F_T \sim \rho v^2$ (pressione dinamica trasportata dai vortici). Il rapporto adimensionale è
+
+$$R = \frac{F_T}{F_L} \sim \frac{\rho v^2}{\mu v/D} = \frac{\rho v D}{\mu}.$$
+
+Alcune soluzioni hanno cercato di aggiungere fattori numerici; questo però è un compito impossibile, perché nel caso turbolento la forza di resistenza è caotica. Quindi qualsiasi fattore numerico calcolato è inutile. Tuttavia non si tolgono punti, a meno che il fattore non sia molto grande ($> 10$). Un fattore molto grande porterebbe a imprecisioni quando si usa $R$ per stabilire il tipo di flusso.
+
+**Soluzione 2 (analisi dimensionale).** Si cerca $R = D^d\rho^r\mu^m v^u$ adimensionale. Massa, lunghezza e tempo danno tre equazioni:
+
+$$\begin{cases} r + m = 0,\\ d - 3r - m + u = 0,\\ -m - u = 0. \end{cases}$$
+
+Risolvendo: $m = -r$, $u = r$, $d = r$. Quindi $R = (Dv\rho/\mu)^r$. Sembra restare un grado di libertà, ma $\mu$ compare solo nella resistenza laminare (denominatore di $F_T/F_L$), quindi $m = -1$ e perciò $r = 1$:
+
+$$R = \frac{\rho v D}{\mu}.$$
+
+**Criteri di valutazione (Soluzione 1).**
+
+-   $R = \frac{F_T}{F_L} \sim \frac{\rho v^2}{\mu\, du/dr}$ **0,5 punti**
+-   $du/dr \sim v/D$ **0,5 punti**
+-   $R = \rho v D/\mu$ **0,5 punti**
+-   Include un fattore numerico $> 10$ **$-0{,}2$ punti**
+
+**Criteri di valutazione (Soluzione 2).**
+
+-   Impostare $R = D^d\rho^r\mu^m v^u$ come grandezza adimensionale **0,3 punti**
+-   Sistema di equazioni corretto dalle dimensioni di massa, lunghezza e tempo **0,5 punti**
+-   Risolvere il sistema ottenendo $R = (Dv\rho/\mu)^r$ **0,4 punti**
+-   Fissare correttamente $r = 1$ notando che $\mu$ compare con esponente $-1$ (o richiamando la forma standard del numero di Reynolds) **0,3 punti**
+
+**ii)** *(0,5 punti)* Il tubo ha sezione $\pi d^2/4$, quindi per continuità la velocità media del flusso è
+
+$$v = \frac{Q}{\pi d^2/4} = \frac{4Q}{\pi d^2} \approx 3.1\,\frac{\mathrm{m}}{\mathrm{s}}.$$
+
+Il numero di Reynolds è allora
+
+$$R = \frac{\rho v d}{\mu} = \frac{4\rho Q}{\pi d \mu} \approx 37000.$$
+
+Poiché $37000 \gg 2500$, il flusso è *turbolento*.
+
+**Criteri di valutazione.**
+
+-   Calcolo della velocità media $v$ da $Q$ tramite la continuità **0,2 punti**
+-   Valutazione corretta $R \approx 37000$ **0,2 punti**
+-   Conclusione che il flusso è turbolento in base al confronto numerico $R \gg 2500$ **0,1 punti**
+
+**iii)** *(3 punti)* La potenza $P$ della pompa va in tre «serbatoi»: energia potenziale gravitazionale dell'acqua sollevata, lavoro contro la resistenza nel tubo ed energia cinetica del getto in uscita. Per unità di volume questi sono $\rho g h$, $\Delta p_{\mathrm{drag}}$ e $\rho v_{\mathrm{exit}}^2/2$. Il bilancio di potenza è quindi
+
+$$P = Q\left(\rho g h + \Delta p_{\mathrm{drag}} + \tfrac12 \rho v_{\mathrm{exit}}^2\right).$$
+
+Poiché il flusso è turbolento (parte ii), la resistenza scala come $v^2$: $\Delta p_{\mathrm{drag}} = k v^2$, dove $k$ è una costante per questo tubo.
+
+**Taratura (senza lancia).** Senza lancia $v_{\mathrm{exit}} = v_0$ (la velocità di uscita dal tubo della parte ii, $v_0 \approx 3.14\,\frac{\mathrm{m}}{\mathrm{s}}$). Allora
+
+$$P = Q\left(\rho g h + k v_0^2 + \tfrac12 \rho v_0^2\right).$$
+
+Numericamente:
+
+$$\rho g h = 1.96 \times 10^5\,\mathrm{Pa}, \quad \tfrac12 \rho v_0^2 = 4.93 \times 10^3\,\mathrm{Pa},$$
+
+$$P/Q - \rho g h - \tfrac12 \rho v_0^2 = k v_0^2 \approx 3.99 \times 10^5\,\mathrm{Pa},$$
+
+$$k = \frac{3.99 \times 10^5\,\mathrm{Pa}}{v_0^2} \approx 4.04 \times 10^4\,\frac{\mathrm{Pa \cdot s^2}}{\mathrm{m^2}}.$$
+
+**Con la lancia.** L'area di uscita è $f$ volte l'area del tubo; per la continuità della massa, $v'_{\mathrm{exit}} = v'/f$, dove $v'$ è la (nuova) velocità del flusso nel tubo. Sostituendo nel bilancio di potenza:
+
+$$P = \frac{\pi d^2}{4} v' \left(\rho g h + k v'^2 + \frac{\rho v'^2}{2 f^2}\right).$$
+
+È un'equazione di terzo grado in $v'$.
+
+**Forma adimensionale.** Introduciamo $x = v'/v_0$. Ciascuno dei tre serbatoi, nel caso senza ostruzione, contribuisce con una frazione della potenza totale:
+
+$$a = \frac{\rho g h}{\rho g h + k v_0^2 + \frac12 \rho v_0^2}, \qquad b = \frac{k v_0^2}{\rho g h + k v_0^2 + \frac12 \rho v_0^2}$$
+
+e $c = 1 - a - b$. Numericamente: $a \approx 0.327$, $b \approx 0.665$, $c \approx 0.0082$. Il bilancio di potenza diventa
+
+$$x\left[a + \left(b + \frac{c}{f^2}\right) x^2\right] = 1.$$
+
+Con $f = 0.15$, $c/f^2 \approx 0.364$, quindi $b + c/f^2 \approx 1.029$:
+
+$$x^3 + 0.318\,x = 0.972 \Rightarrow x = (0.972 - 0.318\,x)^{1/3}.$$
+
+**Iterazione.** Partendo da $x_0 = 1$ nel membro di destra:
+
+$$x_1 = (0.972 - 0.318)^{1/3} = 0.868,$$
+$$x_2 = (0.972 - 0.276)^{1/3} = 0.886,$$
+$$x_3 = (0.972 - 0.282)^{1/3} = 0.884,$$
+$$x_4 = (0.972 - 0.281)^{1/3} = 0.884.$$
+
+Convergenza: $x \approx 0.884$.
+
+**Risultati.**
+
+$$Q'/Q = v'/v_0 = x \approx \boxed{0.88}, \quad \text{quindi} \quad Q' \approx 22.1\,\frac{\mathrm{L}}{\mathrm{min}}.$$
+
+La velocità di uscita è $v'_{\mathrm{exit}} = v'/f = x v_0/f$, e la sovrapressione sulla superficie sporca scala come $\rho v_{\mathrm{exit}}^2/2$:
+
+$$\frac{p'_{\mathrm{excess}}}{p_{\mathrm{excess}}} = \frac{v'^2_{\mathrm{exit}}}{v_0^2} = \frac{x^2}{f^2} = \frac{0.884^2}{0.15^2} \approx \boxed{35}.$$
+
+**Criteri di valutazione.**
+
+-   Bilancio di potenza: termine gravitazionale $\rho g h$ **0,2 punti**
+-   Bilancio di potenza: termine di resistenza $\Delta p_{\mathrm{drag}}$ **0,2 punti**
+-   Bilancio di potenza: termine di energia cinetica in uscita $\rho v_{\mathrm{exit}}^2/2$ **0,2 punti**
+-   Individuare $\Delta p_{\mathrm{drag}} = k v^2$ dalla legge di scala del regime turbolento **0,3 punti**
+-   Tarare $k$ dal caso senza ostruzione: $k \approx 4 \times 10^4\,\frac{\mathrm{Pa \cdot s^2}}{\mathrm{m^2}}$ **0,3 punti**
+-   Continuità della massa che dà $Q_m = Q'_m$ **0,3 punti**
+-   $v'_{\mathrm{exit}} = v'/f$ **0,2 punti**
+-   Bilancio di potenza aggiornato con il termine di energia cinetica amplificato di $1/f^2$ **0,5 punti**
+-   Rapporto delle portate volumetriche $Q'/Q \approx 0.88$ entro la tolleranza ($\pm 0.02$) **0,4 punti**
+-   Formula del rapporto delle sovrapressioni $(v'_{\mathrm{exit}}/v_0)^2$ **0,2 punti**
+-   Rapporto delle sovrapressioni $\approx 35$ entro la tolleranza ($\pm 1$) **0,2 punti**
+-   Se l'accuratezza è $> 1\,\%$ **$-0{,}1$ punti**
+
+Pagine originali della soluzione ufficiale (in inglese):
+
+![[NBPhO_2026_S7_p1.png]]
+
+![[NBPhO_2026_S7_p2.png]]
+
+![[NBPhO_2026_S7_p3.png]]
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo tradotto dalle pagine del PDF ufficiale.*
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Dimensional Analysis (metodo)|Dimensional Analysis]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe-Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_problems_eng.pdf#page=2) · [Soluzione ufficiale (PDF)](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf)
-![[NBPhO_2026_S7_p1.png]]
 
 
 
@@ -1174,11 +1926,77 @@ Un caccia sorvola un osservatore a terra lungo una retta orizzontale a velocità
 
 **iii)** *(3 punti)* Trova la distanza minima $d$ sapendo che $c = 340\,\mathrm{m\cdot s^{-1}}$.
 
-![[NBPhO_2026_S8_fig1.png]] ![[NBPhO_2026_S8_fig2.png]]
-
 **Risposta:** ii) $M = 1{,}5$; iii) $d = \dfrac{\tau c}{1-\sqrt{1-M^{-2}}} \approx 1{,}5\,\mathrm{km}$
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(2 punti)* Lo spettrogramma mostra quattro caratteristiche qualitative.
+
+*(a) Silenzio prima di $t_0$.* Poiché il suono si propaga con velocità finita, serve un certo tempo per sentirlo (questa caratteristica varrebbe anche per un aereo non supersonico).
+
+*(b) Picco a banda larga in $t_0$.* Un intero intervallo di emissioni passate raggiunge l'osservatore nello stesso istante, formando un fronte d'onda d'urto, il «boom», che il sensore registra come un picco di pressione breve e intenso e che rappresenta la sovrapposizione di un'ampia gamma di frequenze.
+
+*(c) Due toni simultanei per $t > t_0$.* Per ogni istante di ricezione $t > t_0$ (poniamo $t = 0$) contribuiscono due eventi di emissione passati distinti, 1 e 2. Supponiamo che il suono dell'evento 1, emesso all'istante $-t_1$ dalla distanza $L_1$, ci raggiunga ora. Poiché il jet è supersonico, esiste una seconda emissione, l'evento 2, a un istante successivo $-t_2$, alla distanza $L_2$ da noi e separata dall'evento 1 dalla distanza $L_0$ lungo la traiettoria, tale che $$\frac{L_0}{v} = \frac{L_1 - L_2}{c},$$ cioè il tempo che il jet impiega per andare da 1 a 2 è uguale al ritardo del suono $(L_1 - L_2)/c$. Entrambi gli arrivi subiscono uno spostamento Doppler, ma in misura diversa: il suono che arriva da dietro (evento 1, jet lontano a monte che si avvicina all'osservatore) è spostato verso l'alto (cresta superiore), mentre il suono che arriva da davanti (evento 2, jet che si allontana dopo il punto di massimo avvicinamento) è spostato verso il basso (cresta inferiore).
+
+*(d) Le creste decrescono nel tempo.* Entrambe le creste divergono al boom (il picco a banda larga in $t_0$) e poi decrescono in modo monotono, tendendo a valori asintotici finiti per $t \to \infty$.
+
+![[NBPhO_2026_S8_fig1.png]]
+
+**Criteri di valutazione.**
+
+-   Silenzio prima di $t_0$, spiegato con il fatto che il suono non ha ancora raggiunto il ricevitore **0,2 punti**
+
+-   Boom sonico in $t_0$, spiegato come il fronte d'onda d'urto che produce un breve picco di pressione a banda larga **0,5 punti**
+
+-   Associare le variazioni di frequenza all'effetto Doppler **0,2 punti**
+
+-   Spiegazione dei due toni simultanei per $t > t_0$, con due eventi di emissione che raggiungono l'osservatore nello stesso istante **0,6 punti**
+
+-   Spiegazione delle creste che divergono al boom e tendono asintoticamente a valori finiti per $t \to \infty$ **0,5 punti**
+
+**ii)** *(3 punti)* Per $t \to \infty$ la velocità del jet diventa quasi allineata con la linea di vista, quindi la velocità radiale (componente lungo la retta sorgente–osservatore) tende a $\pm v$. La formula classica dell'effetto Doppler per una sorgente che si muove radialmente con velocità $v_r$ rispetto a un osservatore fermo è $$f = \frac{f_0}{|1 \pm v_r/c|},$$ con il segno $-$ per una sorgente che si avvicina ($v_r > 0$, sorgente che si muove verso l'osservatore) e $+$ per una sorgente che si allontana. Applicandola ai due limiti asintotici con $|v_r| \to v$: $$f_2 = \frac{f_0}{M-1} \qquad \text{(cresta superiore, in avvicinamento),}$$ $$f_1 = \frac{f_0}{M+1} \qquad \text{(cresta inferiore, in allontanamento).}$$ Combinando: $\frac{1}{f_1} - \frac{1}{f_2} = \frac{2}{f_0}$ e $\frac{1}{f_1} + \frac{1}{f_2} = \frac{2M}{f_0}$, quindi $$f_0 = \frac{2f_1f_2}{f_2 - f_1}, \qquad M = \frac{f_2 + f_1}{f_2 - f_1}.$$ Leggendo dallo spettrogramma: $f_1 \approx 320\,\mathrm{Hz}$ e $f_2 \approx 1600\,\mathrm{Hz}$. Quindi $$f_0 = \frac{2 \cdot 320 \cdot 1600}{1280} = 800\,\mathrm{Hz},$$ $$M = \frac{1920}{1280} = 1.5.$$
+
+**Criteri di valutazione.**
+
+-   Riconoscere che la velocità radiale tende a $\pm v$ nei limiti asintotici **0,5 punti**
+
+-   Formula Doppler corretta $f = f_0/|1 \pm v_r/c|$ **0,5 punti**
+
+-   Valore asintotico della cresta superiore $f_2 = f_0/(M-1)$ **0,2 punti**
+
+-   Valore asintotico della cresta inferiore $f_1 = f_0/(M+1)$ **0,2 punti**
+
+-   Lettura dallo spettrogramma di $f_1 \in [310, 350]\,\mathrm{Hz}$ e $f_2 \in [1500, 1700]\,\mathrm{Hz}$ (0,2 punti ciascuno) **0,4 punti**
+
+-   Forma simbolica corretta $M = (f_2 + f_1)/(f_2 - f_1)$ **0,8 punti**
+
+-   Risposta numerica $M \in [1.35, 1.65]$ **0,4 punti**
+
+**iii)** *(3 punti)* Il segnale di massimo avvicinamento è il suono emesso quando la velocità radiale del jet è nulla (jet esattamente sopra $B$). In quell'emissione $v_r = 0$, quindi la frequenza ricevuta è uguale a $f_0$. Dalle relazioni asintotiche della parte (ii) si ha $$f_0 = \frac{2f_1f_2}{f_2 - f_1} = \frac{2 \cdot 320 \cdot 1600}{1280} = 800\,\mathrm{Hz}.$$ L'osservatore sente questa frequenza sulla cresta *inferiore* (il ramo in allontanamento attraversa $f_0$ quando il jet passa sopra la testa). Si legge $t_1$ dallo spettrogramma come l'istante in cui la cresta inferiore attraversa $f_0 = 800\,\mathrm{Hz}$.
+
+Poniamo $t = 0$ nell'istante in cui il jet emette il suono che l'osservatore sentirà come boom; chiamiamo $A$ questa posizione. Sia $J$ la posizione del jet quando l'osservatore sente il boom e $O$ l'osservatore. Allora $$|AJ| = vt, \qquad |AO| = ct,$$ e la condizione di tangenza del boom fissa $\angle AOJ = \pi/2$ (il fronte d'onda emesso in $A$ sfiora appena l'osservatore). In particolare $\sin(\angle AJO) = |AO|/|AJ| = 1/M$, il che identifica $\angle AJO$ con l'angolo di Mach $\alpha$.
+
+![[NBPhO_2026_S8_fig2.png]]
+
+Sia $B$ il piede della perpendicolare condotta da $O$ alla traiettoria $AJ$, così che $|OB| = d$ (distanza di massimo avvicinamento). I triangoli rettangoli $\triangle JOA$ e $\triangle OBA$ sono simili (entrambi rettangoli, con l'angolo in $A$ in comune). Da questa similitudine: $$|BA| = \frac{|OA|^2}{|JA|} = \frac{ct}{M},$$ $$d = \frac{|OA| \cdot |JO|}{|JA|} = \frac{ct\sqrt{M^2 - 1}}{M}.$$ L'osservatore sente il boom all'istante $t$ e il segnale di massimo avvicinamento all'istante $|BA|/v + d/c$. Il ritardo è $$\tau = \frac{|BA|}{v} + \frac{d}{c} - t,$$ $$\tau = \frac{t}{M^2} + \frac{t\sqrt{M^2 - 1}}{M} - t.$$ Eliminando $t$ tramite $t = dM/(c\sqrt{M^2 - 1})$ e semplificando: $$\tau c = d\left(1 - \sqrt{1 - M^{-2}}\right),$$ $$\boxed{d = \frac{\tau c}{1 - \sqrt{1 - M^{-2}}}}\,.$$ Leggendo dallo spettrogramma: $t_0 \approx 3.3\,\mathrm{s}$ (inizio del boom) e $t_1 \approx 4.4\,\mathrm{s}$ (la cresta inferiore attraversa $800\,\mathrm{Hz}$), quindi $\tau \approx 1.1\,\mathrm{s}$. Con $M = 1.5$: $$1 - \sqrt{1 - 1/2.25} = 1 - \sqrt{0.5556} \approx 0.255,$$ $$d = \frac{340 \cdot 1.1}{0.255} \approx 1.5\,\mathrm{km}.$$
+
+**Criteri di valutazione.**
+
+-   Calcolare $f_0 = 2f_1f_2/(f_2 - f_1)$ con $f_0 \in [720, 910]\,\mathrm{Hz}$ usando gli asintoti della parte (ii) **0,4 punti**
+
+-   Usare il cono di Mach e la condizione corrispondente $\sin\alpha = 1/M$ **0,4 punti**
+
+-   Riconoscere che nel punto di massimo avvicinamento $f = f_0$ (nessuno spostamento Doppler) **0,3 punti**
+
+-   Esprimere in funzione di $d$ il tempo $t_0$ fra l'emissione (evento A) e la ricezione del boom sonico **0,5 punti**
+
+-   Esprimere in funzione di $d$ il tempo $t_1$ fra l'evento A e la ricezione dell'onda emessa in B **1,0 punti**
+
+-   Lettura di $t_0, t_1$ dallo spettrogramma e calcolo di $\tau \in [0.85, 1.15]\,\mathrm{s}$ **0,2 punti**
+
+-   Risposta numerica, se l'impostazione è corretta, $d \in [1.0, 1.7]\,\mathrm{km}$ **0,2 punti**
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1337,7 +2155,107 @@ Qui sotto è riportato il diagramma temperatura–entropia della CO$_2$ con le i
 
 **Risposta:** ii) $x_a \approx 0{,}40$, $x_b \approx 0{,}25$; iii) condensa se $L/(c_pT) > 1$ — sì per l'acqua ($\approx 3{,}0$)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(1,5 punti)* Alla pressione atmosferica $p_{\mathrm{atm}} = 1.0 \times 10^5\,\mathrm{Pa}$, che è inferiore alla pressione del punto triplo $p_t = 5.18 \times 10^5\,\mathrm{Pa}$, la CO$_2$ liquida non può esistere. Il getto in uscita è quindi o vapore puro, o solido puro, o una miscela solido–vapore. Il solido puro è impossibile: un solido rigido (incomprimibile) non può espandersi né accelerare attraverso un ugello convergente–divergente. Quindi in uscita si ha o vapore puro o una miscela solido–vapore; nel secondo caso la temperatura deve essere la temperatura di sublimazione a 1 atm, $T_{\mathrm{sub}} \approx 195\,\mathrm{K}$ ($\approx -78\,^{\circ}\mathrm{C}$).
+
+Seguendo l'isoentropica dallo stato iniziale fino a $p = 1$ bar sul diagramma $T$–$s$ (fornito): in entrambi gli scenari (a) e (b) la traiettoria attraversa la curva di saturazione ed entra nella regione bifase. Quindi in entrambi i casi il getto è una miscela solido–vapore a $T \approx 195\,\mathrm{K}$.
+
+**Criteri di valutazione.**
+
+-   Riconoscere che il liquido è impossibile per $p_{\mathrm{atm}} < p_t$, quindi il getto è solido, vapore o una miscela **0,5 punti**
+
+-   Escludere il solido puro (non può espandersi adiabaticamente attraverso l'ugello) **0,2 punti**
+
+-   In caso di coesistenza solido–vapore, individuare $T = T_{\mathrm{sub}}(1\,\mathrm{atm}) \approx 195\,\mathrm{K}$ ($\approx -78\,^{\circ}\mathrm{C}$), entro $\pm 10\,\mathrm{K}$ **0,3 punti**
+
+-   Seguire l'isoentropica sul diagramma $T$–$s$ e concludere che il getto è nella regione bifase per uno scenario **0,3 punti**
+
+-   Bifase per entrambi gli scenari **0,2 punti**
+
+**ii)** *(3,5 punti)* L'espansione attraverso l'ugello è reversibile e adiabatica, quindi è *isoentropica*: l'entropia per unità di massa $s$ si conserva fra l'ingresso e l'uscita. Sul diagramma $T$–$s$ la traiettoria è quindi verticale ($s$ costante) finché non attraversa una curva di transizione di fase o un'isobara scelta.
+
+La pressione di uscita è $p_{\mathrm{atm}} = 1$ bar, molto inferiore alla pressione del punto triplo $p_t = 5.18$ bar. Dalla parte (i), lo stato in uscita è nella regione bifase (solido + vapore) a $T_{\mathrm{sub}}(1\,\mathrm{bar}) \approx 195\,\mathrm{K}$ ($-78\,^{\circ}\mathrm{C}$).
+
+**Regola della leva.** Nella regione bifase a $p$, $T$ fissati, l'entropia totale per unità di massa di una miscela con frazione in massa $x$ di solido (e $1-x$ di vapore) è $$s_{\mathrm{end}} = x\,s_{\mathrm{sol}} + (1-x)\,s_{\mathrm{vap}},$$ $$x = \frac{s_{\mathrm{vap}} - s_{\mathrm{end}}}{s_{\mathrm{vap}} - s_{\mathrm{sol}}},$$ dove $s_{\mathrm{sol}}$ e $s_{\mathrm{vap}}$ sono le entropie del solido puro e del vapore puro ai confini della regione bifase a $p = 1$ bar.
+
+**Lettura delle entropie dal diagramma $T$–$s$.** A $p = 1$ bar (isobara di sublimazione a $T \approx -78\,^{\circ}\mathrm{C}$) i confini sono $$s_{\mathrm{sol}} \approx 400(50)\,\frac{\mathrm{J}}{\mathrm{kg\cdot K}}, \qquad s_{\mathrm{vap}} \approx 3250(50)\,\frac{\mathrm{J}}{\mathrm{kg\cdot K}}.$$
+
+Le entropie iniziali dei due scenari si leggono a $T_0 = 298$ K ($25\,^{\circ}\mathrm{C}$) sulla campana di saturazione:
+
+-   Scenario (a), liquido saturo a $T_0$: $s_a \approx 2100(50)\,\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$.
+
+-   Scenario (b), vapore saturo a $T_0$: $s_b \approx 2550(50)\,\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$.
+
+**Frazioni in massa.** Applicando la regola della leva a ciascuno:
+
+$$x_a = \frac{3250 - 2100}{3250 - 400} = \frac{1150}{2850} \approx 0.40,$$
+
+$$x_b = \frac{3250 - 2550}{3250 - 400} = \frac{700}{2850} \approx 0.25.$$
+
+Quindi l'estintore alimentato a liquido (a) produce un getto che in massa è per $\sim$40 % ghiaccio secco (e per il 60 % vapore), mentre l'estintore alimentato a vapore (b) produce un getto con solo il $\sim$25 % di ghiaccio secco. Lo scenario a liquido dà circa 1,6 volte più CO$_2$ solida per unità di massa erogata: per questo gli estintori sono progettati per prelevare il liquido.
+
+**Criteri di valutazione.**
+
+-   Riconoscere che «adiabatica reversibile» significa isoentropica ($s = \mathrm{const}$), quindi il punto finale si trova scendendo in verticale sul diagramma $T$–$s$ **0,6 punti**
+
+-   Ricavare la regola della leva per la frazione in massa $x$ nella regione bifase: $x = (s_{\mathrm{vap}} - s_{\mathrm{end}})/(s_{\mathrm{vap}} - s_{\mathrm{sol}})$ **0,7 punti**
+
+-   Lettura dell'entropia iniziale $s_a$ sulla curva del liquido saturo a $T_0 = 298$ K (scenario a) **0,5 punti**
+
+-   Lettura dell'entropia iniziale $s_b$ sulla curva del vapore saturo a $T_0$ (scenario b) **0,5 punti**
+
+-   Lettura di $s_{\mathrm{sol}}$ sul confine del solido a 1 bar **0,3 punti**
+
+-   Lettura di $s_{\mathrm{vap}}$ sul confine del vapore a 1 bar **0,3 punti**
+
+-   Calcolo di $x_a \approx 0.40 \pm 0.05$ per lo scenario (a) **0,3 punti**
+
+-   Calcolo di $x_b \approx 0.25 \pm 0.05$ per lo scenario (b) **0,3 punti**
+
+**iii)** *(3 punti)* Consideriamo un'espansione isoentropica (adiabatica reversibile) infinitesima del vapore saturo a partire da $(T, p_{\mathrm{sat}}(T))$. In questo punto si incontrano due traiettorie: la curva di saturazione $p_{\mathrm{sat}}(T)$ e l'adiabatica (a entropia costante). L'espansione segue l'adiabatica. Se l'adiabatica cade *sotto* la curva di saturazione nel piano $T$–$p$ (cioè il vapore si raffredda più lentamente di quanto la temperatura di saturazione diminuisca con la pressione), una frazione finita del vapore condensa in goccioline. Altrimenti l'espansione resta nella regione del vapore puro.
+
+**Pendenza della curva di saturazione (Clausius–Clapeyron).** Il vapore saturo sopra un liquido ha densità numerica $n_{\mathrm{vap}}$ in equilibrio termico con il liquido. Per la distribuzione di Boltzmann, la probabilità che una molecola occupi lo stato di vapore (energia $\ell$ per molecola sopra il liquido) rispetto allo stato liquido è $$\frac{n_{\mathrm{vap}}}{n_{\mathrm{liq}}} \propto \exp\!\left(-\frac{\ell}{k_B T}\right).$$ Considerando $n_{\mathrm{liq}}$ indipendente da $T$ e usando $p_{\mathrm{sat}} = n_{\mathrm{vap}} k_B T \approx (\mathrm{const})\cdot T\cdot\exp(-\ell/k_B T)$, la dipendenza dominante dalla temperatura è esponenziale. Per unità di massa, $\ell/k_B = L/R_s$, dove $R_s$ è la costante specifica dei gas del vapore. Derivando $\ln p_{\mathrm{sat}}$: $$\frac{1}{p_{\mathrm{sat}}}\frac{\mathrm{d}p_{\mathrm{sat}}}{\mathrm{d}T} = \frac{L}{R_s T^2}.$$ In modo equivalente, $$\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}} = \frac{R_s T^2}{pL}.$$
+
+**Pendenza dell'adiabatica.** Per l'adiabatica del gas ideale $T p^{(1-\gamma)/\gamma} = \mathrm{const}$, con $R_s = c_p - c_v$ e $\gamma = c_p/c_v$: $$\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} = \frac{R_s T}{c_p p}.$$
+
+**Condizione di condensazione.** Il vapore condensa nell'espansione se e solo se lungo l'adiabatica si raffredda meno che lungo la curva di saturazione, cioè $\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} < \left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}}$: $$\frac{R_s T}{c_p p} < \frac{R_s T^2}{pL},$$ $$\boxed{L > c_p T}.$$
+
+*Nota (fonte): nel PDF la frase intermedia dice che il vapore «si raffredda meno» della curva di saturazione, con $\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} < \left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}}$; il verso corretto è l'opposto (si raffredda di più, $\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} > \left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}}$). Il risultato finale $L > c_p T$ è corretto.*
+
+**Verifica numerica (acqua a $T = 373$ K).** $L = 2260\,\frac{\mathrm{kJ}}{\mathrm{kg}}$, $c_p = 2.0\,\frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$: $$\frac{L}{c_p T} = \frac{2260}{2.0 \cdot 373} \approx 3.0 > 1.$$
+
+Quindi il vapore acqueo condensa davvero nell'espansione isoentropica. È proprio per questo che il vapore di un bollitore appare come un pennacchio bianco visibile di goccioline fini, e non come vapore acqueo puro invisibile.
+
+**iv)** *(? punti)* Consideriamo un'espansione isoentropica (adiabatica reversibile) infinitesima del vapore saturo a partire da $(T, p_{\mathrm{sat}}(T))$. In questo punto si incontrano due traiettorie: la curva di saturazione $p_{\mathrm{sat}}(T)$ e l'adiabatica (a entropia costante). L'espansione segue l'adiabatica. Se l'adiabatica cade *sotto* la curva di saturazione nel piano $T$–$p$ (cioè il vapore si raffredda più lentamente di quanto la temperatura di saturazione diminuisca con la pressione), una frazione finita del vapore condensa in goccioline. Altrimenti l'espansione resta nella regione del vapore puro.
+
+**Pendenza della curva di saturazione (Clausius–Clapeyron).** Il vapore saturo sopra un liquido ha densità numerica $n_{\mathrm{vap}}$ in equilibrio termico con il liquido. Per la distribuzione di Boltzmann, la probabilità che una molecola occupi lo stato di vapore (energia $\ell$ per molecola sopra il liquido) rispetto allo stato liquido è $$\frac{n_{\mathrm{vap}}}{n_{\mathrm{liq}}} \propto \exp\!\left(-\frac{\ell}{k_B T}\right).$$ Considerando $n_{\mathrm{liq}}$ indipendente da $T$ e usando $p_{\mathrm{sat}} = n_{\mathrm{vap}} k_B T \approx (\mathrm{const})\cdot T\cdot\exp(-\ell/k_B T)$, la dipendenza dominante dalla temperatura è esponenziale. Per unità di massa, $\ell/k_B = L/R_s$, dove $R_s$ è la costante specifica dei gas del vapore. Derivando $\ln p_{\mathrm{sat}}$: $$\frac{1}{p_{\mathrm{sat}}}\frac{\mathrm{d}p_{\mathrm{sat}}}{\mathrm{d}T} = \frac{L}{R_s T^2}.$$ In modo equivalente, $$\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}} = \frac{R_s T^2}{pL}.$$
+
+**Pendenza dell'adiabatica.** Per l'adiabatica del gas ideale $T p^{(1-\gamma)/\gamma} = \mathrm{const}$, con $R_s = c_p - c_v$ e $\gamma = c_p/c_v$: $$\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} = \frac{R_s T}{c_p p}.$$
+
+**Condizione di condensazione.** Il vapore condensa nell'espansione se e solo se lungo l'adiabatica si raffredda meno che lungo la curva di saturazione, cioè $\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} < \left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}}$: $$\frac{R_s T}{c_p p} < \frac{R_s T^2}{pL},$$ $$\boxed{L > c_p T}.$$
+
+*Nota (fonte): nel PDF la frase intermedia dice che il vapore «si raffredda meno» della curva di saturazione, con $\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} < \left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}}$; il verso corretto è l'opposto (si raffredda di più, $\left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{adiab}} > \left.\frac{\mathrm{d}T}{\mathrm{d}p}\right|_{\mathrm{sat}}$). Il risultato finale $L > c_p T$ è corretto.*
+
+**Verifica numerica (acqua a $T = 373$ K).** $L = 2260\,\frac{\mathrm{kJ}}{\mathrm{kg}}$, $c_p = 2.0\,\frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$: $$\frac{L}{c_p T} = \frac{2260}{2.0 \cdot 373} \approx 3.0 > 1.$$
+
+Quindi il vapore acqueo condensa davvero nell'espansione isoentropica. È proprio per questo che il vapore di un bollitore appare come un pennacchio bianco visibile di goccioline fini, e non come vapore acqueo puro invisibile.
+
+**Criteri di valutazione.**
+
+-   Impostare il confronto: la condensazione avviene se e solo se l'adiabatica sta sotto la curva di saturazione nel piano $T$–$p$ **0,5 punti**
+
+-   Ricavare la pendenza della curva di saturazione tramite Boltzmann: $n_{\mathrm{vap}}/n_{\mathrm{liq}} \propto \exp(-\ell/k_B T)$ (chi conosce e usa l'equazione di Clausius–Clapeyron non deve ricavarla) **0,6 punti**
+
+-   Ottenere la forma di Clausius–Clapeyron $\frac{\mathrm{d}p_{\mathrm{sat}}}{\mathrm{d}T} = pL/(R_s T^2)$ **0,6 punti**
+
+-   Pendenza dell'adiabatica $\frac{\mathrm{d}T}{\mathrm{d}p} = R_s T/(c_p p)$ dalla relazione adiabatica del gas ideale **0,4 punti**
+
+-   Confrontare le pendenze per ottenere la condizione $L > c_p T$ **0,6 punti**
+
+-   Verifica numerica per l'acqua che dà $L/(c_p T) \approx 3 > 1$, quindi condensazione **0,3 punti**
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/). Il blocco «iv) (? punti)», che ripete la parte iii), è così nel PDF ufficiale.*
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Thermodynamic Cycle Analysis (metodo)|Thermodynamic Cycle Analysis]]
@@ -1536,7 +2454,149 @@ Una sfera magnetizzata uniformemente produce all'esterno lo stesso campo di un d
 
 **Risposta:** sperimentale — ad es. $|B_E| \approx 51\,\mu\mathrm{T}$, $\chi \sim 10^{-4}$ (vedi la soluzione ufficiale)
 
-**Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.
+**Soluzione:**
+
+**i)** *(2 punti)* Il procedimento ha due fasi: (1) individuare l'asse magnetico sulla superficie della sfera e (2) stabilire quale estremo è N (il campo esce) e quale è S (il campo entra).
+
+**Fase 1: individuare l'asse.** Si pone la sfera magnetica sul disco di ferro piatto. Il magnete polarizza il ferro sottostante, creando un dipolo immagine attrattivo. L'energia di interazione è minima quando l'asse del dipolo del magnete è perpendicolare alla superficie del ferro (così che i due dipoli sono allineati testa-coda). La sfera quindi rotola finché il suo asse non punta dritto verso il disco. Con un pennarello indelebile si segna un punto nel punto più alto della sfera (dove l'asse esce dall'emisfero superiore). Poi si capovolge con cura la sfera, la si rimette sul disco e si segna un secondo punto nel nuovo punto più alto. I due punti sono diametralmente opposti e stanno sull'asse del dipolo.
+
+Per la piena precisione della marcatura, il punto va segnato entro $\sim$1 mm dal punto più alto della sfera; su una sfera di 10 mm ciò corrisponde a un allineamento angolare migliore di $\sim 10^\circ$.
+
+**Fase 2: stabilire quale punto è N.** Alla latitudine di Tallinn il campo geomagnetico $\vec{B}_E$ punta verso il basso, dentro il terreno (il momento di dipolo della Terra punta verso sud, come detto nel testo, quindi le sue linee di campo rientrano nel terreno nell'emisfero settentrionale). Un magnete libero si orienta da solo con $\vec{\mu}_\mathrm{magnet} \parallel \vec{B}_E$. Si pone la sfera sulla tavoletta di legno piatta (ben lontano da oggetti di ferro). Il momento torcente geomagnetico fa ruotare la sfera finché il suo momento di dipolo $\vec{\mu}$ non si allinea con $\vec{B}_E$, puntando prevalentemente verso il basso. La sfera non rotola via: è lo stesso $\vec{B}_E$ a tenerla nell'orientazione allineata, perché una volta che $\vec{\mu} \parallel \vec{B}_E$ il momento torcente si annulla.
+
+Il polo N (dove $\vec{B}$ esce, testa di $\vec{\mu}$) è allora nella parte inferiore della sfera, e il polo S in alto. Si ripassa il punto rivolto verso l'alto con una croce ($\times$): è il polo S, dove $\vec{B}$ entra. Si lascia il punto rivolto verso il basso come punto: è il polo N, dove $\vec{B}$ esce.
+
+**Criteri di valutazione.**
+
+Metodo:
+
+-   Capire che il magnete rotola in modo che il suo asse sia perpendicolare al disco di ferro **0,5 punti**
+
+-   Riconoscere che a Tallinn il campo geomagnetico punta verso il basso, dentro il terreno **0,5 punti**
+
+-   Capire che il magnete libero si orienta da solo con $\vec{\mu} \parallel \vec{B}_E$, quindi N punta verso il basso **0,5 punti**
+
+Esperimento:
+
+-   Procedimento per segnare entrambi i poli (punto in alto, capovolgere, di nuovo punto in alto, ottenendo due punti dell'asse diametralmente opposti) **0,2 punti**
+
+-   Entrambi i punti segnati entro $\sim$1 mm dai veri punti di uscita dell'asse **0,1 punti**
+
+-   Segnare correttamente con una croce il punto rivolto verso l'alto (S, il campo entra) e lasciare il punto in basso (N, il campo esce) **0,2 punti**
+
+**ii)** *(4 punti)* **Idea.** Si pone la sfera magnetica fra le guide sulla tavoletta di legno. Inclinando la tavoletta, la gravità tende a far rotolare la sfera verso il basso (ruotando $\vec{\mu}$ lontano da $\vec{B}_E$), mentre $\vec{B}_E$ esercita un momento torcente magnetico di richiamo che tende a mantenere $\vec{\mu}$ allineato. A un'inclinazione critica $\beta_c$ la gravità supera il massimo momento magnetico di richiamo e la sfera comincia a rotolare. La misura di $\beta_c$ dà $B_E$.
+
+**Disposizione.** La croce sulla sfera è leggermente spostata rispetto al punto più alto esatto perché $\vec{B}_E$ è inclinato rispetto alla verticale (inclinazione magnetica $\sim 70^\circ$ a Tallinn, quindi la componente orizzontale di $\vec{B}_E$ è non nulla e punta verso il nord magnetico). Si orienta la tavoletta in modo che il piccolo spostamento orizzontale della croce rispetto al punto più alto sia parallelo alle guide. In modo equivalente, le guide devono essere disposte lungo il meridiano magnetico, con l'asse del dipolo della sfera nel piano verticale che contiene $\vec{B}_E$ e la direzione di rotolamento.
+
+**Procedimento.**
+
+-   Si dispone la tavoletta orizzontale e si lascia assestare la sfera: essa si orienta da sola con $\vec{\mu} \parallel \vec{B}_E$, con la croce leggermente spostata verso il sud magnetico rispetto al punto più alto.
+
+-   Si riorienta la tavoletta (nel piano orizzontale) in modo che lo spostamento della croce sia parallelo alle guide (croce equidistante da entrambe le guide).
+
+-   Si solleva lentamente un'estremità della tavoletta. Si misura con il righello l'altezza $h$ dell'estremità più alta rispetto a quella più bassa; per una tavoletta di lunghezza $L$ l'angolo di inclinazione soddisfa $\sin\beta = h/L$.
+
+-   Si continua a inclinare in modo regolare e lento finché la sfera non comincia appena a rotolare verso il basso. Si annota $h$ in quell'istante.
+
+-   Si abbassa la tavoletta, si sposta leggermente la sfera per ripartire, si lascia che si riorienti e si ripete. Si fa la media su molte prove: le letture fluttuano per piccole variazioni dell'allineamento iniziale, per l'attrito sulle guide e per la regolarità dell'inclinazione.
+
+**Bilancio di forze e momenti.** Subito prima di rotolare, la sfera è in equilibrio statico fra la gravità e il momento magnetico di richiamo. Il momento torcente gravitazionale rispetto al centro della sfera (che agisce tramite il contatto con la guida a distanza $r$) è $\tau_g = mgr\sin\beta$, dove $r = d/2$ è il raggio della sfera. Il massimo momento magnetico di richiamo (quando $\vec{\mu} \perp \vec{B}_E$) è $\tau_\mathrm{mag,max} = \mu B_E$. Condizione critica: $$\mu B_E = mgr\sin\beta_c,$$ $$\boxed{B_E = \frac{mgr\sin\beta_c}{\mu}}.$$
+
+Il momento di dipolo del magnete è $\mu = (4\pi r^3/3)B_\mathrm{r}/\mu_0 = 0.50\,\mathrm{A\cdot m^2}$, con massa $m = \rho_\mathrm{M}\cdot(4\pi r^3/3) \approx 3.93\,\mathrm{g}$. Quindi $$\frac{mgr}{\mu} = \frac{3.93\times10^{-3}\cdot 9.8\cdot 0.005}{0.50} \approx 385\,\mu\mathrm{T}.$$
+
+**Misure.** Una serie rappresentativa di prove con lunghezza delle guide $L = 19\,\mathrm{cm}$:
+
+| prova    |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 | media |
+|:---------|----:|----:|----:|----:|----:|----:|----:|----:|----:|----:|-----:|
+| $h$ (mm) |  24 |  26 |  25 |  27 |  23 |  25 |  26 |  24 |  25 |  25 | 25.0 |
+
+La deviazione standard delle letture è $\sigma_h \approx 0.12\,\mathrm{cm}$, che dà un errore standard della media $\sigma_h/\sqrt{10} \approx 0.04\,\mathrm{cm}$, cioè circa l'1,5 % della media.
+
+Con $\sin\beta_c = \bar{h}/L = 0.025/0.19 \approx 0.132$: $$B_E = \frac{mgr\sin\beta_c}{\mu} = 385\,\mu\mathrm{T}\cdot 0.132 \approx 51\,\mu\mathrm{T}.$$
+
+Incertezza combinata (statistica da $\sigma_h$ più sistematica da $\mu$ e $r$, al livello di qualche percento): $B_E \approx 51(3)\,\mu\mathrm{T}$, in buon accordo con il campo geomagnetico noto alla latitudine di Tallinn ($\sim$50 $\mu$T).
+
+**Criteri di valutazione.**
+
+-   Riconoscere che la gravità fa rotolare la sfera e il momento magnetico vi si oppone **0,2 punti**
+
+-   Momento della gravità sulla sfera: $\tau_g = mgr\sin\beta$ (forza per braccio $r$ rispetto alla linea di contatto) **0,2 punti**
+
+-   Massimo momento magnetico $\tau_\mathrm{mag,max} = \mu B_E$ (quando $\vec{\mu} \perp \vec{B}_E$) **0,3 punti**
+
+-   Procedimento: inclinare la tavoletta e annotare l'angolo critico quando la sfera comincia a rotolare **0,4 punti**
+
+-   Capire che le guide vanno allineate con lo spostamento orizzontale della croce (cioè parallele al meridiano magnetico) **0,4 punti**
+
+-   Formula della condizione critica $\mu B_E = mgr\sin\beta_c$ **0,5 punti**
+
+-   Ricavare $B_E = mgr\sin\beta_c/\mu$ **0,3 punti**
+
+-   Calcolare $\mu = (4\pi r^3/3)B_\mathrm{r}/\mu_0$ dalla $B_\mathrm{r}$ data e dalla geometria della sfera **0,4 punti**
+
+-   Misure documentate (più prove, tabella o elenco delle letture) con media e incertezze **0,8 punti**
+
+-   Risposta numerica plausibile per $B_E$ nell'intervallo da $30\,\mu\mathrm{T}$ a $70\,\mu\mathrm{T}$ **0,5 punti**
+
+**iii)** *(4 punti)* **Disposizione.** Il pezzo di titanio è appeso come un pendolo a un filo di lunghezza $L$ fissato al sostegno. Si avvicina la sfera magnetica al Ti in modo che uno dei suoi poli tocchi la superficie del Ti. Il Ti paramagnetico è attratto verso il magnete. Si tira lentamente e in modo regolare in orizzontale l'insieme magnete–Ti; il pendolo si inclina. A uno spostamento orizzontale critico $x_c$ l'attrazione magnetica non riesce più a bilanciare la forza di richiamo gravitazionale, e il Ti si stacca dal magnete e torna indietro oscillando. La misura di $x_c$ dà $\chi$.
+
+**Esecuzione pratica.**
+
+-   Tenere il magnete attaccato allo spillo di ferro della tavoletta di legno, usato come supporto, così che punti sempre un polo in avanti (invece di ruotare in mano).
+
+-   Assicurarsi che il polo del magnete tocchi il Ti in ogni istante e sempre nello stesso punto (la punta del magnete, sull'asse del dipolo); un leggero spostamento verso l'alto o verso il basso riduce la forza magnetica.
+
+-   Tirare molto lentamente, così che il sistema sia quasi statico (nessun effetto inerziale, $a \approx 0$).
+
+-   Ripetere molte volte. Prendere come risultato il *massimo* $x_c$ osservato; le letture minori riflettono un'esecuzione imperfetta (accelerazione, contatto fuori asse, ecc.).
+
+Un intervallo tipico osservato: $x_c$ da $\approx 210\,\mathrm{mm}$ a $260\,\mathrm{mm}$.
+
+**Fisica.** La sfera magnetica ha momento di dipolo $\mu = (4\pi/3)(d/2)^3 B_\mathrm{r}/\mu_0 \approx 0.50\,\mathrm{A\cdot m^2}$. Sul suo asse del dipolo, a distanza $r$ dal centro, $$B(r) = \frac{\mu_0\mu}{2\pi r^3}.$$
+
+Al momento del contatto con il Ti, la distanza minima dal centro del magnete al centro del Ti è $r_\mathrm{min} = (d/2) + d_\mathrm{Ti}/2 \approx 5 + 1.2 = 6.2\,\mathrm{mm}$.
+
+La forza sul Ti paramagnetico, usando la formula data nel testo con $B^2 \propto 1/r^6$ e $|\nabla B^2| = 6B^2/r$: $$F_\mathrm{mag} = \frac{1}{2}\,\frac{\chi V_\mathrm{Ti}}{\mu_0}\cdot 6\,\frac{B^2(r)}{r} = \frac{3\chi V_\mathrm{Ti}\mu_0\mu^2}{4\pi^2 r^7}.$$
+
+**Bilancio delle forze al distacco.** Subito prima che il Ti si stacchi, l'angolo di inclinazione del pendolo $\theta_c$ soddisfa $\sin\theta_c = x_c/L$, e la forza di richiamo orizzontale è $m_\mathrm{Ti}\,g\tan\theta_c$. Uguagliandola alla forza magnetica massima (per $r = r_\mathrm{min}$): $$m_\mathrm{Ti}\,g\tan\theta_c = \frac{3\chi V_\mathrm{Ti}\mu_0\mu^2}{4\pi^2 r_\mathrm{min}^7}.$$
+
+Usando $m_\mathrm{Ti} = \rho_\mathrm{Ti}V_\mathrm{Ti}$ per semplificare $V_\mathrm{Ti}$: $$\chi = \frac{4\pi^2\rho_\mathrm{Ti}\,g\tan\theta_c\cdot r_\mathrm{min}^7}{3\mu_0\mu^2}.$$
+
+**Calcolo numerico.** Si prende la lunghezza del pendolo $L = 1.0\,\mathrm{m}$ (stimata dal sostegno) e $x_c = 235\,\mathrm{mm}$ (massimo rappresentativo di molte prove). Allora $\sin\theta_c = 0.235$, $\tan\theta_c \approx 0.242$. Con $\rho_\mathrm{Ti} = 4500\,\frac{\mathrm{kg}}{\mathrm{m}^3}$: $$\chi \approx \frac{4\pi^2 \cdot 4500 \cdot 9.8 \cdot 0.242 \cdot (6.2\times10^{-3})^7}{3\cdot 4\pi\times10^{-7}\cdot 0.5^2} \approx \boxed{1.6\times10^{-4}}.$$
+
+Il valore è coerente con quello di letteratura per il titanio puro ($\chi_\mathrm{Ti} \approx 1.8\times10^{-4}$), entro la precisione consentita dalle incertezze sperimentali.
+
+**Criteri di valutazione.**
+
+-   Disposizione: pendolo + magnete, individuazione del distacco come condizione limite **0,3 punti**
+
+-   Dettaglio di esecuzione: tenere il magnete sullo spillo di ferro per mantenerne l'orientazione **0,2 punti**
+
+-   Dettaglio di esecuzione: assicurarsi che il polo tocchi il Ti nello stesso punto sull'asse **0,2 punti**
+
+-   Dettaglio di esecuzione: tirare lentamente (quasi statico, $a \approx 0$) **0,2 punti**
+
+-   Eseguire $\geq 5$ misure (affermando esplicitamente che il valore riportato è il massimo di $\geq 5$ prove, oppure documentando $\geq 5$ misure in una tabella o elenco) **0,4 punti**
+
+-   Prendere il *massimo* (non la media) delle misure come $x_c$ riportato **0,4 punti**
+
+-   Combinare le formule date del campo di dipolo e della forza paramagnetica in $F_\mathrm{mag} = 3\chi V_\mathrm{Ti}\mu_0\mu^2/(4\pi^2 r^7)$ **0,3 punti**
+
+-   Individuare $r_\mathrm{min}$ come raggio del magnete + metà dello spessore del Ti (tenendo conto del raggio del filo) **0,4 punti**
+
+-   Bilancio delle forze $mg\tan\theta_c = F_\mathrm{mag,max}$ (o in modo equivalente $\sin\theta_c$ se il magnete è tirato perpendicolarmente al filo invece che rigorosamente in orizzontale; le due forme differiscono di $\sim$3 % all'angolo critico, meno della dispersione sperimentale; entrambe si possono approssimare con $\theta$) **0,5 punti**
+
+-   Ricavare da questa equazione $\chi = 4\pi^2\rho_\mathrm{Ti}\,g\tan\theta_c\,r_\mathrm{min}^7/(3\mu_0\mu^2)$ **0,3 punti**
+
+-   Documentare il $\theta_c$ massimo osservato. Punteggio pieno per $\theta_c \in [11.9^\circ, 14.5\,\mathrm{mm}]$; si tolgono 0,1 punti per ogni mezzo grado fuori da questo intervallo, fino a un minimo di 0 **0,3 punti**
+
+*Nota (fonte): il PDF scrive «11,9°» accanto a un valore in mm; riportato come nel PDF.*
+
+-   Risposta numerica per $\chi$. Punteggio pieno per $\chi \in [1.5\times10^{-4}, 1.9\times10^{-4}]$; si tolgono 0,1 punti per ogni $0.1\times10^{-4}$ fuori da questo intervallo, fino a un minimo di 0 **0,5 punti**
+
+*Nota di valutazione (punteggio di default per i dettagli di esecuzione):* se i tre dettagli di esecuzione (supporto con lo spillo di ferro, contatto del polo sull'asse, trazione lenta quasi statica) non sono dichiarati esplicitamente ma lo spostamento orizzontale massimo riportato è almeno $220\,\mathrm{mm}$, si assegna il 50 % dei punti di ciascuna voce (0,1 punti ciascuna, con un decimale). Motivazione: un risultato in questo intervallo si può ottenere solo se l'esecuzione è stata accettabile, anche se lo studente non ha spiegato perché.
+
+*Soluzione ufficiale (NBPhO 2026, soluzioni v1.2 con schema di valutazione), dal [PDF ufficiale](https://nbpho.ee/wp-content/uploads/2026/04/NBPhO_2026_v1.2.pdf); testo come trascritto da [olimpicos.net](https://olimpicos.net/nbpho/).*
 
 **Topic:** [[Magnetism]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]

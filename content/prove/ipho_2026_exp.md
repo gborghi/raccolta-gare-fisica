@@ -293,19 +293,227 @@ acrylic (the material separating IC and OC), indicating the formula that you use
 
 <div class="qlang-split" data-lang="it"></div>
 
-Gas ideale, pressione di vapore e conduzione del calore [20 punti]. Prova sperimentale ufficiale, 6 luglio 2026.
+**Gas ideale, pressione di vapore e conduzione del calore [20 punti]** — prova sperimentale ufficiale, 6 luglio 2026.
 
-L'apparato è fatto di due cilindri concentrici di acrilico (Fig. 1a). Il cilindro interno (IC) contiene aria e liquido; l'aria dentro è l'aria confinata (CA). Il liquido nell'IC si regola con una siringa sul tubo D. Il cilindro esterno (OC) è una camicia d'acqua: si riempie e si svuota con tubi e valvole, e si scalda con un riscaldatore elettrico. I sensori misurano pressione e temperatura nell'IC, e la temperatura nell'OC.
+*Le figure citate (Fig. 1a–19) sono nel PDF ufficiale.*
 
-Elenco degli strumenti, valvole A-E e note d'uso sono alle pagine 5-8 del PDF ufficiale (modulo elettronico, valvole idrauliche A-D, valvola E verso l'atmosfera, glicole propilenico, acqua fredda, acqua a temperatura ambiente). Costanti stampate: $N_A=6{,}022\times 10^{23}\,\mathrm{mol^{-1}}$ (l'esponente è un apice nel PDF), $c_0=4{,}184\times 10^{3}\,\mathrm{J/(kg\cdot K)}$, $\rho_0=1000\,\mathrm{kg/m^3}$, $M_0=18{,}02\,\mathrm{g/mol}$, $M_a=28{,}96\,\mathrm{g/mol}$, $V_m=22{,}4\,\mathrm{L/mol}$ a $T_0=273{,}15\,\mathrm{K}$ e $P_0=101{,}3\,\mathrm{kPa}$. Le equazioni (1)-(6) sono stampate nel PDF; lo strato di testo le spezza, e non le riscrivo.
+In questa prova sperimentale studierai tre fenomeni fisici: il comportamento di un gas ideale, la pressione di vapore dell'acqua e il trasferimento di calore per conduzione. L'obiettivo della prova è analizzare le relazioni fra la pressione $P$, il volume d'aria $V$, la temperatura $T$ e il tempo $t$, presentare i risultati in grafici pertinenti e stimare le costanti fisiche coinvolte con le relative incertezze.
 
-**Parte A [4,0 punti].** Processo isocoro di un gas ideale. La CA segue $PV=nRT$. Si introduce glicole propilenico nell'IC fino a $h=4{,}5\,\mathrm{cm}$ e si chiudono le valvole D ed E, così il volume della CA è fisso. Per l'aria ambiente a Bucaramanga si usa la densità media nel tempo $\rho=1{,}12\,\mathrm{kg/m^3}$. A1 [0,4]: massa $m$, moli $n$ e numero di molecole $N$ della CA. Poi si riempie l'OC di acqua a temperatura ambiente, quasi fino in cima, e si accende il riscaldatore omogeneizzando con la pompa. A2 [1]: tabella di $P$ in funzione di $T$. A3 [0,9]: grafico di $P$ in funzione di $T$. A4 [1,0]: dal grafico, il valore sperimentale di $R$ (i sensori possono essere starati di proposito). A5 [0,7]: il coefficiente $\beta_0$ dell'aria, definito dalla relazione (2) stampata nel PDF.
+**Descrizione generale dell'apparato sperimentale**
 
-Prima della parte B si toglie il glicole dall'IC e si pulisce. Se si passa alla parte B, non si toglie l'acqua calda dall'OC.
+Prima di iniziare l'esperimento, leggi la descrizione del montaggio, l'elenco dei materiali, le istruzioni generali e il procedimento di ciascuna parte della prova.
 
-**Parte B [8,0 punti].** Pressione di vapore. All'equilibrio la pressione di vapore segue la Clausius-Clapeyron stampata come equazione (3): $T_0$ è $0\,^\circ\mathrm{C}$, $P_{v0}$ è la pressione di vapore a $T_0$, $Q_v$ è il calore latente molare di vaporizzazione dell'acqua. Glicole e acqua sono miscibili: siringhe diverse. Si riempie l'OC quasi fino in cima. Si porta il livello d'acqua nell'IC a $h=5{,}0\,\mathrm{cm}$ con la valvola E aperta, poi si chiude E e si fissa la siringa come in Fig. 19, così la pressione nell'IC resta circa quella atmosferica, senza bolle nel tubo. Si scalda l'OC a $65\,^\circ\mathrm{C}$, omogeneizzando. Si registra $H(T)$ mentre la temperatura scende; per scendere ancora si può sostituire l'acqua dell'OC con l'acqua fredda fornita. B1 [1,0]: tabella di $H$ in funzione di $T$. B2 [1,0]: grafico. B3 [0,5]: estrapolare $H_0$ ($H$ a $0\,^\circ\mathrm{C}$); intorno alla temperatura ambiente $H(T)$ si può prendere lineare. B4 [1,0]: se nell'IC ci sono aria secca e vapore, un'espressione di $P_v$ in funzione di $P_{\mathrm{atm}}$, $H_0$, $H$, $T_0$ e $T$. Per questo problema la pressione di vapore a $0\,^\circ\mathrm{C}$ si prende nulla. Poi $R=8{,}31\,\mathrm{J/(mol\cdot K)}$. B5 [4,0]: con l'equazione (3) e l'espressione di B4, un grafico opportuno per $Q_v$ sperimentale. B6 [0,5]: da $Q_v$, il calore latente per unità di massa $L_v$, con la formula usata.
+L'apparato è formato da due cilindri concentrici di acrilico (Fig. 1a). Il cilindro interno (d'ora in poi IC) può contenere aria e liquidi, e l'aria all'interno dell'IC è detta aria confinata (d'ora in poi CA). La quantità di liquido nell'IC si può regolare collegando la siringa al tubo D.
 
-**Parte C [8,0 punti].** Conduzione termica fra l'acqua dell'OC e quella dell'IC attraverso la parete. Si stimano la resistenza termica efficace della parete, la temperatura di equilibrio e la conducibilità dell'acrilico. La conduzione segue la relazione (4) del PDF, con $\Delta Q$ calore ricevuto dall'acqua dell'IC in $\Delta t$, e $R_{\mathrm{Th}}$ dipendente da materiale e geometria. Procedura: livello nell'OC a $h=15\,\mathrm{cm}$; scaldare a $65\,^\circ\mathrm{C}$ omogeneizzando; livello nell'IC a $h=10\,\mathrm{cm}$ e far partire il cronometro. C1 [1,0]: $T_{\mathrm{IC}}$ e $T_{\mathrm{OC}}$ in funzione del tempo. C2 [1,0]: le due temperature sullo stesso grafico. Per C3 e C4 si ignora la capacità termica dell'apparato. $T_{\mathrm{eq}}$ è la temperatura che IC e OC raggiungerebbero senza scambi con l'ambiente. C3 [0,7]: $T_{\mathrm{OC}}-T_{\mathrm{IC}}$ in funzione di $T_{\mathrm{OC}}$ e di $T_{\mathrm{IC}}$, stesso asse di temperatura. C4 [1,1]: $T_{\mathrm{eq}}$ da quei grafici, senza incertezza. C5 [1,0]: il membro sinistro dell'equazione (5) in funzione del membro destro. C6 [1,6]: $R_{\mathrm{Th}}$ da quel grafico. C7 [1,6]: con le equazioni (4) e (6), la conducibilità termica $\lambda$ dell'acrilico che separa IC e OC, con la formula usata. Nell'equazione (6) $A$ è l'area della parete, $\lambda$ la conducibilità, $r$ la distanza dall'asse del cilindro.
+Il cilindro esterno (d'ora in poi OC) può essere riempito solo d'acqua e funge da camicia termica. Il suo livello d'acqua si può regolare con i tubi e le valvole di ingresso e di uscita, mentre la sua temperatura è controllata da un riscaldatore elettrico. Nell'IC sono installati due sensori: uno di pressione e uno di temperatura. Un altro sensore di temperatura si trova nell'OC.
+
+**Attrezzatura sperimentale**
+
+*Apparato principale (vedi Fig. 2)*
+
+1. Cilindro interno (IC): graduato con due scale centimetriche. I suoi coperchi fissi mantengono il contenuto a tenuta d'aria.
+2. Cilindro esterno (OC): funge da camicia termica.
+3. Riscaldatore: installato nell'OC e alimentato dal modulo elettronico.
+4. Sensori di temperatura: due sensori, collegati al modulo elettronico da fili neri, misurano la temperatura in ciascun cilindro.
+5. Tubo del sensore di pressione: collega la CA a un sensore di pressione alloggiato nel modulo elettronico, permettendo di misurare la pressione interna.
+6. Collegamenti idraulici dell'OC: due tubi forniscono all'OC un ingresso e un'uscita per l'acqua.
+
+Valvola E - collegamento dell'IC con l'atmosfera: apre o chiude il collegamento fra l'IC e l'atmosfera.
+
+*Modulo elettronico (vedi Fig. 3)*
+
+Prima dell'uso il modulo elettronico deve essere collegato alla rete elettrica. L'interruttore di accensione, contrassegnato Power, si trova sul retro del modulo (Fig. 4).
+
+Il display digitale fornisce le seguenti letture:
+- Pressione interna: pressione all'interno dell'IC (INT. PRESSURE).
+- Pressione atmosferica: pressione atmosferica locale (ATM. PRESSURE).
+- Temperatura interna: temperatura all'interno dell'IC (INT. TEMPERATURE).
+- Temperatura esterna: temperatura all'interno dell'OC (EXT. TEMPERATURE).
+- Cronometro: lettura del timer (TIMER).
+
+Quattro pulsanti numerati sotto lo schermo comandano le funzioni principali del modulo:
+- Pulsante 1 - Timer: avvia o ferma il cronometro.
+- Pulsante 2 - Reset: azzera la lettura del timer.
+- Pulsante 3 - Visualizzazione grafica: alterna fra visualizzazione grafica e numerica. Questa funzione non si usa negli esperimenti.
+- Pulsante 4 - Riscaldatore: accende o spegne il riscaldatore. Quando il riscaldatore è attivo, l'indicatore animato nell'angolo in basso a destra dello schermo alterna i colori rosso e verde.
+
+Nota: non accendere mai il riscaldatore se non è completamente immerso nell'acqua. Quando la temperatura dell'OC raggiunge 65 °C, il riscaldatore si disattiva. Si può riattivare solo quando l'indicatore animato non è più rosso.
+
+Il lato destro del modulo (Fig. 5) contiene i collegamenti per il sensore di temperatura dell'IC (Internal Temp.), il sensore di temperatura dell'OC (External Temperature), il riscaldatore (Water Heater) e il tubo che collega la CA al sensore di pressione (Internal Pressure).
+
+*Modulo idraulico (vedi Fig. 6)*
+
+Il modulo idraulico contiene quattro valvole, contrassegnate A, B, C e D. Ciascuna valvola controlla un percorso specifico del fluido nell'apparato:
+- Valvola A - Ingresso dell'acqua nell'OC: controlla il flusso d'acqua nell'OC attraverso il tubo A (IN H2O).
+- Valvola B - Valvola di ricircolo: controlla il flusso d'acqua nel ciclo di ricircolo, descritto nelle istruzioni d'uso della pompa più avanti.
+- Valvola C - Uscita dell'acqua dall'OC: controlla il flusso d'acqua in uscita dall'OC attraverso il tubo C (OUT H2O).
+- Valvola D - Collegamento della siringa: controlla l'ingresso e l'uscita dei fluidi nell'IC tramite la siringa collegata al tubo D (Fig. 2). Se la valvola perde, puoi staccare il tubo dall'apparato e collegare la siringa direttamente al tubo.
+
+*Uso della pompa e delle valvole*
+
+L'interruttore della pompa (PUMP), sul fronte del modulo elettronico (Fig. 8), attiva la pompa all'interno del modulo elettronico. Prima di accendere la pompa, disponi le valvole secondo l'operazione che vuoi eseguire. Prima di azionare la pompa, usa le mollette per fissare i tubi al bordo dei recipienti.
+- Riempire d'acqua l'OC: apri la valvola A e chiudi le valvole B e C. Metti il tubo A in un recipiente d'acqua. Quando si raggiunge il livello desiderato, chiudi la valvola A. Assicurati che il livello dell'acqua resti almeno 1 cm sotto il coperchio del cilindro. Se l'acqua non entra bene nell'OC, apri e chiudi subito la valvola B per spurgare la pompa.
+- Svuotare l'acqua dall'OC: chiudi la valvola A e apri le valvole B e C. Metti il tubo C in un recipiente per raccogliere l'acqua.
+- Rendere uniforme la temperatura dell'OC: apri la valvola B e chiudi le valvole A e C. In questa configurazione l'acqua circola nell'OC in un circuito chiuso, contribuendo a rendere uniforme la temperatura.
+
+Per le operazioni seguenti collega la siringa al tubo D. In questi casi la pompa non si usa.
+- Aggiungere liquido nell'IC: apri le valvole D ed E, poi usa la siringa per introdurre il liquido.
+- Togliere liquido dall'IC: apri le valvole D ed E, poi usa la siringa per estrarre il liquido.
+
+*Materiali aggiuntivi: per l'esperimento vengono forniti i seguenti materiali.*
+- Due siringhe da 100 mL con un tubo di collegamento (Fig. 7). Una siringa è per l'acqua, l'altra per il PG.
+- Glicole propilenico (PG): un contenitore con 100 mL di PG, la cui pressione di vapore è trascurabile nell'intervallo di temperature usato in questo esperimento (Fig. 9). Attenzione: il PG è miscibile con l'acqua. Può anche assorbire umidità se lasciato all'aria. Si consiglia di tenere il contenitore chiuso quando non lo si usa.
+- Acqua fredda: un contenitore termico con 500 mL di acqua fredda (Fig. 10).
+- Acqua a temperatura ambiente: una bottiglia d'acqua a temperatura ambiente (Fig. 11).
+- Recipiente per versare: un recipiente usato per versare l'acqua (Fig. 12).
+- Brocca per l'acqua in eccesso: una brocca per raccogliere l'acqua in eccesso (Fig. 13).
+- Mollette: per fissare i tubi e sostenere i componenti durante l'esperimento (Fig. 14).
+- Carta assorbente per pulire.
+
+**Note importanti sull'uso**
+
+Tieni presenti le seguenti note nel montare e usare l'apparato:
+- Posizioni delle valvole: ogni valvola ha solo due posizioni, aperta (I) e chiusa (II) (Fig. 15).
+- Collegamento dei tubi: per staccare un tubo, spingi l'anello e sfila il tubo. Per inserire un tubo, spingilo fino in fondo (Fig. 16). Nota che all'inizio della prova l'apparato è completamente montato e nell'uso normale i tubi non devono essere ricollegati.
+- Dimensioni dei cilindri: la Figura 17 mostra le dimensioni della sezione dei cilindri.
+- Notazione: la Figura 18 definisce la notazione usata per il contenuto dell'IC: $h$ è l'altezza del liquido e $H$ è l'altezza dell'aria sopra il liquido.
+- Correzioni di volume: il volume interno dei tubi di collegamento è compensato approssimativamente dal volume del sensore di temperatura all'interno dell'IC. Questi effetti vanno quindi trascurati.
+
+**Costanti e valori di riferimento**
+
+Nel corso dell'esperimento si usano le seguenti costanti e i seguenti valori di riferimento:
+- Costante di Avogadro: $N_A = 6.022 \times 10^{23}\,\mathrm{mol^{-1}}$
+- Calore specifico dell'acqua: $c_0 = 4.184 \times 10^{3}\,\mathrm{J/(kg\cdot K)}$
+- Densità dell'acqua: $\rho_0 = 1000\,\mathrm{kg/m^3}$
+- Massa molare dell'acqua: $M_0 = 18.02\,\mathrm{g/mol}$
+- Massa molare dell'aria: $M_a = 28.96\,\mathrm{g/mol}$
+- Volume molare di un gas ideale in condizioni normali: $V_m = 22.4\,\mathrm{L/mol}$, per $T_0 = 273.15\,\mathrm{K}$ e $P_0 = 101.3\,\mathrm{kPa}$
+
+**Parte A [4,0 punti]. Trasformazione isocora (a volume costante) di un gas ideale**
+
+La CA obbedisce all'equazione di stato del gas ideale,
+
+$$
+PV = nRT \tag{1}
+$$
+
+dove $R$ è la costante universale dei gas.
+
+*Procedimento*
+
+Introduci il PG nell'IC fino a $h = 4.5$ cm e chiudi le valvole D ed E. Questo garantisce che il volume della CA sia fisso.
+
+La densità dell'aria ambiente a Bucaramanga varia con la temperatura e la pressione locali. Per la domanda seguente usa il valore mediato nel tempo $\rho = 1.12\,\mathrm{kg/m^3}$.
+
+**A1.** [0,4 punti] Determina la massa $m$, il numero di moli $n$ e il numero totale di molecole d'aria $N$ della CA.
+
+1. Riempi l'OC con acqua a temperatura ambiente fin quasi all'orlo.
+2. Accendi il riscaldatore. Non dimenticare di rendere uniforme la temperatura usando la pompa.
+
+**A2.** [1 punto] Registra in una tabella la pressione $P$ della CA in funzione della sua temperatura $T$.
+
+**A3.** [0,9 punti] Con i dati ottenuti nella domanda A2, rappresenta in un grafico l'andamento della pressione in funzione della temperatura.
+
+Nelle condizioni di gara dell'IPhO, i sensori possono essere starati di proposito per alterare il valore atteso di $R$ rispetto al valore di riferimento.
+
+**A4.** [1,0 punti] Usa il grafico di A.3 per determinare il valore sperimentale di $R$.
+
+Il coefficiente termico di pressione a volume costante è definito dalla relazione:
+
+$$
+\beta_0 = \frac{1}{P_0}\left(\frac{\Delta P}{\Delta T}\right), \tag{2}
+$$
+
+dove $P_0$ è la pressione del sistema alla temperatura di riferimento $T_0$, come indicato nelle costanti e nei valori di riferimento.
+
+**A5.** [0,7 punti] Determina il valore del coefficiente $\beta_0$ per l'aria.
+
+Togli il PG dall'IC e puliscilo prima di passare alle altre parti. Se passi alla parte B, non togliere l'acqua calda dall'OC.
+
+**Parte B [8,0 punti]. Pressione di vapore**
+
+In un recipiente chiuso che contiene un liquido e il suo vapore in equilibrio, la pressione di vapore dipende dalla temperatura assoluta $T$ secondo l'equazione di Clausius-Clapeyron:
+
+$$
+P_v = P_{v0}\, e^{-\frac{Q_v}{R}\left(\frac{1}{T} - \frac{1}{T_0}\right)} \tag{3}
+$$
+
+Qui $T_0$ è la temperatura di riferimento, presa pari a 0 °C. $P_{v0}$ è la pressione di vapore a $T_0$. $R$ è la costante universale dei gas e $Q_v$ è il calore latente molare di vaporizzazione dell'acqua.
+
+*Procedimento*
+
+- Ricorda che PG e acqua sono miscibili. Usa siringhe diverse per l'acqua e per il PG.
+- Riempi d'acqua l'OC finché il livello dell'acqua è vicino all'orlo.
+- Riempi d'acqua una siringa, collegala all'IC e apri la valvola E, togli lo stantuffo della siringa e solleva la siringa finché non raggiunge il livello dell'acqua a $h = 5.0$ cm. Chiudi la valvola E e poi fissa la siringa alla brocca come mostrato nella Figura 19. Questa disposizione mantiene la pressione all'interno dell'IC circa uguale alla pressione atmosferica. Assicurati che nel tubo non restino bolle d'aria.
+- Scalda l'acqua nell'OC fino a 65 °C. Ricorda di usare il sistema di ricircolo per rendere uniforme la temperatura dell'acqua.
+- Aspetta che la temperatura cominci a diminuire per iniziare a registrare $H$ in funzione di $T$.
+- Per abbassare ancora la temperatura, puoi sostituire al momento opportuno l'acqua dell'OC con l'acqua fredda fornita.
+
+**B1.** [1,0 punti] Registra in una tabella l'altezza $H$ in funzione della temperatura $T$.
+
+**B2.** [1,0 punti] Usa i dati ottenuti in B1 per rappresentare in un grafico $H$ in funzione di $T$.
+
+La pressione di vapore è relativamente piccola attorno alla temperatura ambiente e la curva $H(T)$ si può approssimare come lineare.
+
+**B3.** [0,5 punti] Usa il grafico della domanda B2 per estrapolare e trovare il valore di $H_0$ ($H$ a 0 °C).
+
+**B4.** [1,0 punti] Supponendo che l'IC contenga sia aria secca sia vapore acqueo, ricava un'espressione algebrica della pressione di vapore $P_v$ in funzione di $P_{atm}$ (pressione atmosferica), $H_0$, $H$, $T_0$ e $T$. Ai fini di questo problema puoi supporre che la pressione di vapore a 0 °C sia nulla.
+
+Per le domande seguenti usa il valore di riferimento $R = 8.31\,\mathrm{J/(mol\cdot K)}$.
+
+**B5.** [4,0 punti] Usando l'equazione (3) e l'espressione della domanda B4, costruisci un grafico adatto per determinare il valore sperimentale di $Q_v$.
+
+**B6.** [0,5 punti] Dal valore di $Q_v$, determina $L_v$ (il calore latente di vaporizzazione per unità di massa), indicando la formula che hai usato.
+
+**Parte C [8,0 punti]. Conduzione del calore**
+
+In questa parte della prova studierai lo scambio di calore fra l'acqua nell'OC e l'acqua nell'IC attraverso la parete che li separa. Analizzando l'evoluzione nel tempo della temperatura dell'acqua nell'IC, $T_{IC}$, e della temperatura dell'acqua nell'OC, $T_{OC}$, l'obiettivo di questa sezione è stimare la resistenza termica efficace della parete, la temperatura di equilibrio del sistema e la conducibilità termica dell'acrilico.
+
+La conduzione del calore attraverso una parete solida segue la relazione:
+
+$$
+\frac{\Delta Q}{\Delta t} = \frac{1}{R_{Th}}\left(T_{OC} - T_{IC}\right) \tag{4}
+$$
+
+dove $\Delta Q$ è il calore ricevuto dall'acqua nell'IC attraverso la parete durante l'intervallo di tempo $\Delta t$. La resistenza termica efficace $R_{Th}$ dipende dal materiale e dalla geometria della parete che separa IC e OC.
+
+*Procedimento*
+
+1. Porta il livello dell'acqua nell'OC a $h = 15$ cm.
+2. Scalda l'acqua nell'OC fino a 65 °C. Usa la pompa per rendere uniforme la temperatura dell'acqua.
+3. Porta il livello dell'acqua nell'IC a $h = 10$ cm e avvia il cronometro.
+
+**C1.** [1,0 punti] Registra la temperatura interna $T_{IC}$ e la temperatura esterna $T_{OC}$ in funzione del tempo $t$.
+
+**C2.** [1,0 punti] In un unico grafico rappresenta $T_{IC}$ e $T_{OC}$ in funzione del tempo $t$.
+
+Per le domande C3 e C4 trascura la capacità termica dell'apparato. $T_{eq}$ indica la temperatura di equilibrio che sarebbe raggiunta sia da IC sia da OC se non ci fosse trasferimento di calore verso l'ambiente.
+
+**C3.** [0,7 punti] Rappresenta $T_{OC} - T_{IC}$ in funzione sia di $T_{OC}$ sia di $T_{IC}$ nello stesso grafico, con $T_{OC}$ e $T_{IC}$ insieme sullo stesso asse delle temperature e $T_{OC} - T_{IC}$ sull'altro asse.
+
+**C4.** [1,1 punti] Dai grafici costruiti in C3, determina $T_{eq}$. Per questa domanda non è necessario calcolare l'incertezza.
+
+Se le variabili vengono misurate un numero finito di volte, l'equazione (4) si può esprimere come
+
+$$
+\frac{T_{IC,j} - T_{IC,(j-1)}}{t_j - t_{j-1}} \propto \bar{T}_{OC} - \bar{T}_{IC} \tag{5}
+$$
+
+dove $j$ indica il numero della misura e $\bar{T}$ sono le temperature medie di ciascun cilindro nell'intervallo da $t_{j-1}$ a $t_j$.
+
+**C5.** [1,0 punti] Rappresenta in un grafico l'espressione a primo membro dell'equazione 5 in funzione dell'espressione a secondo membro.
+
+**C6.** [1,6 punti] Determina il valore di $R_{Th}$ dal grafico costruito in C5.
+
+La legge di Fourier per la conduzione radiale del calore attraverso una parete cilindrica sottile si può scrivere come:
+
+$$
+\frac{dQ}{dt} = -\lambda A \frac{dT}{dr} \tag{6}
+$$
+
+dove $A$ è l'area della parete, $\lambda$ è la conducibilità termica del materiale della parete e $r$ indica la distanza dall'asse del cilindro.
+
+**C7.** [1,6 punti] Usando le equazioni (4) e (6), determina il valore $\lambda$ della conducibilità termica dell'acrilico (il materiale che separa IC e OC), indicando la formula che hai usato.
 
 **Fonte:** [Testo ufficiale (PDF)](https://assets.zyrosite.com/mk3Jq6ly29i40jE2/experimental-exam-pur96GYVXLCLIaEa.pdf) · [Fogli risposta](https://assets.zyrosite.com/mk3Jq6ly29i40jE2/experimental-answer-sheet-Wgzt1rc8u7usdo2o.pdf) · [Pagina](https://ipho2026.com/official-questions)
 

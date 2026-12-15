@@ -311,7 +311,95 @@ A
 
 <div class="qlang-split" data-lang="it"></div>
 
-Strumenti a fiato [10 punti]. 1. [2] Dall'equazione adiabatica e dalle leggi di Newton, l'equazione d'onda per la pressione. 3. [2,5] Dalle prime due proprietà, la nota più grave e i suoi ipertoni. 5. [1,5] Trascurando le riflessioni multiple e tenendo solo i termini lineari in $Z_{\mathrm{end}}$, mostrare il risultato per lo strumento indicato. 6. [0,5] La massa d'aria in un tubo confinato è un componente acustico di impedenza (per unità di lunghezza) come nel PDF. 8. [0,5] Con l'analogia elettrica, un foro di chiave aperto realistico si comporta da filtro passa-alto. Le formule spezzate non sono riscritte.
+**Strumenti a fiato (legni) [10 punti]** — Bart Zonneveld
+
+Questo problema riguarda la classe degli strumenti musicali a fiato detti «legni», in particolare il flauto traverso, il clarinetto e il sassofono.³ Analizzeremo come i diversi strumenti producono il loro suono. Il problema si basa sulla teoria del libro di Fletcher e Rossing «The Physics of Musical Instruments», che posso consigliare vivamente al fisico che suona (dopo la gara, naturalmente!).
+
+Cominciamo analizzando la propagazione delle onde sonore nell'aria. Supponiamo che le fluttuazioni sia di densità sia di pressione siano piccole (quindi $\mathrm{d}\rho \ll \rho_0$ e $\mathrm{d}p \ll p_0$), così da considerare solo l'approssimazione di ordine più basso. Supponiamo inoltre che l'aria si comporti in modo adiabatico, seguendo quindi l'equazione adiabatica
+
+$$pV^\gamma = \text{costante},$$
+
+dove $\gamma$ è una costante che dipende dalle proprietà dell'aria.⁴
+
+1. *[2 punti]*: Usa l'equazione adiabatica precedente e le leggi di Newton per ricavare l'equazione d'onda per la pressione
+
+$$\frac{\partial^2 p}{\partial t^2} = c^2 \nabla^2 p,$$
+
+ed esprimi la velocità del suono $c$ in funzione di $\gamma$, della densità (media) dell'aria $\rho_0$ e della pressione (media) dell'aria $p_0$. Qui $\nabla^2$ è l'operatore differenziale di Laplace, dato da
+
+$$\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}$$
+
+in coordinate cartesiane, e da
+
+$$\frac{\partial^2}{\partial r^2} + \frac{2}{r}\frac{\partial}{\partial r} + \frac{1}{r^2}\frac{\partial^2}{\partial \theta^2} + \frac{\cot(\theta)}{r^2}\frac{\partial}{\partial \theta} + \frac{\partial^2}{\partial \phi^2}$$
+
+*Nota (fonte): nel PDF il laplaciano in coordinate sferiche è scritto senza il fattore $1/\sin^2\theta$ davanti al termine in $\phi$; riportato come nel PDF.*
+
+in coordinate sferiche.
+
+*Suggerimento:* segui un elemento infinitesimo d'aria mentre viene spostato e, di conseguenza, il suo volume fluttua per effetto delle fluttuazioni di pressione.
+
+Verifichiamo ora l'ipotesi di comportamento adiabatico. Perché questa ipotesi sia valida, occorre che il trasferimento di calore sia piccolo, precisamente $\left|\frac{\partial Q}{\partial t}\right| \ll \rho_0 C_v \left|\frac{\partial T}{\partial t}\right|$.
+
+2. *[1 punto]*: Usa il fatto che il trasferimento di calore $\left|\frac{\partial Q}{\partial t}\right|$ è proporzionale a $\nabla^2 T$ per mostrare che l'ipotesi adiabatica è valida al di sotto di una certa frequenza $\omega_0$.
+
+In pratica questa frequenza di taglio è molto alta ($\approx 10^{10}$ Hz), quindi l'ipotesi adiabatica è sempre soddisfatta.
+
+Ci concentriamo ora sui tre strumenti: il flauto traverso, il clarinetto e il sassofono. Tutti e tre hanno lungo il tubo dei fori che lo accorciano di fatto. Questi fori si possono chiudere con le dita o con le chiavi, ottenendo suoni più gravi. La nota più grave e i suoi armonici superiori sono quindi determinati dall'intera lunghezza dello strumento.
+
+Ci sono 3 proprietà che rendono diversi gli strumenti:
+
+i. Il flauto ha due estremità aperte, il che significa che a nessuna delle due estremità ci sono fluttuazioni di pressione. Il clarinetto e il sassofono sono aperti alla campana, in basso, ma chiusi in alto, il che significa che lì $\nabla p$ si annulla.
+
+ii. Il flauto e il clarinetto hanno canne cilindriche, mentre il sassofono ha una canna conica.
+
+iii. Il flauto usa uno spigolo vivo per creare le fluttuazioni, mentre il clarinetto e il sassofono usano un'ancia.
+
+3. *[2,5 punti]*: Usa le prime due proprietà precedenti per mostrare che la nota più grave e i suoi armonici superiori di questi strumenti sono dati da:
+
+- Flauto e sassofono: $f = \frac{cn}{2L}$
+- Clarinetto: $f = \frac{c(2n-1)}{4L}$
+
+Qui $L$ è la lunghezza dello strumento e $n = 1, 2, 3, \dots$ numera la nota più grave e i suoi armonici superiori.
+
+*Suggerimento:* per il sassofono le note sono date da una soluzione a simmetria sferica $p(t, r)$ dell'equazione d'onda. La forma funzionale di questa soluzione si può indovinare facilmente, considerando che la potenza trasportata dalle fluttuazioni è proporzionale al quadrato delle fluttuazioni di pressione.
+
+Abbiamo calcolato le frequenze di risonanza degli strumenti, ma resta la domanda di come lo strumento produca effettivamente queste frequenze. Considereremo solo le ance, lasciando da parte il flauto.
+
+L'ancia ha una propria frequenza di risonanza, ma questa non è affatto la frequenza corretta per lo strumento.⁵ C'è quindi un altro meccanismo che fa sì che l'ancia crei le frequenze corrette.
+
+L'ancia regola il flusso d'aria nello strumento in base alla differenza di pressione fra l'interno e l'esterno dello strumento: se la pressione interna è maggiore di quella esterna, l'ancia si piega verso l'esterno, aprendo di più il bocchino e aumentando quindi il flusso. Se invece la pressione interna è minore, l'ancia si piega verso l'interno, riducendo il flusso d'aria.⁶
+
+4. *[1 punto]*: Spiega qualitativamente come questa proprietà porta l'ancia a produrre le frequenze corrette nello strumento.
+
+Nel caso ideale, le onde sonore che scendono lungo lo strumento si riflettono perfettamente in fondo allo strumento.⁷ Questa riflessione è dovuta al cambiamento dell'impedenza acustica nel tubo, data da $Z = \frac{\rho c}{A}$, dove $A$ è l'area della sezione del tubo. Quando l'impedenza acustica cambia, una parte della potenza dell'onda viene riflessa. La frazione riflessa è data da $(Z_2 - Z_1)^2/(Z_2 + Z_1)^2$, dove $Z_1$ e $Z_2$ sono le impedenze prima e dopo il cambiamento.
+
+In effetti, un approccio ingenuo sarebbe porre $A = \infty$ all'estremità dello strumento, ottenendo $Z_{\mathrm{end}} = 0$ e riflessione perfetta. In pratica $Z_{\mathrm{end}}$ sarà molto più piccola di $Z_{\mathrm{tube}}$, ma non nulla. Ciò significa comunque molta riflessione. Il clarinetto e il sassofono hanno entrambi in fondo una campana che aiuta l'adattamento di impedenza, riducendo un po' questa riflessione.
+
+Approssimeremo in modo molto grossolano la campana dello strumento con un breve tubo di area doppia rispetto al tubo originale. In questo modello abbiamo quindi due cambiamenti di impedenza.
+
+5. *[1,5 punti]*: Trascurando le riflessioni multiple e tenendo solo i termini lineari in $Z_{\mathrm{end}}$, mostra che in questo modello approssimato della campana lo strumento irradia $16/9$ volte la potenza dello strumento senza campana.
+
+Il termine «impedenza» può ricordare l'elettronica. In effetti si può trovare un'analogia con i circuiti elettrici, in cui la pressione corrisponde al potenziale elettrico e il flusso d'aria alla corrente elettrica.
+
+6. *[0,5 punti]*: La massa dell'aria in un tubo confinato si comporta come un «componente acustico» con impedenza (per unità di lunghezza) $Z = \frac{\rho c}{A}$. Nell'analogia elettrica, questo «componente» corrisponde a un resistore, a un condensatore o a un induttore? Spiega la risposta con argomenti fisici, quindi non solo in base alla fase complessa dell'impedenza.
+
+7. *[1 punto]*: Quali sistemi fisici presenti in uno strumento a fiato, o collegati a esso, corrisponderebbero agli altri due componenti? Spiega le risposte.
+
+Aprendo i fori delle chiavi, il musicista può creare un collegamento aperto verso l'esterno in qualche punto dello strumento. Nella situazione ideale questo impone che la pressione in quel punto sia nulla, accorciando di fatto lo strumento e creando quindi una nota più acuta. In pratica però anche l'aria dentro il foro aperto, che sta fra il tubo e il «mondo esterno», ha una certa massa e quindi una certa impedenza.
+
+8. *[0,5 punti]*: Usando l'analogia elettrica, argomenta che un foro di chiave aperto reale si comporta come un filtro passa-alto.
+
+Da un lato questo effetto è fastidioso: gli armonici acuti non corrispondono al (primo) foro aperto, ma diventano armonici della nota più grave dello strumento. Dall'altro lato questo effetto è sfruttato attivamente nella «chiave d'ottava», che può aprire un piccolo foro (quindi di grande impedenza), il quale sopprime solo le note più gravi, costringendo lo strumento a suonare un'ottava sopra.
+
+**Fine del problema.**
+
+*Note a piè di pagina del testo ufficiale:*
+³ Contrariamente a quanto il nome potrebbe suggerire, i legni non sono necessariamente fatti di legno. In realtà la loro proprietà distintiva è che producono il suono facendo frangere l'aria contro uno spigolo vivo oppure usando un'ancia.
+⁴ Per l'aria comune $\gamma \approx 1.4$, ma tieni $\gamma$ come parametro nelle tue soluzioni.
+⁵ In realtà eccitare questa frequenza dà uno squittio acuto, che a volte si sente dai principianti. Scusate, vicini...
+⁶ In alcuni casi bloccando del tutto il flusso.
+⁷ Anche se questa riflessione ci serve per avere la risonanza, una riflessione perfetta significherebbe che il suono non arriva mai alle nostre orecchie!
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 
@@ -357,7 +445,19 @@ GRAVITATIONAL WAVES OF A BINARY SYSTEM
 
 <div class="qlang-split" data-lang="it"></div>
 
-Pilota di Death Race [10 punti]. Il pilota deve evitare l'ostacolo. 2. [2] Sterzare senza frenare: la traiettoria è un arco di circonferenza. 3. [7] Sterzare e insieme frenare con le ruote posteriori; con lo sterzo, la traiettoria è quella del PDF. Le formule spezzate non sono riscritte.
+**Il pilota di Death Race [10 punti]** — Prof. Dr. Alexei Lyulin
+
+Un pilota di Death Race che viaggia alla velocità $v_0$ vede all'improvviso, davanti a sé, un muro lungo e alto che sbarra la strada. Per evitare la collisione il pilota può:
+
+1. *[1 punto]*: frenare di colpo,
+
+2. *[2 punti]*: semplicemente sterzare di lato (senza frenare; in questo caso la sua traiettoria sarà una circonferenza), oppure
+
+3. *[7 punti]*: sterzare di lato frenando contemporaneamente con le ruote posteriori. In questo caso, con lo sterzo, la forza d'attrito che agisce sulle ruote posteriori può cambiare direzione. Si suppone ancora che la traiettoria del pilota sia circolare.
+
+Quale di questi tre metodi è più efficace (e di quanto?), cioè quale metodo sarebbe preferibile per evitare la collisione con l'ostacolo più vicino? Per stimare questa efficacia, calcola in ciascun caso la distanza $L$ (dal muro) fra l'inizio della manovra del pilota e l'arresto completo dell'auto. La massa totale (pilota + auto) è $M$. Il coefficiente d'attrito fra le ruote dell'auto e la strada è $\mu$. Supponi che il peso totale (pilota + auto) sia distribuito in parti uguali fra ruote anteriori e posteriori.
+
+**Fine del problema.**
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 
@@ -481,7 +581,38 @@ Figure 4: Illustration of
 
 <div class="qlang-split" data-lang="it"></div>
 
-Onde gravitazionali di un sistema binario [10 punti]. 3. [2] A differenza di un CCD, non si rivela l'onda gravitazionale tramite l'energia nel modo indicato. 4. [2] Che cosa cambia per l'onda gravitazionale, e come l'energia dipende dalle proprietà indicate. 5. [1,5] Uguagliare il flusso di energia a distanza $d$ al flusso nell'onda, e ricavare come l'ampiezza dipende da quelle grandezze. 7. [1,5] I primi due eventi sono stati misurati da rivelatori a terra (LIGO e Virgo) con bracci della lunghezza indicata nel PDF. Le formule spezzate non sono riscritte.
+**Onde gravitazionali di un sistema binario [10 punti]** — Prof. Dr. Gijs Nelemans
+
+Una delle conseguenze della teoria della Relatività Generale (RG) di Einstein è che sono possibili onde nello spaziotempo stesso: le onde gravitazionali (OG). In questo esercizio studieremo alcune proprietà di queste onde, in parte confrontandole con le onde in una corda, un concetto che dovresti conoscere. Nella RG le onde gravitazionali sono prodotte da masse accelerate, in modo simile alla produzione di onde elettromagnetiche da parte di cariche accelerate. Considerazioni di conservazione mostrano però che solo un momento di quadrupolo di massa variabile genera OG. Considerando una sorgente formata da due oggetti di masse $m_1$, $m_2$ in orbita attorno al comune centro di massa, con separazione $a$ e frequenza angolare $\omega$, l'energia persa con l'emissione di OG è data da
+
+$$\dot{E}_{GW} = \frac{32}{5}\frac{G}{c^5}\mu^2 a^4 \omega^6$$
+
+con $\mu = \frac{m_1 m_2}{m_1 + m_2}$.
+
+1. *[1 punto]*: Usa la terza legge di Keplero per semplificare questa equazione eliminando $a$, e usa $\omega = \pi f_{GW}$ per scriverla in funzione della frequenza delle OG ($f_{GW}$), che è il doppio della frequenza del sistema binario. La combinazione dei termini di massa $(m_1 m_2)^{3/5}/(m_1 + m_2)^{1/5} = \mathcal{M}$ si chiama massa di chirp.
+
+2. *[1 punto]*: Ricava l'equazione del flusso di OG (energia per unità di tempo e per unità di area) che attraversa una superficie alla distanza $d$ dalla sorgente.
+
+3. *[2 punti]*: Tuttavia, a differenza per esempio delle fotocamere CCD (come quella del tuo telefono), non riveliamo le OG tramite l'energia trasportata dalle onde, ma misuriamo la deformazione dello spaziotempo, che è essenzialmente l'ampiezza dell'onda. Riprendiamo prima il caso delle onde in una corda. Usa l'analisi dimensionale per ricavare come l'energia delle onde in una corda dipende dalle proprietà della corda (massa o densità) e dell'onda (ampiezza, frequenza).
+
+4. *[2 punti]*: Discuti che cosa cambia nel caso delle OG e ricava come, per le OG, l'energia dipende dalle proprietà dell'onda (ampiezza, frequenza). Ricava quale combinazione di costanti naturali ($G^a c^b$) deve fare da fattore moltiplicativo perché le unità di misura tornino.
+
+5. *[1,5 punti]*: Uguaglia il flusso di energia alla distanza $d$ a questo flusso di energia nelle OG per determinare come l'ampiezza delle OG (data tradizionalmente come ampiezza di deformazione, *strain*, $h = \Delta L/L = A/L$) dipende dalle proprietà della sorgente e dalla distanza.
+
+6. *[1 punto]*: Calcola il valore della deformazione $h$ per alcuni tipi diversi di sorgenti binarie (attenzione alle diverse unità di misura della distanza!):
+
+- La prima sorgente di OG rivelata, GW150914, formata da due buchi neri di masse $m_1, m_2 = 36, 29\,M_\odot$ a $f_{GW} = 100$ Hz e $d = 440$ Mpc
+- La prima coppia di stelle di neutroni rivelata, GW170817, con masse $m_1, m_2 = 1.4, 1.3\,M_\odot$ a $f_{GW} = 100$ Hz e $d = 40$ Mpc
+- Un sistema binario formato da due nane bianche, con masse $m_1, m_2 = 0.6, 0.6\,M_\odot$ a $f_{GW} = 2 \cdot 10^{-3}$ Hz e $d = 10$ kpc
+- Un sistema binario formato da due buchi neri di grande massa, con masse $m_1, m_2 = 106, 106\,M_\odot$ a $f_{GW} = 2 \cdot 10^{-3}$ Hz e $d = 10$ Gpc
+
+*Nota (fonte): il PDF stampa «106 $M_\odot$»; probabilmente $10^6\,M_\odot$ con l'esponente perso. Riportato come nel PDF.*
+
+Per questa domanda puoi usare $1\ \mathrm{Pc} = 3.0857 \cdot 10^{16}$ m e $M_\odot = 1.988 \cdot 10^{30}$ kg.
+
+7. *[1,5 punti]*: Le prime due sono state misurate con rivelatori a terra (i rivelatori LIGO e Virgo), che hanno bracci lunghi 4 e 3 km, ma lunghezze efficaci dei bracci ($L$) dell'ordine di 500 km. Calcola la differenza di lunghezza dei bracci $\Delta L$ che le OG producono nel rivelatore, confrontala con la lunghezza d'onda dei laser usati (circa $1\ \mu$m) e discuti quanto ritieni difficile questa misura.
+
+**Fine del problema.**
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 
@@ -560,7 +691,45 @@ ROTATING ELASTIC CORD
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il processo di Penrose [10 punti]. 2. [0,5] Quale grandezza fisica viene estratta dal buco nero per alimentare la lampadina. 3. [4] Mostrare che l'energia dei prodotti che sfuggono è data dall'espressione stampata. 4. [3] La condizione su $r_0$ perché $E^{(1)}>E^{(0)}$. Se vale, qual è l'energia della seconda particella. 5. [1,5] La particella decade in due fotoni ($\mu_{\mathrm{fin}}=0$). Le formule spezzate non sono riscritte.
+**Il processo di Penrose [10 punti]** — Dr. Beatrice Bonga
+
+I buchi neri rotanti hanno una regione speciale, detta **ergoregione**, situata fra l'orizzonte degli eventi $r_+ = M + \sqrt{M^2 - a^2}$ e l'ergosuperficie $r_{\mathrm{erg}} = M + \sqrt{M^2 - a^2\cos^2(\theta)}$, dove $M$ è la massa del buco nero e $a = J/M$ ne descrive lo spin (le espressioni sono date in coordinate di Boyer-Lindquist). In questa regione lo spaziotempo è trascinato così intensamente che è impossibile restare fermi rispetto a osservatori lontani. All'interno di questa regione tutte le particelle devono ruotare insieme al buco nero, e si può estrarre energia tramite il processo di Penrose. È quello che studierai in questo esercizio.
+
+**Riscaldamento: il circuito alimentato da un buco nero**
+
+La Figura 3 illustra un esperimento mentale in cui un anello viene calato nell'ergoregione di un buco nero rotante. Aste rigide collegano questo anello a un magnete posto dentro una bobina di filo, lontano.
+
+1. *[1 punto]*: Spiega come, in questa configurazione, la lampadina si accenderà.
+
+2. *[0,5 punti]*: Individua la grandezza fisica che viene estratta dal buco nero per alimentare la lampadina.
+
+*Figura 3 (nel PDF ufficiale; etichette: coil = bobina, shaft = asta, spinning black hole = buco nero rotante): un esperimento mentale in cui la rotazione del buco nero accende la lampadina senza toccarla direttamente. Figura tratta da https://link.springer.com/book/10.1007/978-3-319-19000-6.*
+
+**Processo di Penrose**
+
+Penrose ideò il seguente esperimento mentale. Si consideri una particella di massa a riposo $\mu_0$, ferma all'infinito (cioè $E^{(0)} = \mu_0$), vincolata al piano equatoriale e in caduta verso il buco nero rotante. L'evoluzione radiale di una tale traiettoria è descritta dalla seguente equazione differenziale:
+
+$$\dot r^2 = \frac{E^2}{\mu^2} + \frac{2M}{r^3}\left(\frac{aE}{\mu} - \frac{L}{\mu}\right)^2 + \frac{a^2E^2 - L^2}{\mu^2 r^2} - \frac{r^2 + a^2 - 2Mr}{r^2}$$
+
+dove il punto indica la derivata rispetto al parametro affine lungo la traiettoria, $E$ è l'energia della particella, $L$ il suo momento angolare e $\mu$ la sua massa a riposo. In un punto di inversione della sua traiettoria, $r_0$, la particella decade in due prodotti di massa $\mu_{\mathrm{fin}}$. Ciò è illustrato nella Fig. 4.
+
+*Figura 4 (nel PDF ufficiale): illustrazione del processo di Penrose: una particella percorre una traiettoria geodetica arrivando da lontano e nel suo punto di inversione decade in due particelle con $E^{(1)} > E^{(2)}$.*
+
+3. *[4 punti]*: Mostra che l'energia dei prodotti che sfuggono è data da:
+
+$$E^{(1)} = \frac{\mu_0}{2}\left[1 + \sqrt{\frac{2M}{r_0}\left(1 - \frac{4\mu_{\mathrm{fin}}^2}{\mu_0^2}\right)}\right]$$
+
+$$E^{(2)} = \frac{\mu_0}{2}\left[1 - \sqrt{\frac{2M}{r_0}\left(1 - \frac{4\mu_{\mathrm{fin}}^2}{\mu_0^2}\right)}\right].$$
+
+*Suggerimento:* usa la conservazione del momento angolare e dell'energia.
+
+4. *[3 punti]*: Ricava la condizione su $r_0$ perché $E^{(1)} > E^{(0)}$. Se $E^{(1)} > E^{(0)}$, qual è l'energia della seconda particella ($E^{(2)}$)?
+
+5. *[1,5 punti]*: Supponiamo ora che la particella decada in due fotoni (quindi $\mu_{\mathrm{fin}} = 0$). Mostra che l'efficienza massima $\eta = \frac{E^{(1)} - E^{(0)}}{E^{(0)}}$ per un buco nero estremale (cioè un buco nero che ruota con lo spin massimo, per cui $a = M$ e $r_0 = r_+$) è
+
+$$\eta_{\max} = \frac{\sqrt{2} - 1}{2}.$$
+
+**Fine del problema.**
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 
@@ -648,7 +817,15 @@ Z -∞
 
 <div class="qlang-split" data-lang="it"></div>
 
-Corda elastica in rotazione [10 punti]. 1. [7] Come dipende da $\omega$ la distanza $L$ fra l'asse di rotazione e la perlina. 2. [3] Il limite di rotazione lenta ($\omega\to 0$), e l'equazione da cui si ricava la velocità angolare critica. Le formule spezzate non sono riscritte.
+**Corda elastica rotante [10 punti]** — Prof. Dr. Alexei Lyulin
+
+Una perlina di massa $M$ è attaccata all'estremità di una corda elastica di massa $m$, la cui lunghezza a riposo (non deformata) è $L_0$. La corda con la perlina ruota in un piano orizzontale, con una certa velocità angolare $\omega$, attorno a un asse che passa per l'altra estremità della corda. La perlina scivola su una superficie liscia; la corda non si incurva. L'allungamento aggiuntivo della corda dovuto alla variazione della sua sezione $S$ si può trascurare. La corda segue la legge di Hooke per qualsiasi deformazione e il suo modulo di Young è $E$.
+
+1. *[7 punti]*: Come dipende dalla velocità angolare $\omega$ la distanza $L$ fra l'asse di rotazione e la perlina?
+
+2. *[3 punti]*: Analizza questa dipendenza per una rotazione lenta ($\omega \to 0$). Scrivi l'equazione da cui si può calcolare la velocità angolare critica $\omega_{\mathrm{cr}}$ (per cui $L \to \infty$).
+
+**Fine del problema.**
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 
@@ -686,7 +863,41 @@ OPTICAL WAVEGUIDING PRINCIPLES
 
 <div class="qlang-split" data-lang="it"></div>
 
-Collasso della funzione d'onda [10 punti]. 1. [2] In una o due frasi, che cos'è il collasso della funzione d'onda, e due cause possibili. 2. [3] In alcuni esperimenti il risonatore va raffreddato nel suo stato fondamentale quantistico. 3. [3] Dall'equazione 3, l'ampiezza delle fluttuazioni di punto zero del risonatore, e che cosa implica. 4. [2] In alcuni modelli (per esempio CSL) il collasso produce calore. Le formule spezzate non sono riscritte.
+**Collasso della funzione d'onda [10 punti]** — Prof. Dr. Gesa Welker
+
+Ricercatori di tutto il mondo cercano di trovare i limiti della Meccanica Quantistica, per esempio verificando sperimentalmente i modelli di collasso della funzione d'onda. Consideriamo un risonatore meccanico usato in un esperimento di questo tipo. Esso si può descrivere con l'hamiltoniana
+
+$$
+H = \hbar\Omega_m \hat{b}^\dagger \hat{b} + \frac{1}{2}\hbar\Omega_m, \tag{2}
+$$
+
+dove $\Omega_m$ è la frequenza di risonanza meccanica del modo fondamentale del risonatore e $\hat{b}^\dagger$ e $\hat{b}$ sono gli operatori di creazione e di distruzione dei fononi, con
+
+$$
+\hat{b} = \sqrt{\frac{m\Omega_m}{2\hbar}}\left(\hat{x} + \frac{i}{m\Omega_m}\hat{p}\right) \tag{3}
+$$
+
+e $\hat{b}^\dagger$ il suo complesso coniugato. $m$ è la massa del risonatore.
+
+1. *[2 punti]*: Spiega qualitativamente (in 1-2 frasi) che cos'è il collasso della funzione d'onda. Poi indica 2 possibili cause del collasso della funzione d'onda. Per ciascuna di queste cause, quali sono le conseguenze per i fondamenti della Fisica?
+
+2. *[3 punti]*: Per alcuni esperimenti sul collasso della funzione d'onda, il risonatore deve essere raffreddato fino al suo stato fondamentale quantomeccanico. Usando il teorema di equipartizione, calcola la temperatura efficace che il risonatore deve avere per trovarsi nello stato fondamentale quantomeccanico.
+
+3. *[3 punti]*: Usando l'equazione 3, calcola l'ampiezza delle fluttuazioni di punto zero del risonatore. Quali sono le implicazioni di questo valore per la misura di sovrapposizioni quantomeccaniche nella posizione?
+
+4. *[2 punti]*: In alcuni modelli di collasso (per esempio il cosiddetto modello CSL), il collasso della funzione d'onda produce calore, che si manifesta come rumore aggiuntivo nello spostamento del risonatore. Questo rumore può fluttuare ed essere diverso a seconda della frequenza. Gli esperimenti misurano quindi lo spettro del rumore meccanico del risonatore; vedi la Figura 5 come esempio. La densità spettrale del rumore di spostamento è definita come trasformata di Fourier dell'autocorrelazione dello spostamento
+
+*Figura 5 (nel PDF ufficiale): spettro del rumore meccanico del risonatore, $S_{xx}(\omega)$ con un picco in $\Omega_m$; grafico adattato da arXiv:1303.0733v1.*
+
+$$
+S_{xx}(\omega) \equiv \int_{\infty}^{-\infty} \langle x(t)x(0)\rangle e^{i\omega t}\,\mathrm{d}t \tag{4}
+$$
+
+*Nota (fonte): nell'eq. (4) del PDF gli estremi di integrazione risultano invertiti rispetto alle equazioni precedenti; riportata come nel PDF. Risultato finale riportato come nel PDF.*
+
+Come si può ricavare la varianza dello spostamento meccanico, $\langle x^2\rangle$, dall'equazione 4 e da uno spettro del rumore meccanico misurato?
+
+**Fine del problema.**
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 
@@ -768,7 +979,39 @@ End of question.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Principi di guida d'onda ottica [5 punti]. Una guida planare ha un nucleo (film) di indice $n_f$. Da un lato, o in modo simmetrico dai due, il nucleo è circondato da $N$ strati di cladding, di indice $n_k$ e spessore $d_k$. Oltre l'ultimo strato c'è un mezzo esterno semi-infinito di indice $n_{N+1}$. Il mezzo di lancio ha indice $n_0$ (spesso $1$ per l'aria). Si assume $n_f>n_k$ per tutti i cladding, così è possibile la guida per riflessione totale. Nel caso di un solo cladding, $\theta_c=\sin^{-1}(n_1/n_f)$. 1. [1,5] Con un solo cladding, dalla legge di Snell e dalla riflessione totale, mostrare la condizione stampata. Le formule spezzate non sono riscritte. Il PDF non contiene le soluzioni e non nomina una città.
+**Principi della guida d'onda ottica [5 punti]** — Prof. Dr. Oded Raz
+
+Una guida d'onda ottica planare ha un **nucleo** (film) di indice di rifrazione $n_f$. Da un lato (o simmetricamente da entrambi i lati, se preferisci) il nucleo è circondato da $N$ strati di rivestimento (*cladding*). L'indice di rifrazione dello strato di rivestimento $k$ è $n_k$ e il suo spessore è $d_k$, per $k = 1, 2, \dots, N$. Oltre l'ultimo strato c'è un mezzo esterno semi-infinito (il «rivestimento esterno») con indice di rifrazione $n_{N+1}$. Il mezzo di ingresso ha indice di rifrazione $n_0$ (spesso $n_0 = 1$ per l'aria).
+
+*Figura 6 (nel PDF ufficiale): un esempio della configurazione (aria $n_0 = 1$, angolo di ingresso $\theta_0$, guida d'onda $n_f$, strati $n_1, n_2, n_3, \dots$).*
+
+Supponi $n_f > n_k$ per tutti gli strati di rivestimento, così che sia possibile la guida per riflessione totale interna. Nel caso più semplice, con un solo strato di rivestimento, la condizione dell'angolo critico è $\theta_c = \sin^{-1}(n_1/n_f)$.
+
+Il fascio entra nella guida d'onda attraverso la faccia di ingresso con un angolo $\theta_0$ (nel mezzo $n_0$) misurato rispetto alla normale alla faccia.
+
+1. *[1,5 punti]*: Per riscaldarti, supponi un solo strato di rivestimento. Usando la legge di Snell e la riflessione totale interna, mostra che il **semiangolo massimo di accettanza** soddisfa
+
+$$\theta_{\max} = \sin^{-1}\left(\frac{\sqrt{n_f^2 - n_1^2}}{n_0}\right)$$
+
+e definisci l'apertura numerica
+
+$$\mathrm{NA} = n_0 \sin(\theta_{\max}) = \sqrt{n_f^2 - n_1^2}.$$
+
+(Sono le relazioni standard dell'ottica geometrica per l'angolo di accettanza e l'apertura numerica.)
+
+2. *[3,5 punti]*: Supponi ora $N$ strati di rivestimento abbastanza spessi otticamente (o con penetrazione del campo trascurabile) da non avere effetto tunnel per riflessione totale frustrata attraverso la pila multistrato. In tal caso il rivestimento multistrato si comporta (ai fini del confinamento) come un rivestimento semi-infinito efficace il cui indice è il massimo indice che si incontra fuori dal nucleo:
+
+$$n_{\mathrm{clad,\,max}} = \max\{n_1, n_2, \dots, n_{N+1}\}.$$
+
+Mostra che una stima in forma chiusa dell'angolo di accettanza è
+
+$$\theta_{\max} \approx \sin^{-1}\left(\frac{\sqrt{n_f^2 - n_{\mathrm{clad,\,max}}^2}}{n_0}\right)$$
+
+e quindi
+
+$$\mathrm{NA} \approx \sqrt{n_f^2 - n_{\mathrm{clad,\,max}}^2}.$$
+
+**Fine del problema.**
 
 **Fonte:** [Question booklet (PDF)](https://plancks.uk/wp-content/uploads/2026/12/PLANCKS-2026-Eindhoven-Questions.pdf)
 

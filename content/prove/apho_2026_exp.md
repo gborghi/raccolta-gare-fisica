@@ -158,13 +158,106 @@ maintaining continuous operation of the water clock.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Orologio ad acqua. Prima degli orologi atomici il tempo si misurava con meridiane, pendoli e orologi ad acqua. Qui il tempo si misura con un flusso d'acqua controllato: si studiano i principi del flusso e si costruisce un orologio ad acqua.
+Esperimento dell'orologio ad acqua
 
-Gli strumenti sono quelli elencati nel PDF ufficiale (serbatoio inferiore A con valvola e due tappi, serbatoio superiore B, supporto, recipiente di raccolta, due bottiglie da 2 L, pompa a sifone, e il resto della lista alle pagine seguenti). Le parti chiedono di caratterizzare il flusso, stimare dai dati l'altezza $h_c$, e progettare un esperimento per l'intervallo massimo fra due rabbocchi del serbatoio B tenendo l'orologio in funzione continua. Disegno dell'assetto e grandezze misurate vanno scritti. Le formule che lo strato di testo spezza non sono riscritte. Le figure non sono ritagliate.
+**A. Introduzione**
+
+Il tempo si può misurare usando processi fisici periodici o continui. Prima dello sviluppo dei moderni orologi atomici si usavano vari metodi per misurare il tempo, come le meridiane, gli orologi a pendolo e gli orologi ad acqua.
+
+Un orologio ad acqua misura il tempo tramite il flusso controllato dell'acqua. In questo esperimento studierai i principi fisici che regolano il flusso dell'acqua e li applicherai per costruire un orologio ad acqua.
+
+**B. Componenti sperimentali**
+
+Viene fornita la seguente attrezzatura:
+
+1. Serbatoio A (serbatoio inferiore, dotato di una valvola e di due tappi per i fori)
+2. Serbatoio B (serbatoio superiore, per l'alimentazione dell'acqua, e un tappo per il foro)
+3. Supporto dei serbatoi
+4. Recipiente di raccolta dell'acqua
+5. Due bottiglie d'acqua da 2 L ciascuna (non mostrate nella figura)
+6. Pompa a sifone
+7. Cronometro
+8. Becher
+9. Righello
+10. Livella a bolla
+11. Base di supporto regolabile
+12. Asciugamano (non mostrato nella figura)
+
+*L'asciugamano è un ricordo: prendilo pure alla fine della prova.
+
+*Regolazione del livello del supporto*
+
+Sotto la piastra del supporto regolabile ci sono quattro piedini a vite. Puoi cambiare l'altezza di ciascun piedino ruotandolo.
+
+*Pompa a sifone*
+
+Se il recipiente si riempie di molta acqua, puoi toglierla con la pompa a sifone. Inserisci il tubo rigido nell'acqua e metti il tubo flessibile nella bottiglia. Poi, agendo sull'impugnatura rossa, puoi trasferire l'acqua nel serbatoio d'acqua.
+
+NOTA:
+
+- Prima di iniziare qualsiasi misura, assicurati che il supporto regolabile e i serbatoi siano in piano, così da poter misurare correttamente le altezze.
+- Svuota regolarmente il recipiente di raccolta per evitare che l'apparato galleggi.
+- Asciugati le mani prima di scrivere sul foglio risposte o di maneggiare altra attrezzatura sperimentale.
+- Avvisa subito un sorvegliante in caso di perdite, malfunzionamenti o se perdi il tappo di un foro.
+
+**C. Esperimento**
+
+**Scarico dell'acqua attraverso una valvola (5 punti)**
+
+1. Metti la base di supporto regolabile nel recipiente di raccolta dell'acqua.
+2. Metti in piano la base di supporto regolabile agendo sui piedini a vite.
+3. Metti il supporto dei serbatoi sul supporto regolabile.
+4. Metti il serbatoio A sul supporto dei serbatoi.
+
+Il serbatoio A ha tre uscite: un foro di 5 mm di diametro, un foro di 4 mm di diametro e una valvola di 4 mm di diametro.
+
+Nella parte A usa solo la valvola.
+
+**A.1** *(0,5 punti)* Misura le dimensioni interne del serbatoio A. Misura la larghezza, la lunghezza e la distanza fra le tacche di altezza sul serbatoio. Nota che le tacche partono dal centro della valvola e dei fori.
+
+**A.2** *(1 punto)* Riempi il serbatoio A d'acqua fino a un'altezza di 5,0 cm. Apri completamente la valvola. Misura, con la sua incertezza, il tempo necessario perché il livello dell'acqua scenda da 5,0 cm a 4,0 cm. Per le altezze usa le tacche sul serbatoio.
+
+**A.3** *(1,5 punti)* Ripeti la misura di A.2 per almeno quattro diverse altezze iniziali dell'acqua sopra i 3 cm. Con altezze iniziali più basse, per esempio da 1 a 3 cm, l'esperimento richiede troppo tempo. Per ogni misura registra i tuoi dati sperimentali e il tempo medio necessario perché il livello dell'acqua scenda di 1,0 cm da ciascuna altezza.
+
+**A.4** *(1 punto)* Trova la velocità media $v_v$ con cui l'acqua esce mentre il livello scende di 1 cm da ciascuna altezza iniziale.
+NOTA: puoi usare la calcolatrice fornita.
+
+**A.5** *(1 punto)* Supponi che la velocità media soddisfi
+
+$$
+v_v = C_1 h^x \tag{1}
+$$
+
+Traccia un grafico adatto per determinare l'esponente $x$. Qual è l'esponente $x$ ricavato dal tuo grafico?
+Nota che per determinare l'esponente $x$ conviene usare il valore centrale fra l'altezza iniziale e quella finale.
+
+**Scarico dell'acqua attraverso un foro (3 punti)**
+
+In questa parte usa il foro più piccolo del serbatoio A, che ha un diametro di 4 mm. La valvola usata nella parte A deve essere chiusa.
+
+**B.1** *(1,5 punti)* Per almeno cinque diverse altezze iniziali dell'acqua $h$, misura il tempo necessario perché il livello dell'acqua scenda di 1,0 cm.
+
+**B.2** *(0,5 punti)* Determina la velocità media $v_h$ dell'acqua che esce dal foro per ciascuna altezza iniziale. Usa lo stesso metodo di A.4.
+
+**B.3** *(1 punto)* Confronta la velocità media del flusso attraverso la valvola $v_v$ e attraverso il foro $v_h$. Supponi che $v_v = C_2 v_h$. Determina la costante $C_2$.
+
+**Costruzione di un orologio ad acqua (2 punti)**
+
+Costruisci un orologio ad acqua usando i serbatoi A e B.
+
+Disponi i serbatoi come segue:
+- Il serbatoio A (con la valvola) è posto in basso. Il serbatoio B (con il foro da 5 mm) è posto in alto.
+- Il serbatoio B alimenta d'acqua il serbatoio A.
+- Il serbatoio A scarica l'acqua attraverso la valvola, completamente aperta.
+- Per un funzionamento stabile, il serbatoio A deve restare pieno o traboccare grazie all'acqua fornita dal serbatoio B.
+
+**C.1** *(1 punto)* Sia $h_c$ l'altezza minima dell'acqua, misurata dal centro del foro del serbatoio B, necessaria per mantenere il serbatoio A pieno o traboccante. Progetta da solo un esperimento ed eseguilo. Registra i tuoi dati sperimentali e stima $h_c$ dal tuo risultato sperimentale.
+
+**C.2** *(1 punto)* Per far funzionare l'orologio ad acqua, il serbatoio B deve essere rabboccato periodicamente. Progetta da solo un esperimento. Disegna il tuo apparato sperimentale e scrivi che cosa hai misurato. Determina sperimentalmente l'intervallo di tempo massimo fra due rabbocchi che mantiene il funzionamento continuo dell'orologio ad acqua.
 
 **Fonte:** [Experimental Exam Problems, allegato Q1, 26.07.03](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=1) · [Marking scheme Q1, 26.07.13](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=3)
 
-**Risposta:** Schema ufficiale, intervalli di accettazione (non una risposta chiusa unica): larghezza e diametro di riferimento $10{,}0\pm 0{,}1\,\mathrm{cm}$; tempo medio in un intervallo attorno a $13{,}1$-$13{,}9\,\mathrm{s}$; $h_C$ fra $4{,}0$ e $5{,}0\,\mathrm{cm}$ per il punteggio pieno; intervallo fra rabbocchi $50$-$57\,\mathrm{s}$ per il punteggio pieno. [Marking scheme](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=3).
+**Risposta:** Schema ufficiale, intervalli di accettazione (non una risposta chiusa unica): larghezza e lunghezza di riferimento $10{,}0\pm 0{,}1\,\mathrm{cm}$; tempo medio in un intervallo attorno a $13{,}1$-$13{,}9\,\mathrm{s}$; $h_C$ fra $4{,}0$ e $5{,}0\,\mathrm{cm}$ per il punteggio pieno; intervallo fra rabbocchi $50$-$57\,\mathrm{s}$ per il punteggio pieno; esponente $x \in [0{,}49;\ 0{,}56]$ per il punteggio pieno (A.5); $C_2 = 0{,}82$, intervallo $0{,}79$–$0{,}85$ per il punteggio pieno (B.3). [Marking scheme](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=3).
 
 **Topic:** [[Fluid Mechanics|Meccanica dei fluidi]]
 **Metodi:** [[Bernoulli's Equation (metodo)|Equazione di Bernoulli]], [[Experimental Data Analysis (metodo)|Analisi dei dati sperimentali]]
@@ -410,11 +503,125 @@ resistances.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Stima di una resistenza incognita con il convertitore analogico-digitale del micro:bit. Una grandezza difficile da misurare direttamente si ricava da variabili osservabili. Qui si legge una tensione con l'ADC interno del micro:bit, di precisione limitata, e si aggira il bias sistematico con il disegno dell'esperimento, senza hardware esterno di alta precisione. Sono fornite tre unità micro:bit, per non svantaggiare chi ha un ADC diverso. La prova chiede il circuito, i nodi di misura, la relazione fra i potenziali di nodo e $r$, la formula finale in funzione delle uscite ADC, poi la stima di $r$ sulle tre unità, la media e la differenza fra massimo e minimo. I glifi del PDF (caratteri ad uso privato nello schema) non sono trascritti. Le figure non sono ritagliate.
+Stima di una resistenza incognita con il convertitore analogico-digitale (ADC) del Micro:bit
 
-**Fonte:** [Experimental Exam Problems, allegato Q2, 26.07.03](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=1) · [Marking scheme Q2](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=3)
+In fisica, la deduzione indiretta a partire da grandezze osservabili è un approccio standard per le grandezze difficili da misurare direttamente. In questa prova scopriremo come misurare una resistenza incognita usando l'ADC (convertitore analogico-digitale) integrato nel micro:bit per leggere la tensione, anche se la sua precisione è piuttosto limitata. Invece di usare hardware esterno ad alte prestazioni, l'attenzione è rivolta a superare con l'ingegno l'errore sistematico del dispositivo tramite una progettazione sperimentale strategica. Nell'ambito di questo approccio, per attenuare le differenze di ADC da un esemplare all'altro e garantire l'equità della valutazione, vengono forniti tre micro:bit distinti, così che gli studenti possano ridurre in modo sistematico eventuali svantaggi. In definitiva, questa indagine mette l'accento sul processo con cui si superano i limiti di misura per ottenere risultati affidabili in un ambiente vincolato.
 
-**Risposta:** Lo schema ufficiale usa glifi non leggibili nello strato di testo. Non trascrivo un valore di $r$. [Schema](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=3).
+Nota: le cifre significative non rientrano nei criteri di valutazione di questo problema.
+
+**Apparato e indicazioni**
+
+1. Breadboard: una basetta usata per costruire e collegare i circuiti sperimentali. Una breadboard ha lungo entrambi i bordi esterni delle linee di alimentazione, in cui i fori sono collegati per intere colonne verticali, per fornire alimentazione (+) e massa (−), mentre la zona centrale dei componenti ha collegamenti interni in righe orizzontali di esattamente cinque fori ciascuna (A-E e F-J). Questi gruppi di cinque fori di sinistra e di destra sono completamente isolati fra loro dal divisorio centrale che corre lungo il mezzo.
+
+2. Serie di resistori di precisione (A, B, C e D): componenti ad alta precisione con tolleranza dello 0,1 %, in cui i resistori noti fanno da «valori veri» di riferimento per verificare l'accuratezza del sistema, mentre i resistori incogniti sono coperti da guaine colorate per la determinazione sperimentale: qualsiasi tentativo di togliere o danneggiare queste coperture per scoprire i valori nascosti sarà severamente sanzionato come comportamento scorretto durante la prova.
+   - Serie di resistori A: dieci resistori da 3,3 kΩ
+   - Serie di resistori B: un resistore da 6,8 kΩ, un resistore da 560 Ω e un resistore di valore incognito (coperto da una guaina verde; non usato in questo esperimento).
+   - Serie di resistori C: un resistore da 12 kΩ e due resistori di valore incognito (uno coperto da una guaina blu e l'altro da una guaina rossa).
+   - Serie di resistori D: un resistore da 510 kΩ e un resistore di valore incognito (coperto da una guaina nera).
+
+   I partecipanti daltonici alzino la bandierina: un membro dello staff li aiuterà.
+
+3. Kit Micro:bit: un sistema completo a microcontrollore formato da un Micro:bit, una scheda di espansione (3a), tre cavetti già collegati (3b, 3c, 3d) e un portabatterie (3e) con batterie alcaline AAA.
+
+**Misura del potenziale elettrico e strumentazione con il kit Micro:bit fornito**
+
+1. Guida ai collegamenti (vedi Fig. 1)
+
+Collega i tre cavetti della scheda di espansione secondo la loro posizione verticale:
+- 3b: cavetto superiore (pin superiore della scheda di espansione in Fig. 1). Toccalo sul nodo specifico in cui vuoi misurare la tensione.
+- 3c: cavetto centrale (pin centrale della scheda di espansione in Fig. 1). Collegalo al nodo di ingresso dell'alimentazione del circuito ($V_c$, +).
+- 3d: cavetto inferiore (pin inferiore della scheda di espansione in Fig. 1). Collegalo al nodo di riferimento di massa del circuito (GND, −).
+
+*Fig. 1 (nel PDF ufficiale).*
+
+2. Procedura di misura
+   1. Alimentazione: collega prima i cavetti inferiore (GND) e centrale ($V_c$), poi accendi il pacco batterie.
+   2. Contatto del pin: con l'alimentazione accesa, tocca il nodo da misurare con il cavetto superiore.
+   3. Lettura dei dati: premi il pulsante A o B sul fronte del Micro:bit e annota il valore digitale che scorre sul display ($N$).
+
+3. Avvertenze importanti
+- Spegni il pacco batterie quando non lo usi, per risparmiare energia.
+- Controllo del sistema: collega il circuito come in Fig. 1. Quando tocchi con il cavetto superiore un punto vicino al nodo GND, la lettura deve essere vicina a 0. Quando tocchi con il cavetto superiore il punto di collegamento del cavetto centrale ($V_c$), la lettura deve essere vicina a 1023. Verificare entrambi i punti assicura che lo zero di riferimento e il fondo scala del sistema di misura siano tarati correttamente. Se i valori misurati differiscono molto dalle previsioni teoriche, è probabile che si tratti di un errore di collegamento o di un contatto difettoso piuttosto che di un limite dell'hardware.
+- Evita i cortocircuiti: assicurati che i cavetti centrale ($V_c$) e inferiore (GND) non si tocchino direttamente senza un carico, perché ciò può guastare l'apparecchiatura. In caso di guasto le misure diventeranno impossibili e sul display comparirà un errore; in tal caso verrà fornito un dispositivo di ricambio una sola volta per partecipante.
+- Niente uso simultaneo: collegare più di un Micro:bit allo stesso circuito può causare un guasto del sistema ed è severamente vietato in questa sala d'esame.
+- Corrispondenza lineare: escludendo gli effetti a gradino dovuti alla quantizzazione, in un modello di ADC ideale esiste una relazione lineare di proporzionalità fra la tensione del nodo e il risultato intero della misura $N$. Cioè, in un modello di ADC ideale i potenziali da 0 V a $V_c$ sono mappati linearmente sui valori digitali fra 0 e 1023.
+
+**Parte A. Il significato dei valori di misura dell'ADC (1,2 punti)**
+
+L'obiettivo è studiare la correlazione fra l'uscita digitale del Micro:bit ($N$) e il potenziale del nodo ($V$). Costruendo una rete con otto resistori identici della «Serie di resistori A», esaminerai, in base ai dati raccolti, se l'ADC integrato segue davvero un modello lineare ideale. Per il processo di misura si suppone che il pin del Micro:bit sia una sonda ideale che non disturba la distribuzione dei potenziali del circuito. Supponendo che tutti i resistori abbiano valori identici, questa parte mira a dedurre in modo logico se vale effettivamente una relazione di proporzionalità fra tensione e letture dell'ADC, confrontando i dati con le caratteristiche strutturali del circuito senza usare strumenti di misura esterni.
+
+**A.1 Progetto sperimentale e schemi del circuito** *(0,6 punti)*
+Progetta una rete di resistori che raggiunga gli obiettivi sperimentali indicati e fornisci il relativo schema del circuito. Nel disegnare lo schema segui queste indicazioni:
+segna tutti i nodi in cui verranno misurati i potenziali e assegna a ciascuno un identificativo univoco (ad es. $a$, $b$, …).
+Indica chiaramente come $V_c$ e $GND$ i punti di collegamento fra i cavetti di alimentazione della scheda di espansione del Micro:bit ($V_c$, $GND$) e la rete di resistori.
+
+**A.2 Raccolta e analisi dei dati** *(0,6 punti)*
+Esegui l'esperimento sul circuito progettato usando un solo Micro:bit per ottenere le misure di tutti i nodi. Calcola le differenze fra le misure ADC di nodi adiacenti per verificare la linearità, e stabilisci la linearità in base a uno scarto massimo del 2 % (la singola differenza più grande fra un qualsiasi dato e il valor medio dell'insieme dei dati).
+
+[Istruzioni per gli esperimenti successivi]
+Al termine della Parte A, tieni solo due dei resistori usati nell'esperimento e rimetti tutti gli altri nel loro contenitore originale (confezione di resistori A). Questo serve a evitare che si mescolino con altri componenti nelle procedure sperimentali successive.
+
+**Parte B. Stima semplice di una resistenza incognita con un riferimento noto e analisi degli errori (3,5 punti)**
+
+L'obiettivo di questa parte è stimare il valore di una resistenza incognita $r$ usando un resistore di riferimento noto $R$ e l'uscita dell'ADC del Micro:bit. Per l'analisi si fanno le seguenti ipotesi:
+- Linearità dell'ADC: si suppone che l'ADC interno mantenga una relazione lineare fra il potenziale e l'uscita digitale $N$.
+- Notazione per le costanti di taratura: $N_L$ e $N_H$ indicano le letture rispettivamente ai nodi $GND$ e $V_c$. (Idealmente $N_L = 0$ e $N_H = 1023$.)
+- Impostazione: scegli due resistori qualsiasi della Parte A come riferimento ($R$) e come incognita ($r$).
+
+**B.1 Progetto del circuito e schemi** *(0,5 punti)*
+Progetta un circuito per misurare un resistore incognito ($r$) usando un resistore di riferimento ($R$). Fornisci il relativo schema del circuito.
+Nota: il resistore di riferimento $R$ deve essere collegato direttamente al nodo GND.
+Indica con lettere tutti i nodi di misura e specifica nello schema tutte le variabili coinvolte. Indica chiaramente come $V_c$ e $GND$ i punti di collegamento fra i cavetti di alimentazione della scheda di espansione del Micro:bit ($V_c$, $GND$) e la rete di resistori.
+
+**B.2 Ricavo delle formule di stima** *(0,5 punti)*
+Usando la regola del partitore di tensione, ricava un'espressione per la resistenza incognita. Parti dalla relazione fra i potenziali dei nodi e ricava la formula finale in termini dei valori di uscita dell'ADC $N_L$, $N_H$ e così via. Poi riscrivi la formula nel caso $N_L = 0$ e $N_H = 1023$.
+
+**B.3 Esperimento e analisi dei dati** *(1 punto)*
+Esegui le misure con tre Micro:bit, facendo una lettura per nodo con ciascun dispositivo, e registra i dati. Supponendo che i valori veri sia della resistenza nota sia di quella incognita siano 3,3 kΩ, calcola l'errore relativo medio ($\bar{\epsilon}$), mediato sui 3 ADC, e la deviazione standard relativa (RSD) dei valori stimati della resistenza. L'errore relativo medio è la media del modulo dello scarto fra valori misurati e valori veri, normalizzato al valore vero. La RSD è il rapporto fra la deviazione standard e la media.
+
+**B.4** *(0,6 punti)*
+Analizza come l'errore di misura dell'ADC ($e$) influisce sull'accuratezza della resistenza stimata. Per semplicità supponi $N_L = 0$ e $N_H = 1023$. Ricava una relazione per l'errore risultante sulla resistenza $\Delta r$ in funzione di $N$, $e$ e $R$. Supponi che $e$ sia sufficientemente piccolo rispetto a $N$.
+
+**B.5 Intervallo di resistenza per una data tolleranza d'errore** *(0,9 punti)*
+Supponendo un errore dell'ADC $e = 1$, calcola l'intervallo di $r/R$ necessario perché l'errore relativo sulla resistenza ($\frac{\Delta r}{r}$) resti entro l'1 %.
+
+[Istruzioni per gli esperimenti successivi]
+Al termine della Parte B, rimetti tutto nel contenitore originale (confezione di resistori A). Questo serve a evitare che i componenti si mescolino con altri nelle procedure sperimentali successive.
+
+**Parte C. Migliorare la stima della resistenza (1): superare il problema dell'errore di quantizzazione (1,9 punti)**
+
+Questo esperimento mira a ottenere una stima più accurata della resistenza in condizioni in cui il metodo di base della Parte B è insufficiente a causa dell'errore di quantizzazione. L'errore di quantizzazione è la differenza fra il segnale analogico continuo in ingresso e la sua rappresentazione digitale discreta, dovuta alla risoluzione finita di un convertitore analogico-digitale (ADC). Quando il rapporto delle resistenze ($r/R$) si discosta molto da 1, l'errore di quantizzazione (la differenza di un singolo gradino nella lettura dell'ADC) viene amplificato in modo sproporzionato, portando a errori considerevoli nella resistenza stimata. In questa parte si usa la Serie di resistori C.
+
+**C.1 Stima iniziale della resistenza e analisi statistica** *(0,6 punti)*
+Usando il resistore di riferimento (12 kΩ) della confezione di resistori C, stima con il metodo della Parte B i valori dei resistori incogniti $r_1$ (guaina blu) e $r_2$ (guaina rossa). Calcola la resistenza stimata con uno dei tre Micro:bit.
+
+**C.2 Progetto sperimentale per migliorare la precisione** *(0,6 punti)*
+In base ai risultati di C.1, la precisione o l'affidabilità dei valori stimati per il resistore incognito $r_2$ (guaina rossa) potrebbe non essere del tutto soddisfacente. Ciò è dovuto alla caratteristica fisica per cui l'errore di stima segue una curva a forma di U in funzione del rapporto delle resistenze ($r/R$). Per risolvere questo problema e ottenere una stima più accurata di $r_2$, progetta uno schema sperimentale e fornisci gli schemi di circuito necessari con $R$, $r_1$, $r_2$.
+Nota: tutti gli schemi devono indicare chiaramente i nodi di misura e le variabili coinvolte. Indica chiaramente come $V_c$ e $GND$ i punti di collegamento fra i cavetti di alimentazione della scheda di espansione del Micro:bit ($V_c$, $GND$) e la rete di resistori.
+
+**C.3 Esperimento e analisi dei dati** *(0,7 punti)*
+Stima di nuovo il valore di $r_2$ in base al nuovo progetto sperimentale proposto in C.2. Calcola la resistenza con ciascuno dei tre Micro:bit e calcola la differenza fra il valore massimo e quello minimo delle resistenze stimate.
+
+[Istruzioni per gli esperimenti successivi]
+Al termine della Parte C, rimetti tutto nel contenitore originale (confezione di resistori C). Questo serve a evitare che i componenti si mescolino con altri nelle procedure sperimentali successive.
+
+**Parte D. Migliorare la stima della resistenza (2) (3,4 punti)**
+
+La confezione di resistori D contiene un resistore noto $R_1$ ($= 510$ kΩ) e un resistore incognito $r$. Applicare il metodo di stima semplice della Parte B può portare a errori di misura considerevoli. Le discrepanze osservate in questa prova derivano da un fattore fisico distinto, fondamentalmente diverso sia dalla non linearità dell'ADC sia dall'amplificazione degli errori di quantizzazione (Parte C). La tua sfida è individuare questo fattore e sviluppare una strategia di misura per ottenere una stima accurata di $r$.
+
+**D.1 Progetto del circuito e schemi** *(0,8 punti)*
+Escogita un metodo per migliorare l'accuratezza della stima del resistore incognito $r$ e fornisci il relativo schema del circuito.
+Nota: indica nello schema tutti i nodi di misura e le variabili coinvolte. Indica chiaramente come $V_c$ e $GND$ i punti di collegamento fra i cavetti di alimentazione della scheda di espansione del Micro:bit ($V_c$, $GND$) e la rete di resistori.
+
+**D.2 Ricavo delle formule di stima** *(1,8 punti)*
+In base al tuo progetto di circuito, ricava le espressioni matematiche per calcolare la resistenza incognita $r$. Parti dalla relazione fra i potenziali dei nodi e $r$, poi ricava la formula finale in termini dei valori di uscita dell'ADC ($N_H$, $N_L$, , , ,).
+
+**D.3 Esperimento e analisi dei dati** *(0,8 punti)*
+Realizza il tuo progetto e stima il valore di $r$. Calcola la resistenza stimata con ciascuno dei tre Micro:bit, ricava la media ($\bar{r}$) e calcola la differenza fra il valore massimo e quello minimo delle resistenze stimate.
+
+**Fonte:** [Experimental Exam Problems, allegato Q2, 26.07.03](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=1) · [Marking scheme (copre solo Q1)](https://apho2026.kr/bbs/board.php?bo_table=download1_en&wr_id=3)
+
+**Risposta:** Lo schema di punteggio ufficiale (wr_id=3) copre solo Q1; per Q2 non è disponibile uno schema pubblicato.
 
 **Topic:** [[Circuits|Circuiti]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Analisi dei dati sperimentali]], [[Error Propagation (metodo)|Propagazione degli errori]]

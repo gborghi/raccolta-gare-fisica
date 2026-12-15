@@ -667,8 +667,8 @@ description: >-
 16. Which recent experiment in physics has provided further evidence supporting the existence of dark matter? precision. dark matter.
 - **a.** Observation of gravitational lensing effects around a distant galaxy cluster.
 - **b.** Detection of high-energy neutrinos from a distant astrophysical source.
-- **c.** Measurement of the cosmic microwave background radiation with unprecedented
-- **d.** Discovery of a new particle with properties consistent with those predicted for
+- **c.** Measurement of the cosmic microwave background radiation with unprecedented precision.
+- **d.** Discovery of a new particle with properties consistent with those predicted for dark matter.
 - **e.** Detection of gamma-ray bursts from the collision of two neutron stars.
 
 **Topic:** [[Geometric Optics|Geometric Optics]]
@@ -687,8 +687,8 @@ description: >-
 16. Quale esperimento recente ha dato un'altra prova a favore dell'esistenza della materia oscura?
 - **a.** Osservazione di effetti di lente gravitazionale attorno a un lontano ammasso di galassie.
 - **b.** Rilevazione di neutrini ad alta energia da una lontana sorgente astrofisica.
-- **c.** Misura della radiazione cosmica di fondo a microonde con una precisione senza precedenti
-- **d.** Scoperta di una nuova particella con proprietà coerenti con quelle previste per
+- **c.** Misura della radiazione cosmica di fondo a microonde con una precisione senza precedenti.
+- **d.** Scoperta di una nuova particella con proprietà coerenti con quelle previste per la materia oscura.
 - **e.** Rilevazione di lampi di raggi gamma dalla collisione di due stelle di neutroni.
 
 **Argomento:** [[Geometric Optics|Ottica geometrica]]

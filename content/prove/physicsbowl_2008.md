@@ -1525,8 +1525,8 @@ description: >-
 35. Gli astronauti sulla Luna fanno un esperimento con un pendolo semplice lasciato da una piccola ampiezza. Il periodo, rispetto a quello sulla Terra, è
 - **A.** direttamente verso destra
 - **B.** direttamente verso sinistra
-- **C.** straight upward
-- **D.** straight downward
+- **C.** verticalmente verso l'alto
+- **D.** verticalmente verso il basso
 - **E.** direttamente lungo la corda di collegamento verso il punto P (il perno)
 
 <!--fig:start-->

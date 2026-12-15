@@ -1322,10 +1322,10 @@ description: >-
 **Division:** 1 and 2
 
 31. Three particles with charges Q,Q, and Q are initially at rest very (infinitely) far apart from one another. The particles are moved to the locations shown in the figure where they are fixed in place. The particles on the left and right have charge Q and are separated by a distance R. The particle with charge Q is located at the midpoint directly between the other charged particles. The total work required to configure this three-particle arrangement is 0 Joules. Ignore any self-energies for the particles. What is the value of the charge Q? $\frac{4}{2}$ 4 2 8
-- **A.** -1⁄ Q
-- **B.** -√ ⁄ Q
-- **C.** -1⁄ Q
-- **D.** -1⁄ Q
+- **A.** $-\frac{1}{4}Q$
+- **B.** $-\frac{\sqrt{2}}{4}Q$
+- **C.** $-\frac{1}{2}Q$
+- **D.** $-\frac{1}{8}Q$
 - **E.** It is not possible to accomplish what is required.
 
 <!--fig:start-->
@@ -1346,10 +1346,10 @@ description: >-
 
 
 31. Tre particelle con cariche Q, Q e Q sono inizialmente ferme, infinitamente lontane. Vengono avvicinate ai vertici di un triangolo. Il lavoro necessario è
-- **A.** -1⁄ Q
-- **B.** -√ ⁄ Q
-- **C.** -1⁄ Q
-- **D.** -1⁄ Q
+- **A.** $-\frac{1}{4}Q$
+- **B.** $-\frac{\sqrt{2}}{4}Q$
+- **C.** $-\frac{1}{2}Q$
+- **D.** $-\frac{1}{8}Q$
 - **E.** Non è possibile ottenere ciò che è richiesto.
 
 <!--fig:start-->

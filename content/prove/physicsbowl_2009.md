@@ -760,10 +760,10 @@ description: >-
 
 18. A wire has a conventional current I directed to the right. At the instant shown in the figure, an electron has a velocity directed to the left. The magnetic force on the electron at this instant is v
 - **A.** zero.
-- **B.** directed out of the plane of the page. e
+- **B.** directed out of the plane of the page.
 - **C.** directed into the plane of the page.
 - **D.** directed toward the top of the page.
-- **E.** directed toward the bottom of the page. I
+- **E.** directed toward the bottom of the page.
 
 **Topic:** [[Magnetism|Magnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]]

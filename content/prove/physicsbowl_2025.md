@@ -1715,7 +1715,7 @@ description: >-
 - **b.** un eccesso di elettroni liberi.
 - **c.** maggiore resistenza.
 - **d.** minore resistenza.
-- **e.** a higher emf.
+- **e.** una f.e.m. maggiore.
 
 <!--fig:start-->
 ![[_attachments/PhysicsBowl_2025/PhysicsBowl_2025__Q39.png]]

@@ -694,7 +694,7 @@ description: >-
 - **b.** less than its kinetic energy at the top of the plane.
 - **c.** dependent on the materials of which the block is made.
 - **d.** dependent on the materials of which the inclined plane is made.
-- **e.** equal to its potential energy (with respect to the bottom of the plane) when it was
+- **e.** equal to its potential energy (with respect to the bottom of the plane) when it was at the top of the plane.
 
 **Topic:** [[Conservation of Energy|Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -713,7 +713,7 @@ description: >-
 - **b.** minore della sua energia cinetica in cima al piano.
 - **c.** dipendente dai materiali di cui è fatto il blocco.
 - **d.** dipendente dai materiali di cui è fatto il piano inclinato.
-- **e.** uguale alla sua energia potenziale (rispetto alla base del piano) quando si trovava
+- **e.** uguale alla sua energia potenziale (rispetto alla base del piano) quando si trovava in cima al piano.
 
 **Argomento:** [[Conservation of Energy|Conservazione dell'energia]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservazione dell'energia]]

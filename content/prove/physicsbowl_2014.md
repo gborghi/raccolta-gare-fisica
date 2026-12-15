@@ -614,11 +614,11 @@ description: >-
 **Division:** 1 and 2
 
 15. Two objects, A and B, move in space and then collide. Before collision: Object A, of mass 5.0 kg, moves to the right with a speed of 25.0$\frac{m}{ms}$. Object B, of mass 10.0 kg, moves to the left with a speed of 20.0. s After collision: Object A moves to the left with a speed of 25.0$\frac{m}{s}$. What is the velocity of object B after the collision? s 0$\frac{cm}{s}$. Five seconds later, the car is moving at 40.0$\frac{cm}{s}$ to the left. The total displacement of the car during this time is 10.0 cm to the left of where it started.
-- **A.** 30.0$\frac{m}{ms}$ to the right
-- **B.** 20.0 to the right
-- **C.** 20.0$\frac{ms}{s}$ to the left
-- **D.** 5.0$\frac{m}{ms}$ to the right
-- **E.** 5.0 to the left
+- **A.** 30.0 m/s to the right
+- **B.** 20.0 m/s to the right
+- **C.** 20.0 m/s to the left
+- **D.** 5.0 m/s to the right
+- **E.** 5.0 m/s to the left
 
 **Topic:** [[Conservation of Momentum|Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -633,11 +633,11 @@ description: >-
 
 
 15. Due oggetti A e B si muovono e poi si urtano. Prima dell'urto A, di massa 5,0 kg, va verso destra. Dopo l'urto, quale affermazione sulla quantità di moto è corretta?
-- **A.** 30.0$\frac{m}{ms}$ verso destra
-- **B.** 20.0 verso destra
-- **C.** 20.0$\frac{ms}{s}$ verso sinistra
-- **D.** 5.0$\frac{m}{ms}$ verso destra
-- **E.** 5.0 verso sinistra
+- **A.** 30,0 m/s verso destra
+- **B.** 20,0 m/s verso destra
+- **C.** 20,0 m/s verso sinistra
+- **D.** 5,0 m/s verso destra
+- **E.** 5,0 m/s verso sinistra
 
 **Argomento:** [[Conservation of Momentum|Conservazione della quantità di moto]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservazione della quantità di moto]], [[Impulse-Momentum Theorem (metodo)|Teorema dell'impulso]]

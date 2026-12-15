@@ -1570,8 +1570,8 @@ description: >-
 
 
 37. Immagina di stare sulla superficie di un pianeta che si riduce a un decimo del diametro, senza cambiare massa. Il tuo peso sul pianeta
-- **a.** 1/100 di quanto.
-- **b.** 1/10 di quanto.
+- **a.** 1/100 del peso iniziale.
+- **b.** 1/10 del peso iniziale.
 - **c.** 10 volte tanto.
 - **d.** 100 volte tanto.
 - **e.** 1000 volte tanto.
@@ -1593,11 +1593,11 @@ description: >-
 **Division:** 1 and 2
 
 38. A box of mass m is pressed against (but is not attached to) an ideal spring of force constant k and negligible mass. The spring is compressed a distance x. After it is released, the box slides up a frictionless incline as shown in the diagram at right and eventually stops. If we repeat this experiment with a box of mass 2m the incline as the heavier box. the heavier box. energy as the lighter bo$ x_{7}$
-- **a.** the lighter box will go twice as high up
-- **b.** just as it moves free of the spring, the lighter box will be moving twice as fast as
+- **a.** the lighter box will go twice as high up the incline as the heavier box.
+- **b.** just as it moves free of the spring, the lighter box will be moving twice as fast as the heavier box.
 - **c.** both boxes will have the same speed just as they move free of the spring.
 - **d.** both boxes will reach the same maximum height on the incline.
-- **e.** just as it moves free of the spring, the heavier box will have twice as much kinetic
+- **e.** just as it moves free of the spring, the heavier box will have twice as much kinetic energy as the lighter box.
 
 <!--fig:start-->
 ![[_attachments/PhysicsBowl_2023/PhysicsBowl_2023__Q38.png]]
@@ -1618,11 +1618,11 @@ description: >-
 
 
 38. Una cassa di massa m è premuta, ma non attaccata, contro una molla ideale di costante k e massa trascurabile. La molla è compressa e poi lasciata. Qual è la velocità della cassa quando si stacca dalla molla, se il piano è liscio?
-- **a.** la scatola più leggera salirà il doppio in altezza
-- **b.** appena si libera dalla molla, la scatola più leggera si muoverà con velocità doppia rispetto a
+- **a.** la scatola più leggera salirà sul piano inclinato il doppio rispetto alla scatola più pesante.
+- **b.** appena si libera dalla molla, la scatola più leggera si muoverà con velocità doppia rispetto alla scatola più pesante.
 - **c.** entrambe le scatole avranno la stessa velocità appena si liberano dalla molla.
 - **d.** entrambe le scatole raggiungeranno la stessa altezza massima sul piano inclinato.
-- **e.** appena si libera dalla molla, la scatola più pesante avrà il doppio di energia cinetica
+- **e.** appena si libera dalla molla, la scatola più pesante avrà il doppio dell'energia cinetica della scatola più leggera.
 
 <!--fig:start-->
 ![[_attachments/PhysicsBowl_2023/PhysicsBowl_2023__Q38.png]]

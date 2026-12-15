@@ -1353,8 +1353,8 @@ description: >-
 
 
 32. Un blocco di pino galleggia in una piccola vasca. Un secondo blocco di pino sta sopra il primo e non tocca l'acqua. La frazione immersa del primo blocco
-- **A.** Rises
-- **B.** Lowers
+- **A.** Sale
+- **B.** Scende
 - **C.** Non cambia
 - **D.** Dipende dalle dimensioni dei blocchi
 - **E.** Dipende dalla quantità d'acqua nella piscina.
@@ -1480,9 +1480,9 @@ description: >-
 
 
 35. In una miscela di idrogeno, ossigeno e azoto a temperatura ambiente, le molecole con la velocità media più alta sono quelle di
-- **A.** Hydrogen
-- **B.** Oxygen
-- **C.** Nitrogen
+- **A.** Idrogeno
+- **B.** Ossigeno
+- **C.** Azoto
 - **D.** Tutti hanno la stessa velocità
 - **E.** Dipende dalla composizione della miscela
 

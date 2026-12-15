@@ -190,9 +190,9 @@ description: >-
 5. A positively charged rod is brought near a metal electroscope that is initially uncharged. As shown in the figure, the rod does not touch the electroscope. There is no charge transfer between the electroscope and rod, but the leaves of the electroscope move apart from each other when the rod is brought near the top of the electroscope. Which one of the following choices is the best explanation for this phenomenon? leaves of the electroscope. are attracted out of the leaves of the electroscope. 100 kg is launched straight upward so that it rises to a maximum height of 12.0 m above the launch point. Ignore air resistance.
 - **A.** Protons are repelled by the rod into the leaves of the electroscope.
 - **B.** Electrons are attracted out of the leaves of the electroscope toward the rod.
-- **C.** Protons are repelled into the leaves of the electroscope and electrons are attracted out of the
+- **C.** Protons are repelled into the leaves of the electroscope and electrons are attracted out of the leaves of the electroscope.
 - **D.** Positively charged electrons are repelled by the rod into the leaves of the electroscope.
-- **E.** Positively charged electrons are repelled into the leaves of the electroscope and regular electrons
+- **E.** Positively charged electrons are repelled into the leaves of the electroscope and regular electrons are attracted out of the leaves of the electroscope.
 
 **Topic:** [[Newtonian Mechanics|Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -210,9 +210,9 @@ description: >-
 5. Un'asta carica positivamente viene avvicinata a un elettroscopio metallico inizialmente scarico, come in figura. Le foglie si allontanano perché
 - **A.** I protoni vengono respinti dall'asta verso le foglie dell'elettroscopio.
 - **B.** Gli elettroni vengono attratti fuori dalle foglie dell'elettroscopio verso l'asta.
-- **C.** I protoni vengono respinti verso le foglie dell'elettroscopio e gli elettroni vengono attratti fuori dalle
+- **C.** I protoni vengono respinti verso le foglie dell'elettroscopio e gli elettroni vengono attratti fuori dalle foglie dell'elettroscopio.
 - **D.** Elettroni carichi positivamente vengono respinti dall'asta verso le foglie dell'elettroscopio.
-- **E.** Elettroni carichi positivamente vengono respinti verso le foglie dell'elettroscopio e gli elettroni normali
+- **E.** Elettroni carichi positivamente vengono respinti verso le foglie dell'elettroscopio e gli elettroni normali vengono attratti fuori dalle foglie dell'elettroscopio.
 
 **Argomento:** [[Newtonian Mechanics|Meccanica newtoniana]]
 **Metodi:** [[Kinematic Equations (metodo)|Equazioni della cinematica]]

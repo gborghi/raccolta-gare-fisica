@@ -693,6 +693,7 @@ async function main() {
   // and the container pass's parent lookup (`proveParents.get(stemSlug)`) only
   // agree if both maps are keyed by the same normalized slug.
   const proveAtoms = new Map()   // stem-slug -> [{ rel, base, atomId }]
+  const usedProvaDesc = new Set()  // meta description delle prove (anche quelle senza quesiti atomizzati): niente doppioni
   const proveParents = new Map() // stem-slug -> rel of the <stem>.md parent (if any)
   // old atom slug (prove/<stem>__qnn) -> prove/<stem>#<atomId>. Populated HERE (in
   // the grouping pass) rather than in the container-emission pass below, because
@@ -769,10 +770,53 @@ async function main() {
         clIdx++; pagedLists++
       }
     }
+    // meta description dal template sui metadati (mai testo scritto a mano) per le pagine
+    // concetto: il fallback di Quartz era «Topic — 835 problemi/quesiti. Problemi e quesiti .»
+    if (CONCEPT_DIRS.includes(topDir) && data.title && !data.description) {
+      // senza riga «— **N** problemi» (aree/argomenti non di fisica: «quesiti collegati via backlink»)
+      // il numero è quello delle righe elenco
+      const nLinks = (content.match(/^- \[\[/gm) || []).length
+      const mq = content.match(/^\*([A-Za-z]+)\*\s+—\s+quesiti collegati via backlink/m)
+      if (mq && nLinks) {
+        const kind = { Area: "Area tematica", Topic: "Argomento", Method: "Metodo", Skill: "Abilità", Object: "Oggetto" }[mq[1]] || mq[1]
+        data.description = `${kind}: ${data.title}. ${nLinks.toLocaleString("it-IT")} ${nLinks === 1 ? "problema collegato" : "problemi collegati"} nella Raccolta Gare di Fisica.`
+      }
+    }
+    if (CONCEPT_DIRS.includes(topDir) && data.title && !data.description) {
+      const mm = content.match(/^\*([A-Za-z]+)\*\s+—\s+\*\*(\d[\d.]*)\*\*\s+(problemi\/quesiti|problemi)(?:\s+·\s+\*\*(\d+)\*\*\s+topic)?/m)
+      if (mm) {
+        const n = Number(String(mm[2]).replace(/\./g, "")).toLocaleString("it-IT")
+        const kinds = {
+          Area: ["Area tematica", "classificati in quest'area"],
+          Topic: ["Argomento", "classificati sotto questo argomento"],
+          Method: ["Metodo", "che usano questo metodo"],
+          Skill: ["Abilità", "che richiedono questa abilità"],
+          Object: ["Oggetto", "in cui compare questo oggetto"],
+        }
+        const [kind, tail] = kinds[mm[1]] || [mm[1], "classificati qui"]
+        data.description = mm[4]
+          ? `${kind}: ${data.title}. ${n} problemi e quesiti della Raccolta Gare di Fisica, in ${mm[4]} argomenti.`
+          : `${kind}: ${data.title}. ${n} problemi e quesiti della Raccolta Gare di Fisica ${tail}.`
+      }
+    }
     // Bilingual: merge hidden translation siblings into this default quesito page
     // (see mergeSiblings() above -- shared with the SPA container-emission pass).
     if (data.tipo === "quesito") {
       outContent = mergeSiblings(path.basename(rel, ".md"), outContent, data.lang || "it", siblings, transform, sibStats)
+    }
+    // SPA: prove atoms + prove parents-with-atoms are emitted by the container
+    // pass below (one reader page per stem) -- skip their classic per-file page.
+    if (!skipProvePage && data.tipo === "prova" && data.title && !data.description) {
+      // prova senza quesiti atomizzati: description dal template sui metadati del vault
+      const np = Number(data.n_problemi)
+      const t = String(data.title)
+      const bits = [data.country, data.level]
+        .map((x) => String(x ?? "").trim())
+        .filter((x) => x && !["na", "''"].includes(x.toLowerCase()) && !t.toLowerCase().includes(x.toLowerCase()))
+      let d = `${t}` + (np > 0 ? `: ${np} ${np === 1 ? "quesito" : "quesiti"}` : ": prova") + (bits.length ? ` (${bits.join(", ")})` : "") + ` della Raccolta Gare di Fisica.`
+      if (usedProvaDesc.has(d)) d = d.replace(/\.$/, "") + ` — pagina ${path.basename(rel, ".md")}.`
+      usedProvaDesc.add(d)
+      data.description = d
     }
     // SPA: prove atoms + prove parents-with-atoms are emitted by the container
     // pass below (one reader page per stem) -- skip their classic per-file page.
@@ -850,10 +894,20 @@ async function main() {
   const counts = {}            // id -> Map<term, count> (this atom's TEXT body)
 
   // --- SPA: emit one reader page per prove stem ---
+  // aggregati per prova (paese, livello, argomenti) per la meta description
+  const provaAgg = new Map()
+  for (const q of quesiti) {
+    const st = String(q.href).replace(/^prove\//, "").split("#")[0]
+    let a = provaAgg.get(st)
+    if (!a) provaAgg.set(st, (a = { level: new Map(), topics: new Map() }))
+    const bump = (m, k) => { if (k) m.set(k, (m.get(k) || 0) + 1) }
+    bump(a.level, String(q.level || "").trim())
+    for (const t of q.topics || []) bump(a.topics, t)
+  }
   for (const [stem, atoms] of proveAtoms) {
     const stemSlug = sluggify(stem)
     // parent frontmatter (title/tags) from <stem>.md if present, else derive
-    let title = stem, ptags = ["graph/prova"]
+    let title = stem, ptags = ["graph/prova"], pcountry = ""
     // "<stem>___Q01" atoms split at the FIRST "__", so a parent "<stem>_.md" (2022_PhODS_Mock_F_ma_)
     // is not found under the shortened stem: use it for the title/tags only (page paths unchanged)
     const parentRel = proveParents.get(stemSlug) || proveParents.get(stemSlug + "_")
@@ -865,6 +919,7 @@ async function main() {
       if (!pf.data.title && h1) title = h1[1].trim()
       title = fixCompTitle(fillYear(title, stemYear[path.basename(parentRel, ".md")]), pf.data.comp_code, pf.data.country, stemYear[path.basename(parentRel, ".md")] || pf.data.year)
       if (Array.isArray(pf.data.tags)) ptags = pf.data.tags
+      pcountry = ["", "na", "''"].includes(String(pf.data.country ?? "").trim().toLowerCase()) ? "" : String(pf.data.country).trim()
     }
     const blocks = []
     for (const a of atoms) {
@@ -909,6 +964,24 @@ async function main() {
     title = retitle(fixCompTitle(title, "", ""), stemSlug)   // no parent / no comp_code: still drop `na` / `''`
     provaTitleOut.set(stemSlug, title)
     const data = { title, tipo: "prova", tags: ptags }
+    {
+      // meta description dal template sui metadati: gara/anno (nel titolo), paese, livello,
+      // numero di quesiti, argomenti più frequenti. Prima era il testo del primo quesito
+      // («Q1.», «Questão 1.», «Division: 1 Which one of…»).
+      const agg = provaAgg.get(stemSlug)
+      const top = (m) => [...m.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]))).map(([k]) => k)
+      const extras = [pcountry, agg ? top(agg.level)[0] : ""].filter(
+        (x) => x && !title.toLowerCase().includes(String(x).toLowerCase()),
+      )
+      const topics = agg ? top(agg.topics).slice(0, 3) : []
+      let desc =
+        `${title}: ${atoms.length} ${atoms.length === 1 ? "quesito" : "quesiti"}` +
+        (extras.length ? ` (${extras.join(", ")})` : "") +
+        (topics.length ? `. Argomenti principali: ${topics.join(", ")}.` : ".")
+      if (usedProvaDesc.has(desc)) desc = desc.replace(/\.$/, "") + ` — pagina ${stemSlug}.`
+      usedProvaDesc.add(desc)
+      data.description = desc
+    }
     const body = mount + "\n\n" + blocks.join("\n\n")
     const dest = path.join(CONTENT, "prove", `${stemSlug}.md`)
     await fs.mkdir(path.dirname(dest), { recursive: true })
@@ -923,6 +996,7 @@ async function main() {
   // One prova -> "<prova title> · Soluzioni"; several -> their common words
   // (competition [+ year]) + the clean label of the file name, if any, + "Soluzioni".
   const solStats = { total: 0, single: 0, common: 0, folder: 0, none: 0 }
+  const usedSolDesc = new Set()
   {
     const wl = (txt) => [...String(txt).matchAll(/\[\[([^\]|#]+)/g)].map((m) => m[1].trim())
     const directSol = new Map()   // nfc(soluzione basename) -> [prova stem-slug]
@@ -990,9 +1064,43 @@ async function main() {
       t = t ? (/(^| · )Soluzioni( · |$)/.test(t) ? t : t + " · Soluzioni") : "Soluzioni"
       const cur = matter(await fs.readFile(dest, "utf8"))
       cur.data.title = t
+      {
+        // meta description dal template (titolo + prove collegate), mai testo scritto a mano
+        const lk = [...new Set(linked.map((k) => provaTitleOut.get(k)).filter(Boolean))].slice(0, 2)
+        let d = `${t}: documento di soluzioni della Raccolta Gare di Fisica` + (lk.length ? `, collegato a ${lk.join("; ")}.` : ".")
+        if (usedSolDesc.has(d)) d = d.replace(/\.$/, "") + ` (${base}).`
+        usedSolDesc.add(d)
+        cur.data.description = d
+      }
       await fs.writeFile(dest, matter.stringify(cur.content, cur.data))
       solStats.total++
     }
+  }
+
+  // --- Pagine indice delle cartelle con meta description da template sui dati ---
+  // Quartz le genera da solo, senza titolo (il nome della cartella) e senza descrizione;
+  // un index.md con frontmatter gliele dà. Non sovrascrive una pagina che esiste già.
+  {
+    const nDir = (dir) => files.filter((r) => r.split(path.sep)[0] === dir && r.endsWith(".md")).length
+    const it = (n) => Number(n).toLocaleString("it-IT")
+    const nQ = quesiti.length
+    const nP = proveAtoms.size
+    const idx = {
+      "prove/index.md": ["Prove", `Le ${it(nP)} prove della Raccolta Gare di Fisica: olimpiadi e gare di molti paesi, ciascuna divisa in quesiti (${it(nQ)} in tutto) con testo, figure e risposte dove ufficiali.`],
+      "soluzioni/index.md": ["Soluzioni", `I ${it(nDir("Soluzioni"))} documenti di soluzioni collegati alle prove della Raccolta Gare di Fisica.`],
+      "clusters/index.md": ["Aree tematiche", `Le ${it(nDir("Clusters"))} aree tematiche della Raccolta Gare di Fisica (meccanica, elettromagnetismo, ottica e altre), con gli argomenti che ciascuna comprende.`],
+      "topics/index.md": ["Argomenti", `I ${it(nDir("Topics"))} argomenti di fisica con cui sono classificati i ${it(nQ)} quesiti della Raccolta Gare di Fisica.`],
+      "methods/index.md": ["Metodi", `I ${it(nDir("Methods"))} metodi risolutivi della Raccolta Gare di Fisica, con i quesiti che li usano.`],
+      "skills/index.md": ["Abilità", `Le ${it(nDir("Skills"))} abilità richieste dai quesiti della Raccolta Gare di Fisica, con i quesiti che le mettono alla prova.`],
+      "objects/index.md": ["Oggetti", `I ${it(nDir("Objects"))} oggetti fisici (carrello, molla, lente e altri) che compaiono nei quesiti della Raccolta Gare di Fisica.`],
+    }
+    for (const [rel, [title, description]] of Object.entries(idx)) {
+      const dest = path.join(CONTENT, rel)
+      try { await fs.access(dest); continue } catch {}
+      await fs.mkdir(path.dirname(dest), { recursive: true })
+      await fs.writeFile(dest, matter.stringify(description + "\n", { title, description }))
+    }
+    console.log(`index pages with description: ${Object.keys(idx).length}`)
   }
 
   await fs.mkdir(path.dirname(STATIC_JSON), { recursive: true })

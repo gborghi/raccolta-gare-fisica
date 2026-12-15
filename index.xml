@@ -6,65 +6,65 @@
       <description>Last 10 notes on Raccolta Gare di Fisica</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>clusters</title>
+    <title>Ricerca per più tag</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/cerca</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/cerca</guid>
+    <description><![CDATA[ Seleziona uno o più tag per filtrare i 20402 quesiti classificati. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Biologia</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/biologia</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/biologia</guid>
+    <description><![CDATA[ Area tematica: Biologia. 308 problemi collegati nella Raccolta Gare di Fisica. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Chimica</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/chimica</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/chimica</guid>
+    <description><![CDATA[ Area tematica: Chimica. 274 problemi collegati nella Raccolta Gare di Fisica. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Elettromagnetismo</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/elettromagnetismo</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/elettromagnetismo</guid>
+    <description><![CDATA[ Area tematica: Elettromagnetismo. 1948 problemi e quesiti della Raccolta Gare di Fisica, in 5 argomenti. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Fisica Moderna</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/fisica-moderna</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/fisica-moderna</guid>
+    <description><![CDATA[ Area tematica: Fisica Moderna. 767 problemi e quesiti della Raccolta Gare di Fisica, in 3 argomenti. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Fluidi</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/fluidi</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/fluidi</guid>
+    <description><![CDATA[ Area tematica: Fluidi. 1002 problemi e quesiti della Raccolta Gare di Fisica, in 1 argomenti. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Gravitazione e Astrofisica</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/gravitazione-e-astrofisica</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/gravitazione-e-astrofisica</guid>
+    <description><![CDATA[ Area tematica: Gravitazione e Astrofisica. 922 problemi e quesiti della Raccolta Gare di Fisica, in 2 argomenti. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
+  </item><item>
+    <title>Aree tematiche</title>
     <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/</link>
     <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
+    <description><![CDATA[ Le 13 aree tematiche della Raccolta Gare di Fisica (meccanica, elettromagnetismo, ottica e altre), con gli argomenti che ciascuna comprende. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
   </item><item>
-    <title>methods</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/methods/</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/methods/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
+    <title>Matematica</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/matematica</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/matematica</guid>
+    <description><![CDATA[ Area tematica: Matematica. 121 problemi collegati nella Raccolta Gare di Fisica. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
   </item><item>
-    <title>objects</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/objects/</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/objects/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
-  </item><item>
-    <title>prove</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/prove/</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/prove/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
-  </item><item>
-    <title>skills</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/skills/</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/skills/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
-  </item><item>
-    <title>soluzioni</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/soluzioni/</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/soluzioni/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
-  </item><item>
-    <title>topics</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/topics/</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/topics/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:18:55 GMT</pubDate>
-  </item><item>
-    <title>SJPO 2026</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/prove/sjpo_2026</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/prove/sjpo_2026</guid>
-    <description><![CDATA[  Which of the following is a unit vector? (\hat{\imath},\hat{\jmath}, \hat{k} are standard unit vectors in the x, y, z directions respectively.) (a) \hat{\imath}+\hat{\jmath} (b) \hat{\imath}\cdot\hat{\imath} (c) \hat{\imath}\times\hat{\imath} (d) (\hat{\imath}\times\hat{\jmath})\times\hat{k} (e) (\... ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:05:08 GMT</pubDate>
-  </item><item>
-    <title>Physics Bowl 2026</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/prove/physicsbowl_2026</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/prove/physicsbowl_2026</guid>
-    <description><![CDATA[  Division: 1 How many millimeters are in a centimeter? a. 1000 b. 100 c. 10 d. 0.1 e. ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:05:08 GMT</pubDate>
-  </item><item>
-    <title>Physics Bowl 2025</title>
-    <link>https://gborghi.github.io/raccolta-gare-fisica/prove/physicsbowl_2025</link>
-    <guid>https://gborghi.github.io/raccolta-gare-fisica/prove/physicsbowl_2025</guid>
-    <description><![CDATA[  Division: 1 Your sister is 50 m ahead of you and walking at a speed of 1 m/s away from you. You run to catch up to her at a speed of 2.5 m/s. ]]></description>
-    <pubDate>Sun, 13 Dec 2026 17:05:08 GMT</pubDate>
+    <title>Meccanica</title>
+    <link>https://gborghi.github.io/raccolta-gare-fisica/clusters/meccanica</link>
+    <guid>https://gborghi.github.io/raccolta-gare-fisica/clusters/meccanica</guid>
+    <description><![CDATA[ Area tematica: Meccanica. 4999 problemi e quesiti della Raccolta Gare di Fisica, in 6 argomenti. ]]></description>
+    <pubDate>Tue, 15 Dec 2026 06:53:37 GMT</pubDate>
   </item>
     </channel>
   </rss>

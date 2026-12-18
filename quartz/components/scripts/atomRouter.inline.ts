@@ -175,7 +175,6 @@ function build(reader: HTMLElement) {
     prevBtn.disabled = i <= 0
     nextBtn.disabled = i >= order.length - 1
     pane.scrollTo?.(0, 0)
-    window.scrollTo(0, 0)
     // The atom just inserted into `pane` may carry its own qlang-switch /
     // qlang-split DOM (see the file header). qlang.inline.ts only scans the
     // live document and only listens for "nav" (once per real page load), so

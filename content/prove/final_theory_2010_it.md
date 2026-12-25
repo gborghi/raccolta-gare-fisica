@@ -418,7 +418,7 @@ d) Dopo che il proiettile è stato sparato, sono applicati i seguenti due campi 
 <!--fig:end-->
 
 Esprimi la funzione $d(q)$. Dove $q$ è la carica positiva del proiettile.
-(nel caso la domanda c) non sia stata ri
+(nel caso la domanda c) non sia stata ri [testo interrotto nell'originale]
 [4P]
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Fluid Mechanics]]

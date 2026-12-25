@@ -253,11 +253,173 @@ d’aria viene impiegata una fotocellula piazzata nei diversi punti di misura. I
 raggio di luce. Un cronometro elettronico registra il corrispondente intervallo di
 oscuramento $\Delta t$.
 [2P]
+
+<!--fig:start-->
+![[_attachments/final_theory_2010_it/final_theory_2010_it_p11_f1.png]]
+<!--fig:end-->
 Spiega come con questo metodo, nei diversi punti di misura, può essere determinata
 approssimativamente la velocità istantanea e spiega come influisce la larghezza $\Delta s$
 del diaframma usato.
 III. Sul binario a cuscinetto d’aria, verificato orizzontale, viene analizzato un moto non
-uniforme. Il cavaliere di massa $m_1 = 200\ \text{g}$ vien
+uniforme. Il cavaliere di massa $m_1 = 200\ \text{g}$ viene collegato, per mezzo di un filo e una
+carrucola, con un pesino di massa $m_2 = 5.00\ \text{g}$ come mostrato in figura. Il cavaliere
+parte da fermo. La larghezza del diaframma vale $\Delta s = 20.0\ \text{mm}$. Si possono
+tralasciare gli effetti dell’attrito, del moto della carrucola e della massa del filo.
+
+Valori misurati
+
+| Punto di misura | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Distanza $s$ in m | 0.20 | 0.40 | 0.80 | 1.20 | 1.60 |
+| Intervallo di oscuramento $\Delta t$ in $10^{-3}\ \text{s}$ | 64.5 | 45.7 | 32.3 | 26.4 | 23.0 |
+
+a) Di che tipo di moto si muove il cavaliere tenendo conto delle forze che agiscono su
+di esso? Mostra che ne risulta un’accelerazione di $a = 0.239\ \text{m/s}^2$.
+
+b) Calcola dai valori misurati la velocità istantanea $v$ nei diversi punti di misura e
+disegna il diagramma $v(s)$ (scegliere una scala adeguata!).
+
+SwissPho 2010
+teoria
+Nome:
+Pagina 12 di 15
+c) Mostra che per questo moto la velocità istantanea può essere calcolata con
+l’equazione $v = \sqrt{2 \cdot a \cdot s}$. Calcola l’accelerazione del cavaliere dai valori misurati e
+confronta il valore trovato con il valore dato nel punto I.
+
+d) Disegnare il diagramma $v(t)$ (scegliere una scala adeguata!). Calcola i tempi
+necessari.
+[8P]
+
+IV. a) Il dispositivo sperimentale viene modificato aggiungendo alla fine del binario a
+cuscinetto d’aria, prima della carrucola, una molla a spirale di lunghezza 4.0 cm che
+dopo l’urto rimanda indietro il cavaliere. La molla viene compressa fino ad
+assumere metà lunghezza. Calcola la costante della molla.
+
+b) Con l’appostamento della fotocellula viene misurata la velocità del cavaliere
+quando viene rimandato indietro nell’istante in cui si distacca dalla molla $v = 0.830$
+m/s. A quale distanza dalla molla si fermerà il cavaliere dopo essere stato respinto?
+[3P]
+
+SwissPho 2010
+teoria
+Nome:
+Pagina 13 di 15
+$3^{\circ}$ Problema
+
+Ottica
+
+Arcobaleno
+
+a) Nella figura 1 è rappresentato un raggio di luce in
+un mezzo trasparente con indice di rifrazione $n_1$. Il
+raggio viene deviato quando penetra in una sfera
+trasparente di indice di rifrazione $n_2 > n_1$, riflesso
+dal fondo della sfera e riemerge nel primo mezzo.
+Trova la relazione tra l’angolo emergente $\beta$ in
+funzione di quello incidente $\alpha$.
+[2P]
+
+<!--fig:start-->
+![[_attachments/final_theory_2010_it/final_theory_2010_it_p13_f2.png]]
+*Figura 1*
+<!--fig:end-->
+
+b) Si tratta di una riflessione totale o parziale?
+[2P]
+
+c) Trova l’angolo di deviazione $\delta$ in funzione di $\alpha$.
+[2P]
+
+d) Per quale valore di $\alpha$ si ottiene $\delta$ massimo? Trova il valore massimo per $\delta$ quando il
+mezzo 1 è l’aria ($n_1 = 1.00$) e il 2 è l’acqua ($n_2 = 1.33$).
+[3P]
+Nota: La derivata della arcoseno in radianti è $(1-x^2)^{-1/2}$.
+
+e) Spiegare perché questo è l’angolo che agli occhi di un osservatore produce un
+arcobaleno dovuto al sole.
+[1P]
+
+f) Il colore esterno di un arcobaleno è rosso, il più interno è viola. Come cambia
+l’indice di rifrazione dell’acqua con l’aumentare lunghezza d’onda?
+[1P]
+
+g) Spesso si osserva all’esterno dell’arcobaleno
+principale uno secondario più debole. Questi si
+forma perché la luce viene riflessa due volte
+all’interno della goccia di pioggia (vedi figura 2).
+Come dipende l’angolo di deviazione $\varepsilon$ da quello
+d’incidenza $\gamma$?
+[3P]
+
+<!--fig:start-->
+![[_attachments/final_theory_2010_it/final_theory_2010_it_p13_f3.png]]
+*Figura 2*
+<!--fig:end-->
+
+h) Che angolo forma l’arcobaleno rispetto al sole e
+all’osservatore?
+[2P]
+
+i) Perché il cielo tra i due arcobaleni appare
+spesso più scuro del cielo intorno ad essi?
+[2P]
+
+SwissPho 2010
+teoria
+Nome:
+Pagina 14 di 15
+Problema 4.
+
+Elettromagnetismo
+
+Railgun
+
+In un cannone elettromagnetico (railgun) viene accelerato un proiettile per mezzo di un
+campo magnetico. In questo problema si possono trascurare la gravità e gli attriti
+meccanici. In aggiunta si deve considerare l’azione del campo magnetico.
+
+<!--fig:start-->
+![[_attachments/final_theory_2010_it/final_theory_2010_it_p14_f4.png]]
+<!--fig:end-->
+
+a) Calcola la massima velocità di uscita.
+Si ammetta per questa domanda:
+- $R$ è costante e vale $R_0$
+- $l$ lungo a piacere
+[2P]
+
+b)
+
+<!--fig:start-->
+![[_attachments/final_theory_2010_it/final_theory_2010_it_p14_f5.png]]
+<!--fig:end-->
+
+Calcola la funzione $U_{\text{sorg}}(s)$, per cui la forza sul proiettile sia costante.
+Inserisci i valori numerici noti solo alla fine.
+Si ammetta per questa domanda:
+- nessuna (salvo quelle che valgono per l’intero problema)
+[8P]
+
+c) Calcolare l’effettiva velocità d’uscita.
+Si ammetta per questa domanda:
+- $U_{\text{sorg}}$ si comporta come calcolato nella domanda b) $\Rightarrow$ forza costante
+[2P]
+
+SwissPho 2010
+teoria
+Nome:
+Pagina 15 di 15
+
+d) Dopo che il proiettile è stato sparato, sono applicati i seguenti due campi combinati:
+
+<!--fig:start-->
+![[_attachments/final_theory_2010_it/final_theory_2010_it_p15_f6.png]]
+<!--fig:end-->
+
+Esprimi la funzione $d(q)$. Dove $q$ è la carica positiva del proiettile.
+(nel caso la domanda c) non sia stata ri
+[4P]
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]], [[Fluid Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]

@@ -165,9 +165,40 @@ v. (2 pt) Possiamo ora iniziare con l’effettiva sincronizzazione degli orologi
 il Capitano Hendrik manda un impulso luminoso
 dal cockpit alla sala macchine. Calcola il tempo
 $\Delta t_1$ necessario alla luce per percorrere la distanza in questione nel sistema $\Sigma$. Considera: quando
-considerata da $\Sigma$, la nave spaziale si muove con ve-
+considerata da $\Sigma$, la nave spaziale si muove con velocità $v$ in direzione opposta all’impulso luminoso,
+che viaggia a velocità $c$.
+vi. (2 pt) Anche in questa sincronizzazione, l’orologio in sala macchine invia un nuovo segnale
+di ritorno, non appena il segnale dal cockpit arriva. Quanto è grande stavolta l’intervallo di tempo
+$\Delta t_2$, che l’impulso luminoso necessita per viaggiare dalla sala macchine al cockpit, misurato dalla
+torre di controllo? Considera anche in questo caso
+che la nave è in movimento.
+vii. (1 pt) Definiamo $\Delta t$ come $\Delta t = \Delta t_1 + \Delta t_2$.
+Calcola $\Delta t'$.
+viii. (0.5 pt) Per sincronizzare l’ora nella sala
+macchine con quella nel cockpit, si consideri che
+quando il segnale luminoso sopraggiunge, l’orologio in sala macchine indica la metà di $\Delta t'$. Quale tempo $t'_{M1}$ mostra l’orologio in sala macchine
+all’arrivo del segnale?
+ix. (1.75 pt) Al momento $t = 0$, dalla torre di
+controllo si vede che l’orologio nella sala macchine
+mostra il tempo $t'_{M0} = t'_{M1} - \Delta t'_1$. Quanto grande
+è $t'_{M0}$? Esponi il risultato usando solo $L$, $v$, $c$ e
+$\gamma$. Che tempo $t_{\vec{r}}$ mostra un orologio in un punto
+arbitrario $\vec{r} = (x, y, z)$ dello spazio al tempo $t = 0$?
+x. (0.5 pt) Nella domanda precedente abbiamo
+considerato la trasformazione al tempo $t = 0$ in
+un punto arbitrario $\vec{r}$. Ora vogliamo fare la stessa
+cosa ma per un tempo arbitrario $t$. Se nel sistema $\Sigma$ è trascorso un tempo $t$, quanto tempo $t'$ è
+trascorso nel sistema $\Sigma'$?
+xi. (0.75 pt) Che tempo $t'_{x0}$ mostra l’orologio nella sala macchine della nave nel sistema $\Sigma'$ dopo un
+tempo $t$?
+xii. (0.5 pt) Qual è la coordinata $x$ della sala
+macchine dopo un tempo $t$?
+xiii. (1.25 pt) Trasforma la tua soluzione per $t'_{x0}$
+in modo che dipenda unicamente da $x$, $t$, $v$, $c$ e $\gamma$.
+Questa è la trasformazione del tempo di Lorentz.
 1In passato il metro era definito come la lunghezza di una sbarra che serviva da taratura. Per questo problema significa
 che la lunghezza del metro di riferimento `e esattamente un metro nel sistema in cui `e a riposo, e quindi definisce l’unit`a
+di lunghezza.
 
 **Topic:** [[Special Relativity]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
